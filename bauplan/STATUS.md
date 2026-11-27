@@ -30,7 +30,7 @@ Reihenfolge wie unten; nach jeder Datei diese Tabelle aktualisieren und lokal co
 | 3 | `bauplan/FESTE.md` (Variante B) | fertig. visitfrankfurt-Impressum beschränkt Nutzung → nicht als Beleg verwendet, alle Zeiträume „ungeprüft“; Quelle ruht, Entscheidung offen |
 | 4 | `bauplan/DATENFORMAT.md` (mit erfundenem Beispiel) | fertig. Neu festgelegt: Kennung = Freitagsdatum; ein Eintrag je Veranstaltung und Wochenende mit Terminliste |
 | 5 | `bauplan/KAES_PROGRAMM.md` (beide Hefte; Abgleich Detailseiten/Übersichten; Unklares markieren, nicht raten) | fertig: 199 Zeilen, abgedeckt bis 31.08.2027, Gegenprobe bestanden. Die temporären Käs-PDFs werden dafür nicht mehr gebraucht |
-| 6 | `bauplan/RECHERCHE.md` | offen |
+| 6 | `bauplan/RECHERCHE.md` | fertig, noch nicht erprobt |
 | 7 | Gesamtprüfung (Widersprüche, Sensibles), Dateien vorlegen, Push nach Rückfrage | offen |
 
 **Freigegebene Webabrufe** (je Website zuerst robots.txt; keine freie Websuche; gilt für die Sitzung vom 27.11.2026, eine neue Sitzung holt die Freigabe neu ein):

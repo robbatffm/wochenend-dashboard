@@ -17,7 +17,7 @@ Zeichenkodierung UTF-8. Datum immer `JJJJ-MM-TT`, Uhrzeit `HH:MM` (24 Stunden), 
 | Feld | Typ | Bedeutung |
 |---|---|---|
 | `version` | Zahl | `1` |
-| `stand` | Text | Zeitpunkt des letzten **Recherche**-Laufs, z. B. `2026-12-04T02:41:00+01:00` („Stand vom …“) |
+| `stand` | Text | Zeitpunkt des letzten **Recherche**-Laufs, z. B. `2026-12-04T02:41:00+01:00` („Stand vom …“); `null` nur, solange es noch keinen gab |
 | `pause` | Objekt | `{ "aktiv": false, "bis": null }`; `aktiv: true` zeigt den Pausenhinweis. `bis` = Datum oder `null` |
 | `hinweise` | Liste | allgemeine Hinweise `{ "art": "...", "text": "..." }`; bisher nur Art `kaes_liste_endet` |
 | `wochenenden` | Liste | 1 Eintrag in Stufe 1, 3 in Stufe 2 |

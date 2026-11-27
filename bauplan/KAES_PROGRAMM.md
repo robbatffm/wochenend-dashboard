@@ -1,6 +1,6 @@
 # KAES_PROGRAMM – Faktenliste Die Käs
 
-**Abgedeckt bis: 2027-08-31** (Zeitraum des letzten eingelesenen Hefts) · Folgeheft eingelesen: nein
+**Abgedeckt bis: 2027-08-31** (Zeitraum des letzten eingelesenen Hefts)
 
 Eingelesen am 27.11.2026 aus zwei Programmheften (Stand der Hefte, **ohne** spätere Änderungen):
 
@@ -234,6 +234,6 @@ Eingelesen am 27.11.2026 aus zwei Programmheften (Stand der Hefte, **ohne** spä
 3. Wochentage aus dem Datum berechnen; in den Heften gab es falsche Wochentage.
 4. Uhrzeiten stehen als `2000`; Unklares als `unklar` eintragen, nicht raten.
 5. Auf abweichende Spielorte und Sommerprogramm achten.
-6. „Abgedeckt bis“ und „Folgeheft eingelesen“ oben anpassen.
+6. „Abgedeckt bis“ und die Heft-Tabelle oben anpassen.
 
 Nicht aufgenommen: das Vorprogramm Juli/August 2026 aus Heft 1 (lag beim Einlesen in der Vergangenheit).
