@@ -105,6 +105,12 @@ Beide PDFs am 27.11.2026 nur in einen temporären Ordner außerhalb des Projekts
 
 **Reservix-Shop: nicht nutzbar** (Entscheidung 27.11.2026). Die robots.txt wurde mit HTTP 403 abgelehnt; die Veranstaltungsseite wurde nicht abgerufen.
 
+## Nachtrag aus Schritt 3 (27.11.2026)
+
+- **Käs `/aktuelles/`:** als Text vollständig lesbar; Abschnitt „Verschiebungen“ mit 4 Einträgen (Name, ursprünglicher Termin, Ersatztermin mit Uhrzeit, Jahre genannt). Keine Absagen, keine Zusatztermine, kein Stand-Datum.
+- **visitfrankfurt:** Impressum beschränkt die Nutzung aller Website-Daten (Einzelheiten in `FESTE.md`). Abrufe beendet, nichts übernommen.
+- 5 weitere Anfragen: 1 Käs-Seite · visitfrankfurt: robots.txt, Festseite, Impressum, AGB.
+
 ## 6. Abrufprotokoll
 
 27.11.2026, 34 Anfragen an Quellen-Websites: 10 robots.txt · 6 Startseiten · 9 Rechtsseiten (inkl. Käs-Impressum) · 3 technische Prüfseiten · 1 Test ohne `cHash` · 1 Käs-Programmseite (`curl`) · 2 Größenabfragen der PDFs (nur Kopfzeilen) · 2 PDF-Downloads (temporär). Keine Anmeldung, keine Formulare. Keine Veranstaltungsdaten ins Projekt übernommen; PDFs und ausgelesener Text liegen nur im temporären Ordner.

@@ -1,0 +1,55 @@
+# FESTE – Jahresliste besonderer Frankfurter Feste und Märkte
+
+Stand: 27.11.2026
+
+## Wichtig: alles ungeprüft
+
+- Die Namen stammen aus `BRIEFING.md` Abschnitt 8 oder aus dem Vorwissen von Claude. **Alle Zeiträume stammen aus Vorwissen** und sind weder belegt noch aktuell geprüft.
+- visitfrankfurt wurde **nicht** als Beleg verwendet (siehe unten).
+- Die Liste sagt nur, **wann nach einem Fest gesucht wird**. Ins Dashboard kommt ein Fest ausschließlich mit einem Termin, den die gezielte Suche für das laufende Jahr bestätigt.
+- Die Liste ist nicht vollständig.
+
+**Spalten:** *Suchfenster* = Monate, in denen der Lauf prüft (bewusst weiter als der übliche Zeitraum). *Sicherheit* = wie verlässlich der übliche Zeitraum aus dem Vorwissen ist. *Herkunft* = B (Briefing) oder V (nur Vorwissen).
+
+## Liste
+
+| Fest / Markt | Üblicher Zeitraum (ungeprüft) | Suchfenster | Sicherheit | Herkunft |
+|---|---|---|---|---|
+| Dippemess (Frühjahr) | März/April, mehrere Wochen | März–April | mittel | B |
+| Wäldchestag | um Pfingsten, vor allem Dienstag danach | Mai–Juni | hoch | V |
+| Grüne-Soße-Festival | Mai/Juni | Mai–Juni | niedrig | V |
+| Höchster Schlossfest | Juni/Juli | Juni–Juli | mittel | V |
+| Opernplatzfest | Ende Juni bis Juli | Juni–Juli | mittel | B |
+| Christopher Street Day Frankfurt (Straßenfest) | Juli | Juli–August | mittel | V |
+| Mainfest | Anfang August | Juli–August | mittel | B |
+| Apfelweinfest | August | Juni–September | niedrig | B |
+| Museumsuferfest | letztes Augustwochenende | August | hoch | B |
+| Rheingauer Weinmarkt (Fressgass) | Ende August/Anfang September | August–September | mittel | B |
+| Berger Markt (Bergen-Enkheim) | Spätsommer | August–September | niedrig | V |
+| Dippemess (Herbst) | September | September–Oktober | mittel | B |
+| Frankfurter Weihnachtsmarkt | Ende November bis kurz vor Weihnachten | November–Dezember | hoch | B |
+| Rosa Weihnacht | während der Weihnachtsmarktzeit | November–Dezember | mittel | B |
+| Schwedischer Weihnachtsmarkt Preungesheim | Advent bzw. kurz davor, Tag unbekannt | November–Dezember | niedrig | B |
+| Finnischer Weihnachtsmarkt Dornbusch | Advent bzw. kurz davor, Tag unbekannt | November–Dezember | niedrig | B |
+
+## Regeln für die Prüfung im Wochenlauf
+
+1. Nur Feste prüfen, deren Suchfenster den Monat des Wochenendes enthält.
+2. Je Fest höchstens **eine gezielte Suche** nach Name, „Frankfurt“ und Jahr.
+3. Termin nur übernehmen, wenn eine Fundstelle des **Veranstalters oder der Stadt** Datum **und Jahr** eindeutig nennt. Sonst weglassen und im Protokoll als „Termin nicht bestätigt“ vermerken.
+4. Ausgeschlossene Quellen (`QUELLEN.md`) weder öffnen noch als Beleg verwenden, auch wenn sie als Suchtreffer erscheinen. Das gilt auch für visitfrankfurt, solange unten nichts anderes steht.
+5. Nur Frankfurt selbst. Nur Besonderes, keine Standard-Wochenmärkte, kein Sport.
+6. Nur Fakten übernehmen, Kurzbeschreibung in eigenen Worten.
+
+## Pflege
+
+- Wird ein Termin bestätigt oder erweist sich ein Zeitraum als falsch, in der nächsten Sitzung die Zeile anpassen und Beleg mit Datum notieren.
+- Neue Feste nur nach Rücksprache ergänzen.
+
+## Prüfstand visitfrankfurt (27.11.2026)
+
+- robots.txt: Die Festseite `/erleben/feste-und-veranstaltungen` ist nicht gesperrt.
+- Die Seite nennt Festnamen, aber kaum konkrete Zeiträume.
+- **Impressum, „Copyright“:** Alle Daten der Website sind urheberrechtlich geschützt; Vervielfältigung, Verbreitung und öffentliche Wiedergabe werden als Verstoß bezeichnet. Ausgenommen sind ausdrücklich freigegebene bzw. als nutzbar gekennzeichnete Daten.
+- AGB (nur zur Hälfte wörtlich gelesen, Rest zusammengefasst): richten sich an buchende Kunden; keine einschlägige Klausel gefunden.
+- **Status:** ruht, nicht abrufen. Empfehlung: als Ergänzungsquelle streichen. **Entscheidung offen.**

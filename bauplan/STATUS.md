@@ -27,7 +27,7 @@ Reihenfolge wie unten; nach jeder Datei diese Tabelle aktualisieren und lokal co
 | 0 | Plan und Entscheidungen hier festhalten | fertig |
 | 1 | Käs-Seite `/aktuelles/` prüfen (1 Abruf) | fertig: Text, vollständig; nur Abschnitt „Verschiebungen“ (4 Einträge: Name, ursprünglicher Termin, Ersatztermin mit Uhrzeit, Jahre genannt); keine Absagen, keine Zusatztermine, kein Stand-Datum |
 | 2 | `bauplan/QUELLEN.md` | fertig. Befund: hr-Lesbarkeit mit dem Web-Abruf ungetestet (ca. 40.000-Zeichen-Grenze) |
-| 3 | `bauplan/FESTE.md` (Variante B) | offen |
+| 3 | `bauplan/FESTE.md` (Variante B) | fertig. visitfrankfurt-Impressum beschränkt Nutzung → nicht als Beleg verwendet, alle Zeiträume „ungeprüft“; Quelle ruht, Entscheidung offen |
 | 4 | `bauplan/DATENFORMAT.md` (mit erfundenem Beispiel) | offen |
 | 5 | `bauplan/KAES_PROGRAMM.md` (beide Hefte; Abgleich Detailseiten/Übersichten; Unklares markieren, nicht raten) | offen |
 | 6 | `bauplan/RECHERCHE.md` | offen |

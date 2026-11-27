@@ -83,7 +83,7 @@ Seit dem Wegfall von PRINZ ist das die einzige eigene Quelle dieser Rubrik; sie 
 ## Sonstige Veranstaltungen (Feste, Märkte, Kulinarik)
 
 - **Hauptweg:** `FESTE.md`.
-- **Ergänzung:** visitfrankfurt `https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen` – Prüfstand siehe `FESTE.md`.
+- **Ergänzung (ruht, nicht abrufen):** visitfrankfurt `https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen` – das Impressum beschränkt Vervielfältigung und Veröffentlichung. Entscheidung offen, Prüfstand siehe `FESTE.md`.
 
 ## Ausgeschlossen – nicht abrufen
 
