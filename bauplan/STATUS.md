@@ -9,17 +9,22 @@ Stand: 27.11.2026
 - Angelegt: `CLAUDE.md`, `bauplan/BRIEFING.md` (unverändert verschoben), `bauplan/STATUS.md`, `steuerung.json`, `.gitignore`.
 - Sicherungskopie des Briefings: `_backup/BRIEFING_2026-11-27.md` (nur lokal).
 - Erster Commit lokal erstellt.
-- Öffentliches, leer angelegtes GitHub-Repo `robbatffm/wochenend-dashboard` lokal als `origin` eingetragen. Der erste Push steht noch aus.
+- Öffentliches GitHub-Repo `robbatffm/wochenend-dashboard` als `origin` verbunden; erster Push am 27.11.2026 erfolgreich. GitHub Pages ist noch nicht eingerichtet (Schritt 6).
 - Noch keine Quellen-Webseiten abgerufen.
 
 ## Letzter abgeschlossener Schritt
 
-Schritt 1, Teil A (lokal). Schritt 1 ist insgesamt noch nicht fertig: Das GitHub-Repo fehlt.
+Schritt 1 aus Abschnitt 12 (Repo, Struktur, CLAUDE.md, STATUS.md, Briefing).
 
 ## Nächster Schritt
 
-1. Schritt 1 abschließen: erster Push nach Rückfrage, danach prüfen und hier vermerken.
-2. Danach Schritt 2 (offene Prüfungen); Plan vorstellen. Dafür müssen Webseiten abgerufen werden, nur mit Zustimmung.
+Schritt 2 (offene Prüfungen): zuerst Plan vorstellen und Freigabe abwarten. Dafür müssen Webseiten abgerufen werden, nur mit Zustimmung. Zu prüfen:
+
+- Nutzungsbedingungen bei hr, Mousonturm, PRINZ, Eventim
+- Bürgerstiftung: Pfad `/musik`
+- Neues Theater Höchst: Monatsfilter ohne `cHash`
+- Gallus Theater: Programmseite
+- Die Käs: Programmheft-PDF und Reservix-Shop
 
 ## Entscheidungen
 
