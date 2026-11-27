@@ -37,7 +37,7 @@ robots.txt aller drei: für die genutzten Seiten keine Sperre, keine eigenen Reg
 | `bachkonzerte` | Impressum (vollständig); keine AGB verlinkt gefunden | **gleiche Klausel** wie bei `proarte` | wie oben |
 | `drhochs` | englisches Imprint (vollständig) | keine Klausel zu Urheberrecht oder Nutzung auf dieser Seite | wie oben; **ungelesen:** deutsches Impressum und die Seite „Ordnungen und Richtlinien“ |
 
-**Stand:** aufgenommen nach Entscheidung vom 27.11., nur Fakten, eigene Worte, Link zum Veranstalter. Zur Einordnung: Eine ähnliche Klausel („rein private Zwecke“) wurde bei `museumsufer` in Kauf genommen; PRINZ und visitfrankfurt wurden wegen weiter gefasster Klauseln gestrichen.
+**Stand:** aufgenommen nach Entscheidung vom 27.11., nur Fakten, eigene Worte, Link zum Veranstalter. Zur Einordnung: Eine ähnliche Klausel („rein private Zwecke“) wurde bei `museumsufer` in Kauf genommen; PRINZ und visitfrankfurt wurden wegen weiter gefasster Klauseln gestrichen. Am 27.11. bestätigt; Begründung des Projektinhabers: Die Klausel betrifft Kopien der Seite, übernommen werden nur Fakten in eigenen Worten.
 
 ### hr-Bedingungen (verbindlich)
 

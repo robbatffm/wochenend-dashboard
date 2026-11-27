@@ -12,16 +12,53 @@ Stand: 27.11.2026
 
 ## Letzter abgeschlossener Schritt
 
-**Schritt 4** (Testrecherche von Hand, Kontingent gemessen, Auswertung). Danach: Rückmeldungen umgesetzt und `hr`-Prüfung. Push-Stand zeigt `git status -sb`.
+**Schritt 4** (Testrecherche, Kontingent, Auswertung) und danach, ebenfalls am 27.11.: Rückmeldungen umgesetzt, `hr` über `offset` gelöst, Klassikquellen gesichtet (Stufe 1 und 2) und mit Regeln aufgenommen, alle Auslegungen bestätigt. Push-Stand zeigt `git status -sb`.
 
 ## Nächster Schritt
 
-Reihenfolge laut Prioritäten vom 27.11.2026. **Vor jedem Punkt Plan vorstellen; Webabrufe neu freigeben lassen.**
+**In einer neuen Sitzung: Test nur des Klassik-Blocks (Block A) für das Wochenende Fr 11. – So 13.12.2026.**
+**Plan und Abrufgrenze sind noch freizugeben:** In der neuen Sitzung zuerst vorstellen, Webabrufe erst nach Zustimmung.
 
-1. `hr`: erledigt (Regel mit `offset` eingebaut).
-2. Klassikquellen: Stufe 1 und 2 erledigt, `proarte`, `bachkonzerte`, `drhochs` aufgenommen, Regeln eingebaut. **Noch in keinem Lauf erprobt.** Sinnvoller nächster Test: nur Block A für ein Dezember-Wochenende (Webabrufe vorher freigeben).
-3. **Museumsufer-Ersatz** (nach der Klassik).
-4. **Schritt 5** (Dashboard-Entwürfe, Bilder, Tagesfilter) – **nicht am 27.11.**, später.
+### Ziel
+
+Erproben, ob die Klassik-Regeln aus `RECHERCHE.md` funktionieren und ob das Wochenende mehrere Klassik-Treffer liefert.
+
+### Wichtig: Zeitpunkt
+
+Die Alte Oper zeigt nur ca. 10 Termine (am 27.11. nur bis 3.12.). **Je früher der Test läuft, desto eher reicht ihre Liste nicht bis zum 13.12.** Dann lässt sich der **Abgleich nicht prüfen**: Das Protokoll muss „abgedeckt: nein“ melden, und `proarte` entfällt mangels Ortsbeleg. Vollständig prüfbar ist der Abgleich voraussichtlich erst kurz vor dem Wochenende (geschätzt ab ca. 9.–11.12., nicht belegt). In der neuen Sitzung zuerst entscheiden: jetzt testen (Anbieterregeln und Detailseiten) oder kurz vor dem Wochenende (alles).
+
+### Ablauf
+
+1. `git pull`, diese Datei, `RECHERCHE.md` (Abschnitte 3, 4, 7–10), `QUELLEN.md`, `DATENFORMAT.md` lesen.
+2. Lokal prüfen, ob die Programmversion noch die für `hr` freigegebene ist (2.1.330). Andere Version: `hr` erst nach erneutem Beleg der Kennung, sonst auslassen.
+3. Nutzung ablesen, nur in `_backup/verbrauch.md` notieren (davor und danach).
+4. Erst alle Listen lesen, dann Abgleich, dann Detailseiten.
+5. **Ergebnis nur nach `_backup/test_klassik_2026-12-11.js`** (Format wie `wochenende.js`, nur lokal). `daten/` bleibt unverändert, die Testdaten vom 27.–29.11. werden für Schritt 5 gebraucht. Das weicht für diesen Test von `RECHERCHE.md` ab.
+6. Ergebnis, Abweichungen und Regelvorschläge vorstellen. Bauplan erst nach Zustimmung ändern, dann `STATUS.md` aktualisieren, committen; Push nach Rückfrage.
+
+### Abrufgrenze (Vorschlag): höchstens 17 Seitenabrufe, keine Suchen
+
+| Zweck | Abrufe |
+|---|---|
+| `hr`: robots.txt und Monatsseite Dezember mit `offset=79814` | 2 |
+| `hr`: Nachlesen, nur falls nötig | bis 2 |
+| Listen: `alteoper`, `museumsgesellschaft`, `proarte`, `bachkonzerte`, `drhochs` (`202612`), `buergerstiftung`, `oper` (`?datum=2026-12`) | 7 |
+| Detailseiten (`museumsgesellschaft`, `drhochs`) | bis 6 (von 8; 2 sind für die Komödie reserviert, die hier nicht läuft) |
+| **zusammen** | **höchstens 17** |
+
+Nur mit dem geprüften Web-Abruf (auch über den Helfer `web-fetch`); gesperrte Pfade tabu.
+
+### Prüfsteine (aus der Sichtung am 27.11.; Programme können sich seitdem ändern)
+
+1. `hr`: „Mahler 2“, Fr 11.12. 20:00, Alte Oper, ist dabei; das Konzert in Erbach (13.12.) nicht.
+2. `drhochs`: Preisträgerkonzert, 11.12. 17:00, Ort „Clara Schumann Saal“.
+3. `museumsgesellschaft`: 4. Sinfoniekonzert, So 13.12., Ort „Alte Oper“, Uhrzeit aus Abgleich oder Detailseite.
+4. `proarte`: Gregory Porter (12.12., ausverkauft, kein Klassik) fehlt.
+5. `bachkonzerte` und `buergerstiftung`: nach der Sichtung kein Termin an diesem Wochenende.
+6. Kein Eintrag ohne belegten Ort; höchstens 6 Detailseiten; Alte-Oper-Abdeckung protokolliert; Abgleichfälle einzeln benannt.
+7. Zahl der Klassik-Treffer (Ziel: mehrere).
+
+**Danach (Reihenfolge laut Prioritäten):** Museumsufer-Ersatz, dann Schritt 5 (Dashboard-Entwürfe, Bilder, Tagesfilter).
 
 ## hr-Prüfung (27.11.2026, 8 Abrufe, alle freigegeben und verbraucht)
 
@@ -87,12 +124,12 @@ robots.txt: bei allen vier für die genutzten Seiten keine Sperre; keine Klausel
 - `bachkonzerte`: aufnehmen, ein Abruf je Lauf. Ensemble Modern zurückgestellt.
 - Detailseiten: höchstens 8 je Lauf (vorher 5).
 
-**Auslegung durch Claude, bitte bestätigen:**
+**Auslegungen, am 27.11.2026 alle bestätigt:**
 
 1. Standard-Ort nur für **Sinfoniekonzerte**; z. B. Weihnachts-Chorkonzert und Familienkonzert brauchen einen Beleg.
-2. **Zielkonflikt:** „Anbieter schließen die Lücke“ und „PRO-ARTE-Ort über den Abgleich belegen“ widersprechen sich, wenn die Alte-Oper-Liste den Tag nicht zeigt. Eingebaut ist die vorsichtige Lösung: weglassen und protokollieren. `museumsgesellschaft` und `bachkonzerte` können die Lücke schließen.
+2. Zeigt die Alte-Oper-Liste einen Tag nicht, entfallen `proarte`-Konzerte ohne Ortsbeleg (mit Protokoll); `museumsgesellschaft` und `bachkonzerte` können die Lücke schließen.
 3. „Casals Forum“ weglassen.
-4. `proarte` und `bachkonzerte` trotz der Klausel aufgenommen.
+4. `proarte` und `bachkonzerte` bleiben trotz der Klausel aufgenommen. Begründung des Projektinhabers: Die Klausel betrifft Kopien der Seite, übernommen werden nur Fakten in eigenen Worten. (Nicht rechtlich geprüft.)
 5. Von den 8 Detailseiten sind 2 für die Komödie reserviert.
 
 **Für die Testphase (Schritt 8):** Deckt die Alte-Oper-Liste beim Freitagslauf (in der Cloud: Nacht Do auf Fr) das ganze Wochenende ab? Wird jeweils protokolliert.
