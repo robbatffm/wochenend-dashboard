@@ -18,7 +18,7 @@ Stand: 27.11.2026 · Grundlage: `BRIEFING.md` Abschnitt 8 (Test 21.11.2026) und 
 
 | ID | Quelle | Adresse | Besonderheiten | Prüfstand |
 |---|---|---|---|---|
-| `hr` | hr-Sinfonieorchester | `https://www.hr-sinfonieorchester.de/konzerte/veranstaltungen-110~_month-JJJJ-MM.html` | Nur unter den hr-Bedingungen (unten). Gastspiele außerhalb Frankfurts filtern. Lesbarkeit offen (unten). | geprüft 27.11. (robots.txt); Bedingungen auf `hr.de` offen |
+| `hr` | hr-Sinfonieorchester | `https://www.hr-sinfonieorchester.de/konzerte/veranstaltungen-110~_month-JJJJ-MM.html` | Nur unter den hr-Bedingungen (unten). **Mit `offset=79814` abrufen** (Regel in `RECHERCHE.md` Abschnitt 4). Gastspiele außerhalb Frankfurts filtern. | geprüft 27.11. (robots.txt); Bedingungen auf `hr.de` offen |
 | `museumsgesellschaft` | Frankfurter Museums-Gesellschaft | `https://www.museumskonzerte.de/konzerte/` | Kompakte Saisonliste; Jahr aus der Saison ableiten. | Test 21.11.: kein Verbot gefunden |
 | `buergerstiftung` | Frankfurter Bürgerstiftung (Holzhausenschlösschen) | `https://www.frankfurter-buergerstiftung.de/programm/veranstaltungen/musik` | Kammermusik, Liederabende. Liste enthält auch Vergangenes. Monatsform `/musik/JJJJ-MM` gesehen, nicht einzeln getestet. Einzel-Links vorhanden. | geprüft 27.11. (robots.txt, Technik); Test 21.11.: kein Verbot gefunden |
 | `alteoper` | Alte Oper | `https://www.alteoper.de/de/programm/` | Nur ca. 10 nächste Termine. robots.txt sperrt Parameter-Adressen: nicht filtern, nicht blättern. **Keine Ergänzung** (Eventim entfällt); Abdeckung in Schritt 8 prüfen. | Test 21.11.: kein ausdrückliches Verbot gefunden |
@@ -31,19 +31,20 @@ Stand: 27.11.2026 · Grundlage: `BRIEFING.md` Abschnitt 8 (Test 21.11.2026) und 
 3. Nur Fakten, Kurzbeschreibung in eigenen Worten.
 4. Gesperrte Pfade nicht abrufen: `/noindex/`, `/suche/…`, Adressen mit `query=`, `sophoraSSI=true`, `at_campaign=hr3_kopf_hoch`.
 
-### hr: Lesbarkeit (getestet 27.11.) – derzeit nicht nutzbar
+### hr: Lesbarkeit (gelöst am 27.11.)
 
-Der Web-Abruf gibt bei großen Seiten nur **ca. 40.000 Zeichen wörtlich** wieder, den Rest zusammengefasst. Zusammengefasste Seitenteile nie als Datenquelle verwenden.
+Der Web-Abruf gibt von einer langen Seite je Abruf nur einen Teil **wörtlich** wieder (zuerst ca. 40.000 Zeichen), den Rest zusammengefasst. Zusammengefasste Seitenteile nie als Datenquelle verwenden. Über die Eingabe **`offset`** (Zeichenposition) lässt sich weiterlesen.
 
-| Seite (unter `https://www.hr-sinfonieorchester.de/konzerte/`) | Ergebnis |
+| Test an der Monatsseite | Ergebnis |
 |---|---|
-| `veranstaltungen-110~_month-2026-11.html` | 127.676 Zeichen; Konzerte nur im zusammengefassten Teil |
-| `konzertkalender/index.html` | gleich groß, gleiches Ergebnis |
-| `index.html` | vollständig, keine Konzertliste |
-| `konzerte-26-27/index.html` | vollständig (21.660 Zeichen), nur eine Auswahl von 7 Konzerten |
-| `konzerte-26-27/konzertreihen/grosse-reihe-104.html` | vollständig (28.136 Zeichen), alle Termine **nur dieser Reihe** (Alte Oper); Daten ohne Jahresangabe |
+| ohne `offset` (127.676 Zeichen) | wörtlich nur Navigation |
+| November, `offset=39907` | wörtlich 39.907–79.814: nur Navigation |
+| November, `offset=79814` | wörtlich bis Seitenende; 14 Konzerte mit Datum, Uhrzeit, Ort, Link; passt zu den 14 Tages-Links; Coriolan (27.11.) enthalten |
+| Dezember, `offset=79814` | wörtlich bis Seitenende; 9 Konzerte |
 
-**Folge:** Es ist keine Seite eingetragen, die ein Wochenende vollständig zeigt. Der Wochenlauf ruft `hr` deshalb bis auf Weiteres nicht ab. Beide Testfreigaben (je höchstens 2 Abrufe) sind verbraucht. Offen: die auf der Saisonseite verlinkte „Saison-Übersicht“ (`konzerte-26-27/saison-uebersicht-konzerte-202627-v1,konzerte-2026-27-100.html`, nicht abgerufen) oder mehrere Reihenseiten (ein Abruf je Reihe, mehr als 10 Reihen verlinkt, nicht alle für Frankfurt relevant). Neue Abrufe nur nach Freigabe.
+**Grenzen:** Nur an einem Tag getestet. Die genaue Anfangsposition der Liste und damit der Spielraum sind nicht gemessen; wird die Seite davor länger, kann sie sich verschieben (Prüfungen in `RECHERCHE.md`). Warum hier ca. 47.900 Zeichen ungekürzt kamen, ist unklar. Cloud ungeprüft.
+
+**Andere Wege (getestet, nicht genutzt):** Saison-Übersicht ohne Konzertliste; Sitemap ohne Datumsfeld und nur teilweise wörtlich; kein RSS-/iCal-Link gefunden; Saisonseite und Reihenseiten zeigen nur Ausschnitte; Detailseiten sind vollständig lesbar, werden aber nicht gebraucht.
 
 ## Sonstige Konzerte
 

@@ -18,8 +18,8 @@ Stand: 27.11.2026
 
 Reihenfolge laut Prioritäten vom 27.11.2026. **Vor jedem Punkt Plan vorstellen; Webabrufe neu freigeben lassen.**
 
-1. **`hr`-Regel entscheiden:** Weg gefunden (unten), Regelvorschlag liegt vor. **`QUELLEN.md`/`RECHERCHE.md` erst nach Zustimmung ändern** (sie sagen noch „nicht abrufen“ und kennen `offset` nicht).
-2. **Weitere Klassikquellen prüfen:** Ensemble Modern, Dr. Hoch's Konservatorium, Frankfurter Bachkonzerte, Konzertveranstalter in der Alten Oper (z. B. Pro Arte, Frankfurter Konzertdirektion). Ziel: an einem normalen Wochenende mehrere Klassik-Treffer. Je Quelle robots.txt, Rechtsseiten, Lesbarkeit.
+1. `hr`: erledigt (Regel mit `offset` eingebaut).
+2. **Klassikquellen:** Stufe 1 (Sichtung) erledigt, Ergebnis unten. **Stufe 2 (Rechtsseiten, höchstens 6 Abrufe) erst nach Freigabe.** Danach Entscheidung über Aufnahme und Bauplan-Änderung.
 3. **Museumsufer-Ersatz** (nach der Klassik).
 4. **Schritt 5** (Dashboard-Entwürfe, Bilder, Tagesfilter) – **nicht am 27.11.**, später.
 
@@ -47,15 +47,30 @@ Der Web-Abruf hat die Eingabe `offset` (Zeichenposition zum Weiterlesen, im Prog
 - Jahr steht nicht in den Einträgen (ergibt sich aus der Monatsadresse); ein Eintrag je Termin; Vergangenes bleibt stehen; nach Datum sortiert; auch Konzerte außerhalb Frankfurts; Verschobenes als „Konzert Verschoben!“.
 - Genaue Anfangsposition der Liste und damit der Spielraum **nicht gemessen**. Warum hier mehr als ca. 40.000 Zeichen ungekürzt kamen, ist unklar. Nur an einem Tag getestet; Cloud ungeprüft.
 
-### Regelvorschlag für hr (noch nicht beschlossen, noch nicht eingebaut)
+### hr-Regel
 
-1. Wie bisher: nur in freigegebener Umgebung, vorher `robots.txt` prüfen, hr-Bedingungen einhalten.
-2. Monatsseite `veranstaltungen-110~_month-JJJJ-MM.html` einmal mit `offset=79814` abrufen; bei Monatswechsel beide Monate. Keine Detailseiten nötig.
-3. Gültig nur, wenn: wörtlich geliefert; der Teil beginnt **vor** der Konzertliste; die Liste ist vor dem Ende des wörtlichen Teils abgeschlossen; alle Tages-Links des Monats (falls geliefert) haben einen Eintrag.
-4. Beginnt der Teil mitten in der Liste: einmal mit `offset=60000`. Ist das Ende abgeschnitten: einmal mit dem vom Werkzeug genannten Wert weiterlesen. Höchstens 3 Abrufe je Monatsseite, sonst Quellenfehler `unvollstaendig`. Zusammengefasstes nie verwenden. (Diese Rückfälle sind ungetestet.)
-5. Jahr aus der Monatsadresse; nur Frankfurt; „Verschoben“ nur mit neuem Termin; im Protokoll die Zahl der gelesenen Monatskonzerte vermerken.
+**Beschlossen und eingebaut** am 27.11.2026 (`RECHERCHE.md` Abschnitt 4, `QUELLEN.md`). Nachlese-Rückfälle und Cloud ungetestet.
 
-Aufwand je Woche: `robots.txt` plus 1 Abruf, beim Monatswechsel plus 2.
+## Klassik Stufe 1 – Sichtung (27.11.2026, 5 Suchen, 15 Abrufe, verbraucht)
+
+robots.txt: bei allen vier für die genutzten Seiten keine Sperre; keine Klausel für Claude-Kennungen, kein Inhaltssignal. Rechtsseiten **nicht** geöffnet.
+
+| Kandidat | Liste | Lücken | Klassik in Frankfurt, Fr–So: 4.–6. / 11.–13. / 18.–20.12. |
+|---|---|---|---|
+| PRO ARTE (`proarte-frankfurt.de/konzerte/`) | 1 Seite, 18 Konzerte, vollständig; 11 davon Fr–So | in der Liste kein Jahr und kein Ort, auch auf der geprüften Detailseite kein Ort; nicht ganz sortiert; zeigt „Ausverkauft“ | 1 (5.12., 12 Cellisten) / 0 (12.12. Jazz, ausverkauft) / 0 |
+| Dr. Hoch's (`dr-hochs.de/en/veranstaltungen/JJJJMM`) | Monatsseiten, vollständig | in der Liste kein Ort; Detailseite nur Saalname, keine Adresse, „öffentlich“ nicht genannt; viele Studierenden-Veranstaltungen, Gattung oft unklar | 0 sicher (4.12. unklar, 5.12. Wettbewerb) / 1 (11.12. Preisträgerkonzert) / 0–2 (Klassenabend, ein unklarer Abend) |
+| Frankfurter Bachkonzerte (Startseite) | 1 Seite, 11 Konzerte mit Jahr, Uhrzeit, Spielstätte, Link | Saison: nur 3 von 11 an Fr–So (April/Mai) | 0 / 0 / 0 |
+| Ensemble Modern (`ensemble-modern.com/en/calendar/JJJJ-MM`) | Monatsseiten, vollständig, mit Ort und Stadt | an den Wochenenden meist auswärts | 0 (6.12. nur Probenbesuch) / 0 / 0 |
+
+„Frankfurter Konzertdirektion“: Die Fußzeile von PRO ARTE nennt „Pro Arte / Frankfurter Konzertdirektion / GmbH & Co. KG“ (Sitz Oestrich-Winkel); eine zweite Firma war nicht zu sehen. Endgültig klärt das das Impressum.
+
+**Vergleich vorhandene Quellen** (bereits gelesene Seiten): `hr` je 1 (4.12., 11.12., 20.12.); `museumsgesellschaft` 0 / 2 (13.12., dazu ein Familienkonzert) / 0; `buergerstiftung` 0 / 0 / 0 (nur Listenansicht). `alteoper` und `oper` für diese Wochenenden **nicht** geprüft.
+
+**Offen / Befunde:**
+
+- Ob die PRO-ARTE-Konzerte ohnehin über `alteoper` kommen, ist ungeprüft (deren Liste reichte am 27.11. nur bis 3.12.). Dann wäre der Zusatznutzen klein.
+- Lücke in den Regeln: Die Liste der `museumsgesellschaft` nennt weder Uhrzeit noch Ort. `ort` ist Pflichtfeld, Detailseiten sind nur bei fehlendem Namen oder Link erlaubt.
+- Empfehlung für Stufe 2: Rechtsseiten nur für PRO ARTE und Dr. Hoch's. Vorher entscheiden, ob Studierenden-Konzerte gewünscht sind.
 
 ## Ergebnis Schritt 4 (27.11.2026)
 
@@ -63,21 +78,12 @@ Aufwand je Woche: `robots.txt` plus 1 Abruf, beim Monatswechsel plus 2.
 |---|---|
 | Abrufweg | kein direktes Web-Abruf-Werkzeug in der Sitzung; Abrufe über den Helfer `web-fetch` (Kennung `Claude-User`, im Programmcode belegt) |
 | robots.txt | genutzte Adressen für `Claude-User` nirgends gesperrt; `museumsufer` sperrt `ClaudeBot`, `anthropic-ai`, `Claude-Web` |
-| Lesbarkeit | ca. 40.000 Zeichen wörtlich; `hr` nicht nutzbar (auch Saisonseite und Reihenseite zeigen kein vollständiges Wochenende) |
+| Lesbarkeit | ca. 40.000 Zeichen wörtlich; `hr` im Testlauf nicht nutzbar; später mit `offset` gelöst (siehe „offset-Test“) |
 | Abrufe | 33 Seitenabrufe und 4 Suchen insgesamt (Vorprüfungen 14, Testlauf 17, hr-Nachtest 2); 1 Ablehnung: `frankfurt.de` (403) |
 | Stichproben von Hand | Zeiten von Le roi Arthus, Komödie und Schmiere, Varieté-Reihe und Enddatum einer Ausstellung bestätigt. Übrige Angaben nicht am Original geprüft |
 | Erster Testlauf | 48 Einträge; nach den neuen Regeln 65 (ohne erneute Recherche) |
 
-**Kontingent (Pro-Abo, ganze Prozent):**
-
-| Ablesung | 5-Stunden-Fenster | Woche |
-|---|---|---|
-| vor den Vorprüfungen | 38 % | 7 % |
-| nach den Vorprüfungen | 39 % | 7 % |
-| nach dem Testlauf | 43 % | 7 % |
-| während der Auswertung (nach Datenanpassung, vor Status und Commit) | 47 % | 8 % |
-
-Testlauf ca. 4 Prozentpunkte; ein ganzer Lauf grob geschätzt 5–6 % eines 5-Stunden-Fensters (`schauspiel` und ein Teil der Anweisungen lagen vor der Messung). Cloud-Lauf kann abweichen.
+**Kontingent:** gemessen. Messwerte stehen nur lokal in `_backup/verbrauch.md` (nicht im Repo).
 
 ## Stand Schritt 3
 
@@ -152,11 +158,17 @@ Die temporären Käs-PDFs und der daraus ausgelesene Text wurden am 27.11.2026 i
 
 **Von Claude ergänzt, nicht ausdrücklich bestätigt:** Wochenlauf ruft `hr` vorerst nicht ab (wird mit der `hr`-Entscheidung neu gefasst); neue Regeln auf die Testdaten angewendet; Einordnung `radiofrankfurt.de` als Regionalpresse.
 
+**Weitere Entscheidungen (27.11.2026, abends):**
+
+- hr-Regel mit `offset` einbauen.
+- Klassikquellen Stufe 1 (Sichtung) freigegeben: höchstens 5 Suchen und 15 Abrufe. Stufe 2 erst nach neuer Freigabe.
+- Verbrauchswerte und Kontoangaben nicht ins Repo, nur lokal unter `_backup/`. Versionsgeschichte wird nicht umgeschrieben (bisherige Angaben als unkritisch eingestuft).
+
 ## Vorgemerkte Aufgaben
 
-Webabrufe vorher freigeben lassen. Einzelheiten in `QUELLEN.md` („Vorgemerkte Kandidaten“); die Konzertveranstalter in der Alten Oper stehen bisher nur hier.
+Webabrufe vorher freigeben lassen. Einzelheiten in `QUELLEN.md` („Vorgemerkte Kandidaten“); die geprüften Kandidaten stehen bisher nur hier.
 
-1. Klassikquellen (siehe „Nächster Schritt“ Punkt 2) – Priorität 2.
+1. Klassikquellen: Stufe 1 erledigt; Stufe 2 wartet auf Freigabe.
 2. Städel, Schirn, Liebieghaus, MMK, Historisches Museum direkt prüfen, als möglichen Ersatz für `museumsufer` – nach der Klassik.
 
 ## Offene Fragen und bekannte Probleme
@@ -166,10 +178,10 @@ Webabrufe vorher freigeben lassen. Einzelheiten in `QUELLEN.md` („Vorgemerkte 
 - `FESTE.md`: Zeiträume stammen aus Vorwissen. Gespeicherte Festtermine zeigen spätere Absagen nicht.
 - Feste: Die Suche liefert Titel, Adressen und eine gemeinsame Zusammenfassung; die Zuordnung zu einem Treffer gelingt oft nur über den Titel.
 - Klassik dünn: am Testwochenende nur 1 Eintrag (`hr`); das zweite Konzert war ausverkauft.
-- `hr`: Weg über `offset` gefunden, Regel noch nicht beschlossen; `hr` liefert an den Dezember-Wochenenden nach der Monatsliste nur etwa ein Frankfurter Konzert.
+- `hr`: Regel mit `offset` eingebaut, Dauerhaftigkeit in der Testphase prüfen; `hr` liefert an den Dezember-Wochenenden nach der Monatsliste nur etwa ein Frankfurter Konzert.
 - Die geänderten Regeln sind noch in keinem ganzen Lauf erprobt (auch Komödie-Detailseite nur einmal).
 - Abrufe über den Helfer: Angaben gehen durch eine Zwischenstation; ob er in der Cloud verfügbar ist, ist offen.
-- Im Konto ist Zusatznutzung aktiviert (Limit gesetzt); vor Schritt 7 bedenken, ob ein unbeaufsichtigter Lauf darauf zugreifen darf.
+- Vor Schritt 7 die Hinweise zur Messung in `_backup/verbrauch.md` lesen.
 - „Sonstige Konzerte“ hat ohne PRINZ nur noch eine eigene Quelle.
 - Alte Oper: ohne Eventim keine Ergänzung; Abdeckung in Schritt 8 prüfen.
 - Bilder (Briefing Abschnitt 9): mit der Faktenregel noch nicht abgestimmt; in Schritt 5 besprechen.

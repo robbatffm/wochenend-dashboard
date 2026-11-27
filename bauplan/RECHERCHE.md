@@ -1,6 +1,6 @@
 # RECHERCHE – Anweisung für den wöchentlichen Lauf
 
-Stand: 27.11.2026 · Einmal von Hand erprobt (Schritt 4, lokal, Abrufe über den Helfer `web-fetch`), danach angepasst. Die geänderten Regeln sind noch nicht in einem ganzen Lauf erprobt.
+Stand: 27.11.2026 · Einmal von Hand erprobt (Schritt 4, lokal, Abrufe über den Helfer `web-fetch`), danach angepasst. Die `hr`-Regel mit `offset` wurde an zwei Monatsseiten an einem Tag getestet; das Nachlesen ist ungetestet. Die geänderten Regeln sind noch nicht in einem ganzen Lauf erprobt.
 
 **Auftrag:** Zeige, was am kommenden Wochenende (Freitag bis Sonntag) in **Frankfurt am Main** los ist, aus festen Quellen. Vollständigkeit für ganz Frankfurt ist nicht das Ziel.
 
@@ -47,7 +47,7 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 
 - Zu Beginn die neue Datei mit `vollstaendig: false` und allen Rubriken in `offene_rubriken` schreiben.
 - **Nach jedem Block speichern.** Treffer, die in eine andere Rubrik gehören (z. B. Konzert beim Neuen Theater, Liederabend der Oper), sofort dort einordnen, auch wenn diese Rubrik schon als fertig gilt oder noch nicht an der Reihe war.
-- **Jede Seite höchstens einmal je Lauf** abrufen und dabei alles Nötige erfassen.
+- **Jede Seite höchstens einmal je Lauf** abrufen und dabei alles Nötige erfassen. Einzige Ausnahme: Nachlesen bei `hr` (unten).
 - Zwischenstände nur dann committen oder pushen, wenn Regel 0.7 es erlaubt.
 
 ## 4. Abrufen
@@ -67,10 +67,21 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 | Claude Code 2.1.330, Desktop, lokal (auch Helfer `web-fetch`, dessen einziges Werkzeug derselbe Web-Abruf ist) | ja | Kennung `Claude-User` im Programmcode, erneut geprüft in Schritt 4; `ClaudeBot` kommt im Programm nicht vor. Keine Messung im Netz |
 | Geplante Cloud-Aufgabe | **nein** | noch nicht geprüft (Schritt 7) |
 
-- **Derzeit gilt: `hr` nicht abrufen.** Der Test vom 27.11. fand keine Seite, die ein Wochenende vollständig zeigt (`QUELLEN.md`). Quellenfehler `unvollstaendig`. Die folgenden Regeln gelten erst wieder, wenn in `QUELLEN.md` eine lesbare Seite eingetragen ist.
-- Steht deine Umgebung nicht mit „ja“ in der Tabelle (auch andere Version): hr **nicht abrufen**, Quellenfehler `ausgelassen`.
+- Steht deine Umgebung nicht mit „ja“ in der Tabelle (auch andere Version): hr **nicht abrufen**, Quellenfehler `ausgelassen`. Dasselbe gilt, wenn dein Web-Abruf die Eingabe `offset` nicht kennt.
 - Sonst zuerst `https://www.hr-sinfonieorchester.de/robots.txt` abrufen. hr auslassen (`ausgelassen`, Protokoll), wenn die Datei nicht lesbar ist, `Claude-User` oder alle Kennungen für die Konzertseite sperrt oder die Ausnahme für RAG/Grounding mit Quellenangabe fehlt oder geändert wurde.
 - Alle Bedingungen aus `QUELLEN.md` einhalten.
+
+### hr – Abruf der Konzertliste
+
+1. Monatsseite aus `QUELLEN.md` **mit `offset=79814`** abrufen (beim Helfer ausdrücklich als Eingabe mitgeben). Reicht das Wochenende in zwei Monate, beide Monatsseiten. **Keine Detailseiten nötig.**
+2. Das Ergebnis zählt nur, wenn **alle** Punkte erfüllt sind:
+   - der verwendete Teil ist wörtlich geliefert (keine Zusammenfassung);
+   - er beginnt **vor** der Konzertliste;
+   - die Liste ist vor dem Ende des wörtlichen Teils abgeschlossen;
+   - sind die Tages-Links des Monats mitgeliefert, hat jeder von ihnen einen Eintrag.
+3. **Nachlesen** (Abweichung von „jede Seite höchstens einmal“): Beginnt der Teil mitten in der Liste, einmal mit `offset=60000`. Fehlt das Ende, einmal mit dem Wert weiterlesen, den das Werkzeug nennt. Höchstens **3 Abrufe je Monatsseite** (ohne `robots.txt`). Danach Quellenfehler `unvollstaendig`. Zusammengefasste Teile nie verwenden.
+4. Das Jahr ergibt sich aus der Monatsadresse (die Einträge nennen es nicht). Nur Konzerte in Frankfurt. Ein Eintrag der Liste je Termin: gleiche Konzerte des Wochenendes zu einem Eintrag mit mehreren `termine` zusammenfassen. „Konzert Verschoben!“: weglassen, außer ein neuer Termin ist genannt. Vergangene Termine des Monats stehen weiter in der Liste.
+5. Links aus der Liste übernehmen. Ins Protokoll: verwendeter `offset`, Zahl der Abrufe und der gelesenen Monatskonzerte.
 
 ## 5. Die Käs
 
