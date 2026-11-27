@@ -14,17 +14,37 @@ window.WOCHENEND_DATEN = {
       "stand": "2026-11-27T16:50:13+01:00",
       "vollstaendig": true,
       "auszug": [],
-      "quellen_fehler": [
-        {
-          "id": "hr",
-          "name": "hr-Sinfonieorchester",
-          "grund": "unvollstaendig"
-        }
-      ],
+      "quellen_fehler": [],
       "offene_rubriken": []
     }
   ],
   "eintraege": [
+    {
+      "id": "2026-11-27-hr-coriolan",
+      "wochenende": "2026-11-27",
+      "rubrik": "klassik",
+      "titel": "Coriolan",
+      "termine": [
+        {
+          "datum": "2026-11-27",
+          "uhrzeit": "20:00"
+        }
+      ],
+      "ort": "hr-Sendesaal",
+      "link": "https://www.hr-sinfonieorchester.de/konzerte/konzerte-26-27/coriolan,auftakt-coriolan-100.html",
+      "beschreibung": "Beethovens Coriolan-Ouvertüre und 7. Sinfonie, dazu das Violinkonzert von Sibelius mit Clara-Jumi Kang; Leitung: Eva Ollikainen.",
+      "quellen": [
+        {
+          "id": "hr",
+          "name": "hr-Sinfonieorchester",
+          "link": "https://www.hr-sinfonieorchester.de/konzerte/veranstaltungen-110~_month-2026-11.html"
+        }
+      ],
+      "draussen": false,
+      "tipp": true,
+      "bild_url": null,
+      "bild_quelle": null
+    },
     {
       "id": "2026-11-27-alteoper-adventssingen",
       "wochenende": "2026-11-27",

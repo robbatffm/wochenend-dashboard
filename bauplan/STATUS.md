@@ -8,7 +8,7 @@ Stand: 27.11.2026
 - Git-Autor nur für dieses Projekt gesetzt: Name `robbatffm`, E-Mail = GitHub-noreply-Adresse.
 - Vorhanden: `CLAUDE.md`, `steuerung.json`, `.gitignore` und in `bauplan/`: `BRIEFING.md`, `STATUS.md`, `PRUEFUNGEN.md`, `QUELLEN.md`, `FESTE.md`, `DATENFORMAT.md`, `KAES_PROGRAMM.md`, `RECHERCHE.md`.
 - Wo `PRUEFUNGEN.md`, `QUELLEN.md`, `RECHERCHE.md`, `DATENFORMAT.md` oder `FESTE.md` vom Briefing abweichen (Quellen, Regeln, Obergrenzen), gelten die neueren Dateien. Das Briefing bleibt unverändert.
-- Testrecherche für den 27.–29.11.2026 vorhanden: `daten/wochenende.js` (65 Einträge, 4 Tipps), `daten/protokoll.md`, `daten/feste_termine.json`.
+- Testrecherche für den 27.–29.11.2026 vorhanden: `daten/wochenende.js` (66 Einträge, 5 Tipps), `daten/protokoll.md`, `daten/feste_termine.json`.
 
 ## Letzter abgeschlossener Schritt
 
@@ -18,7 +18,7 @@ Stand: 27.11.2026
 
 Reihenfolge laut Prioritäten vom 27.11.2026. **Vor jedem Punkt Plan vorstellen; Webabrufe neu freigeben lassen.**
 
-1. **`hr` zu Ende klären** (wichtigster Schwerpunkt Klassik). Ergebnisse unten sind vorgelegt, Entscheidung offen. Nächster Test: die Monatsseite mit `offset` in Teilen lesen. **Die `hr`-Regeln in `QUELLEN.md`/`RECHERCHE.md` erst nach Entscheidung ändern** (sie sagen noch „nicht abrufen“ und kennen `offset` nicht).
+1. **`hr`-Regel entscheiden:** Weg gefunden (unten), Regelvorschlag liegt vor. **`QUELLEN.md`/`RECHERCHE.md` erst nach Zustimmung ändern** (sie sagen noch „nicht abrufen“ und kennen `offset` nicht).
 2. **Weitere Klassikquellen prüfen:** Ensemble Modern, Dr. Hoch's Konservatorium, Frankfurter Bachkonzerte, Konzertveranstalter in der Alten Oper (z. B. Pro Arte, Frankfurter Konzertdirektion). Ziel: an einem normalen Wochenende mehrere Klassik-Treffer. Je Quelle robots.txt, Rechtsseiten, Lesbarkeit.
 3. **Museumsufer-Ersatz** (nach der Klassik).
 4. **Schritt 5** (Dashboard-Entwürfe, Bilder, Tagesfilter) – **nicht am 27.11.**, später.
@@ -31,9 +31,31 @@ Reihenfolge laut Prioritäten vom 27.11.2026. **Vor jedem Punkt Plan vorstellen;
 | `indexsitemap.nc.xml` → `sitemap.nc.xml` | 642.539 Zeichen, ca. 40.000 wörtlich. Einträge nur mit Adresse und `lastmod`, kein Datumsfeld für Konzerte. Bei den 5 geprüften Detailseiten entsprach `lastmod` dem ersten Konzerttermin (Beobachtung, nicht dokumentiert) |
 | RSS / iCal | auf keiner gelesenen Seite ein Link gefunden; Angaben im Seitenkopf zeigt der Abruf nicht, daher nicht ausgeschlossen |
 | Detailseiten (5 geprüft) | **Konzertdaten vollständig im wörtlichen Teil**: Datum mit Jahr, Uhrzeit, Spielstätte mit Adresse, Programm; gleicher Aufbau. Der zusammengefasste Rest war nachweislich unzuverlässig |
-| Wochenende 27.–29.11. | wörtlich belegt: Fr 27.11. 20:00 „Coriolan“, hr-Sendesaal (`konzerte/konzerte-26-27/coriolan,auftakt-coriolan-100.html`); So 29.11. in Wiesbaden (zählt nicht). Vollständigkeit **nicht** belegbar. Nicht in die Testdaten übernommen (erst Entscheidung) |
+| Wochenende 27.–29.11. | in Frankfurt: Fr 27.11. 20:00 „Coriolan“, hr-Sendesaal; So 29.11. Wiesbaden (zählt nicht). Vollständigkeit durch den offset-Test belegt (soweit die Monatsseite alles führt) |
 
-**Neu entdeckt:** Der Web-Abruf hat die Eingabe **`offset`** („Character position in the page text to start reading from“, im Programmcode 2.1.330 belegt). Damit lassen sich lange Seiten möglicherweise in wörtlichen Teilen lesen. **Noch nie getestet.** Die frühere Annahme, ein Versatz sei nicht vorgesehen, war falsch. Geschätzt: Monatsseite (127.676 Zeichen) höchstens 4 Abrufe, weniger, falls die Position der Konzerte vorab eingrenzbar ist. Offen auch: Verfügbarkeit in der Cloud.
+### offset-Test (27.11.2026, 3 von höchstens 5 Abrufen)
+
+Der Web-Abruf hat die Eingabe `offset` (Zeichenposition zum Weiterlesen, im Programmcode 2.1.330 belegt). Die frühere Annahme, ein Versatz sei nicht vorgesehen, war falsch.
+
+| Abruf | Ergebnis |
+|---|---|
+| November, `offset=39907` | wörtlich 39.907–79.814: nur Navigation; Rest zusammengefasst |
+| November, `offset=79814` | wörtlich bis Seitenende (ca. 47.900 Zeichen), **14 Konzerte** mit Datum, Uhrzeit, Ort, Link; passt 1:1 zu den 14 Tages-Links der Seite |
+| Dezember, `offset=79814` | wörtlich bis Seitenende, **9 Konzerte** |
+
+- Prüfstein bestanden: Coriolan, Fr 27.11., 20:00, hr-Sendesaal (in Testdaten, auch als Tipp).
+- Jahr steht nicht in den Einträgen (ergibt sich aus der Monatsadresse); ein Eintrag je Termin; Vergangenes bleibt stehen; nach Datum sortiert; auch Konzerte außerhalb Frankfurts; Verschobenes als „Konzert Verschoben!“.
+- Genaue Anfangsposition der Liste und damit der Spielraum **nicht gemessen**. Warum hier mehr als ca. 40.000 Zeichen ungekürzt kamen, ist unklar. Nur an einem Tag getestet; Cloud ungeprüft.
+
+### Regelvorschlag für hr (noch nicht beschlossen, noch nicht eingebaut)
+
+1. Wie bisher: nur in freigegebener Umgebung, vorher `robots.txt` prüfen, hr-Bedingungen einhalten.
+2. Monatsseite `veranstaltungen-110~_month-JJJJ-MM.html` einmal mit `offset=79814` abrufen; bei Monatswechsel beide Monate. Keine Detailseiten nötig.
+3. Gültig nur, wenn: wörtlich geliefert; der Teil beginnt **vor** der Konzertliste; die Liste ist vor dem Ende des wörtlichen Teils abgeschlossen; alle Tages-Links des Monats (falls geliefert) haben einen Eintrag.
+4. Beginnt der Teil mitten in der Liste: einmal mit `offset=60000`. Ist das Ende abgeschnitten: einmal mit dem vom Werkzeug genannten Wert weiterlesen. Höchstens 3 Abrufe je Monatsseite, sonst Quellenfehler `unvollstaendig`. Zusammengefasstes nie verwenden. (Diese Rückfälle sind ungetestet.)
+5. Jahr aus der Monatsadresse; nur Frankfurt; „Verschoben“ nur mit neuem Termin; im Protokoll die Zahl der gelesenen Monatskonzerte vermerken.
+
+Aufwand je Woche: `robots.txt` plus 1 Abruf, beim Monatswechsel plus 2.
 
 ## Ergebnis Schritt 4 (27.11.2026)
 
@@ -143,8 +165,8 @@ Webabrufe vorher freigeben lassen. Einzelheiten in `QUELLEN.md` („Vorgemerkte 
 - Die Käs: Hefte zeigen keine späteren Absagen oder Zusatztermine; `/aktuelles/` nannte am 27.11. nur Verschiebungen. Einzel-Links nicht bekannt. Impressum schränkt die Übernahme eigener Texte und Bilder ein. Einige Termine `unklar` oder „nur Übersicht“.
 - `FESTE.md`: Zeiträume stammen aus Vorwissen. Gespeicherte Festtermine zeigen spätere Absagen nicht.
 - Feste: Die Suche liefert Titel, Adressen und eine gemeinsame Zusammenfassung; die Zuordnung zu einem Treffer gelingt oft nur über den Titel.
-- Klassik dünn: ohne `hr` und nach Wegfall des ausverkauften Konzerts am Testwochenende 0 Einträge.
-- `hr`: Weg noch offen (siehe „hr-Prüfung“); Saison-Übersicht scheidet aus.
+- Klassik dünn: am Testwochenende nur 1 Eintrag (`hr`); das zweite Konzert war ausverkauft.
+- `hr`: Weg über `offset` gefunden, Regel noch nicht beschlossen; `hr` liefert an den Dezember-Wochenenden nach der Monatsliste nur etwa ein Frankfurter Konzert.
 - Die geänderten Regeln sind noch in keinem ganzen Lauf erprobt (auch Komödie-Detailseite nur einmal).
 - Abrufe über den Helfer: Angaben gehen durch eine Zwischenstation; ob er in der Cloud verfügbar ist, ist offen.
 - Im Konto ist Zusatznutzung aktiviert (Limit gesetzt); vor Schritt 7 bedenken, ob ein unbeaufsichtigter Lauf darauf zugreifen darf.
