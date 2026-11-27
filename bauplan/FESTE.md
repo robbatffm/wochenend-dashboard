@@ -40,7 +40,7 @@ Stand: 27.11.2026
    - Die Angabe muss **diesem Treffer zuzuordnen** sein (sie steht in seinem Titel, oder das Suchergebnis nennt ihn ausdrücklich als Herkunft). Die Suche in Claude Code liefert Titel, Adressen und eine gemeinsame Zusammenfassung; Angaben aus der Zusammenfassung ohne erkennbare Herkunft zählen nicht.
    - Nur belegte Teile übernehmen: Ist nur der Beginn belegt, bleibt `bis` offen.
    - Sammelseiten, Veranstaltungsportale, Weihnachtsmarkt-Verzeichnisse, Blogs und Ticketanbieter zählen nicht.
-   - `frankfurt.de` hat am 27.11.2026 den Abruf einer Meldung mit HTTP 403 abgelehnt: nicht abrufen. **Ob Suchtreffer von dort als Beleg zählen, ist noch nicht entschieden; bis dahin nicht verwenden** (Sperren nicht umgehen).
+   - `frankfurt.de` hat am 27.11.2026 den Abruf einer Meldung mit HTTP 403 abgelehnt: **Seiten dort nicht abrufen. Suchtreffer der Stadt zählen als Beleg** (Entscheidung 27.11.2026; die Seite wird dabei nicht abgerufen).
    - Sonst weglassen und im Protokoll als „Termin nicht bestätigt“ vermerken.
 4. Ausgeschlossene Quellen (`QUELLEN.md`, auch visitfrankfurt) weder öffnen noch als Beleg verwenden, auch wenn sie als Suchtreffer erscheinen.
 5. Nur Frankfurt selbst. Nur Besonderes, keine Standard-Wochenmärkte, kein Sport.

@@ -740,11 +740,11 @@ window.WOCHENEND_DATEN = {
       "titel": "Frankfurter Weihnachtsmarkt",
       "zeitraum": {
         "von": "2026-11-23",
-        "bis": null
+        "bis": "2026-12-22"
       },
-      "ort": "Frankfurt am Main",
+      "ort": "Römerberg, Paulsplatz, Mainkai, Hauptwache, Friedrich-Stoltze-Platz, Roßmarkt",
       "link": "https://radiofrankfurt.de/frankfurter-weihnachtsmarkt-2026-das-steht-fest-zur-eroeffnung-am-23-november/",
-      "beschreibung": "",
+      "beschreibung": "Weihnachtsmarkt auf Plätzen der Innenstadt und am Mainkai.",
       "quellen": [
         {
           "id": "feste",
@@ -752,7 +752,7 @@ window.WOCHENEND_DATEN = {
           "link": "https://radiofrankfurt.de/frankfurter-weihnachtsmarkt-2026-das-steht-fest-zur-eroeffnung-am-23-november/"
         }
       ],
-      "draussen": false,
+      "draussen": true,
       "tipp": false,
       "bild_url": null,
       "bild_quelle": null

@@ -12,11 +12,28 @@ Stand: 27.11.2026
 
 ## Letzter abgeschlossener Schritt
 
-**Schritt 4** (Testrecherche von Hand, Kontingent gemessen, Auswertung). Push-Stand zeigt `git status -sb`.
+**Schritt 4** (Testrecherche von Hand, Kontingent gemessen, Auswertung). Danach: Rückmeldungen umgesetzt und `hr`-Prüfung. Push-Stand zeigt `git status -sb`.
 
 ## Nächster Schritt
 
-**Schritt 5** aus Abschnitt 12: Dashboard mit den Testdaten, 2–3 Designvarianten, eine auswählen; dabei „Bilder als Deko-Akzente“ und den Tagesfilter (Briefing Abschnitt 9) besprechen. **Erst Plan vorstellen und Freigabe abwarten.** Dafür sind keine Quellenabrufe nötig. Die Testdaten enthalten eine leere Rubrik (`klassik`) und eine lange (`ausstellungen`, 37) – beides im Entwurf berücksichtigen.
+Reihenfolge laut Prioritäten vom 27.11.2026. **Vor jedem Punkt Plan vorstellen; Webabrufe neu freigeben lassen.**
+
+1. **`hr` zu Ende klären** (wichtigster Schwerpunkt Klassik). Ergebnisse unten sind vorgelegt, Entscheidung offen. Nächster Test: die Monatsseite mit `offset` in Teilen lesen. **Die `hr`-Regeln in `QUELLEN.md`/`RECHERCHE.md` erst nach Entscheidung ändern** (sie sagen noch „nicht abrufen“ und kennen `offset` nicht).
+2. **Weitere Klassikquellen prüfen:** Ensemble Modern, Dr. Hoch's Konservatorium, Frankfurter Bachkonzerte, Konzertveranstalter in der Alten Oper (z. B. Pro Arte, Frankfurter Konzertdirektion). Ziel: an einem normalen Wochenende mehrere Klassik-Treffer. Je Quelle robots.txt, Rechtsseiten, Lesbarkeit.
+3. **Museumsufer-Ersatz** (nach der Klassik).
+4. **Schritt 5** (Dashboard-Entwürfe, Bilder, Tagesfilter) – **nicht am 27.11.**, später.
+
+## hr-Prüfung (27.11.2026, 8 Abrufe, alle freigegeben und verbraucht)
+
+| Weg | Ergebnis |
+|---|---|
+| Saison-Übersicht | vollständig lesbar, **keine Konzertliste** |
+| `indexsitemap.nc.xml` → `sitemap.nc.xml` | 642.539 Zeichen, ca. 40.000 wörtlich. Einträge nur mit Adresse und `lastmod`, kein Datumsfeld für Konzerte. Bei den 5 geprüften Detailseiten entsprach `lastmod` dem ersten Konzerttermin (Beobachtung, nicht dokumentiert) |
+| RSS / iCal | auf keiner gelesenen Seite ein Link gefunden; Angaben im Seitenkopf zeigt der Abruf nicht, daher nicht ausgeschlossen |
+| Detailseiten (5 geprüft) | **Konzertdaten vollständig im wörtlichen Teil**: Datum mit Jahr, Uhrzeit, Spielstätte mit Adresse, Programm; gleicher Aufbau. Der zusammengefasste Rest war nachweislich unzuverlässig |
+| Wochenende 27.–29.11. | wörtlich belegt: Fr 27.11. 20:00 „Coriolan“, hr-Sendesaal (`konzerte/konzerte-26-27/coriolan,auftakt-coriolan-100.html`); So 29.11. in Wiesbaden (zählt nicht). Vollständigkeit **nicht** belegbar. Nicht in die Testdaten übernommen (erst Entscheidung) |
+
+**Neu entdeckt:** Der Web-Abruf hat die Eingabe **`offset`** („Character position in the page text to start reading from“, im Programmcode 2.1.330 belegt). Damit lassen sich lange Seiten möglicherweise in wörtlichen Teilen lesen. **Noch nie getestet.** Die frühere Annahme, ein Versatz sei nicht vorgesehen, war falsch. Geschätzt: Monatsseite (127.676 Zeichen) höchstens 4 Abrufe, weniger, falls die Position der Konzerte vorab eingrenzbar ist. Offen auch: Verfügbarkeit in der Cloud.
 
 ## Ergebnis Schritt 4 (27.11.2026)
 
@@ -103,20 +120,22 @@ Die temporären Käs-PDFs und der daraus ausgelesene Text wurden am 27.11.2026 i
 - Museumsufer vorerst behalten, nur Fakten.
 - hr-Saisonseite testen (höchstens 2 Abrufe) – erledigt, ohne Erfolg.
 
-**Von Claude beim Umsetzen ergänzt, noch zu bestätigen:**
+**Rückmeldungen und Prioritäten (27.11.2026, nach dem Commit zu Schritt 4):**
 
-- Wochenlauf ruft `hr` nicht ab, bis eine lesbare Seite eingetragen ist.
-- Fest-Beleg: Angabe muss einem bestimmten Treffer zuzuordnen sein; Sammelseiten, Portale, Blogs, Ticketanbieter zählen nicht.
-- Suchtreffer von `frankfurt.de` (Abruf abgelehnt) bis zur Entscheidung nicht verwenden.
-- Einordnung `radiofrankfurt.de` als Regionalpresse (Weihnachtsmarkt: nur Titel des Treffers, Ende offen) und `preungesheim.net` als Stadtteilverein (Betreiber auf der Seite nicht eindeutig).
-- Neue Regeln auf die Testdaten angewendet.
+- Le roi Arthus: Zeiten per Sichtprüfung bestätigt, so übernehmen.
+- Suchtreffer von `frankfurt.de` zählen als Fest-Beleg (die Seite wird nicht abgerufen).
+- Zuordnungsregel für Suchtreffer: einverstanden. `preungesheim.net`: in Ordnung.
+- Weihnachtsmarkt: Fundstelle abgerufen, Zeitraum 23.11. bis 22.12.2026 gespeichert (Radio Frankfurt, laut Artikel KI-unterstützt und redaktionell geprüft; als Quellen nennt er `frankfurt.de` und eine Hotelseite).
+- Priorität: 1. `hr`, 2. Klassikquellen, 3. Layout später, 4. Museumsufer-Ersatz nach der Klassik.
+
+**Von Claude ergänzt, nicht ausdrücklich bestätigt:** Wochenlauf ruft `hr` vorerst nicht ab (wird mit der `hr`-Entscheidung neu gefasst); neue Regeln auf die Testdaten angewendet; Einordnung `radiofrankfurt.de` als Regionalpresse.
 
 ## Vorgemerkte Aufgaben
 
-Noch nicht begonnen; Webabrufe vorher freigeben lassen. Einzelheiten in `QUELLEN.md` („Vorgemerkte Kandidaten“).
+Webabrufe vorher freigeben lassen. Einzelheiten in `QUELLEN.md` („Vorgemerkte Kandidaten“); die Konzertveranstalter in der Alten Oper stehen bisher nur hier.
 
-1. Städel, Schirn, Liebieghaus, MMK, Historisches Museum direkt prüfen, als möglichen Ersatz für `museumsufer`.
-2. 1–2 weitere Klassikquellen prüfen: Ensemble Modern, Dr. Hoch's Konservatorium, Frankfurter Bachkonzerte.
+1. Klassikquellen (siehe „Nächster Schritt“ Punkt 2) – Priorität 2.
+2. Städel, Schirn, Liebieghaus, MMK, Historisches Museum direkt prüfen, als möglichen Ersatz für `museumsufer` – nach der Klassik.
 
 ## Offene Fragen und bekannte Probleme
 
@@ -124,9 +143,8 @@ Noch nicht begonnen; Webabrufe vorher freigeben lassen. Einzelheiten in `QUELLEN
 - Die Käs: Hefte zeigen keine späteren Absagen oder Zusatztermine; `/aktuelles/` nannte am 27.11. nur Verschiebungen. Einzel-Links nicht bekannt. Impressum schränkt die Übernahme eigener Texte und Bilder ein. Einige Termine `unklar` oder „nur Übersicht“.
 - `FESTE.md`: Zeiträume stammen aus Vorwissen. Gespeicherte Festtermine zeigen spätere Absagen nicht.
 - Feste: Die Suche liefert Titel, Adressen und eine gemeinsame Zusammenfassung; die Zuordnung zu einem Treffer gelingt oft nur über den Titel.
-- Link „Le roi Arthus“ (aus verkürzter Adresse ergänzt) noch nicht bestätigt.
 - Klassik dünn: ohne `hr` und nach Wegfall des ausverkauften Konzerts am Testwochenende 0 Einträge.
-- `hr`: offen, ob die „Saison-Übersicht“ oder einzelne Reihenseiten genutzt werden sollen (nur nach neuer Freigabe).
+- `hr`: Weg noch offen (siehe „hr-Prüfung“); Saison-Übersicht scheidet aus.
 - Die geänderten Regeln sind noch in keinem ganzen Lauf erprobt (auch Komödie-Detailseite nur einmal).
 - Abrufe über den Helfer: Angaben gehen durch eine Zwischenstation; ob er in der Cloud verfügbar ist, ist offen.
 - Im Konto ist Zusatznutzung aktiviert (Limit gesetzt); vor Schritt 7 bedenken, ob ein unbeaufsichtigter Lauf darauf zugreifen darf.

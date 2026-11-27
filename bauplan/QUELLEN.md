@@ -127,6 +127,6 @@ Aufgabe vom 27.11.2026. Vor einer Aufnahme: Freigabe, robots.txt und Rechtsseite
 
 - `neuestheater`: 55.240 Zeichen, nur ca. 40.000 wörtlich; weil nach Datum sortiert, reichte das (wörtlich bis April 2027).
 - `volksbuehne`: 47.908 Zeichen, laut Helfer vollständig.
-- `oper`: Termin-Links stehen verkürzt auf der Seite; ergänzt mit `https://oper-frankfurt.de/de/spielplan/`. Ob die ergänzte Adresse richtig führt, ist **noch nicht bestätigt**.
+- `oper`: Termin-Links stehen verkürzt auf der Seite; ergänzt mit `https://oper-frankfurt.de/de/spielplan/`. Der Projektinhaber hat die Zeiten per Sichtprüfung bestätigt; der Eintrag wird so übernommen (27.11.). Ob der ergänzte Link selbst angeklickt wurde, ist nicht ausdrücklich vermerkt.
 - `gallus`: Die Liste nannte im Bericht des Helfers keine Gattung; zwei Termine ließen sich nicht einordnen.
 - `jazzkeller`, `alteoper`, `neuestheater`: kennzeichnen ausverkaufte Termine.
