@@ -34,7 +34,7 @@ Stand: 27.11.2026
 | `RECHERCHE.md` | vollständig, **noch nicht erprobt** |
 | Gesamtprüfung | Quellen- und Rubrik-Kennungen stimmen überein; keine fehlenden Dateien; keine sensiblen Treffer |
 
-Die temporären Käs-PDFs wurden am 27.11.2026 in den Papierkorb verschoben. Der daraus ausgelesene Text liegt noch im temporären Ordner außerhalb des Projekts.
+Die temporären Käs-PDFs und der daraus ausgelesene Text wurden am 27.11.2026 in den Papierkorb verschoben.
 
 ## Entscheidungen
 
@@ -71,7 +71,8 @@ Die temporären Käs-PDFs wurden am 27.11.2026 in den Papierkorb verschoben. Der
 - visitfrankfurt gestrichen (Impressum beschränkt die Nutzung).
 - Museumsufer bleibt: „rein private Zwecke“ nennt Texte und Bilder (außerdem „sonstige Inhalte“, Layout, Design); übernommen werden nur Fakten und eigene Worte.
 - hr im Testlauf prüfen; notfalls kleinere hr-Konzertseite suchen (höchstens 2 Abrufe).
-- Temporäre Käs-PDFs in den Papierkorb.
+- Temporäre Käs-PDFs und Textauszüge in den Papierkorb.
+- Empfehlung von Claude zur Messung: Schritt 4 in einer neuen Sitzung starten; Nutzungsanzeige davor (vor der ersten Nachricht) und nach dem Testlauf ablesen.
 
 ## Offene Fragen und bekannte Probleme
 
