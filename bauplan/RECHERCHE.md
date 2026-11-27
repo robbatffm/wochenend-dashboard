@@ -87,7 +87,7 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 
 - Regeln und Liste in `FESTE.md`. Nur Feste, deren Suchfenster passt; je Fest höchstens **eine** Suche und **einen** Seitenabruf, zusammen höchstens **6 Suchen** je Lauf (bei mehr: Sicherheit „hoch“ zuerst).
 - Termin nur mit eindeutigem Datum **und Jahr** von Veranstalter oder Stadt. Das Vorwissen oder die Zeiträume in `FESTE.md` sind **nie** ein Beleg.
-- Ausgeschlossene Quellen und visitfrankfurt (solange dort „ruht“ steht) weder öffnen noch als Beleg nutzen, auch nicht aus Suchtreffern.
+- Ausgeschlossene Quellen (`QUELLEN.md`, auch visitfrankfurt) weder öffnen noch als Beleg nutzen, auch nicht aus Suchtreffern.
 - Quelle im Eintrag: `{ "id": "feste", "name": <Veranstalter oder Stadt>, "link": <Fundstelle> }`.
 
 ## 7. Auswählen und einordnen

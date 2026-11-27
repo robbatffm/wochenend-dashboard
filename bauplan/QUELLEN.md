@@ -33,6 +33,8 @@ Stand: 27.11.2026 · Grundlage: `BRIEFING.md` Abschnitt 8 (Test 21.11.2026) und 
 
 Laut Briefing stehen die Konzerte erst nach ca. 100.000 Zeichen (damals zweiter Abruf mit Versatz). Der Web-Abruf in Claude Code gab am 27.11. bei großen Seiten nur **ca. 40.000 Zeichen wörtlich** wieder, den Rest zusammengefasst und teils falsch; ein Versatz wurde nicht genutzt und ist dort nach bisherigem Eindruck nicht vorgesehen. **Ob die hr-Konzerte damit lesbar sind, ist ungetestet** (Schritt 4). Zusammengefasste Seitenteile nie als Datenquelle verwenden.
 
+**Freigabe für den Testlauf (27.11.):** Reicht die Seite nicht, darf nach einer kleineren hr-Konzertseite gesucht werden, mit **höchstens 2 Abrufen**. Die hr-Bedingungen gelten auch dafür. Das gilt nicht für den Wochenlauf; eine gefundene Seite wird erst hier eingetragen.
+
 ## Sonstige Konzerte
 
 | ID | Quelle | Adresse | Besonderheiten | Prüfstand |
@@ -78,12 +80,13 @@ Seit dem Wegfall von PRINZ ist das die einzige eigene Quelle dieser Rubrik; sie 
 
 | ID | Quelle | Adresse | Besonderheiten | Prüfstand |
 |---|---|---|---|---|
-| `museumsufer` | Museumsufer Frankfurt | `https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/` | Eine Seite, ca. 45 Ausstellungen mit Laufzeit. Häuser außerhalb Frankfurts filtern. Laufzeit mit dem Wochenende abgleichen. Seitengröße im Verhältnis zur 40.000-Zeichen-Grenze nicht geprüft. | Test 21.11.: kein Verbot gefunden (Betreiber: Stadt/Kulturamt; „rein private Zwecke“) |
+| `museumsufer` | Museumsufer Frankfurt | `https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/` | Eine Seite, ca. 45 Ausstellungen mit Laufzeit. Häuser außerhalb Frankfurts filtern. Laufzeit mit dem Wochenende abgleichen. Seitengröße im Verhältnis zur 40.000-Zeichen-Grenze nicht geprüft. Nur Fakten und eigene Worte, keine Texte, Bilder oder Gestaltung. | Impressum geprüft 27.11. (unten), **beibehalten**; robots.txt noch offen |
+
+**Museumsufer, Impressum „Rechtlicher Hinweis“** (`https://www.museumsufer.de/de/impressum/`, 27.11.): Die auf der Website wiedergegebenen Texte, Bilder **und sonstigen Inhalte** sowie Layout und Design sind urheberrechtlich geschützt und dürfen ohne Zustimmung nur zu rein privaten Zwecken verwendet werden; öffentliche Wiedergabe oder Veränderung der Inhalte ist unzulässig. Zu automatischem Abruf, Text- und Data-Mining, Datenbanknutzung oder Verlinken wurde keine Klausel gefunden. Entscheidung: beibehalten, weil die Klausel Texte und Bilder nennt und nur Fakten und eigene Worte übernommen werden. Ob „sonstige Inhalte“ auch die Ausstellungsangaben erfasst, ist rechtlich nicht geprüft.
 
 ## Sonstige Veranstaltungen (Feste, Märkte, Kulinarik)
 
-- **Hauptweg:** `FESTE.md`.
-- **Ergänzung (ruht, nicht abrufen):** visitfrankfurt `https://www.visitfrankfurt.travel/erleben/feste-und-veranstaltungen` – das Impressum beschränkt Vervielfältigung und Veröffentlichung. Entscheidung offen, Prüfstand siehe `FESTE.md`.
+- **Einziger Weg:** `FESTE.md`. Keine Ergänzungsquelle.
 
 ## Ausgeschlossen – nicht abrufen
 
@@ -93,6 +96,7 @@ Seit dem Wegfall von PRINZ ist das die einzige eigene Quelle dieser Rubrik; sie 
 | `frankfurter-stadtevents.de` | gehört zum Journal Frankfurt |
 | PRINZ (`prinz.de`) | gestrichen 27.11.: Bedingungen beschränken auf private Nutzung, Veröffentlichung nur mit Genehmigung |
 | Eventim | nicht verwenden (27.11.): nicht prüfbar |
+| visitfrankfurt (`visitfrankfurt.travel`) | gestrichen 27.11.: Impressum beschränkt Vervielfältigung und Veröffentlichung aller Website-Daten |
 | Reservix, auch `diekaes.reservix.de` | nicht nutzbar (27.11.): Abruf mit HTTP 403 abgelehnt |
 | Nicht nutzbar im Test 21.11. | Website der Käs als Programmquelle (nur Bilder; die Nutzung oben ist davon ausgenommen), Tigerpalast, Fritz Rémond, HfMDK, Dom-Konzertseite, frankfurt.de-Kalender, Schirn-Seite, meinestadt.de, kindaling.de, mvp.de |
 

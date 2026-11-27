@@ -112,6 +112,13 @@ Beide PDFs am 27.11.2026 nur in einen temporären Ordner außerhalb des Projekts
 - 5 weitere Anfragen: 1 Käs-Seite · visitfrankfurt: robots.txt, Festseite, Impressum, AGB.
 - **Käs-Faktenliste erstellt** (`KAES_PROGRAMM.md`, 199 Zeilen). Maschinelle Gegenprobe: alle Daten mit Detail-Kopfzeile enthalten, keine dort lesbare vierstellige Uhrzeit fehlt; 12 Zeilen stehen nur in den Übersichten. Namen nur stichprobenartig (Wortanfang) maschinell geprüft, Programmtitel nicht. Ergänzt Abschnitt 5: Es gibt abweichende Spielorte (Saalbau Bornheim, Saalbau Enkheim, Friedberger Warte), und Heft 2 reicht mit einem Sommerprogramm bis August 2027.
 
+- **Entscheidung:** visitfrankfurt ist gestrichen.
+- **Museumsufer:** Impressum geprüft (1 Anfrage, ohne vorherige robots.txt; diese ist in Schritt 4 zu prüfen). „Rein private Zwecke“ bezieht sich laut Wortlaut auf Texte, Bilder und sonstige Inhalte sowie Layout und Design. Quelle bleibt; Einzelheiten in `QUELLEN.md`.
+
 ## 6. Abrufprotokoll
 
-27.11.2026, 34 Anfragen an Quellen-Websites: 10 robots.txt · 6 Startseiten · 9 Rechtsseiten (inkl. Käs-Impressum) · 3 technische Prüfseiten · 1 Test ohne `cHash` · 1 Käs-Programmseite (`curl`) · 2 Größenabfragen der PDFs (nur Kopfzeilen) · 2 PDF-Downloads (temporär). Keine Anmeldung, keine Formulare. Keine Veranstaltungsdaten ins Projekt übernommen; PDFs und ausgelesener Text liegen nur im temporären Ordner.
+27.11.2026, Schritt 2: 34 Anfragen an Quellen-Websites: 10 robots.txt · 6 Startseiten · 9 Rechtsseiten (inkl. Käs-Impressum) · 3 technische Prüfseiten · 1 Test ohne `cHash` · 1 Käs-Programmseite (`curl`) · 2 Größenabfragen der PDFs (nur Kopfzeilen) · 2 PDF-Downloads (temporär).
+
+Schritt 3: 6 Anfragen (die 5 aus dem Nachtrag und das Museumsufer-Impressum).
+
+Keine Anmeldung, keine Formulare. Die PDFs wurden nie ins Projekt übernommen und nach dem Erstellen der Faktenliste in den Papierkorb verschoben; aus den Heften sind nur die Fakten in `KAES_PROGRAMM.md` im Projekt.

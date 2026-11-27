@@ -37,7 +37,7 @@ Stand: 27.11.2026
 1. Nur Feste prüfen, deren Suchfenster den Monat des Wochenendes enthält.
 2. Je Fest höchstens **eine gezielte Suche** nach Name, „Frankfurt“ und Jahr.
 3. Termin nur übernehmen, wenn eine Fundstelle des **Veranstalters oder der Stadt** Datum **und Jahr** eindeutig nennt. Sonst weglassen und im Protokoll als „Termin nicht bestätigt“ vermerken.
-4. Ausgeschlossene Quellen (`QUELLEN.md`) weder öffnen noch als Beleg verwenden, auch wenn sie als Suchtreffer erscheinen. Das gilt auch für visitfrankfurt, solange unten nichts anderes steht.
+4. Ausgeschlossene Quellen (`QUELLEN.md`, auch visitfrankfurt) weder öffnen noch als Beleg verwenden, auch wenn sie als Suchtreffer erscheinen.
 5. Nur Frankfurt selbst. Nur Besonderes, keine Standard-Wochenmärkte, kein Sport.
 6. Nur Fakten übernehmen, Kurzbeschreibung in eigenen Worten.
 
@@ -52,4 +52,4 @@ Stand: 27.11.2026
 - Die Seite nennt Festnamen, aber kaum konkrete Zeiträume.
 - **Impressum, „Copyright“:** Alle Daten der Website sind urheberrechtlich geschützt; Vervielfältigung, Verbreitung und öffentliche Wiedergabe werden als Verstoß bezeichnet. Ausgenommen sind ausdrücklich freigegebene bzw. als nutzbar gekennzeichnete Daten.
 - AGB (nur zur Hälfte wörtlich gelesen, Rest zusammengefasst): richten sich an buchende Kunden; keine einschlägige Klausel gefunden.
-- **Status:** ruht, nicht abrufen. Empfehlung: als Ergänzungsquelle streichen. **Entscheidung offen.**
+- **Status:** als Quelle **gestrichen** (Entscheidung 27.11.2026), nicht abrufen.

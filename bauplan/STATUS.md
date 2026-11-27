@@ -12,17 +12,15 @@ Stand: 27.11.2026
 
 ## Letzter abgeschlossener Schritt
 
-Schritt 2 aus Abschnitt 12. **Schritt 3:** alle Dateien erstellt und gesamtgeprüft; Durchsicht durch den Projektinhaber und Push stehen aus.
+**Schritt 3** aus Abschnitt 12: Dateien erstellt, durchgesehen und bestätigt (Push-Stand zeigt `git status -sb`).
 
 ## Nächster Schritt
 
-1. Dateien aus Schritt 3 durchsehen; Push nach Rückfrage (ob schon gepusht ist, zeigt `git status -sb`).
-2. Offene Entscheidung: visitfrankfurt als Ergänzungsquelle streichen? (Empfehlung: ja)
-3. Danach Schritt 4 (Testrecherche von Hand, Kontingent messen): zuerst Plan vorstellen, Webabrufe neu freigeben lassen. Davor bzw. dabei:
-   - robots.txt prüfen für `museumsgesellschaft`, `alteoper`, `oper`, `schauspiel`, `volksbuehne`, `komoedie`, `stalburg`, `schmiere`, `museumsufer`.
-   - `museumsufer`: Das Briefing nennt „rein private Zwecke“. Angesichts der Entscheidungen zu PRINZ und visitfrankfurt Wortlaut prüfen (einzige Quelle für Ausstellungen).
-   - Testen, ob große Seiten mit dem Web-Abruf lesbar sind (ca. 40.000 Zeichen wörtlich), besonders `hr`.
-   - hr nur, wenn die Umgebung in der Tabelle in `RECHERCHE.md` Abschnitt 4 freigegeben ist (andere Version: erst neu prüfen).
+**Schritt 4** (Testrecherche von Hand, Kontingent messen). **Erst nach Freigabe beginnen:** Der Projektinhaber liest vorher die Nutzungsanzeige ab. Zuerst Plan vorstellen, Webabrufe neu freigeben lassen. Davor bzw. dabei:
+
+- robots.txt prüfen für `museumsgesellschaft`, `alteoper`, `oper`, `schauspiel`, `volksbuehne`, `komoedie`, `stalburg`, `schmiere`, `museumsufer`.
+- Testen, ob große Seiten mit dem Web-Abruf lesbar sind (ca. 40.000 Zeichen wörtlich), besonders `hr`. Reicht die hr-Seite nicht: nach kleinerer hr-Konzertseite suchen, **höchstens 2 Abrufe** (freigegeben am 27.11.2026).
+- hr nur, wenn die Umgebung in der Tabelle in `RECHERCHE.md` Abschnitt 4 freigegeben ist (andere Version: erst neu prüfen).
 
 ## Stand Schritt 3
 
@@ -30,13 +28,13 @@ Schritt 2 aus Abschnitt 12. **Schritt 3:** alle Dateien erstellt und gesamtgepr�
 |---|---|
 | Käs `/aktuelles/` | Text, vollständig; nur „Verschiebungen“; keine Absagen oder Zusatztermine, kein Stand-Datum |
 | `QUELLEN.md` | 16 Quellen mit Prüfstand |
-| `FESTE.md` | 16 Feste; alle Zeiträume „ungeprüft“; visitfrankfurt ruht |
+| `FESTE.md` | 16 Feste; alle Zeiträume „ungeprüft“; visitfrankfurt gestrichen |
 | `DATENFORMAT.md` | Format-Version 1; erfundenes Beispiel ist gültiges JSON |
 | `KAES_PROGRAMM.md` | 199 Zeilen, abgedeckt bis 31.08.2027; Gegenprobe zu Daten und Uhrzeiten bestanden |
 | `RECHERCHE.md` | vollständig, **noch nicht erprobt** |
 | Gesamtprüfung | Quellen- und Rubrik-Kennungen stimmen überein; keine fehlenden Dateien; keine sensiblen Treffer |
 
-Die temporären Käs-PDFs (außerhalb des Projekts) werden nach Abschluss von Schritt 3 nicht mehr benötigt.
+Die temporären Käs-PDFs wurden am 27.11.2026 in den Papierkorb verschoben. Der daraus ausgelesene Text liegt noch im temporären Ordner außerhalb des Projekts.
 
 ## Entscheidungen
 
@@ -60,24 +58,30 @@ Die temporären Käs-PDFs (außerhalb des Projekts) werden nach Abschluss von Sc
 | 27.11.2026 | Käs-Hinweis erst, wenn die gespeicherte Liste in weniger als 4 Wochen endet und kein Folgeheft eingelesen ist | Kein Fehlalarm, wenn das nächste Heft schon erfasst ist |
 | 27.11.2026 | In Schritt 3 nach jeder Datei Status und lokaler Commit; Push erst am Ende nach Rückfrage | Nach Sitzungsabbruch an derselben Stelle weitermachen |
 
-**Von Claude in Schritt 3 festgelegt, noch zu bestätigen** (Einzelheiten in `DATENFORMAT.md` und `RECHERCHE.md`):
+**Von Claude in Schritt 3 vorgeschlagen, am 27.11.2026 alle bestätigt** (Einzelheiten in `DATENFORMAT.md` und `RECHERCHE.md`):
 
 - Wochenend-Kennung = Datum des Freitags; ein Eintrag je Veranstaltung und Wochenende mit Terminliste.
 - Pause gilt einschließlich des Tages in `pausiert_bis`.
 - Wochenlauf ändert nur Dateien in `daten/`; höchstens 6 Fest-Suchen und 5 Detailseiten je Lauf.
 - hr in der Cloud gesperrt, bis die Kennung dort geprüft ist; vor jedem hr-Abruf robots.txt lesen.
+- „Auszug“ bei mehr Treffern als der Obergrenze (Briefing Abschnitt 6).
+
+**Weitere Entscheidungen vom 27.11.2026:**
+
+- visitfrankfurt gestrichen (Impressum beschränkt die Nutzung).
+- Museumsufer bleibt: „rein private Zwecke“ nennt Texte und Bilder (außerdem „sonstige Inhalte“, Layout, Design); übernommen werden nur Fakten und eigene Worte.
+- hr im Testlauf prüfen; notfalls kleinere hr-Konzertseite suchen (höchstens 2 Abrufe).
+- Temporäre Käs-PDFs in den Papierkorb.
 
 ## Offene Fragen und bekannte Probleme
 
-- visitfrankfurt: Impressum beschränkt die Nutzung; Entscheidung offen.
-- „Auszug“: Briefing Abschnitt 6 sagt „mehr Treffer als die Obergrenze“, Abschnitt 9 „Obergrenze erreicht“. Umgesetzt ist Abschnitt 6.
+- Museumsufer: Ob „sonstige Inhalte“ im Impressum auch die Ausstellungsangaben erfasst, ist rechtlich nicht geprüft.
 - Die Käs: Hefte zeigen keine späteren Absagen oder Zusatztermine; `/aktuelles/` nannte am 27.11. nur Verschiebungen. Einzel-Links nicht bekannt. Impressum schränkt die Übernahme eigener Texte und Bilder ein. Einige Termine `unklar` oder „nur Übersicht“.
 - `FESTE.md`: Zeiträume stammen aus Vorwissen.
 - „Sonstige Konzerte“ hat ohne PRINZ nur noch eine eigene Quelle.
 - Alte Oper: ohne Eventim keine Ergänzung; Abdeckung in Schritt 8 prüfen.
 - Bilder (Briefing Abschnitt 9): mit der Faktenregel noch nicht abgestimmt; in Schritt 5 besprechen.
 - hr: Bedingungen auf `hr.de` nicht geprüft.
-- `CLAUDE.md` nennt `RECHERCHE.md` noch als „entsteht in Schritt 3“; Änderung nur mit Zustimmung.
 - Cloud-Lauf (Schritt 7): User-Agent und Erreichbarkeit der Quellen erneut prüfen.
 - Wöchentlicher Lauf: Ausnahme von der Push-Rückfrage muss in Schritt 7 festgelegt werden.
 - Das Repo ist öffentlich: Vor jedem Commit darauf achten, dass keine persönlichen Angaben oder Zugangsdaten enthalten sind. Die Pages-Voraussetzung wird in Schritt 6 überprüft.

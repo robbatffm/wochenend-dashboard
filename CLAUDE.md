@@ -31,6 +31,6 @@ Aktueller Stand · letzter abgeschlossener Schritt · nächster Schritt (konkret
 
 ## Wöchentlicher Lauf
 
-Die Anweisung dafür steht in `bauplan/RECHERCHE.md` (entsteht in Schritt 3). Änderungen an Quellen, Rubriken und Regeln nur in den Bauplan-Dateien, nicht im Auftragstext der geplanten Aufgabe.
+Die Anweisung dafür steht in `bauplan/RECHERCHE.md`. Änderungen an Quellen, Rubriken und Regeln nur in den Bauplan-Dateien, nicht im Auftragstext der geplanten Aufgabe.
 
 Der Lauf soll später unbeaufsichtigt committen und pushen. Diese Ausnahme von den Rückfrage-Regeln ist **noch nicht erteilt**; sie wird in Schritt 7 ausdrücklich festgelegt.
