@@ -110,6 +110,7 @@ Beide PDFs am 27.11.2026 nur in einen temporären Ordner außerhalb des Projekts
 - **Käs `/aktuelles/`:** als Text vollständig lesbar; Abschnitt „Verschiebungen“ mit 4 Einträgen (Name, ursprünglicher Termin, Ersatztermin mit Uhrzeit, Jahre genannt). Keine Absagen, keine Zusatztermine, kein Stand-Datum.
 - **visitfrankfurt:** Impressum beschränkt die Nutzung aller Website-Daten (Einzelheiten in `FESTE.md`). Abrufe beendet, nichts übernommen.
 - 5 weitere Anfragen: 1 Käs-Seite · visitfrankfurt: robots.txt, Festseite, Impressum, AGB.
+- **Käs-Faktenliste erstellt** (`KAES_PROGRAMM.md`, 199 Zeilen). Maschinelle Gegenprobe: alle Daten mit Detail-Kopfzeile enthalten, keine dort lesbare vierstellige Uhrzeit fehlt; 12 Zeilen stehen nur in den Übersichten. Namen nur stichprobenartig (Wortanfang) maschinell geprüft, Programmtitel nicht. Ergänzt Abschnitt 5: Es gibt abweichende Spielorte (Saalbau Bornheim, Saalbau Enkheim, Friedberger Warte), und Heft 2 reicht mit einem Sommerprogramm bis August 2027.
 
 ## 6. Abrufprotokoll
 
