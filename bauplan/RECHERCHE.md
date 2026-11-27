@@ -1,6 +1,6 @@
 # RECHERCHE – Anweisung für den wöchentlichen Lauf
 
-Stand: 27.11.2026 · Einmal von Hand erprobt (Schritt 4, lokal, Abrufe über den Helfer `web-fetch`), danach angepasst. Die `hr`-Regel mit `offset` wurde an zwei Monatsseiten an einem Tag getestet; das Nachlesen ist ungetestet. Die geänderten Regeln sind noch nicht in einem ganzen Lauf erprobt.
+Stand: 27.11.2026 · Einmal von Hand erprobt (Schritt 4, lokal, Abrufe über den Helfer `web-fetch`), danach angepasst. Die `hr`-Regel mit `offset` wurde an zwei Monatsseiten an einem Tag getestet; das Nachlesen ist ungetestet. Die geänderten Regeln sind noch nicht in einem ganzen Lauf erprobt; das gilt besonders für die Klassik-Anbieter und den Abgleich mit der Alten Oper.
 
 **Auftrag:** Zeige, was am kommenden Wochenende (Freitag bis Sonntag) in **Frankfurt am Main** los ist, aus festen Quellen. Vollständigkeit für ganz Frankfurt ist nicht das Ziel.
 
@@ -37,7 +37,7 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 
 | Block | Quellen | Danach fertig (aus `offene_rubriken` entfernen) |
 |---|---|---|
-| A Klassik und Oper | `hr`, `museumsgesellschaft`, `buergerstiftung`, `alteoper`, `oper` | `klassik`, `oper` |
+| A Klassik und Oper | `hr`, `alteoper`, `museumsgesellschaft`, `proarte`, `bachkonzerte`, `drhochs`, `buergerstiftung`, `oper` | `klassik`, `oper` |
 | B Theater | `schauspiel`, `volksbuehne`, `komoedie`, `stalburg`, `gallus`, `mousonturm` | – |
 | C Kabarett | `kaes`, `neuestheater`, `schmiere` | `theater`, `kabarett`, `buehne_sonstiges` |
 | D Konzerte | `jazzkeller` | `konzerte` |
@@ -46,6 +46,7 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 | G Tipps | keine Abrufe | – |
 
 - Zu Beginn die neue Datei mit `vollstaendig: false` und allen Rubriken in `offene_rubriken` schreiben.
+- In Block A erst alle Listen lesen, dann mit der Alten Oper abgleichen (Abschnitt 4), erst danach Detailseiten abrufen.
 - **Nach jedem Block speichern.** Treffer, die in eine andere Rubrik gehören (z. B. Konzert beim Neuen Theater, Liederabend der Oper), sofort dort einordnen, auch wenn diese Rubrik schon als fertig gilt oder noch nicht an der Reihe war.
 - **Jede Seite höchstens einmal je Lauf** abrufen und dabei alles Nötige erfassen. Einzige Ausnahme: Nachlesen bei `hr` (unten).
 - Zwischenstände nur dann committen oder pushen, wenn Regel 0.7 es erlaubt.
@@ -56,7 +57,12 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 - Beim Abruf ausdrücklich nur Fakten der Termine im Zeitraum anfragen: Titel, Datum, Uhrzeit, Ort, Link, Hinweise auf Absage, Verschiebung oder **ausverkauft**, Art der Veranstaltung, Mitwirkende und – falls in der Liste vorhanden – die **Inhaltsangabe in sachlichen Stichworten** (keine Sätze oder Werbesprüche wiedergeben lassen). Nichts ergänzen oder schätzen lassen.
 - Gibt es kein direktes Web-Abruf-Werkzeug, sondern nur den Helfer `web-fetch` (Testlauf 27.11.): möglichst mehrere Seiten eines Blocks in einem Auftrag bündeln und je Seite Länge, wörtlichen Anteil und ersten/letzten Termin melden lassen. Ob der Helfer in der Cloud nutzbar ist, ist ungeprüft (Schritt 7).
 - **Gekürzte Seiten:** Nur wörtlich gelieferten Inhalt verwenden, **nie** zusammengefasste Teile. Ist die Liste zeitlich sortiert und reicht der wörtliche Teil über das Wochenende hinaus, gilt die Quelle als vollständig, sonst Quellenfehler `unvollstaendig`. Bei unsortierten Listen: `unvollstaendig`.
-- **Detailseiten** nur, wenn Name oder Link fehlen, sowie immer bei der Komödie (Abschnitt 7); zusammen höchstens 5 je Lauf, die der Komödie zuerst.
+- **Detailseiten** nur in diesen Fällen, zusammen **höchstens 8 je Lauf**:
+  - a) Komödie, immer (Abschnitt 7). **2 Abrufe bleiben für sie reserviert**, bis sie erledigt ist.
+  - b) `museumsgesellschaft`, wenn nach dem Abgleich die Uhrzeit fehlt oder (außer bei Sinfoniekonzerten) der Ort.
+  - c) `drhochs`, für Ort und Gattung jedes Wochenend-Konzerts, bei dem das nach dem Abgleich offen ist.
+  - d) sonst nur, wenn Name oder Link fehlen.
+  - Reicht die Zahl nicht: Reihenfolge b, c, d; dabei Orchester- und Kammermusik zuerst. Nicht Belegtes nach den Regeln weglassen und im Protokoll nennen. Die Zahl der Detailseiten ins Protokoll.
 - **Links** nur übernehmen, wie sie auf der abgerufenen Seite stehen (relative Links vervollständigen). Nie raten; sonst die Programmseite der Quelle verlinken.
 - **Ausfall:** Bei Zeitüberschreitung oder Serverfehler (5xx) höchstens ein zweiter Versuch. Danach weitermachen und in `quellen_fehler` eintragen (`nicht_erreichbar`). Liefert eine erreichbare Seite überraschend gar keine lesbaren Termine: `unvollstaendig`.
 
@@ -82,6 +88,27 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 3. **Nachlesen** (Abweichung von „jede Seite höchstens einmal“): Beginnt der Teil mitten in der Liste, einmal mit `offset=60000`. Fehlt das Ende, einmal mit dem Wert weiterlesen, den das Werkzeug nennt. Höchstens **3 Abrufe je Monatsseite** (ohne `robots.txt`). Danach Quellenfehler `unvollstaendig`. Zusammengefasste Teile nie verwenden.
 4. Das Jahr ergibt sich aus der Monatsadresse (die Einträge nennen es nicht). Nur Konzerte in Frankfurt. Ein Eintrag der Liste je Termin: gleiche Konzerte des Wochenendes zu einem Eintrag mit mehreren `termine` zusammenfassen. „Konzert Verschoben!“: weglassen, außer ein neuer Termin ist genannt. Vergangene Termine des Monats stehen weiter in der Liste.
 5. Links aus der Liste übernehmen. Ins Protokoll: verwendeter `offset`, Zahl der Abrufe und der gelesenen Monatskonzerte.
+
+### Klassik: Abgleich mit der Alten Oper
+
+Die Alte Oper ist Spielstätte vieler Anbieter (`museumsgesellschaft`, `proarte`, `bachkonzerte`, `hr` u. a.). Beim Abruf von `alteoper` zu jedem Wochenend-Termin Titel, Datum, Uhrzeit, Saal, Link, Mitwirkende, Veranstalter (falls genannt) und „ausverkauft“ erfassen, dazu den **letzten Termin der Liste**. Der Abgleich braucht keine zusätzlichen Abrufe.
+
+1. **Gleiches Konzert:** gleiches Datum und erkennbar gleich (Titel, Programm oder Hauptmitwirkende). Weichen die Uhrzeiten ab, nur zusammenführen, wenn Titel oder Hauptmitwirkende eindeutig übereinstimmen; dann gilt die Uhrzeit der Alten Oper, Abweichung ins Protokoll. Im Zweifel nicht zusammenführen. Für diese Fälle geht dieser Abgleich der allgemeinen Regel „Doppelte zusammenführen“ vor.
+2. **Zusammengeführt:** ein Eintrag; Titel und **Link des Veranstalters**; beide Quellen in `quellen` (eine `hr`-Quellenangabe bleibt immer erhalten).
+3. **Ergänzen:** Uhrzeit und Saal aus der Alten Oper, Programm und Mitwirkende vom Anbieter.
+4. Kennzeichnet eine der beiden Quellen den Termin als ausverkauft, weglassen.
+5. **Abdeckung prüfen** (die Alte Oper zeigt nur ca. 10 Termine): Das Wochenende gilt als abgedeckt, wenn der letzte Listentermin **nach** dem Sonntag liegt. Ins Protokoll: „Alte-Oper-Liste bis JJJJ-MM-TT, Wochenende abgedeckt: ja/nein“. Bei „nein“ schließen die Anbieterquellen die Lücke, soweit ihre Pflichtangaben nach den folgenden Regeln belegt sind.
+
+### Klassik: Regeln je Anbieter
+
+- **`museumsgesellschaft`:** Jahr aus der Saison. **Sinfoniekonzerte** (die großen Orchesterkonzerte): `ort` = „Alte Oper“, sofern die Liste nichts anderes nennt (Erfahrung des Projektinhabers, nicht aus der Liste belegt). **Kammermusik und alle anderen Formate:** Ort nicht annehmen, sondern durch Abgleich oder Detailseite belegen, sonst weglassen. **Uhrzeit:** zuerst aus dem Abgleich; nur wenn das nicht gelingt, Detailseite. Bleibt sie unbekannt: `null`.
+- **`proarte`:** Die Liste nennt **weder Jahr noch Ort** und ist nicht ganz sortiert: vollständig lesen. **Ort und Jahr nur durch den Abgleich mit der Alten Oper belegen** (Detailseiten nennen laut Test keinen Ort). Ohne Treffer beim Abgleich weglassen und als „Ort nicht belegt“ protokollieren, auch wenn die Alte-Oper-Liste den Tag nicht abdeckt. Nicht-Klassisches (z. B. Jazz, Crossover) → `konzerte`.
+- **`bachkonzerte`:** **ein Abruf** der Startseite (beide Listenblöcke; vergangene Konzerte ohne Datum ignorieren). Die Liste nennt keine Stadt. Spielstätten in der Alten Oper gelten als Frankfurt. **„Casals Forum“ weglassen:** Auf den geprüften Seiten ist kein Frankfurter Ort belegt (nach Vorwissen liegt es in Kronberg). Andere Spielstätten nur, wenn Frankfurt belegt ist.
+- **`drhochs`:** Monatsseite (bei Monatswechsel beide). **Datum im US-Format Monat/Tag/Jahr.** Die Liste nennt keinen Ort, und **das Konservatorium darf nicht als Standard-Ort angenommen werden** (Gegenbeispiel: ein Konzert in der Kirche St. Bernhard). Ort je Konzert über die Detailseite belegen:
+  - „Clara Schumann Saal“ oder „Engelbert Humperdinck Saal“ (Säle des Hauses) → `ort` = „Dr. Hoch's Konservatorium, <Saal>“;
+  - andere Spielstätte mit Frankfurter Adresse → diese; außerhalb Frankfurts oder ohne Ortsangabe → weglassen.
+  - **Konzerte von Studierenden gehören dazu** (Vortragsabende, Klassenabende, Preisträgerkonzerte, Ensembles und Orchester). Nicht: Wettbewerbe, Workshops, Symposien, Informationsveranstaltungen, nur Internes sowie als „ABGESAGT“ oder „ENTFÄLLT“ Markiertes. Was schon am Titel ausscheidet, nicht abrufen.
+  - **Rubrik nach Gattung:** Klassik einschließlich Alter Musik, Chor und Neuer Musik → `klassik`; Jazz, Pop und anderes → `konzerte`; Gattung auch auf der Detailseite nicht erkennbar → weglassen.
 
 ## 5. Die Käs
 
@@ -136,7 +163,7 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 - **Ausstellungen:** Laufzeit mit dem Wochenende abgleichen; Häuser außerhalb Frankfurts weglassen; als `zeitraum`. Wochenend-unabhängig, aber je Wochenende eingetragen. **Keine Obergrenze:** alle Frankfurter Ausstellungen (Kinderangebote weiterhin aussortieren), **sortiert nach Enddatum**, die zuerst endende oben, ohne genaues Ende zuletzt.
 - **Unklare Fälle** (Rubrik, Zielgruppe oder Datum nicht erkennbar): weglassen und im Protokoll vermerken.
 
-**Doppelte zusammenführen:** gleicher Ort, gleiches Datum und gleiche Uhrzeit mit erkennbar gleicher Veranstaltung → ein Eintrag, Link des **Veranstalters** bevorzugen, alle Quellen in `quellen` (hr-Quellenangabe bleibt immer erhalten). Im Zweifel getrennt lassen.
+**Doppelte zusammenführen:** gleicher Ort, gleiches Datum und gleiche Uhrzeit mit erkennbar gleicher Veranstaltung → ein Eintrag, Link des **Veranstalters** bevorzugen, alle Quellen in `quellen` (hr-Quellenangabe bleibt immer erhalten). Im Zweifel getrennt lassen. Für Anbieter in der Alten Oper gilt zuerst der Abgleich aus Abschnitt 4.
 
 **Obergrenzen und „Auszug“:** Obergrenzen aus `DATENFORMAT.md`, je Wochenende. **Gibt es mehr Treffer als die Obergrenze**, auswählen und die Rubrik in `auszug` eintragen. Bei der Auswahl: Schwerpunkt-Inhalte zuerst (Orchester, Kammermusik, Theater, Kabarett/Comedy), dann Mischung über Tage und Häuser; Kirchenmusik/Chor zuletzt.
 
@@ -164,7 +191,7 @@ Gibt es weniger als 3 geeignete Einträge, weniger Tipps setzen.
 
 ## 10. Abschluss
 
-1. **Prüfen:** `feste_termine.json` (falls vorhanden) ist gültiges JSON und jeder Eintrag hat einen Beleg; Ausstellungen nach Enddatum sortiert; kein als ausverkauft gekennzeichneter Termin enthalten. In `wochenende.js`: Teil hinter `=` ist gültiges JSON; Pflichtfelder vorhanden; je Eintrag genau `termine` oder `zeitraum`; Termine liegen im Wochenende; Links beginnen mit `https://` oder `http://`; kein HTML in Texten; Obergrenzen eingehalten; 3–5 Tipps (oder begründet weniger); jeder hr-Eintrag mit Quellenangabe.
+1. **Prüfen:** `feste_termine.json` (falls vorhanden) ist gültiges JSON und jeder Eintrag hat einen Beleg; Ausstellungen nach Enddatum sortiert; kein als ausverkauft gekennzeichneter Termin enthalten. In `wochenende.js`: Teil hinter `=` ist gültiges JSON; Pflichtfelder vorhanden; je Eintrag genau `termine` oder `zeitraum`; Termine liegen im Wochenende; Links beginnen mit `https://` oder `http://`; kein HTML in Texten; Obergrenzen eingehalten; 3–5 Tipps (oder begründet weniger); jeder hr-Eintrag mit Quellenangabe; jeder `ort` nach den Regeln belegt (oder ausdrücklich erlaubter Standard-Ort); höchstens 8 Detailseiten abgerufen.
 2. `vollstaendig: true`, `offene_rubriken: []`, `stand` setzen. Wurde nicht alles geschafft, bleibt `vollstaendig: false`.
-3. Zeile in `daten/protokoll.md` anhängen (Format in `DATENFORMAT.md`): Treffer je Rubrik, Quellenfehler, Hinweise (unbestätigte Feste, unsichere Fälle, Käs-Listenende).
+3. Zeile in `daten/protokoll.md` anhängen (Format in `DATENFORMAT.md`): Treffer je Rubrik, Quellenfehler, Hinweise (unbestätigte Feste, unsichere Fälle, Käs-Listenende, Alte-Oper-Abdeckung, Zahl der Detailseiten).
 4. Vor einem Commit mit `git status` prüfen, dass nur Dateien in `daten/` geändert sind. Commit und Push nach Regel 0.7.

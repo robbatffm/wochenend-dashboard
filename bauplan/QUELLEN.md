@@ -19,10 +19,25 @@ Stand: 27.11.2026 · Grundlage: `BRIEFING.md` Abschnitt 8 (Test 21.11.2026) und 
 | ID | Quelle | Adresse | Besonderheiten | Prüfstand |
 |---|---|---|---|---|
 | `hr` | hr-Sinfonieorchester | `https://www.hr-sinfonieorchester.de/konzerte/veranstaltungen-110~_month-JJJJ-MM.html` | Nur unter den hr-Bedingungen (unten). **Mit `offset=79814` abrufen** (Regel in `RECHERCHE.md` Abschnitt 4). Gastspiele außerhalb Frankfurts filtern. | geprüft 27.11. (robots.txt); Bedingungen auf `hr.de` offen |
-| `museumsgesellschaft` | Frankfurter Museums-Gesellschaft | `https://www.museumskonzerte.de/konzerte/` | Kompakte Saisonliste; Jahr aus der Saison ableiten. | Test 21.11.: kein Verbot gefunden |
+| `museumsgesellschaft` | Frankfurter Museums-Gesellschaft | `https://www.museumskonzerte.de/konzerte/` | Kompakte Saisonliste, **ohne Uhrzeit und Ort**; Jahr aus der Saison ableiten. Ort- und Zeitregel in `RECHERCHE.md` Abschnitt 4. Einzel-Links vorhanden. | geprüft 27.11. (robots.txt, Liste); Test 21.11.: kein Verbot gefunden |
 | `buergerstiftung` | Frankfurter Bürgerstiftung (Holzhausenschlösschen) | `https://www.frankfurter-buergerstiftung.de/programm/veranstaltungen/musik` | Kammermusik, Liederabende. Liste enthält auch Vergangenes. Monatsform `/musik/JJJJ-MM` gesehen, nicht einzeln getestet. Einzel-Links vorhanden. | geprüft 27.11. (robots.txt, Technik); Test 21.11.: kein Verbot gefunden |
-| `alteoper` | Alte Oper | `https://www.alteoper.de/de/programm/` | Nur ca. 10 nächste Termine. robots.txt sperrt Parameter-Adressen: nicht filtern, nicht blättern. **Keine Ergänzung** (Eventim entfällt); Abdeckung in Schritt 8 prüfen. | Test 21.11.: kein ausdrückliches Verbot gefunden |
+| `alteoper` | Alte Oper | `https://www.alteoper.de/de/programm/` | Nur ca. 10 nächste Termine. robots.txt sperrt Parameter-Adressen: nicht filtern, nicht blättern. **Drehscheibe für den Abgleich** mit den Anbietern (`RECHERCHE.md` Abschnitt 4). Abdeckung bei jedem Lauf protokollieren; einziger Messpunkt: am Fr 27.11. reichte die Liste bis 3.12. | Test 21.11.: kein ausdrückliches Verbot gefunden |
+| `proarte` | PRO ARTE (Frankfurter Konzertdirektion) | `https://proarte-frankfurt.de/konzerte/` | Eine Seite, 18 Konzerte. **Ohne Jahr und Ort**, nicht ganz sortiert, kennzeichnet „Ausverkauft“. Ort nur über den Abgleich. Einzel-Links vorhanden. | geprüft 27.11. (robots.txt, Impressum, AGB; unten) |
+| `bachkonzerte` | Frankfurter Bachkonzerte | `https://www.frankfurter-bachkonzerte.de/` | **Ein Abruf je Lauf.** Datum mit Jahr, Uhrzeit, Spielstätte, Einzel-Link; keine Stadt. „Casals Forum“ weglassen. Wenige Wochenendtermine (Saison: 3 von 11 an Fr–So). | geprüft 27.11. (robots.txt, Impressum; unten) |
+| `drhochs` | Dr. Hoch's Konservatorium | `https://www.dr-hochs.de/en/veranstaltungen/JJJJMM` | Monatsseite, Datum im US-Format. **Ohne Ort** in der Liste; Ort je Konzert über die Detailseite (`/de/content/…`). Auch Studierenden-Konzerte. Getestet: Dezember 2026 (`202612`). | geprüft 27.11. (robots.txt, englisches Imprint; unten) |
 | `oper` | Oper Frankfurt | `https://oper-frankfurt.de/de/spielplan/` (Monat: `?datum=JJJJ-MM`) | Auch Liederabende/Kammermusik des Hauses. Workshops und Führungen filtern. | Test 21.11.: kein Verbot gefunden |
+
+### Klassik-Anbieter: Rechtsseiten (27.11., Stufe 2)
+
+robots.txt aller drei: für die genutzten Seiten keine Sperre, keine eigenen Regeln für Claude-Kennungen, kein Inhaltssignal (`dr-hochs.de` sperrt nur System- und Verwaltungspfade). Die Befunde stammen aus der Wiedergabe des Abrufhelfers. Keine rechtliche Prüfung.
+
+| Quelle | Gelesen | Befund | Nicht geregelt (kein Wortlaut gefunden) |
+|---|---|---|---|
+| `proarte` | Impressum, AGB (vollständig) | Impressum: Inhalte und Werke unterliegen dem Urheberrecht; Nutzung über dessen Grenzen hinaus nur mit schriftlicher Zustimmung; **Downloads und Kopien der Seite nur privat, nicht kommerziell.** AGB richten sich an Ticketkäufer. Firma laut Impressum: Pro Arte Frankfurter Konzertdirektion GmbH & Co. KG | automatischer Abruf, Bots, Text- und Data-Mining, KI, Datenbanken, Erlaubnis zum Verlinken |
+| `bachkonzerte` | Impressum (vollständig); keine AGB verlinkt gefunden | **gleiche Klausel** wie bei `proarte` | wie oben |
+| `drhochs` | englisches Imprint (vollständig) | keine Klausel zu Urheberrecht oder Nutzung auf dieser Seite | wie oben; **ungelesen:** deutsches Impressum und die Seite „Ordnungen und Richtlinien“ |
+
+**Stand:** aufgenommen nach Entscheidung vom 27.11., nur Fakten, eigene Worte, Link zum Veranstalter. Zur Einordnung: Eine ähnliche Klausel („rein private Zwecke“) wurde bei `museumsufer` in Kauf genommen; PRINZ und visitfrankfurt wurden wegen weiter gefasster Klauseln gestrichen.
 
 ### hr-Bedingungen (verbindlich)
 
@@ -52,7 +67,7 @@ Der Web-Abruf gibt von einer langen Seite je Abruf nur einen Teil **wörtlich** 
 |---|---|---|---|---|
 | `jazzkeller` | Jazzkeller (über Ticket Tailor) | `https://www.tickettailor.com/events/jazzkeller` | Kaum Beschreibungstext. **Ohne Parameter** abrufen; `/checkout/` gesperrt. | geprüft 27.11. (robots.txt, Bedingungen: kein Bot-Verbot gefunden); Veranstaltungsseite selbst: Test 21.11. |
 
-Seit dem Wegfall von PRINZ ist das die einzige eigene Quelle dieser Rubrik; sie wird voraussichtlich dünn.
+Seit dem Wegfall von PRINZ ist das die einzige reine Quelle dieser Rubrik. Nicht-klassische Konzerte kommen auch aus `alteoper`, `proarte`, `drhochs` und gemischten Programmen.
 
 ## Theater (Schwerpunkt)
 
@@ -122,9 +137,11 @@ Kirchenmusik/Chor · Musical · Stand-up-Reihen an wechselnden Orten
 Aufgabe vom 27.11.2026. Vor einer Aufnahme: Freigabe, robots.txt und Rechtsseiten prüfen, Lesbarkeit testen.
 
 - **Möglicher Ersatz für `museumsufer`**, die Häuser direkt: Städel, Schirn, Liebieghaus, MMK, Historisches Museum. Hinweis: Die Schirn-Seite war im Test am 21.11. nicht nutzbar.
-- **1–2 weitere Klassikquellen:** Ensemble Modern, Dr. Hoch's Konservatorium, Frankfurter Bachkonzerte.
+- **Zurückgestellt: Ensemble Modern** (`ensemble-modern.com`, Monatsseiten gut lesbar; an den geprüften Wochenenden 4.–20.12. kein Konzert in Frankfurt, nur ein Probenbesuch).
 
 ## Beobachtungen aus dem Testlauf
+
+- `drhochs`: Detailseiten vollständig lesbar; „Da pacem, domine“ (18.12.) in der Kirche St. Bernhard, Preisträgerkonzert (11.12.) im Clara Schumann Saal. Laut Seite zu den Sälen liegt auch der Engelbert Humperdinck Saal im Haus; Anschrift laut Imprint: Sonnemannstraße 16.
 
 - `neuestheater`: 55.240 Zeichen, nur ca. 40.000 wörtlich; weil nach Datum sortiert, reichte das (wörtlich bis April 2027).
 - `volksbuehne`: 47.908 Zeichen, laut Helfer vollständig.

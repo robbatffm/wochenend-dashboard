@@ -19,7 +19,7 @@ Stand: 27.11.2026
 Reihenfolge laut Prioritäten vom 27.11.2026. **Vor jedem Punkt Plan vorstellen; Webabrufe neu freigeben lassen.**
 
 1. `hr`: erledigt (Regel mit `offset` eingebaut).
-2. **Klassikquellen:** Stufe 1 (Sichtung) erledigt, Ergebnis unten. **Stufe 2 (Rechtsseiten, höchstens 6 Abrufe) erst nach Freigabe.** Danach Entscheidung über Aufnahme und Bauplan-Änderung.
+2. Klassikquellen: Stufe 1 und 2 erledigt, `proarte`, `bachkonzerte`, `drhochs` aufgenommen, Regeln eingebaut. **Noch in keinem Lauf erprobt.** Sinnvoller nächster Test: nur Block A für ein Dezember-Wochenende (Webabrufe vorher freigeben).
 3. **Museumsufer-Ersatz** (nach der Klassik).
 4. **Schritt 5** (Dashboard-Entwürfe, Bilder, Tagesfilter) – **nicht am 27.11.**, später.
 
@@ -70,7 +70,32 @@ robots.txt: bei allen vier für die genutzten Seiten keine Sperre; keine Klausel
 
 - Ob die PRO-ARTE-Konzerte ohnehin über `alteoper` kommen, ist ungeprüft (deren Liste reichte am 27.11. nur bis 3.12.). Dann wäre der Zusatznutzen klein.
 - Lücke in den Regeln: Die Liste der `museumsgesellschaft` nennt weder Uhrzeit noch Ort. `ort` ist Pflichtfeld, Detailseiten sind nur bei fehlendem Namen oder Link erlaubt.
-- Empfehlung für Stufe 2: Rechtsseiten nur für PRO ARTE und Dr. Hoch's. Vorher entscheiden, ob Studierenden-Konzerte gewünscht sind.
+- (Stand nach Stufe 1; Entscheidungen und Stufe 2 siehe nächster Abschnitt.)
+
+## Klassik Stufe 2 und Regeln (27.11.2026, 8 Abrufe, verbraucht)
+
+- Rechtsseiten: `proarte` und `bachkonzerte` mit der Klausel „Downloads und Kopien der Seite nur privat, nicht kommerziell“; `drhochs` (englisches Imprint) ohne Nutzungsklausel. Nirgends etwas zu automatischem Abruf oder KI. Ungelesen: deutsches Impressum und „Ordnungen und Richtlinien“ von Dr. Hoch's. Einzelheiten in `QUELLEN.md`.
+- Dr. Hoch's: **kein Standard-Ort** möglich (Konzert in der Kirche St. Bernhard belegt).
+- „Casals Forum“: auch auf der Detailseite ohne Stadt.
+
+**Entscheidungen des Projektinhabers:**
+
+- Alte Oper als Drehscheibe: Anbieter mit ihrem Programm abgleichen, Angaben gegenseitig ergänzen, beide Quellen nennen.
+- `museumsgesellschaft`: große Orchesterkonzerte Standard-Ort „Alte Oper“; Uhrzeit zuerst aus dem Abgleich, sonst Detailseite; Kammermusik: Ort belegen.
+- `proarte`: Stufe 2, Ort über den Abgleich.
+- `drhochs`: aufnehmen, auch Studierenden-Konzerte; Rubrik nach Gattung.
+- `bachkonzerte`: aufnehmen, ein Abruf je Lauf. Ensemble Modern zurückgestellt.
+- Detailseiten: höchstens 8 je Lauf (vorher 5).
+
+**Auslegung durch Claude, bitte bestätigen:**
+
+1. Standard-Ort nur für **Sinfoniekonzerte**; z. B. Weihnachts-Chorkonzert und Familienkonzert brauchen einen Beleg.
+2. **Zielkonflikt:** „Anbieter schließen die Lücke“ und „PRO-ARTE-Ort über den Abgleich belegen“ widersprechen sich, wenn die Alte-Oper-Liste den Tag nicht zeigt. Eingebaut ist die vorsichtige Lösung: weglassen und protokollieren. `museumsgesellschaft` und `bachkonzerte` können die Lücke schließen.
+3. „Casals Forum“ weglassen.
+4. `proarte` und `bachkonzerte` trotz der Klausel aufgenommen.
+5. Von den 8 Detailseiten sind 2 für die Komödie reserviert.
+
+**Für die Testphase (Schritt 8):** Deckt die Alte-Oper-Liste beim Freitagslauf (in der Cloud: Nacht Do auf Fr) das ganze Wochenende ab? Wird jeweils protokolliert.
 
 ## Ergebnis Schritt 4 (27.11.2026)
 
@@ -125,7 +150,7 @@ Die temporären Käs-PDFs und der daraus ausgelesene Text wurden am 27.11.2026 i
 
 - Wochenend-Kennung = Datum des Freitags; ein Eintrag je Veranstaltung und Wochenende mit Terminliste.
 - Pause gilt einschließlich des Tages in `pausiert_bis`.
-- Wochenlauf ändert nur Dateien in `daten/`; höchstens 6 Fest-Suchen und 5 Detailseiten je Lauf.
+- Wochenlauf ändert nur Dateien in `daten/`; höchstens 6 Fest-Suchen und 5 Detailseiten je Lauf. (Detailseiten am 27.11. auf 8 erhöht.)
 - hr in der Cloud gesperrt, bis die Kennung dort geprüft ist; vor jedem hr-Abruf robots.txt lesen.
 - „Auszug“ bei mehr Treffern als der Obergrenze (Briefing Abschnitt 6).
 
@@ -164,11 +189,13 @@ Die temporären Käs-PDFs und der daraus ausgelesene Text wurden am 27.11.2026 i
 - Klassikquellen Stufe 1 (Sichtung) freigegeben: höchstens 5 Suchen und 15 Abrufe. Stufe 2 erst nach neuer Freigabe.
 - Verbrauchswerte und Kontoangaben nicht ins Repo, nur lokal unter `_backup/`. Versionsgeschichte wird nicht umgeschrieben (bisherige Angaben als unkritisch eingestuft).
 
+**Offen zu den Testdaten:** Die neuen Klassikquellen sind nicht in `daten/wochenende.js` (27.–29.11.) eingearbeitet.
+
 ## Vorgemerkte Aufgaben
 
 Webabrufe vorher freigeben lassen. Einzelheiten in `QUELLEN.md` („Vorgemerkte Kandidaten“); die geprüften Kandidaten stehen bisher nur hier.
 
-1. Klassikquellen: Stufe 1 erledigt; Stufe 2 wartet auf Freigabe.
+1. Klassikquellen: erledigt (Test des Abgleichs steht aus).
 2. Städel, Schirn, Liebieghaus, MMK, Historisches Museum direkt prüfen, als möglichen Ersatz für `museumsufer` – nach der Klassik.
 
 ## Offene Fragen und bekannte Probleme
