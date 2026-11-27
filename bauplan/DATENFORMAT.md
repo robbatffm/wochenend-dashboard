@@ -74,7 +74,9 @@ Zeichenkodierung UTF-8. Datum immer `JJJJ-MM-TT`, Uhrzeit `HH:MM` (24 Stunden), 
 | `kabarett` | Kabarett und Comedy | Bühne | 15 |
 | `buehne_sonstiges` | Sonstiges | Bühne | 5 |
 | `feste` | Feste, Märkte, Kulinarik | Sonstige Veranstaltungen | 10 |
-| `ausstellungen` | Ausstellungen | Gerade laufen | 20 |
+| `ausstellungen` | Ausstellungen | Gerade laufen | keine |
+
+Bei `ausstellungen` gibt es keine Obergrenze und nie „Auszug“. Sie sind nach `zeitraum.bis` sortiert (zuerst endende oben, `null` zuletzt); das Dashboard behält diese Reihenfolge bei.
 
 ## Anzeigeregeln, die das Dashboard selbst ableitet
 
@@ -142,6 +144,23 @@ window.WOCHENEND_DATEN = {
   ]
 };
 ```
+
+## Datei `daten/feste_termine.json`
+
+Bestätigte Festtermine, damit sie nicht jede Woche neu gesucht werden. Reines JSON, UTF-8. Anlegen, sobald es einen bestätigten Termin gibt.
+
+| Feld | Bedeutung |
+|---|---|
+| `version` | `1` |
+| `termine` | Liste, ein Eintrag je Fest und Jahr |
+| `termine[].fest`, `.jahr` | Name wie in `FESTE.md` (bei Namensvarianten der dortige), Jahr |
+| `termine[].von`, `.bis` | erster und letzter Tag; `bis` = `null`, wenn kein Ende belegt ist |
+| `termine[].zeiten` | Liste `{ "datum", "uhrzeit" }` mit belegten Beginnzeiten, sonst `[]` |
+| `termine[].ort` | belegter Ort, sonst `"Frankfurt am Main"` |
+| `termine[].beleg` | `{ "name", "art", "link" }`; `art`: `stadt`, `veranstalter`, `stadtteilverein`, `regionalpresse` |
+| `termine[].geprueft_am` | Datum der Bestätigung |
+
+Gespeicherte Termine zeigen spätere Absagen oder Änderungen nicht.
 
 ## Datei `daten/protokoll.md`
 

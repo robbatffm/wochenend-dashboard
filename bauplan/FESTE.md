@@ -6,7 +6,7 @@ Stand: 27.11.2026
 
 - Die Namen stammen aus `BRIEFING.md` Abschnitt 8 oder aus dem Vorwissen von Claude. **Alle Zeiträume stammen aus Vorwissen** und sind weder belegt noch aktuell geprüft.
 - visitfrankfurt wurde **nicht** als Beleg verwendet (siehe unten).
-- Die Liste sagt nur, **wann nach einem Fest gesucht wird**. Ins Dashboard kommt ein Fest ausschließlich mit einem Termin, den die gezielte Suche für das laufende Jahr bestätigt.
+- Die Liste sagt nur, **wann nach einem Fest gesucht wird**. Ins Dashboard kommt ein Fest ausschließlich mit einem Termin, der für das laufende Jahr belegt ist (gezielte Suche oder `daten/feste_termine.json`).
 - Die Liste ist nicht vollständig.
 
 **Spalten:** *Suchfenster* = Monate, in denen der Lauf prüft (bewusst weiter als der übliche Zeitraum). *Sicherheit* = wie verlässlich der übliche Zeitraum aus dem Vorwissen ist. *Herkunft* = B (Briefing) oder V (nur Vorwissen).
@@ -34,9 +34,14 @@ Stand: 27.11.2026
 
 ## Regeln für die Prüfung im Wochenlauf
 
-1. Nur Feste prüfen, deren Suchfenster den Monat des Wochenendes enthält.
+1. Nur Feste prüfen, deren Suchfenster den Monat des Wochenendes enthält. Zuerst in `daten/feste_termine.json` nachsehen; gespeicherte Termine mit bekanntem Ende nicht erneut suchen.
 2. Je Fest höchstens **eine gezielte Suche** nach Name, „Frankfurt“ und Jahr.
-3. Termin nur übernehmen, wenn eine Fundstelle des **Veranstalters oder der Stadt** Datum **und Jahr** eindeutig nennt. Sonst weglassen und im Protokoll als „Termin nicht bestätigt“ vermerken.
+3. **Beleg (Entscheidung 27.11.2026):** Ein Suchtreffer von **Stadt, Veranstalter, Stadtteilverein oder Regionalpresse** mit eindeutigem Datum **und Jahr** genügt. Dabei gilt:
+   - Die Angabe muss **diesem Treffer zuzuordnen** sein (sie steht in seinem Titel, oder das Suchergebnis nennt ihn ausdrücklich als Herkunft). Die Suche in Claude Code liefert Titel, Adressen und eine gemeinsame Zusammenfassung; Angaben aus der Zusammenfassung ohne erkennbare Herkunft zählen nicht.
+   - Nur belegte Teile übernehmen: Ist nur der Beginn belegt, bleibt `bis` offen.
+   - Sammelseiten, Veranstaltungsportale, Weihnachtsmarkt-Verzeichnisse, Blogs und Ticketanbieter zählen nicht.
+   - `frankfurt.de` hat am 27.11.2026 den Abruf einer Meldung mit HTTP 403 abgelehnt: nicht abrufen. **Ob Suchtreffer von dort als Beleg zählen, ist noch nicht entschieden; bis dahin nicht verwenden** (Sperren nicht umgehen).
+   - Sonst weglassen und im Protokoll als „Termin nicht bestätigt“ vermerken.
 4. Ausgeschlossene Quellen (`QUELLEN.md`, auch visitfrankfurt) weder öffnen noch als Beleg verwenden, auch wenn sie als Suchtreffer erscheinen.
 5. Nur Frankfurt selbst. Nur Besonderes, keine Standard-Wochenmärkte, kein Sport.
 6. Nur Fakten übernehmen, Kurzbeschreibung in eigenen Worten.

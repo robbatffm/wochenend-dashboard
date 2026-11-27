@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "termine": [
+    {
+      "fest": "Frankfurter Weihnachtsmarkt",
+      "jahr": 2026,
+      "von": "2026-11-23",
+      "bis": null,
+      "zeiten": [],
+      "ort": "Frankfurt am Main",
+      "beleg": {
+        "name": "Radio Frankfurt",
+        "art": "regionalpresse",
+        "link": "https://radiofrankfurt.de/frankfurter-weihnachtsmarkt-2026-das-steht-fest-zur-eroeffnung-am-23-november/"
+      },
+      "geprueft_am": "2026-11-27"
+    },
+    {
+      "fest": "Schwedischer Weihnachtsmarkt Preungesheim",
+      "jahr": 2026,
+      "von": "2026-11-28",
+      "bis": "2026-11-29",
+      "zeiten": [
+        {
+          "datum": "2026-11-28",
+          "uhrzeit": "10:00"
+        },
+        {
+          "datum": "2026-11-29",
+          "uhrzeit": "12:00"
+        }
+      ],
+      "ort": "Schwedische Kirche, An der Wolfsweide 54",
+      "beleg": {
+        "name": "Preungesheim.net (Stadtteilseite)",
+        "art": "stadtteilverein",
+        "link": "https://preungesheim.net/events/event/schwedischer-weihnachtsmarkt-2026-2/"
+      },
+      "geprueft_am": "2026-11-27"
+    }
+  ]
+}

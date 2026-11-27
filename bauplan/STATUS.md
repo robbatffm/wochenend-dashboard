@@ -7,20 +7,38 @@ Stand: 27.11.2026
 - Git-Archiv mit Hauptzweig `main`; öffentliches GitHub-Repo `robbatffm/wochenend-dashboard` als `origin` verbunden. GitHub Pages ist noch nicht eingerichtet (Schritt 6).
 - Git-Autor nur für dieses Projekt gesetzt: Name `robbatffm`, E-Mail = GitHub-noreply-Adresse.
 - Vorhanden: `CLAUDE.md`, `steuerung.json`, `.gitignore` und in `bauplan/`: `BRIEFING.md`, `STATUS.md`, `PRUEFUNGEN.md`, `QUELLEN.md`, `FESTE.md`, `DATENFORMAT.md`, `KAES_PROGRAMM.md`, `RECHERCHE.md`.
-- Wo `PRUEFUNGEN.md`/`QUELLEN.md` bei Quellen vom Briefing Abschnitt 8 abweichen, gelten die neueren Dateien.
-- Noch keine Testrecherche; keine Ergebnisdaten (`daten/`) vorhanden.
+- Wo `PRUEFUNGEN.md`, `QUELLEN.md`, `RECHERCHE.md`, `DATENFORMAT.md` oder `FESTE.md` vom Briefing abweichen (Quellen, Regeln, Obergrenzen), gelten die neueren Dateien. Das Briefing bleibt unverändert.
+- Testrecherche für den 27.–29.11.2026 vorhanden: `daten/wochenende.js` (65 Einträge, 4 Tipps), `daten/protokoll.md`, `daten/feste_termine.json`.
 
 ## Letzter abgeschlossener Schritt
 
-**Schritt 3** aus Abschnitt 12: Dateien erstellt, durchgesehen und bestätigt (Push-Stand zeigt `git status -sb`).
+**Schritt 4** (Testrecherche von Hand, Kontingent gemessen, Auswertung). Push-Stand zeigt `git status -sb`.
 
 ## Nächster Schritt
 
-**Schritt 4** (Testrecherche von Hand, Kontingent messen). **Erst nach Freigabe beginnen:** Der Projektinhaber liest vorher die Nutzungsanzeige ab. Zuerst Plan vorstellen, Webabrufe neu freigeben lassen. Davor bzw. dabei:
+**Schritt 5** aus Abschnitt 12: Dashboard mit den Testdaten, 2–3 Designvarianten, eine auswählen; dabei „Bilder als Deko-Akzente“ und den Tagesfilter (Briefing Abschnitt 9) besprechen. **Erst Plan vorstellen und Freigabe abwarten.** Dafür sind keine Quellenabrufe nötig. Die Testdaten enthalten eine leere Rubrik (`klassik`) und eine lange (`ausstellungen`, 37) – beides im Entwurf berücksichtigen.
 
-- robots.txt prüfen für `museumsgesellschaft`, `alteoper`, `oper`, `schauspiel`, `volksbuehne`, `komoedie`, `stalburg`, `schmiere`, `museumsufer`.
-- Testen, ob große Seiten mit dem Web-Abruf lesbar sind (ca. 40.000 Zeichen wörtlich), besonders `hr`. Reicht die hr-Seite nicht: nach kleinerer hr-Konzertseite suchen, **höchstens 2 Abrufe** (freigegeben am 27.11.2026).
-- hr nur, wenn die Umgebung in der Tabelle in `RECHERCHE.md` Abschnitt 4 freigegeben ist (andere Version: erst neu prüfen).
+## Ergebnis Schritt 4 (27.11.2026)
+
+| Punkt | Ergebnis |
+|---|---|
+| Abrufweg | kein direktes Web-Abruf-Werkzeug in der Sitzung; Abrufe über den Helfer `web-fetch` (Kennung `Claude-User`, im Programmcode belegt) |
+| robots.txt | genutzte Adressen für `Claude-User` nirgends gesperrt; `museumsufer` sperrt `ClaudeBot`, `anthropic-ai`, `Claude-Web` |
+| Lesbarkeit | ca. 40.000 Zeichen wörtlich; `hr` nicht nutzbar (auch Saisonseite und Reihenseite zeigen kein vollständiges Wochenende) |
+| Abrufe | 33 Seitenabrufe und 4 Suchen insgesamt (Vorprüfungen 14, Testlauf 17, hr-Nachtest 2); 1 Ablehnung: `frankfurt.de` (403) |
+| Stichproben von Hand | Zeiten von Le roi Arthus, Komödie und Schmiere, Varieté-Reihe und Enddatum einer Ausstellung bestätigt. Übrige Angaben nicht am Original geprüft |
+| Erster Testlauf | 48 Einträge; nach den neuen Regeln 65 (ohne erneute Recherche) |
+
+**Kontingent (Pro-Abo, ganze Prozent):**
+
+| Ablesung | 5-Stunden-Fenster | Woche |
+|---|---|---|
+| vor den Vorprüfungen | 38 % | 7 % |
+| nach den Vorprüfungen | 39 % | 7 % |
+| nach dem Testlauf | 43 % | 7 % |
+| während der Auswertung (nach Datenanpassung, vor Status und Commit) | 47 % | 8 % |
+
+Testlauf ca. 4 Prozentpunkte; ein ganzer Lauf grob geschätzt 5–6 % eines 5-Stunden-Fensters (`schauspiel` und ein Teil der Anweisungen lagen vor der Messung). Cloud-Lauf kann abweichen.
 
 ## Stand Schritt 3
 
@@ -74,11 +92,44 @@ Die temporären Käs-PDFs und der daraus ausgelesene Text wurden am 27.11.2026 i
 - Temporäre Käs-PDFs und Textauszüge in den Papierkorb.
 - Empfehlung von Claude zur Messung: Schritt 4 in einer neuen Sitzung starten; Nutzungsanzeige davor (vor der ersten Nachricht) und nach dem Testlauf ablesen.
 
+**Entscheidungen nach dem Testlauf (27.11.2026):**
+
+- Kurzbeschreibung darf eine Inhaltsangabe der Liste sinngemäß nutzen: sachlich, eigene Worte, keine Werbesprüche (auch nicht umformuliert).
+- Komödie: Detailseite immer abrufen; Rückfall „läuft bis …“.
+- Feste: Suchtreffer von Stadt, Veranstalter, Stadtteilverein oder Regionalpresse mit eindeutigem Datum und Jahr reichen. Bestätigte Termine in `daten/feste_termine.json` speichern und wiederverwenden.
+- Ausverkauftes (so gekennzeichnet) weglassen; bei mehreren Terminen nur die ausverkauften.
+- Ausstellungen: keine Obergrenze, alle Frankfurter, sortiert nach Enddatum.
+- Unklare Fälle (z. B. Gallus, Laufzeit ohne Jahr) weglassen und im Protokoll vermerken.
+- Museumsufer vorerst behalten, nur Fakten.
+- hr-Saisonseite testen (höchstens 2 Abrufe) – erledigt, ohne Erfolg.
+
+**Von Claude beim Umsetzen ergänzt, noch zu bestätigen:**
+
+- Wochenlauf ruft `hr` nicht ab, bis eine lesbare Seite eingetragen ist.
+- Fest-Beleg: Angabe muss einem bestimmten Treffer zuzuordnen sein; Sammelseiten, Portale, Blogs, Ticketanbieter zählen nicht.
+- Suchtreffer von `frankfurt.de` (Abruf abgelehnt) bis zur Entscheidung nicht verwenden.
+- Einordnung `radiofrankfurt.de` als Regionalpresse (Weihnachtsmarkt: nur Titel des Treffers, Ende offen) und `preungesheim.net` als Stadtteilverein (Betreiber auf der Seite nicht eindeutig).
+- Neue Regeln auf die Testdaten angewendet.
+
+## Vorgemerkte Aufgaben
+
+Noch nicht begonnen; Webabrufe vorher freigeben lassen. Einzelheiten in `QUELLEN.md` („Vorgemerkte Kandidaten“).
+
+1. Städel, Schirn, Liebieghaus, MMK, Historisches Museum direkt prüfen, als möglichen Ersatz für `museumsufer`.
+2. 1–2 weitere Klassikquellen prüfen: Ensemble Modern, Dr. Hoch's Konservatorium, Frankfurter Bachkonzerte.
+
 ## Offene Fragen und bekannte Probleme
 
 - Museumsufer: Ob „sonstige Inhalte“ im Impressum auch die Ausstellungsangaben erfasst, ist rechtlich nicht geprüft.
 - Die Käs: Hefte zeigen keine späteren Absagen oder Zusatztermine; `/aktuelles/` nannte am 27.11. nur Verschiebungen. Einzel-Links nicht bekannt. Impressum schränkt die Übernahme eigener Texte und Bilder ein. Einige Termine `unklar` oder „nur Übersicht“.
-- `FESTE.md`: Zeiträume stammen aus Vorwissen.
+- `FESTE.md`: Zeiträume stammen aus Vorwissen. Gespeicherte Festtermine zeigen spätere Absagen nicht.
+- Feste: Die Suche liefert Titel, Adressen und eine gemeinsame Zusammenfassung; die Zuordnung zu einem Treffer gelingt oft nur über den Titel.
+- Link „Le roi Arthus“ (aus verkürzter Adresse ergänzt) noch nicht bestätigt.
+- Klassik dünn: ohne `hr` und nach Wegfall des ausverkauften Konzerts am Testwochenende 0 Einträge.
+- `hr`: offen, ob die „Saison-Übersicht“ oder einzelne Reihenseiten genutzt werden sollen (nur nach neuer Freigabe).
+- Die geänderten Regeln sind noch in keinem ganzen Lauf erprobt (auch Komödie-Detailseite nur einmal).
+- Abrufe über den Helfer: Angaben gehen durch eine Zwischenstation; ob er in der Cloud verfügbar ist, ist offen.
+- Im Konto ist Zusatznutzung aktiviert (Limit gesetzt); vor Schritt 7 bedenken, ob ein unbeaufsichtigter Lauf darauf zugreifen darf.
 - „Sonstige Konzerte“ hat ohne PRINZ nur noch eine eigene Quelle.
 - Alte Oper: ohne Eventim keine Ergänzung; Abdeckung in Schritt 8 prüfen.
 - Bilder (Briefing Abschnitt 9): mit der Faktenregel noch nicht abgestimmt; in Schritt 5 besprechen.

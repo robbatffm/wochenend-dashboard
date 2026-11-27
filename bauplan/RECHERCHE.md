@@ -1,6 +1,6 @@
 # RECHERCHE – Anweisung für den wöchentlichen Lauf
 
-Stand: 27.11.2026 · Noch nicht erprobt (Testrecherche folgt in Schritt 4).
+Stand: 27.11.2026 · Einmal von Hand erprobt (Schritt 4, lokal, Abrufe über den Helfer `web-fetch`), danach angepasst. Die geänderten Regeln sind noch nicht in einem ganzen Lauf erprobt.
 
 **Auftrag:** Zeige, was am kommenden Wochenende (Freitag bis Sonntag) in **Frankfurt am Main** los ist, aus festen Quellen. Vollständigkeit für ganz Frankfurt ist nicht das Ziel.
 
@@ -12,7 +12,7 @@ Lies vor dem Start: diese Datei, `steuerung.json`, `bauplan/QUELLEN.md`, `baupla
 2. **Nur Quellen aus `QUELLEN.md`.** Keine freie Websuche; einzige Ausnahme sind die gezielten Suchen nach Festen (Abschnitt 6). „Ausgeschlossene“ Quellen nie öffnen.
 3. **Sperren nicht umgehen:** Bei HTTP 403, CAPTCHA, Anmeldepflicht oder robots.txt-Sperre nicht erneut versuchen, kein anderes Werkzeug, keine andere Kennung, kein Umweg über Kopien oder Zwischenspeicher.
 4. Nur mit dem **Web-Abruf-Werkzeug** abrufen, nicht mit `curl` oder eigenen Skripten. Keine Dateien herunterladen (auch keine PDFs oder Bilder). Nichts anmelden, keine Formulare absenden.
-5. **Ändern darfst du nur `daten/wochenende.js` und `daten/protokoll.md`.** Alles andere (Bauplan, Steuerdatei, Dashboard-Code) bleibt unverändert; Probleme und Vorschläge ins Protokoll.
+5. **Ändern darfst du nur `daten/wochenende.js`, `daten/protokoll.md` und `daten/feste_termine.json`.** Alles andere (Bauplan, Steuerdatei, Dashboard-Code) bleibt unverändert; Probleme und Vorschläge ins Protokoll.
 6. Das Repo ist öffentlich: keine persönlichen Angaben, Zugangsdaten oder lokalen Pfade in Dateien.
 7. **Git:** Committen und pushen nur, wenn der Auftrag, der diesen Lauf gestartet hat, es ausdrücklich erlaubt (Regelung folgt in Schritt 7). In einer Sitzung mit dem Projektinhaber: Push nach Rückfrage. Nie `--force`, kein Rebase; wird ein Push abgelehnt, abbrechen und melden.
 
@@ -53,9 +53,10 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 ## 4. Abrufen
 
 - Adressen und Besonderheiten aus `QUELLEN.md`. Reicht ein Wochenende in zwei Monate, beide Monatsseiten abrufen.
-- Beim Abruf ausdrücklich nur Fakten der Termine im Zeitraum anfragen: Titel, Datum, Uhrzeit, Ort, Link, Hinweise auf Absage/Verschiebung, Art der Veranstaltung. Nichts ergänzen oder schätzen lassen.
+- Beim Abruf ausdrücklich nur Fakten der Termine im Zeitraum anfragen: Titel, Datum, Uhrzeit, Ort, Link, Hinweise auf Absage, Verschiebung oder **ausverkauft**, Art der Veranstaltung, Mitwirkende und – falls in der Liste vorhanden – die **Inhaltsangabe in sachlichen Stichworten** (keine Sätze oder Werbesprüche wiedergeben lassen). Nichts ergänzen oder schätzen lassen.
+- Gibt es kein direktes Web-Abruf-Werkzeug, sondern nur den Helfer `web-fetch` (Testlauf 27.11.): möglichst mehrere Seiten eines Blocks in einem Auftrag bündeln und je Seite Länge, wörtlichen Anteil und ersten/letzten Termin melden lassen. Ob der Helfer in der Cloud nutzbar ist, ist ungeprüft (Schritt 7).
 - **Gekürzte Seiten:** Nur wörtlich gelieferten Inhalt verwenden, **nie** zusammengefasste Teile. Ist die Liste zeitlich sortiert und reicht der wörtliche Teil über das Wochenende hinaus, gilt die Quelle als vollständig, sonst Quellenfehler `unvollstaendig`. Bei unsortierten Listen: `unvollstaendig`.
-- **Detailseiten** nur, wenn Name oder Link fehlen; höchstens 5 je Lauf.
+- **Detailseiten** nur, wenn Name oder Link fehlen, sowie immer bei der Komödie (Abschnitt 7); zusammen höchstens 5 je Lauf, die der Komödie zuerst.
 - **Links** nur übernehmen, wie sie auf der abgerufenen Seite stehen (relative Links vervollständigen). Nie raten; sonst die Programmseite der Quelle verlinken.
 - **Ausfall:** Bei Zeitüberschreitung oder Serverfehler (5xx) höchstens ein zweiter Versuch. Danach weitermachen und in `quellen_fehler` eintragen (`nicht_erreichbar`). Liefert eine erreichbare Seite überraschend gar keine lesbaren Termine: `unvollstaendig`.
 
@@ -63,9 +64,10 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 
 | Umgebung | hr freigegeben | Beleg |
 |---|---|---|
-| Claude Code 2.1.330, Desktop, lokal | ja | Kennung `Claude-User` im Programmcode (27.11.2026) |
+| Claude Code 2.1.330, Desktop, lokal (auch Helfer `web-fetch`, dessen einziges Werkzeug derselbe Web-Abruf ist) | ja | Kennung `Claude-User` im Programmcode, erneut geprüft in Schritt 4; `ClaudeBot` kommt im Programm nicht vor. Keine Messung im Netz |
 | Geplante Cloud-Aufgabe | **nein** | noch nicht geprüft (Schritt 7) |
 
+- **Derzeit gilt: `hr` nicht abrufen.** Der Test vom 27.11. fand keine Seite, die ein Wochenende vollständig zeigt (`QUELLEN.md`). Quellenfehler `unvollstaendig`. Die folgenden Regeln gelten erst wieder, wenn in `QUELLEN.md` eine lesbare Seite eingetragen ist.
 - Steht deine Umgebung nicht mit „ja“ in der Tabelle (auch andere Version): hr **nicht abrufen**, Quellenfehler `ausgelassen`.
 - Sonst zuerst `https://www.hr-sinfonieorchester.de/robots.txt` abrufen. hr auslassen (`ausgelassen`, Protokoll), wenn die Datei nicht lesbar ist, `Claude-User` oder alle Kennungen für die Konzertseite sperrt oder die Ausnahme für RAG/Grounding mit Quellenangabe fehlt oder geändert wurde.
 - Alle Bedingungen aus `QUELLEN.md` einhalten.
@@ -85,10 +87,13 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 
 ## 6. Feste, Märkte, Kulinarik
 
-- Regeln und Liste in `FESTE.md`. Nur Feste, deren Suchfenster passt; je Fest höchstens **eine** Suche und **einen** Seitenabruf, zusammen höchstens **6 Suchen** je Lauf (bei mehr: Sicherheit „hoch“ zuerst).
-- Termin nur mit eindeutigem Datum **und Jahr** von Veranstalter oder Stadt. Das Vorwissen oder die Zeiträume in `FESTE.md` sind **nie** ein Beleg.
+- Regeln, Belege und Liste in `FESTE.md`.
+- **Zuerst `daten/feste_termine.json` lesen** (falls vorhanden). Steht ein Fest dort mit Termin im laufenden Jahr und bekanntem Ende: nicht suchen, sondern den gespeicherten Termin verwenden, wenn er das Wochenende berührt. Ist `bis` unbekannt, darf erneut gesucht werden.
+- Sonst nur Feste, deren Suchfenster passt; je Fest höchstens **eine** Suche und **einen** Seitenabruf, zusammen höchstens **6 Suchen** je Lauf (bei mehr: Sicherheit „hoch“ zuerst).
+- **Beleg:** Ein Suchtreffer von **Stadt, Veranstalter, Stadtteilverein oder Regionalpresse** mit eindeutigem Datum **und Jahr** genügt; ein Seitenabruf ist dann nicht nötig. Das Vorwissen oder die Zeiträume in `FESTE.md` sind **nie** ein Beleg.
+- Neu bestätigte Termine in `daten/feste_termine.json` speichern (Format in `DATENFORMAT.md`).
 - Ausgeschlossene Quellen (`QUELLEN.md`, auch visitfrankfurt) weder öffnen noch als Beleg nutzen, auch nicht aus Suchtreffern.
-- Quelle im Eintrag: `{ "id": "feste", "name": <Veranstalter oder Stadt>, "link": <Fundstelle> }`.
+- Quelle im Eintrag: `{ "id": "feste", "name": <Name der Fundstelle>, "link": <Fundstelle> }`.
 
 ## 7. Auswählen und einordnen
 
@@ -97,6 +102,7 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 - Alles außerhalb von **Frankfurt am Main** (Frankfurter Stadtteile zählen; Offenbach, Wiesbaden, Bad Homburg, Kronberg, Umland nicht) – auch wenn eine Frankfurter Quelle es listet.
 - Termine außerhalb Freitag bis Sonntag.
 - Abgesagtes; Verschobenes nur mit neuem Datum.
+- **Ausverkauftes**, wenn die Quelle es so kennzeichnet. Bei mehreren Terminen nur die ausverkauften Termine; sind alle ausverkauft, entfällt der Eintrag. „Restkarten“ ist nicht ausverkauft. Weggelassenes im Protokoll nennen; es zählt nicht für „Auszug“.
 - Workshops, Führungen, Kinderangebote, Einführungen u. Ä.
 - Bei Festen: gewöhnliche Wochenmärkte und Sport.
 
@@ -115,8 +121,9 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 
 - Gemischte Programme (Neues Theater Höchst, Stalburg, Gallus) je Veranstaltung selbst zuordnen. Was in keine Rubrik passt (z. B. reine Lesung, Filmvorführung), weglassen.
 - **Mousonturm:** Konzerte weglassen; Tag „Tanz“ → `buehne_sonstiges`.
-- **Die Komödie:** laufende Produktion als `zeitraum` („läuft bis …“) in `theater`, nur wenn die Laufzeit das Wochenende berührt.
-- **Ausstellungen:** Laufzeit mit dem Wochenende abgleichen; Häuser außerhalb Frankfurts weglassen; als `zeitraum`. Wochenend-unabhängig, aber je Wochenende eingetragen.
+- **Die Komödie** (`theater`): Für **jede** Produktion, deren Laufzeit laut Startseite das Wochenende berührt, **immer die Detailseite abrufen** (meist eine, beim Stückwechsel zwei). Stehen dort Tage und Uhrzeiten des Wochenendes und passt der Titel: als `termine` eintragen, Link zur Detailseite. **Rückfall:** Ist die Seite nicht erreichbar, passt der Titel nicht oder fehlen die Termine: `zeitraum` („läuft bis …“) nach der Startseite, im Zweifel Startseite verlinken, Grund ins Protokoll. Laufzeiten ohne Jahresangabe, die sich nicht sicher zuordnen lassen: weglassen, im Protokoll vermerken.
+- **Ausstellungen:** Laufzeit mit dem Wochenende abgleichen; Häuser außerhalb Frankfurts weglassen; als `zeitraum`. Wochenend-unabhängig, aber je Wochenende eingetragen. **Keine Obergrenze:** alle Frankfurter Ausstellungen (Kinderangebote weiterhin aussortieren), **sortiert nach Enddatum**, die zuerst endende oben, ohne genaues Ende zuletzt.
+- **Unklare Fälle** (Rubrik, Zielgruppe oder Datum nicht erkennbar): weglassen und im Protokoll vermerken.
 
 **Doppelte zusammenführen:** gleicher Ort, gleiches Datum und gleiche Uhrzeit mit erkennbar gleicher Veranstaltung → ein Eintrag, Link des **Veranstalters** bevorzugen, alle Quellen in `quellen` (hr-Quellenangabe bleibt immer erhalten). Im Zweifel getrennt lassen.
 
@@ -125,7 +132,7 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 ## 8. Einträge schreiben
 
 - Aus den Quellen nur **Titel, Datum, Uhrzeit, Ort, Link** übernehmen. Titel wie angegeben.
-- **Kurzbeschreibung:** eigene Worte, höchstens 160 Zeichen, **nur aus Angaben, die dieser Lauf aus der Quelle kennt**. Nichts dazuerfinden, kein Vorwissen über Werke oder Personen, keine Wertungen („großartig“), keine Sätze oder Satzteile kopieren. Ist außer dem Titel nichts bekannt: `""` oder eine rein sachliche Angabe, die belegt ist (z. B. die genannte Gattung).
+- **Kurzbeschreibung:** eigene Worte, höchstens 160 Zeichen, **nur aus Angaben, die dieser Lauf aus der Quelle kennt**. Steht in der Programmliste eine kurze Inhaltsangabe, wird sie in Stichworten erfasst und daraus ein eigener Satz gebildet – **ohne zusätzliche Abrufe**. Nichts dazuerfinden, kein Vorwissen über Werke oder Personen, keine Wertungen („großartig“), keine Sätze oder Satzteile kopieren. **Den Inhalt sachlich beschreiben; Werbesprüche auch nicht umformuliert übernehmen** (Beispiel: nicht „Kein Abend gleicht dem anderen“, sondern „Impro-Theater als Gastspiel, Genres wechseln von Drama bis Musical“). Ist außer dem Titel nichts bekannt: `""` oder eine rein sachliche Angabe, die belegt ist (z. B. die genannte Gattung).
 - **Nie:** Preise, „kostenlos“, „ausverkauft“, „Restkarten“, „letzter Tag“, Bilder (`bild_url` und `bild_quelle` bleiben `null`).
 - `draussen: true` nur, wenn es klar aus Ort oder Angaben hervorgeht.
 - hr-Einträge: Quellenname genau **„hr-Sinfonieorchester“** mit Link.
@@ -146,7 +153,7 @@ Gibt es weniger als 3 geeignete Einträge, weniger Tipps setzen.
 
 ## 10. Abschluss
 
-1. **Prüfen:** Teil hinter `=` ist gültiges JSON; Pflichtfelder vorhanden; je Eintrag genau `termine` oder `zeitraum`; Termine liegen im Wochenende; Links beginnen mit `https://` oder `http://`; kein HTML in Texten; Obergrenzen eingehalten; 3–5 Tipps (oder begründet weniger); jeder hr-Eintrag mit Quellenangabe.
+1. **Prüfen:** `feste_termine.json` (falls vorhanden) ist gültiges JSON und jeder Eintrag hat einen Beleg; Ausstellungen nach Enddatum sortiert; kein als ausverkauft gekennzeichneter Termin enthalten. In `wochenende.js`: Teil hinter `=` ist gültiges JSON; Pflichtfelder vorhanden; je Eintrag genau `termine` oder `zeitraum`; Termine liegen im Wochenende; Links beginnen mit `https://` oder `http://`; kein HTML in Texten; Obergrenzen eingehalten; 3–5 Tipps (oder begründet weniger); jeder hr-Eintrag mit Quellenangabe.
 2. `vollstaendig: true`, `offene_rubriken: []`, `stand` setzen. Wurde nicht alles geschafft, bleibt `vollstaendig: false`.
 3. Zeile in `daten/protokoll.md` anhängen (Format in `DATENFORMAT.md`): Treffer je Rubrik, Quellenfehler, Hinweise (unbestätigte Feste, unsichere Fälle, Käs-Listenende).
 4. Vor einem Commit mit `git status` prüfen, dass nur Dateien in `daten/` geändert sind. Commit und Push nach Regel 0.7.

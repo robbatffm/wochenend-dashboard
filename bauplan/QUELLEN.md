@@ -8,7 +8,9 @@ Stand: 27.11.2026 · Grundlage: `BRIEFING.md` Abschnitt 8 (Test 21.11.2026) und 
 
 „Kein Verbot gefunden“ ist keine rechtliche Freigabe.
 
-**Gilt für alle Quellen:** nur Titel, Datum, Uhrzeit, Ort, Link übernehmen; Kurzbeschreibung in eigenen Worten; keine kopierten Texte, keine Bilder (Bilder erst nach Entscheidung in Schritt 5).
+**Gilt für alle Quellen:** nur Titel, Datum, Uhrzeit, Ort, Link übernehmen; Kurzbeschreibung in eigenen Worten (darf eine in der Liste stehende Inhaltsangabe sinngemäß verwenden, Regel in `RECHERCHE.md` Abschnitt 8); keine kopierten Texte, keine Bilder (Bilder erst nach Entscheidung in Schritt 5).
+
+**Testlauf 27.11. (Schritt 4):** Die robots.txt von `museumsgesellschaft`, `alteoper`, `oper`, `schauspiel`, `volksbuehne`, `komoedie`, `stalburg`, `schmiere`, `museumsufer` und `hr` wurde gelesen (bei diesen gilt das auch, wo unten noch „Test 21.11.“ steht). Für die genutzten Adressen ist `Claude-User` nirgends gesperrt. `schmiere` erlaubt KI-Eingabe ausdrücklich (`ai-input=yes`); die Datei von `schauspiel` ist leer; `alteoper` sperrt Adressen mit `?`; Sonderfall `museumsufer` siehe unten. Die Dateien wurden über den Helfer `web-fetch` gelesen, der längere Texte nur sinngemäß wiedergibt. Alle genutzten Quellenseiten außer `hr` lieferten brauchbare Daten.
 
 **Monats-Platzhalter:** `JJJJ` = Jahr, `MM` = Monat zweistellig. Reicht das Wochenende in den nächsten Monat, beide Monate abrufen.
 
@@ -29,11 +31,19 @@ Stand: 27.11.2026 · Grundlage: `BRIEFING.md` Abschnitt 8 (Test 21.11.2026) und 
 3. Nur Fakten, Kurzbeschreibung in eigenen Worten.
 4. Gesperrte Pfade nicht abrufen: `/noindex/`, `/suche/…`, Adressen mit `query=`, `sophoraSSI=true`, `at_campaign=hr3_kopf_hoch`.
 
-### hr: offene Lesbarkeit
+### hr: Lesbarkeit (getestet 27.11.) – derzeit nicht nutzbar
 
-Laut Briefing stehen die Konzerte erst nach ca. 100.000 Zeichen (damals zweiter Abruf mit Versatz). Der Web-Abruf in Claude Code gab am 27.11. bei großen Seiten nur **ca. 40.000 Zeichen wörtlich** wieder, den Rest zusammengefasst und teils falsch; ein Versatz wurde nicht genutzt und ist dort nach bisherigem Eindruck nicht vorgesehen. **Ob die hr-Konzerte damit lesbar sind, ist ungetestet** (Schritt 4). Zusammengefasste Seitenteile nie als Datenquelle verwenden.
+Der Web-Abruf gibt bei großen Seiten nur **ca. 40.000 Zeichen wörtlich** wieder, den Rest zusammengefasst. Zusammengefasste Seitenteile nie als Datenquelle verwenden.
 
-**Freigabe für den Testlauf (27.11.):** Reicht die Seite nicht, darf nach einer kleineren hr-Konzertseite gesucht werden, mit **höchstens 2 Abrufen**. Die hr-Bedingungen gelten auch dafür. Das gilt nicht für den Wochenlauf; eine gefundene Seite wird erst hier eingetragen.
+| Seite (unter `https://www.hr-sinfonieorchester.de/konzerte/`) | Ergebnis |
+|---|---|
+| `veranstaltungen-110~_month-2026-11.html` | 127.676 Zeichen; Konzerte nur im zusammengefassten Teil |
+| `konzertkalender/index.html` | gleich groß, gleiches Ergebnis |
+| `index.html` | vollständig, keine Konzertliste |
+| `konzerte-26-27/index.html` | vollständig (21.660 Zeichen), nur eine Auswahl von 7 Konzerten |
+| `konzerte-26-27/konzertreihen/grosse-reihe-104.html` | vollständig (28.136 Zeichen), alle Termine **nur dieser Reihe** (Alte Oper); Daten ohne Jahresangabe |
+
+**Folge:** Es ist keine Seite eingetragen, die ein Wochenende vollständig zeigt. Der Wochenlauf ruft `hr` deshalb bis auf Weiteres nicht ab. Beide Testfreigaben (je höchstens 2 Abrufe) sind verbraucht. Offen: die auf der Saisonseite verlinkte „Saison-Übersicht“ (`konzerte-26-27/saison-uebersicht-konzerte-202627-v1,konzerte-2026-27-100.html`, nicht abgerufen) oder mehrere Reihenseiten (ein Abruf je Reihe, mehr als 10 Reihen verlinkt, nicht alle für Frankfurt relevant). Neue Abrufe nur nach Freigabe.
 
 ## Sonstige Konzerte
 
@@ -49,7 +59,7 @@ Seit dem Wegfall von PRINZ ist das die einzige eigene Quelle dieser Rubrik; sie 
 |---|---|---|---|---|
 | `schauspiel` | Schauspiel Frankfurt | `https://www.schauspielfrankfurt.de/spielplan/kalender/JJJJ-MM/` | Monatsansicht nutzen (Standardseite sehr groß). | Test 21.11.: kein Verbot gefunden |
 | `volksbuehne` | Volksbühne im Großen Hirschgraben | `https://www.volksbuehne.net/termine/` | **Feste Quelle.** Eine Liste bis Ende 2027. | Test 21.11.: kein Verbot gefunden |
-| `komoedie` | Die Komödie (Boulevard) | `https://diekomoedie.de/` | **Feste Quelle.** Startseite zeigt Produktionen mit Laufzeit; gespielt wird täglich → Eintrag „läuft bis …“. Info-Links passen teils nicht zum Titel → im Zweifel Startseite verlinken. | Test 21.11.: kein Verbot gefunden (Impressum, AGB) |
+| `komoedie` | Die Komödie (Boulevard) | `https://diekomoedie.de/` | **Feste Quelle.** Startseite zeigt Produktionen mit Laufzeit, teils ohne Textitel und ohne Jahr. **Detailseite jeder am Wochenende laufenden Produktion immer abrufen** (genaue Tage und Uhrzeiten; Regel in `RECHERCHE.md` Abschnitt 7). Links der Startseite passen teils nicht zum Titel: den zum Titel passenden Link nehmen. Rückfall: „läuft bis …“. | Test 21.11.: kein Verbot gefunden (Impressum, AGB); 27.11. eine Detailseite erfolgreich gelesen |
 | `mousonturm` | Mousonturm | `https://www.mousonturm.de/de/programm/spielplan/JJJJ/MM` | Auch Tanz (Tags). Konzerte aussortieren. Abruf einmal instabil. Keine Bilder. | geprüft 27.11. (robots.txt, englisches Impressum: kein Verbot gefunden); Spielplan: Test 21.11. |
 | `stalburg` | Stalburg Theater | `https://stalburg.de/programm/year:JJJJ/month:MM` | Sehr kompakt, auch Kleinkunst. | Test 21.11.: kein Verbot gefunden |
 | `gallus` | Gallus Theater | `https://www.gallustheater.de/prog/prog.php` | Gut lesbar, ca. 48 Termine, keine Blätterfunktion. Detail-Links `/JJJJ/MM/name.php` verwenden. **Gesperrt:** `/vob/`, `/prog/vob*` (Ticket-Links), `/pool/`. Kindertheater/Filme auf eigenen Seiten – nicht abrufen. | geprüft 27.11. (robots.txt, Impressum, Technik) |
@@ -80,9 +90,11 @@ Seit dem Wegfall von PRINZ ist das die einzige eigene Quelle dieser Rubrik; sie 
 
 | ID | Quelle | Adresse | Besonderheiten | Prüfstand |
 |---|---|---|---|---|
-| `museumsufer` | Museumsufer Frankfurt | `https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/` | Eine Seite, ca. 45 Ausstellungen mit Laufzeit. Häuser außerhalb Frankfurts filtern. Laufzeit mit dem Wochenende abgleichen. Seitengröße im Verhältnis zur 40.000-Zeichen-Grenze nicht geprüft. Nur Fakten und eigene Worte, keine Texte, Bilder oder Gestaltung. | Impressum geprüft 27.11. (unten), **beibehalten**; robots.txt noch offen |
+| `museumsufer` | Museumsufer Frankfurt | `https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/` | Eine Seite, ca. 45 Ausstellungen mit Laufzeit. Häuser außerhalb Frankfurts filtern. Laufzeit mit dem Wochenende abgleichen. 27.11.: 36.399 Zeichen, vollständig, 43 Ausstellungen, **unsortiert** – würde die Seite gekürzt, gälte sie als `unvollstaendig`. Nur Fakten und eigene Worte, keine Texte, Bilder oder Gestaltung. | Impressum und robots.txt geprüft 27.11. (unten), **vorerst beibehalten** |
 
 **Museumsufer, Impressum „Rechtlicher Hinweis“** (`https://www.museumsufer.de/de/impressum/`, 27.11.): Die auf der Website wiedergegebenen Texte, Bilder **und sonstigen Inhalte** sowie Layout und Design sind urheberrechtlich geschützt und dürfen ohne Zustimmung nur zu rein privaten Zwecken verwendet werden; öffentliche Wiedergabe oder Veränderung der Inhalte ist unzulässig. Zu automatischem Abruf, Text- und Data-Mining, Datenbanknutzung oder Verlinken wurde keine Klausel gefunden. Entscheidung: beibehalten, weil die Klausel Texte und Bilder nennt und nur Fakten und eigene Worte übernommen werden. Ob „sonstige Inhalte“ auch die Ausstellungsangaben erfasst, ist rechtlich nicht geprüft.
+
+**Museumsufer, robots.txt** (27.11., sinngemäß wiedergegeben): `ClaudeBot`, `anthropic-ai` und `Claude-Web` sind vollständig gesperrt; `Claude-User` ist nicht genannt und fällt unter `*` mit `Allow: /`. Inhaltssignal: `search=yes, ai-train=no, use=reference`; zu `ai-input` (darunter RAG/Grounding) weder Ja noch Nein; `use=reference` wird laut Helfer nicht erklärt. Die Datei bezeichnet Einschränkungen als Rechtevorbehalt nach Art. 4 der EU-Richtlinie 2019/790. Anders als bei `hr` gibt es keine ausdrückliche Ausnahme. **Entscheidung 27.11.:** vorerst behalten, nur Fakten. Keine rechtliche Prüfung.
 
 ## Sonstige Veranstaltungen (Feste, Märkte, Kulinarik)
 
@@ -104,7 +116,17 @@ Seit dem Wegfall von PRINZ ist das die einzige eigene Quelle dieser Rubrik; sie 
 
 Kirchenmusik/Chor · Musical · Stand-up-Reihen an wechselnden Orten
 
-## Noch zu prüfen (Schritt 4, vor der Testrecherche)
+## Vorgemerkte Kandidaten (noch keine Quellen, nicht abrufen)
 
-- robots.txt der Quellen mit Prüfstand nur „Test 21.11.“: `museumsgesellschaft`, `alteoper`, `oper`, `schauspiel`, `volksbuehne`, `komoedie`, `stalburg`, `schmiere`, `museumsufer`.
-- Lesbarkeit großer Seiten mit dem Web-Abruf, besonders `hr`.
+Aufgabe vom 27.11.2026. Vor einer Aufnahme: Freigabe, robots.txt und Rechtsseiten prüfen, Lesbarkeit testen.
+
+- **Möglicher Ersatz für `museumsufer`**, die Häuser direkt: Städel, Schirn, Liebieghaus, MMK, Historisches Museum. Hinweis: Die Schirn-Seite war im Test am 21.11. nicht nutzbar.
+- **1–2 weitere Klassikquellen:** Ensemble Modern, Dr. Hoch's Konservatorium, Frankfurter Bachkonzerte.
+
+## Beobachtungen aus dem Testlauf
+
+- `neuestheater`: 55.240 Zeichen, nur ca. 40.000 wörtlich; weil nach Datum sortiert, reichte das (wörtlich bis April 2027).
+- `volksbuehne`: 47.908 Zeichen, laut Helfer vollständig.
+- `oper`: Termin-Links stehen verkürzt auf der Seite; ergänzt mit `https://oper-frankfurt.de/de/spielplan/`. Ob die ergänzte Adresse richtig führt, ist **noch nicht bestätigt**.
+- `gallus`: Die Liste nannte im Bericht des Helfers keine Gattung; zwei Termine ließen sich nicht einordnen.
+- `jazzkeller`, `alteoper`, `neuestheater`: kennzeichnen ausverkaufte Termine.
