@@ -25,7 +25,7 @@ Reihenfolge wie unten; nach jeder Datei diese Tabelle aktualisieren und lokal co
 | Nr. | Aufgabe | Stand |
 |---|---|---|
 | 0 | Plan und Entscheidungen hier festhalten | fertig |
-| 1 | Käs-Seite `/aktuelles/` prüfen (1 Abruf) | offen |
+| 1 | Käs-Seite `/aktuelles/` prüfen (1 Abruf) | fertig: Text, vollständig; nur Abschnitt „Verschiebungen“ (4 Einträge: Name, ursprünglicher Termin, Ersatztermin mit Uhrzeit, Jahre genannt); keine Absagen, keine Zusatztermine, kein Stand-Datum |
 | 2 | `bauplan/QUELLEN.md` | offen |
 | 3 | `bauplan/FESTE.md` (Variante B) | offen |
 | 4 | `bauplan/DATENFORMAT.md` (mit erfundenem Beispiel) | offen |
