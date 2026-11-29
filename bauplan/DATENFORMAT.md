@@ -1,6 +1,6 @@
 # DATENFORMAT – Aufbau der Ergebnisdaten
 
-Stand: 27.11.2026 · Format-Version 1
+Stand: 29.11.2026 · Format-Version 1
 
 ## Datei `daten/wochenende.js`
 
@@ -60,6 +60,7 @@ Zeichenkodierung UTF-8. Datum immer `JJJJ-MM-TT`, Uhrzeit `HH:MM` (24 Stunden), 
 - **Wochentage werden nicht gespeichert.** Das Dashboard berechnet sie aus dem Datum.
 - **Tipps sind keine Kopien:** Der Eintrag steht in seiner Rubrik und wird wegen `tipp: true` zusätzlich oben gezeigt.
 - Jeder hr-Eintrag hat in `quellen` den Namen **`hr-Sinfonieorchester`** mit Link; das Dashboard zeigt die Quelle sichtbar an.
+- Jeder Eintrag mit Angaben aus `museumsufer` hat in `quellen` den Namen **`Museumsufer Frankfurt`** mit Link; das Dashboard zeigt die Quelle bei jedem solchen Eintrag sichtbar als anklickbaren Link an (Entscheidung 29.11.2026).
 - Keine Felder für Preise, „kostenlos“, Restkarten oder „letzter Tag“.
 
 ## Rubrik-Kennungen und Obergrenzen (je Wochenende)

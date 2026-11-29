@@ -178,6 +178,7 @@ Die Alte Oper ist Spielstätte vieler Anbieter (`museumsgesellschaft`, `proarte`
 - **Nie:** Preise, „kostenlos“, „ausverkauft“, „Restkarten“, „letzter Tag“, Bilder (`bild_url` und `bild_quelle` bleiben `null`).
 - `draussen: true` nur, wenn es klar aus Ort oder Angaben hervorgeht.
 - hr-Einträge: Quellenname genau **„hr-Sinfonieorchester“** mit Link.
+- `museumsufer`: nur Angaben zu den gelisteten Ausstellungen übernehmen (Titel, Laufzeit, Ort, Link), **keine eigenen Inhalte des Anbieters** (Texte, Bilder, Gestaltung). Jeder Eintrag bekommt in `quellen` den Namen **„Museumsufer Frankfurt“** mit Link zur gelesenen Seite.
 - Fehlt die Uhrzeit oder ist sie unklar: `null`. Ohne sicheres Datum oder sicheren Zeitraum: nicht aufnehmen.
 
 ## 9. Tipps zum Wochenende

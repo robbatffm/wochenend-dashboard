@@ -13,12 +13,11 @@ Stand: 29.11.2026
 
 ## Letzter abgeschlossener Schritt
 
-**Test des Klassik-Blocks (Block A) für Fr 11. – So 13.12.2026** am 29.11. (Ergebnis unten), danach fünf Regeln in `RECHERCHE.md` ergänzt. Push-Stand zeigt `git status -sb`.
+**Prüfung der fünf Museen als Ersatz für `museumsufer`** am 29.11. (Ergebnis unten) und Entscheidung zu `museumsufer`. Davor am selben Tag: Test des Klassik-Blocks. Push-Stand zeigt `git status -sb`.
 
 ## Nächster Schritt
 
-**1. Museumsufer-Ersatz prüfen:** Städel, Schirn, Liebieghaus, MMK, Historisches Museum direkt ansehen (robots.txt, Rechtsseiten, Lesbarkeit der Ausstellungsliste). Hinweis: Die Schirn-Seite war im Test am 21.11. nicht nutzbar.
-**Plan und Abrufgrenze sind noch nicht erstellt:** zuerst vorstellen, Webabrufe erst nach Zustimmung.
+**1. Entscheiden:** Kommen Städel, Schirn, Liebieghaus und Historisches Museum zusätzlich zu `museumsufer` dazu (4 Abrufe mehr je Lauf; bei Abweichung gilt die Angabe des Hauses)? Vorschlag von Claude: ja. Bis dahin keine Änderung an der Quellentabelle und am Ablauf.
 
 **2. Terminiert, ca. 9.–11.12.2026: Nachtest Abgleich mit der Alten Oper** für dasselbe Wochenende. Eigene Freigabe (geschätzt 2–4 Abrufe). Eine automatische Erinnerung gibt es nicht.
 
@@ -27,6 +26,20 @@ Stand: 29.11.2026
 - Vor `hr`-Abrufen die Programmversion prüfen (freigegeben: 2.1.330).
 
 **Danach:** Schritt 5 (Dashboard-Entwürfe, Bilder, Tagesfilter).
+
+## Prüfung Museumsufer-Ersatz (29.11.2026)
+
+Freigegeben: höchstens 22 Seitenabrufe und 3 Suchen, Schirn als Ausnahme von „Ausgeschlossen“. Verbraucht: 22 Abrufe, 2 Suchen, keine Ablehnung (403). Abrufe über den Helfer `web-fetch`, Programmversion 2.1.330. Einzelheiten je Haus in `QUELLEN.md`.
+
+| Punkt | Ergebnis |
+|---|---|
+| Lesbar | Städel, Schirn (über die Startseite), Liebieghaus, Historisches Museum (englische Liste; deutsche noch nicht abgerufen) |
+| Nicht lesbar | MMK |
+| Ersatz | **Nein:** höchstens 7 von 37 Ausstellungen der Testdaten abgedeckt |
+| Abweichungen | zwei Enddaten anders als bei `museumsufer` |
+| Ablauf-Abweichung | Beim Historischen Museum wurde das Impressum ohne `www` gelesen, bevor die robots.txt dieser Variante geprüft war (nachgeholt: keine vorhanden) |
+
+**Entscheidung des Projektinhabers (29.11.):** `museumsufer` wird genutzt, Restrisiko bewusst in Kauf genommen; nur Angaben zu Ausstellungen Dritter, keine eigenen Inhalte des Anbieters; Quellenlink an der jeweiligen Stelle. Begründung und Einschränkungen in `QUELLEN.md`. Eingebaut in `QUELLEN.md`, `RECHERCHE.md` (Abschnitt 8) und `DATENFORMAT.md`. In den Testdaten haben alle 37 Ausstellungen schon einen Quellenlink.
 
 ## Ergebnis Klassik-Test (29.11.2026)
 
@@ -222,11 +235,13 @@ Die temporären Käs-PDFs und der daraus ausgelesene Text wurden am 27.11.2026 i
 Webabrufe vorher freigeben lassen. Einzelheiten in `QUELLEN.md` („Vorgemerkte Kandidaten“); die geprüften Kandidaten stehen bisher nur hier.
 
 1. Klassikquellen: erledigt; Block A am 29.11. getestet. Der Nachtest des Abgleichs steht aus (siehe „Nächster Schritt“).
-2. Städel, Schirn, Liebieghaus, MMK, Historisches Museum direkt prüfen, als möglichen Ersatz für `museumsufer` – jetzt an der Reihe.
+2. Städel, Schirn, Liebieghaus, MMK, Historisches Museum direkt prüfen: erledigt am 29.11. Offen ist die Ergänzung (siehe „Nächster Schritt“).
 
 ## Offene Fragen und bekannte Probleme
 
-- Museumsufer: Ob „sonstige Inhalte“ im Impressum auch die Ausstellungsangaben erfasst, ist rechtlich nicht geprüft.
+- Museumsufer: Ob „sonstige Inhalte“ im Impressum auch die Ausstellungsangaben erfasst, ist rechtlich nicht geprüft. Restrisiko am 29.11. bewusst in Kauf genommen.
+- Museumsufer: Zwei Enddaten weichen von den Angaben der Häuser ab (`QUELLEN.md`); welche stimmen, ist offen. Die Testdaten sind unverändert.
+- Schritt 5: Das Dashboard muss den Quellenlink bei `museumsufer`-Einträgen sichtbar anzeigen (`DATENFORMAT.md`).
 - Die Käs: Hefte zeigen keine späteren Absagen oder Zusatztermine; `/aktuelles/` nannte am 27.11. nur Verschiebungen. Einzel-Links nicht bekannt. Impressum schränkt die Übernahme eigener Texte und Bilder ein. Einige Termine `unklar` oder „nur Übersicht“.
 - `FESTE.md`: Zeiträume stammen aus Vorwissen. Gespeicherte Festtermine zeigen spätere Absagen nicht.
 - Feste: Die Suche liefert Titel, Adressen und eine gemeinsame Zusammenfassung; die Zuordnung zu einem Treffer gelingt oft nur über den Titel.

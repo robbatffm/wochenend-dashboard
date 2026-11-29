@@ -106,11 +106,19 @@ Seit dem Wegfall von PRINZ ist das die einzige reine Quelle dieser Rubrik. Nicht
 
 | ID | Quelle | Adresse | Besonderheiten | Prüfstand |
 |---|---|---|---|---|
-| `museumsufer` | Museumsufer Frankfurt | `https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/` | Eine Seite, ca. 45 Ausstellungen mit Laufzeit. Häuser außerhalb Frankfurts filtern. Laufzeit mit dem Wochenende abgleichen. 27.11.: 36.399 Zeichen, vollständig, 43 Ausstellungen, **unsortiert** – würde die Seite gekürzt, gälte sie als `unvollstaendig`. Nur Fakten und eigene Worte, keine Texte, Bilder oder Gestaltung. | Impressum und robots.txt geprüft 27.11. (unten), **vorerst beibehalten** |
+| `museumsufer` | Museumsufer Frankfurt | `https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/` | Eine Seite, ca. 45 Ausstellungen mit Laufzeit. Häuser außerhalb Frankfurts filtern. Laufzeit mit dem Wochenende abgleichen. 27.11.: 36.399 Zeichen, vollständig, 43 Ausstellungen, **unsortiert** – würde die Seite gekürzt, gälte sie als `unvollstaendig`. Nur Fakten und eigene Worte, keine Texte, Bilder oder Gestaltung. | Impressum und robots.txt geprüft 27.11. (unten), **beibehalten** (Entscheidung 29.11., unten) |
 
 **Museumsufer, Impressum „Rechtlicher Hinweis“** (`https://www.museumsufer.de/de/impressum/`, 27.11.): Die auf der Website wiedergegebenen Texte, Bilder **und sonstigen Inhalte** sowie Layout und Design sind urheberrechtlich geschützt und dürfen ohne Zustimmung nur zu rein privaten Zwecken verwendet werden; öffentliche Wiedergabe oder Veränderung der Inhalte ist unzulässig. Zu automatischem Abruf, Text- und Data-Mining, Datenbanknutzung oder Verlinken wurde keine Klausel gefunden. Entscheidung: beibehalten, weil die Klausel Texte und Bilder nennt und nur Fakten und eigene Worte übernommen werden. Ob „sonstige Inhalte“ auch die Ausstellungsangaben erfasst, ist rechtlich nicht geprüft.
 
 **Museumsufer, robots.txt** (27.11., sinngemäß wiedergegeben): `ClaudeBot`, `anthropic-ai` und `Claude-Web` sind vollständig gesperrt; `Claude-User` ist nicht genannt und fällt unter `*` mit `Allow: /`. Inhaltssignal: `search=yes, ai-train=no, use=reference`; zu `ai-input` (darunter RAG/Grounding) weder Ja noch Nein; `use=reference` wird laut Helfer nicht erklärt. Die Datei bezeichnet Einschränkungen als Rechtevorbehalt nach Art. 4 der EU-Richtlinie 2019/790. Anders als bei `hr` gibt es keine ausdrückliche Ausnahme. **Entscheidung 27.11.:** vorerst behalten, nur Fakten. Keine rechtliche Prüfung.
+
+**Museumsufer, Entscheidung des Projektinhabers (29.11.):** Die Quelle wird genutzt, das Restrisiko wird bewusst in Kauf genommen.
+
+1. Übernommen werden nur Angaben zu Ausstellungen Dritter, die grundsätzlich auch anderswo zu finden sind; keine eigenen Inhalte des Anbieters.
+2. Angaben von dort werden an der jeweiligen Stelle mit dem Link zur Quelle versehen (`DATENFORMAT.md`).
+3. Begründung des Projektinhabers: Es handelt sich nicht um eigene Inhalte des Anbieters; der durchgehende Link zeigt guten Willen und keine böse Absicht, falls es doch einmal zu Problemen kommt.
+
+Nicht rechtlich geprüft. Ein Quellenlink ersetzt keine Zustimmung; auch eine Sammlung von Angaben Dritter kann geschützt sein (Datenbankrecht, Anwendbarkeit hier ungeprüft; Einschätzung aus Vorwissen).
 
 ## Sonstige Veranstaltungen (Feste, Märkte, Kulinarik)
 
@@ -126,7 +134,7 @@ Seit dem Wegfall von PRINZ ist das die einzige reine Quelle dieser Rubrik. Nicht
 | Eventim | nicht verwenden (27.11.): nicht prüfbar |
 | visitfrankfurt (`visitfrankfurt.travel`) | gestrichen 27.11.: Impressum beschränkt Vervielfältigung und Veröffentlichung aller Website-Daten |
 | Reservix, auch `diekaes.reservix.de` | nicht nutzbar (27.11.): Abruf mit HTTP 403 abgelehnt |
-| Nicht nutzbar im Test 21.11. | Website der Käs als Programmquelle (nur Bilder; die Nutzung oben ist davon ausgenommen), Tigerpalast, Fritz Rémond, HfMDK, Dom-Konzertseite, frankfurt.de-Kalender, Schirn-Seite, meinestadt.de, kindaling.de, mvp.de |
+| Nicht nutzbar im Test 21.11. | Website der Käs als Programmquelle (nur Bilder; die Nutzung oben ist davon ausgenommen), Tigerpalast, Fritz Rémond, HfMDK, Dom-Konzertseite, frankfurt.de-Kalender, meinestadt.de, kindaling.de, mvp.de |
 
 ## Bewusst offene Lücken
 
@@ -136,8 +144,31 @@ Kirchenmusik/Chor · Musical · Stand-up-Reihen an wechselnden Orten
 
 Aufgabe vom 27.11.2026. Vor einer Aufnahme: Freigabe, robots.txt und Rechtsseiten prüfen, Lesbarkeit testen.
 
-- **Möglicher Ersatz für `museumsufer`**, die Häuser direkt: Städel, Schirn, Liebieghaus, MMK, Historisches Museum. Hinweis: Die Schirn-Seite war im Test am 21.11. nicht nutzbar.
+- **Museen direkt** (Städel, Schirn, Liebieghaus, MMK, Historisches Museum): am 29.11. geprüft, Befund unten. Sie ersetzen `museumsufer` nicht. Ob die vier lesbaren Häuser als Ergänzung dazukommen, ist **offen**.
 - **Zurückgestellt: Ensemble Modern** (`ensemble-modern.com`, Monatsseiten gut lesbar; an den geprüften Wochenenden 4.–20.12. kein Konzert in Frankfurt, nur ein Probenbesuch).
+
+### Prüfung der Museen (29.11.)
+
+Die Befunde stammen aus der Wiedergabe des Abrufhelfers. Keine rechtliche Prüfung. In den vier Impressen mit Rechtstext wurde nichts zu automatischem Abruf, KI, Text- und Data-Mining, Datenbanken, Verlinken oder privater Nutzung gefunden. Auf den gelesenen Seiten war kein Link zu Nutzungsbedingungen zu finden. Datenschutzseiten, Hausordnungen und Bildnachweise sind ungelesen.
+
+| Haus | robots.txt | Impressum | Ausstellungsliste |
+|---|---|---|---|
+| Städel | `*`: nur `/admin/` gesperrt | nur Copyright-Vermerk, „Alle Rechte vorbehalten“ | `https://www.staedelmuseum.de/de/ausstellungen-programm`: als Text lesbar, Beginn und Ende mit Jahr. Schalter „Aktuell/Vorschau“ und „Gesamtes Programm“ ungeprüft |
+| Schirn | `*`: nur `/wp-admin/`; nennt `llms.txt` (darin keine Bedingungen und keine Aufforderungen) | nur ©-Vermerk unter „Corporate Design“; Seite enthält Platzhaltertext | **Startseite** `https://www.schirn.de/`: Ende mit Jahr, ohne Beginn; auf `/programm/` fehlt das Jahr. Kein Ort je Ausstellung (`llms.txt`: derzeit Bockenheim). Eine Außenpräsentation ohne Laufzeit |
+| Liebieghaus | nur Gruppe `*` mit `Crawl-delay: 10`; genutzte Pfade nicht gesperrt (Datei sinngemäß wiedergegeben) | nur Copyright-Vermerk, verweist auf das Städel-Impressum | `https://www.liebieghaus.de/de/ausstellungen`: als Text lesbar, Beginn und Ende mit Jahr |
+| MMK (`mmk.art`) | keine (404) | Adresse liefert nur Navigation und Kontakt, **kein Rechtstext lesbar** | Startseite und `/de/exhibitions` nur ca. 500 Zeichen: **nicht lesbar** |
+| Historisches Museum | keine (404, mit und ohne `www`) | nur „Alle Rechte vorbehalten“ | `https://historisches-museum-frankfurt.de/en/program/exhibitions`: 14 Einträge, Enddatum als JJ-MM-TT oder ohne Laufzeit. Deutsche Liste laut Sprachschalter `https://historisches-museum-frankfurt.de/de/aktuelles-programm/ausstellungen`, **noch nicht abgerufen** |
+
+**Abdeckung:** In den Testdaten (27.–29.11.) stammen 9 von 37 Ausstellungen aus diesen fünf Häusern; ohne MMK höchstens 7.
+
+**Abweichungen** (`museumsufer` am 27.11., Häuser am 29.11.; welche Angabe stimmt, ist ungeklärt):
+
+| Ausstellung | Ende laut `museumsufer` | Ende laut Haus |
+|---|---|---|
+| Die Welt im Geld | 03.03.2027 | 31.01.2027 |
+| Bühne frei für Athena | 11.07.2027 | 25.07.2027 |
+
+Bei den übrigen 5 vergleichbaren Ausstellungen stimmte das Enddatum.
 
 ## Beobachtungen aus dem Testlauf
 
