@@ -17,7 +17,7 @@ Stand: 29.11.2026
 
 ## Nächster Schritt
 
-**1. Deutsche Liste des Historischen Museums prüfen** (Adresse in `QUELLEN.md`): 1 Abruf, eigene Freigabe nötig (das Kontingent von 22 ist verbraucht).
+**1. Schritt 5** (Dashboard-Entwürfe, Bilder, Tagesfilter). Plan zuerst vorstellen.
 
 **2. Terminiert, ca. 9.–11.12.2026: Nachtest Abgleich mit der Alten Oper** für dasselbe Wochenende. Eigene Freigabe (geschätzt 2–4 Abrufe). Eine automatische Erinnerung gibt es nicht.
 
@@ -25,15 +25,14 @@ Stand: 29.11.2026
 - Ob 9.–11.12. früh bzw. spät genug ist, ist geschätzt, nicht belegt.
 - Vor `hr`-Abrufen die Programmversion prüfen (freigegeben: 2.1.330).
 
-**Danach:** Schritt 5 (Dashboard-Entwürfe, Bilder, Tagesfilter).
 
 ## Prüfung Museumsufer-Ersatz (29.11.2026)
 
-Freigegeben: höchstens 22 Seitenabrufe und 3 Suchen, Schirn als Ausnahme von „Ausgeschlossen“. Verbraucht: 22 Abrufe, 2 Suchen, keine Ablehnung (403). Abrufe über den Helfer `web-fetch`, Programmversion 2.1.330. Einzelheiten je Haus in `QUELLEN.md`.
+Freigegeben: höchstens 22 Seitenabrufe und 3 Suchen, Schirn als Ausnahme von „Ausgeschlossen“. Verbraucht: 22 Abrufe, 2 Suchen, keine Ablehnung (403). Danach 1 weiterer freigegebener Abruf (deutsche Liste Historisches Museum), zusammen 23. Abrufe über den Helfer `web-fetch`, Programmversion 2.1.330. Einzelheiten je Haus in `QUELLEN.md`.
 
 | Punkt | Ergebnis |
 |---|---|
-| Lesbar | Städel, Schirn (über die Startseite), Liebieghaus, Historisches Museum (englische Liste; deutsche noch nicht abgerufen) |
+| Lesbar | Städel, Schirn (über die Startseite), Liebieghaus, Historisches Museum (deutsche Liste nachgeprüft: lesbar, 15 Einträge; „Damals 1410“ fehlte darin) |
 | Nicht lesbar | MMK |
 | Ersatz | **Nein:** höchstens 7 von 37 Ausstellungen der Testdaten abgedeckt |
 | Abweichungen | zwei Enddaten anders als bei `museumsufer` |
@@ -48,7 +47,7 @@ Freigegeben: höchstens 22 Seitenabrufe und 3 Suchen, Schirn als Ausnahme von �
 
 **Von Claude ergänzt, noch nicht ausdrücklich bestätigt** (`RECHERCHE.md` Abschnitte 7 und 8):
 
-- Auch Inhaltsstichworte aus der Liste von `museumsufer` dienen nicht als Grundlage der Kurzbeschreibung, und es wird kein Vorwissen verwendet; ohne Belegtes bleibt sie leer.
+- Auch Inhaltsstichworte aus der Liste von `museumsufer` dienen nicht als Grundlage der Kurzbeschreibung, und es wird kein Vorwissen verwendet. (Dass die Beschreibung ohne vorhandene Information leer bleiben kann, hat der Projektinhaber am 29.11. bestätigt: Der Titel ist oft aussagekräftig genug.)
 - Zusammenführen: gleiches Haus und Titel; Link zum Museum; bei Abweichung gilt das Haus; Fehlendes aus `museumsufer`.
 - Einträge, die nur bei `museumsufer` stehen, bleiben. Dauerausstellungen aus den Hauslisten werden nicht aufgenommen. Ohne Ortsangabe gilt der Hausname als Standard-Ort.
 

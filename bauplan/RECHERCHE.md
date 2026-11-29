@@ -174,7 +174,7 @@ Die Alte Oper ist Spielstätte vieler Anbieter (`museumsgesellschaft`, `proarte`
   - **Dauerausstellungen und Sammlungspräsentationen** ohne Laufzeit aus den Hauslisten nicht aufnehmen.
   - **Ort ohne Angabe in der Hausliste:** Ort aus `museumsufer`, sonst als Standard-Ort der Name des Hauses (Schirn: „Schirn Kunsthalle Frankfurt“). Nennt die Liste ein anderes Haus oder einen anderen Ort, gilt dieser; Verweise auf Ausstellungen eines anderen Museums nicht dem Haus zuordnen.
   - **Jahr:** Daten ohne Jahr nicht verwenden. Zweistellige Jahre wie „28.02.27“ sind 2027; bei Schreibweisen mit Bindestrich (`27-01-31`, englische Seite) ist die Reihenfolge Jahr-Monat-Tag eine Annahme, deshalb nicht verwenden, wenn eine deutsche Angabe vorliegt.
-  - **`historischesmuseum`:** Die deutsche Liste ist noch nicht abgerufen. Ist sie nicht lesbar: Quellenfehler, die Angaben aus `museumsufer` gelten; keine Ersatzadresse ausprobieren.
+  - **`historischesmuseum`:** deutsche Liste (am 29.11. einmal gelesen). Die Einträge unter „Vorschau“ sind kommend. Die Liste war nicht deckungsgleich mit der Startseite (`QUELLEN.md`): Fehlt dort etwas, gilt die Regel „Nur bei `museumsufer`“. Keine Ersatzadresse ausprobieren.
   - **Ausfall:** Fehlt eine Hausliste, gelten die Angaben aus `museumsufer` (Quellenfehler eintragen). Fehlt `museumsufer`, werden die Hauslisten trotzdem verwendet.
 - **Unklare Fälle** (Rubrik, Zielgruppe oder Datum nicht erkennbar): weglassen und im Protokoll vermerken.
 
