@@ -1,6 +1,6 @@
 # STATUS – Wochenend-Dashboard Frankfurt
 
-Stand: 27.11.2026
+Stand: 29.11.2026
 
 ## Aktueller Stand
 
@@ -9,56 +9,45 @@ Stand: 27.11.2026
 - Vorhanden: `CLAUDE.md`, `steuerung.json`, `.gitignore` und in `bauplan/`: `BRIEFING.md`, `STATUS.md`, `PRUEFUNGEN.md`, `QUELLEN.md`, `FESTE.md`, `DATENFORMAT.md`, `KAES_PROGRAMM.md`, `RECHERCHE.md`.
 - Wo `PRUEFUNGEN.md`, `QUELLEN.md`, `RECHERCHE.md`, `DATENFORMAT.md` oder `FESTE.md` vom Briefing abweichen (Quellen, Regeln, Obergrenzen), gelten die neueren Dateien. Das Briefing bleibt unverändert.
 - Testrecherche für den 27.–29.11.2026 vorhanden: `daten/wochenende.js` (66 Einträge, 5 Tipps), `daten/protokoll.md`, `daten/feste_termine.json`.
+- Klassik-Test für den 11.–13.12.2026 liegt nur lokal (nicht im Repo): `_backup/test_klassik_2026-12-11.js` und `_backup/test_klassik_2026-12-11_protokoll.md`.
 
 ## Letzter abgeschlossener Schritt
 
-**Schritt 4** (Testrecherche, Kontingent, Auswertung) und danach, ebenfalls am 27.11.: Rückmeldungen umgesetzt, `hr` über `offset` gelöst, Klassikquellen gesichtet (Stufe 1 und 2) und mit Regeln aufgenommen, alle Auslegungen bestätigt. Push-Stand zeigt `git status -sb`.
+**Test des Klassik-Blocks (Block A) für Fr 11. – So 13.12.2026** am 29.11. (Ergebnis unten), danach fünf Regeln in `RECHERCHE.md` ergänzt. Push-Stand zeigt `git status -sb`.
 
 ## Nächster Schritt
 
-**In einer neuen Sitzung: Test nur des Klassik-Blocks (Block A) für das Wochenende Fr 11. – So 13.12.2026.**
-**Plan und Abrufgrenze sind noch freizugeben:** In der neuen Sitzung zuerst vorstellen, Webabrufe erst nach Zustimmung.
+**1. Museumsufer-Ersatz prüfen:** Städel, Schirn, Liebieghaus, MMK, Historisches Museum direkt ansehen (robots.txt, Rechtsseiten, Lesbarkeit der Ausstellungsliste). Hinweis: Die Schirn-Seite war im Test am 21.11. nicht nutzbar.
+**Plan und Abrufgrenze sind noch nicht erstellt:** zuerst vorstellen, Webabrufe erst nach Zustimmung.
 
-### Ziel
+**2. Terminiert, ca. 9.–11.12.2026: Nachtest Abgleich mit der Alten Oper** für dasselbe Wochenende. Eigene Freigabe (geschätzt 2–4 Abrufe). Eine automatische Erinnerung gibt es nicht.
 
-Erproben, ob die Klassik-Regeln aus `RECHERCHE.md` funktionieren und ob das Wochenende mehrere Klassik-Treffer liefert.
+- Zu prüfen: Deckt die Alte-Oper-Liste das Wochenende ab (letzter Termin nach dem 13.12.)? Zusammenführen nach `RECHERCHE.md` Abschnitt 4; `proarte` mit Ortsbeleg; neue Ausverkauft-Kennzeichen. Vergleich mit der lokalen Testdatei.
+- Ob 9.–11.12. früh bzw. spät genug ist, ist geschätzt, nicht belegt.
+- Vor `hr`-Abrufen die Programmversion prüfen (freigegeben: 2.1.330).
 
-### Wichtig: Zeitpunkt
+**Danach:** Schritt 5 (Dashboard-Entwürfe, Bilder, Tagesfilter).
 
-Die Alte Oper zeigt nur ca. 10 Termine (am 27.11. nur bis 3.12.). **Je früher der Test läuft, desto eher reicht ihre Liste nicht bis zum 13.12.** Dann lässt sich der **Abgleich nicht prüfen**: Das Protokoll muss „abgedeckt: nein“ melden, und `proarte` entfällt mangels Ortsbeleg. Vollständig prüfbar ist der Abgleich voraussichtlich erst kurz vor dem Wochenende (geschätzt ab ca. 9.–11.12., nicht belegt). In der neuen Sitzung zuerst entscheiden: jetzt testen (Anbieterregeln und Detailseiten) oder kurz vor dem Wochenende (alles).
+## Ergebnis Klassik-Test (29.11.2026)
 
-### Ablauf
+13 von höchstens 17 Seitenabrufen, keine Suchen, keine Ablehnung; 4 Detailseiten. Abrufe über den Helfer `web-fetch`. Programmversion laut Umgebung der Sitzung 2.1.330. (`claude --version` im Terminal nennt 2.1.138: eine andere Installation, mit der die Sitzung nicht läuft.)
 
-1. `git pull`, diese Datei, `RECHERCHE.md` (Abschnitte 3, 4, 7–10), `QUELLEN.md`, `DATENFORMAT.md` lesen.
-2. Lokal prüfen, ob die Programmversion noch die für `hr` freigegebene ist (2.1.330). Andere Version: `hr` erst nach erneutem Beleg der Kennung, sonst auslassen.
-3. Nutzung ablesen, nur in `_backup/verbrauch.md` notieren (davor und danach).
-4. Erst alle Listen lesen, dann Abgleich, dann Detailseiten.
-5. **Ergebnis nur nach `_backup/test_klassik_2026-12-11.js`** (Format wie `wochenende.js`, nur lokal). `daten/` bleibt unverändert, die Testdaten vom 27.–29.11. werden für Schritt 5 gebraucht. Das weicht für diesen Test von `RECHERCHE.md` ab.
-6. Ergebnis, Abweichungen und Regelvorschläge vorstellen. Bauplan erst nach Zustimmung ändern, dann `STATUS.md` aktualisieren, committen; Push nach Rückfrage.
-
-### Abrufgrenze (Vorschlag): höchstens 17 Seitenabrufe, keine Suchen
-
-| Zweck | Abrufe |
+| Punkt | Ergebnis |
 |---|---|
-| `hr`: robots.txt und Monatsseite Dezember mit `offset=79814` | 2 |
-| `hr`: Nachlesen, nur falls nötig | bis 2 |
-| Listen: `alteoper`, `museumsgesellschaft`, `proarte`, `bachkonzerte`, `drhochs` (`202612`), `buergerstiftung`, `oper` (`?datum=2026-12`) | 7 |
-| Detailseiten (`museumsgesellschaft`, `drhochs`) | bis 6 (von 8; 2 sind für die Komödie reserviert, die hier nicht läuft) |
-| **zusammen** | **höchstens 17** |
+| Klassik | **4:** Preisträgerkonzert (`drhochs`, Fr 17:00), Mahler 2 (`hr`, Fr 20:00), 4. Sinfoniekonzert (So 11:00) und Weihnachts-Chorkonzert (So 19:30), beide Alte Oper. Samstag: keiner |
+| Oper | 2: Le roi Arthus (Sa), Un ballo in maschera (So) |
+| Alte Oper | Liste (10 Termine) nur bis 3.12., Wochenende nicht abgedeckt; **Abgleich nicht prüfbar** |
+| Prüfsteine | 1–3 und 5 erfüllt; 4 (Gregory Porter fehlt) erfüllt, aber wenig aussagekräftig; 6 erfüllt, soweit ohne Abgleich prüfbar; 7: vier Treffer |
+| `hr` | robots.txt unverändert günstig; ein Abruf mit `offset=79814` genügte. Dezember: 8 Konzerte gezählt (am 27.11. 9 notiert, Ursache unklar); jeder Tages-Link hat einen Eintrag |
+| Stichproben | Der Projektinhaber hat die Seiten zum 4. Sinfoniekonzert und zum Preisträgerkonzert gesichtet: Angaben stimmen überein. Übrige Einträge nicht am Original geprüft |
 
-Nur mit dem geprüften Web-Abruf (auch über den Helfer `web-fetch`); gesperrte Pfade tabu.
+**Beschlossen am 29.11. (alle fünf Vorschläge, eingebaut in `RECHERCHE.md`):**
 
-### Prüfsteine (aus der Sichtung am 27.11.; Programme können sich seitdem ändern)
-
-1. `hr`: „Mahler 2“, Fr 11.12. 20:00, Alte Oper, ist dabei; das Konzert in Erbach (13.12.) nicht.
-2. `drhochs`: Preisträgerkonzert, 11.12. 17:00, Ort „Clara Schumann Saal“.
-3. `museumsgesellschaft`: 4. Sinfoniekonzert, So 13.12., Ort „Alte Oper“, Uhrzeit aus Abgleich oder Detailseite.
-4. `proarte`: Gregory Porter (12.12., ausverkauft, kein Klassik) fehlt.
-5. `bachkonzerte` und `buergerstiftung`: nach der Sichtung kein Termin an diesem Wochenende.
-6. Kein Eintrag ohne belegten Ort; höchstens 6 Detailseiten; Alte-Oper-Abdeckung protokolliert; Abgleichfälle einzeln benannt.
-7. Zahl der Klassik-Treffer (Ziel: mehrere).
-
-**Danach (Reihenfolge laut Prioritäten):** Museumsufer-Ersatz, dann Schritt 5 (Dashboard-Entwürfe, Bilder, Tagesfilter).
+1. `drhochs`: Preisträgerkonzerte von Wettbewerben für klassische Instrumente → `klassik`, sofern die Seite keine andere Gattung nennt (bewusste Annahme).
+2. Sinfoniekonzerte: Uhrzeit nach der Alten Oper zuerst aus dem `oper`-Spielplan, erst dann Detailseite.
+3. Familienkonzerte als Kinderangebot weglassen und protokollieren. Das ersetzt bei Auslegung 1 (unten) den Teil, nach dem ein Familienkonzert mit Ortsbeleg möglich wäre.
+4. Streams weglassen und protokollieren.
+5. `hr`: als Titel nur den Konzerttitel, ohne Reihenzeile.
 
 ## hr-Prüfung (27.11.2026, 8 Abrufe, alle freigegeben und verbraucht)
 
@@ -232,8 +221,8 @@ Die temporären Käs-PDFs und der daraus ausgelesene Text wurden am 27.11.2026 i
 
 Webabrufe vorher freigeben lassen. Einzelheiten in `QUELLEN.md` („Vorgemerkte Kandidaten“); die geprüften Kandidaten stehen bisher nur hier.
 
-1. Klassikquellen: erledigt (Test des Abgleichs steht aus).
-2. Städel, Schirn, Liebieghaus, MMK, Historisches Museum direkt prüfen, als möglichen Ersatz für `museumsufer` – nach der Klassik.
+1. Klassikquellen: erledigt; Block A am 29.11. getestet. Der Nachtest des Abgleichs steht aus (siehe „Nächster Schritt“).
+2. Städel, Schirn, Liebieghaus, MMK, Historisches Museum direkt prüfen, als möglichen Ersatz für `museumsufer` – jetzt an der Reihe.
 
 ## Offene Fragen und bekannte Probleme
 
@@ -241,7 +230,9 @@ Webabrufe vorher freigeben lassen. Einzelheiten in `QUELLEN.md` („Vorgemerkte 
 - Die Käs: Hefte zeigen keine späteren Absagen oder Zusatztermine; `/aktuelles/` nannte am 27.11. nur Verschiebungen. Einzel-Links nicht bekannt. Impressum schränkt die Übernahme eigener Texte und Bilder ein. Einige Termine `unklar` oder „nur Übersicht“.
 - `FESTE.md`: Zeiträume stammen aus Vorwissen. Gespeicherte Festtermine zeigen spätere Absagen nicht.
 - Feste: Die Suche liefert Titel, Adressen und eine gemeinsame Zusammenfassung; die Zuordnung zu einem Treffer gelingt oft nur über den Titel.
-- Klassik dünn: am Testwochenende nur 1 Eintrag (`hr`); das zweite Konzert war ausverkauft.
+- Klassik: am ersten Testwochenende (27.–29.11., ohne die neuen Anbieter) nur 1 Eintrag; im Klassik-Test für den 11.–13.12. 4 Einträge. Ein einzelnes Adventswochenende sagt wenig über andere Wochen.
+- `proarte`: Am 29.11. nannte die Liste bei einem Termin den Ort in der Programmzeile („in der Alten Oper“, beim ausverkauften Konzert am 12.12.). Die Regel (Ort nur über den Abgleich) ist unverändert; im Nachtest darauf achten.
+- `drhochs`: „Song meets Scene“ ließ sich erst auf der Detailseite als Kurs erkennen (kostet eine Detailseite).
 - `hr`: Regel mit `offset` eingebaut, Dauerhaftigkeit in der Testphase prüfen; `hr` liefert an den Dezember-Wochenenden nach der Monatsliste nur etwa ein Frankfurter Konzert.
 - Die geänderten Regeln sind noch in keinem ganzen Lauf erprobt (auch Komödie-Detailseite nur einmal).
 - Abrufe über den Helfer: Angaben gehen durch eine Zwischenstation; ob er in der Cloud verfügbar ist, ist offen.

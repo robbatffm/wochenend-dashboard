@@ -1,6 +1,6 @@
 # RECHERCHE – Anweisung für den wöchentlichen Lauf
 
-Stand: 27.11.2026 · Einmal von Hand erprobt (Schritt 4, lokal, Abrufe über den Helfer `web-fetch`), danach angepasst. Die `hr`-Regel mit `offset` wurde an zwei Monatsseiten an einem Tag getestet; das Nachlesen ist ungetestet. Die geänderten Regeln sind noch nicht in einem ganzen Lauf erprobt; das gilt besonders für die Klassik-Anbieter und den Abgleich mit der Alten Oper.
+Stand: 29.11.2026 · Einmal von Hand erprobt (Schritt 4, lokal, Abrufe über den Helfer `web-fetch`), danach angepasst. Am 29.11. wurde nur Block A getestet (Wochenende 11.–13.12.), danach erneut angepasst. Die `hr`-Regel mit `offset` wurde an zwei Tagen getestet; das Nachlesen ist ungetestet. Der **Abgleich mit der Alten Oper ist noch nicht erprobt**, die Regeln für `proarte` damit nur teilweise. Die geänderten Regeln sind noch nicht in einem ganzen Lauf erprobt.
 
 **Auftrag:** Zeige, was am kommenden Wochenende (Freitag bis Sonntag) in **Frankfurt am Main** los ist, aus festen Quellen. Vollständigkeit für ganz Frankfurt ist nicht das Ziel.
 
@@ -59,7 +59,7 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 - **Gekürzte Seiten:** Nur wörtlich gelieferten Inhalt verwenden, **nie** zusammengefasste Teile. Ist die Liste zeitlich sortiert und reicht der wörtliche Teil über das Wochenende hinaus, gilt die Quelle als vollständig, sonst Quellenfehler `unvollstaendig`. Bei unsortierten Listen: `unvollstaendig`.
 - **Detailseiten** nur in diesen Fällen, zusammen **höchstens 8 je Lauf**:
   - a) Komödie, immer (Abschnitt 7). **2 Abrufe bleiben für sie reserviert**, bis sie erledigt ist.
-  - b) `museumsgesellschaft`, wenn nach dem Abgleich die Uhrzeit fehlt oder (außer bei Sinfoniekonzerten) der Ort.
+  - b) `museumsgesellschaft`, wenn nach dem Abgleich (bei Sinfoniekonzerten auch nach dem Blick in den `oper`-Spielplan) die Uhrzeit fehlt oder (außer bei Sinfoniekonzerten) der Ort.
   - c) `drhochs`, für Ort und Gattung jedes Wochenend-Konzerts, bei dem das nach dem Abgleich offen ist.
   - d) sonst nur, wenn Name oder Link fehlen.
   - Reicht die Zahl nicht: Reihenfolge b, c, d; dabei Orchester- und Kammermusik zuerst. Nicht Belegtes nach den Regeln weglassen und im Protokoll nennen. Die Zahl der Detailseiten ins Protokoll.
@@ -88,6 +88,7 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 3. **Nachlesen** (Abweichung von „jede Seite höchstens einmal“): Beginnt der Teil mitten in der Liste, einmal mit `offset=60000`. Fehlt das Ende, einmal mit dem Wert weiterlesen, den das Werkzeug nennt. Höchstens **3 Abrufe je Monatsseite** (ohne `robots.txt`). Danach Quellenfehler `unvollstaendig`. Zusammengefasste Teile nie verwenden.
 4. Das Jahr ergibt sich aus der Monatsadresse (die Einträge nennen es nicht). Nur Konzerte in Frankfurt. Ein Eintrag der Liste je Termin: gleiche Konzerte des Wochenendes zu einem Eintrag mit mehreren `termine` zusammenfassen. „Konzert Verschoben!“: weglassen, außer ein neuer Termin ist genannt. Vergangene Termine des Monats stehen weiter in der Liste.
 5. Links aus der Liste übernehmen. Ins Protokoll: verwendeter `offset`, Zahl der Abrufe und der gelesenen Monatskonzerte.
+6. **Titel:** Die Liste kann Konzerttitel und Reihenzeile zusammen liefern. Als `titel` nur den Konzerttitel übernehmen (Beispiel: „Mahler 2“ ohne „Große Reihe Mahler – Aufbruch ins Unerhörte“).
 
 ### Klassik: Abgleich mit der Alten Oper
 
@@ -101,7 +102,7 @@ Die Alte Oper ist Spielstätte vieler Anbieter (`museumsgesellschaft`, `proarte`
 
 ### Klassik: Regeln je Anbieter
 
-- **`museumsgesellschaft`:** Jahr aus der Saison. **Sinfoniekonzerte** (die großen Orchesterkonzerte): `ort` = „Alte Oper“, sofern die Liste nichts anderes nennt (Erfahrung des Projektinhabers, nicht aus der Liste belegt). **Kammermusik und alle anderen Formate:** Ort nicht annehmen, sondern durch Abgleich oder Detailseite belegen, sonst weglassen. **Uhrzeit:** zuerst aus dem Abgleich; nur wenn das nicht gelingt, Detailseite. Bleibt sie unbekannt: `null`.
+- **`museumsgesellschaft`:** Jahr aus der Saison. **Sinfoniekonzerte** (die großen Orchesterkonzerte): `ort` = „Alte Oper“, sofern die Liste nichts anderes nennt (Erfahrung des Projektinhabers, nicht aus der Liste belegt). **Kammermusik und alle anderen Formate:** Ort nicht annehmen, sondern durch Abgleich oder Detailseite belegen, sonst weglassen. **Uhrzeit:** zuerst aus dem Abgleich mit der Alten Oper; bei Sinfoniekonzerten danach aus dem Spielplan der Oper (`oper`, wird in Block A ohnehin gelesen; gleiches Datum und gleiche Nummer des Sinfoniekonzerts); nur wenn beides nicht gelingt, Detailseite. Bleibt sie unbekannt: `null`. Stammt die Uhrzeit aus dem `oper`-Spielplan: ein Eintrag, Link der Museums-Gesellschaft, beide Quellen in `quellen`.
 - **`proarte`:** Die Liste nennt **weder Jahr noch Ort** und ist nicht ganz sortiert: vollständig lesen. **Ort und Jahr nur durch den Abgleich mit der Alten Oper belegen** (Detailseiten nennen laut Test keinen Ort). Ohne Treffer beim Abgleich weglassen und als „Ort nicht belegt“ protokollieren, auch wenn die Alte-Oper-Liste den Tag nicht abdeckt. Nicht-Klassisches (z. B. Jazz, Crossover) → `konzerte`.
 - **`bachkonzerte`:** **ein Abruf** der Startseite (beide Listenblöcke; vergangene Konzerte ohne Datum ignorieren). Die Liste nennt keine Stadt. Spielstätten in der Alten Oper gelten als Frankfurt. **„Casals Forum“ weglassen:** Auf den geprüften Seiten ist kein Frankfurter Ort belegt (nach Vorwissen liegt es in Kronberg). Andere Spielstätten nur, wenn Frankfurt belegt ist.
 - **`drhochs`:** Monatsseite (bei Monatswechsel beide). **Datum im US-Format Monat/Tag/Jahr.** Die Liste nennt keinen Ort, und **das Konservatorium darf nicht als Standard-Ort angenommen werden** (Gegenbeispiel: ein Konzert in der Kirche St. Bernhard). Ort je Konzert über die Detailseite belegen:
@@ -109,6 +110,7 @@ Die Alte Oper ist Spielstätte vieler Anbieter (`museumsgesellschaft`, `proarte`
   - andere Spielstätte mit Frankfurter Adresse → diese; außerhalb Frankfurts oder ohne Ortsangabe → weglassen.
   - **Konzerte von Studierenden gehören dazu** (Vortragsabende, Klassenabende, Preisträgerkonzerte, Ensembles und Orchester). Nicht: Wettbewerbe, Workshops, Symposien, Informationsveranstaltungen, nur Internes sowie als „ABGESAGT“ oder „ENTFÄLLT“ Markiertes. Was schon am Titel ausscheidet, nicht abrufen.
   - **Rubrik nach Gattung:** Klassik einschließlich Alter Musik, Chor und Neuer Musik → `klassik`; Jazz, Pop und anderes → `konzerte`; Gattung auch auf der Detailseite nicht erkennbar → weglassen.
+  - **Ausnahme Preisträgerkonzerte:** Preisträgerkonzerte von Wettbewerben für klassische Instrumente (z. B. Klavier) → `klassik`, sofern die Seite keine andere Gattung nennt. Das ist eine bewusste Annahme (Entscheidung 29.11.). Der Wettbewerb selbst bleibt ausgeschlossen.
 
 ## 5. Die Käs
 
@@ -142,6 +144,8 @@ Die Alte Oper ist Spielstätte vieler Anbieter (`museumsgesellschaft`, `proarte`
 - Abgesagtes; Verschobenes nur mit neuem Datum.
 - **Ausverkauftes**, wenn die Quelle es so kennzeichnet. Bei mehreren Terminen nur die ausverkauften Termine; sind alle ausverkauft, entfällt der Eintrag. „Restkarten“ ist nicht ausverkauft. Weggelassenes im Protokoll nennen; es zählt nicht für „Auszug“.
 - Workshops, Führungen, Kinderangebote, Einführungen u. Ä.
+- **Familienkonzerte:** gelten als Kinderangebot. Keine Detailseite abrufen; im Protokoll nennen.
+- **Streams** und andere reine Online-Angebote; im Protokoll nennen.
 - Bei Festen: gewöhnliche Wochenmärkte und Sport.
 
 **Einordnen:**
