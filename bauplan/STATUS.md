@@ -13,11 +13,11 @@ Stand: 29.11.2026
 
 ## Letzter abgeschlossener Schritt
 
-**Prüfung der fünf Museen als Ersatz für `museumsufer`** am 29.11. (Ergebnis unten) und Entscheidung zu `museumsufer`. Davor am selben Tag: Test des Klassik-Blocks. Push-Stand zeigt `git status -sb`.
+**Vier Museen als Ergänzung zu `museumsufer` aufgenommen** am 29.11. (nach der Prüfung, Ergebnis unten): `staedel`, `schirn`, `liebieghaus`, `historischesmuseum`. Nur die Regeln sind eingebaut; nichts davon ist erprobt, die Testdaten sind unverändert. Davor am selben Tag: Test des Klassik-Blocks. Push-Stand zeigt `git status -sb`.
 
 ## Nächster Schritt
 
-**1. Entscheiden:** Kommen Städel, Schirn, Liebieghaus und Historisches Museum zusätzlich zu `museumsufer` dazu (4 Abrufe mehr je Lauf; bei Abweichung gilt die Angabe des Hauses)? Vorschlag von Claude: ja. Bis dahin keine Änderung an der Quellentabelle und am Ablauf.
+**1. Deutsche Liste des Historischen Museums prüfen** (Adresse in `QUELLEN.md`): 1 Abruf, eigene Freigabe nötig (das Kontingent von 22 ist verbraucht).
 
 **2. Terminiert, ca. 9.–11.12.2026: Nachtest Abgleich mit der Alten Oper** für dasselbe Wochenende. Eigene Freigabe (geschätzt 2–4 Abrufe). Eine automatische Erinnerung gibt es nicht.
 
@@ -40,6 +40,19 @@ Freigegeben: höchstens 22 Seitenabrufe und 3 Suchen, Schirn als Ausnahme von �
 | Ablauf-Abweichung | Beim Historischen Museum wurde das Impressum ohne `www` gelesen, bevor die robots.txt dieser Variante geprüft war (nachgeholt: keine vorhanden) |
 
 **Entscheidung des Projektinhabers (29.11.):** `museumsufer` wird genutzt, Restrisiko bewusst in Kauf genommen; nur Angaben zu Ausstellungen Dritter, keine eigenen Inhalte des Anbieters; Quellenlink an der jeweiligen Stelle. Begründung und Einschränkungen in `QUELLEN.md`. Eingebaut in `QUELLEN.md`, `RECHERCHE.md` (Abschnitt 8) und `DATENFORMAT.md`. In den Testdaten haben alle 37 Ausstellungen schon einen Quellenlink.
+
+**Weitere Entscheidungen (29.11.):**
+
+- Aus `museumsufer` werden nur die Ausstellungsdaten der Liste übernommen. Die kurze Inhaltsangabe schreibt Claude selbst; kein Text von dort.
+- Städel, Schirn, Liebieghaus und Historisches Museum ergänzen `museumsufer`. Im Wochenlauf damit 5 statt 1 Listenabruf in Block F.
+
+**Von Claude ergänzt, noch nicht ausdrücklich bestätigt** (`RECHERCHE.md` Abschnitte 7 und 8):
+
+- Auch Inhaltsstichworte aus der Liste von `museumsufer` dienen nicht als Grundlage der Kurzbeschreibung, und es wird kein Vorwissen verwendet; ohne Belegtes bleibt sie leer.
+- Zusammenführen: gleiches Haus und Titel; Link zum Museum; bei Abweichung gilt das Haus; Fehlendes aus `museumsufer`.
+- Einträge, die nur bei `museumsufer` stehen, bleiben. Dauerausstellungen aus den Hauslisten werden nicht aufgenommen. Ohne Ortsangabe gilt der Hausname als Standard-Ort.
+
+**Offen zu den Testdaten:** Die 37 Kurzbeschreibungen vom 27.11. stammen aus dem Lauf vor dieser Regel und sind nicht daraufhin geprüft.
 
 ## Ergebnis Klassik-Test (29.11.2026)
 
@@ -235,7 +248,7 @@ Die temporären Käs-PDFs und der daraus ausgelesene Text wurden am 27.11.2026 i
 Webabrufe vorher freigeben lassen. Einzelheiten in `QUELLEN.md` („Vorgemerkte Kandidaten“); die geprüften Kandidaten stehen bisher nur hier.
 
 1. Klassikquellen: erledigt; Block A am 29.11. getestet. Der Nachtest des Abgleichs steht aus (siehe „Nächster Schritt“).
-2. Städel, Schirn, Liebieghaus, MMK, Historisches Museum direkt prüfen: erledigt am 29.11. Offen ist die Ergänzung (siehe „Nächster Schritt“).
+2. Städel, Schirn, Liebieghaus, MMK, Historisches Museum direkt prüfen: erledigt am 29.11.; vier Häuser als Ergänzung aufgenommen, MMK zurückgestellt.
 
 ## Offene Fragen und bekannte Probleme
 

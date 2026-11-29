@@ -1,6 +1,6 @@
 # RECHERCHE – Anweisung für den wöchentlichen Lauf
 
-Stand: 29.11.2026 · Einmal von Hand erprobt (Schritt 4, lokal, Abrufe über den Helfer `web-fetch`), danach angepasst. Am 29.11. wurde nur Block A getestet (Wochenende 11.–13.12.), danach erneut angepasst. Die `hr`-Regel mit `offset` wurde an zwei Tagen getestet; das Nachlesen ist ungetestet. Der **Abgleich mit der Alten Oper ist noch nicht erprobt**, die Regeln für `proarte` damit nur teilweise. Die geänderten Regeln sind noch nicht in einem ganzen Lauf erprobt.
+Stand: 29.11.2026 · Einmal von Hand erprobt (Schritt 4, lokal, Abrufe über den Helfer `web-fetch`), danach angepasst. Am 29.11. wurde nur Block A getestet (Wochenende 11.–13.12.), danach erneut angepasst. Die `hr`-Regel mit `offset` wurde an zwei Tagen getestet; das Nachlesen ist ungetestet. Der **Abgleich mit der Alten Oper ist noch nicht erprobt**, die Regeln für `proarte` damit nur teilweise. Die **Ergänzung durch vier Museen** (Abschnitt 7) ist neu und nicht erprobt. Die geänderten Regeln sind noch nicht in einem ganzen Lauf erprobt.
 
 **Auftrag:** Zeige, was am kommenden Wochenende (Freitag bis Sonntag) in **Frankfurt am Main** los ist, aus festen Quellen. Vollständigkeit für ganz Frankfurt ist nicht das Ziel.
 
@@ -42,7 +42,7 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 | C Kabarett | `kaes`, `neuestheater`, `schmiere` | `theater`, `kabarett`, `buehne_sonstiges` |
 | D Konzerte | `jazzkeller` | `konzerte` |
 | E Feste | nach `FESTE.md` | `feste` |
-| F Ausstellungen | `museumsufer` | `ausstellungen` |
+| F Ausstellungen | `museumsufer`, dazu `staedel`, `schirn`, `liebieghaus`, `historischesmuseum` | `ausstellungen` |
 | G Tipps | keine Abrufe | – |
 
 - Zu Beginn die neue Datei mit `vollstaendig: false` und allen Rubriken in `offene_rubriken` schreiben.
@@ -54,7 +54,7 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 ## 4. Abrufen
 
 - Adressen und Besonderheiten aus `QUELLEN.md`. Reicht ein Wochenende in zwei Monate, beide Monatsseiten abrufen.
-- Beim Abruf ausdrücklich nur Fakten der Termine im Zeitraum anfragen: Titel, Datum, Uhrzeit, Ort, Link, Hinweise auf Absage, Verschiebung oder **ausverkauft**, Art der Veranstaltung, Mitwirkende und – falls in der Liste vorhanden – die **Inhaltsangabe in sachlichen Stichworten** (keine Sätze oder Werbesprüche wiedergeben lassen). Nichts ergänzen oder schätzen lassen.
+- Beim Abruf ausdrücklich nur Fakten der Termine im Zeitraum anfragen: Titel, Datum, Uhrzeit, Ort, Link, Hinweise auf Absage, Verschiebung oder **ausverkauft**, Art der Veranstaltung, Mitwirkende und – falls in der Liste vorhanden – die **Inhaltsangabe in sachlichen Stichworten** (keine Sätze oder Werbesprüche wiedergeben lassen). Nichts ergänzen oder schätzen lassen. **Ausnahme `museumsufer`:** keine Inhaltsangabe anfragen (Abschnitt 8). Bei Ausstellungslisten alle Ausstellungen mit Laufzeit genau wie geschrieben anfragen.
 - Gibt es kein direktes Web-Abruf-Werkzeug, sondern nur den Helfer `web-fetch` (Testlauf 27.11.): möglichst mehrere Seiten eines Blocks in einem Auftrag bündeln und je Seite Länge, wörtlichen Anteil und ersten/letzten Termin melden lassen. Ob der Helfer in der Cloud nutzbar ist, ist ungeprüft (Schritt 7).
 - **Gekürzte Seiten:** Nur wörtlich gelieferten Inhalt verwenden, **nie** zusammengefasste Teile. Ist die Liste zeitlich sortiert und reicht der wörtliche Teil über das Wochenende hinaus, gilt die Quelle als vollständig, sonst Quellenfehler `unvollstaendig`. Bei unsortierten Listen: `unvollstaendig`.
 - **Detailseiten** nur in diesen Fällen, zusammen **höchstens 8 je Lauf**:
@@ -165,6 +165,17 @@ Die Alte Oper ist Spielstätte vieler Anbieter (`museumsgesellschaft`, `proarte`
 - **Mousonturm:** Konzerte weglassen; Tag „Tanz“ → `buehne_sonstiges`.
 - **Die Komödie** (`theater`): Für **jede** Produktion, deren Laufzeit laut Startseite das Wochenende berührt, **immer die Detailseite abrufen** (meist eine, beim Stückwechsel zwei). Stehen dort Tage und Uhrzeiten des Wochenendes und passt der Titel: als `termine` eintragen, Link zur Detailseite. **Rückfall:** Ist die Seite nicht erreichbar, passt der Titel nicht oder fehlen die Termine: `zeitraum` („läuft bis …“) nach der Startseite, im Zweifel Startseite verlinken, Grund ins Protokoll. Laufzeiten ohne Jahresangabe, die sich nicht sicher zuordnen lassen: weglassen, im Protokoll vermerken.
 - **Ausstellungen:** Laufzeit mit dem Wochenende abgleichen; Häuser außerhalb Frankfurts weglassen; als `zeitraum`. Wochenend-unabhängig, aber je Wochenende eingetragen. **Keine Obergrenze:** alle Frankfurter Ausstellungen (Kinderangebote weiterhin aussortieren), **sortiert nach Enddatum**, die zuerst endende oben, ohne genaues Ende zuletzt.
+- **Museen als Ergänzung** (`staedel`, `schirn`, `liebieghaus`, `historischesmuseum`): erst alle fünf Listen lesen, dann zusammenführen. Je Haus **ein Listenabruf**, keine Detailseiten. Diese Regeln sind noch nicht erprobt.
+  - **Gleiche Ausstellung:** gleiches Haus und erkennbar gleicher Titel → ein Eintrag; im Zweifel nicht zusammenführen und den Fall protokollieren. Beide Quellen in `quellen`; die Quellenangabe „Museumsufer Frankfurt“ bleibt immer erhalten. `link` = Seite des Museums.
+  - **Abweichung:** Es gilt die Angabe des Hauses. Jede Abweichung mit beiden Werten ins Protokoll.
+  - **Ergänzen:** Was die Hausliste nicht nennt (Beginn, genauer Ort), kommt aus `museumsufer`.
+  - **Nur beim Haus:** aufnehmen, wenn die Liste belegt, dass die Ausstellung am Wochenende läuft. Nennt sie nur das Ende, gilt das für Ausstellungen, die nicht als kommend gekennzeichnet sind (`von`: `null`).
+  - **Nur bei `museumsufer`:** mit dessen Angaben behalten und protokollieren (die Hausliste kann unvollständig sein).
+  - **Dauerausstellungen und Sammlungspräsentationen** ohne Laufzeit aus den Hauslisten nicht aufnehmen.
+  - **Ort ohne Angabe in der Hausliste:** Ort aus `museumsufer`, sonst als Standard-Ort der Name des Hauses (Schirn: „Schirn Kunsthalle Frankfurt“). Nennt die Liste ein anderes Haus oder einen anderen Ort, gilt dieser; Verweise auf Ausstellungen eines anderen Museums nicht dem Haus zuordnen.
+  - **Jahr:** Daten ohne Jahr nicht verwenden. Zweistellige Jahre wie „28.02.27“ sind 2027; bei Schreibweisen mit Bindestrich (`27-01-31`, englische Seite) ist die Reihenfolge Jahr-Monat-Tag eine Annahme, deshalb nicht verwenden, wenn eine deutsche Angabe vorliegt.
+  - **`historischesmuseum`:** Die deutsche Liste ist noch nicht abgerufen. Ist sie nicht lesbar: Quellenfehler, die Angaben aus `museumsufer` gelten; keine Ersatzadresse ausprobieren.
+  - **Ausfall:** Fehlt eine Hausliste, gelten die Angaben aus `museumsufer` (Quellenfehler eintragen). Fehlt `museumsufer`, werden die Hauslisten trotzdem verwendet.
 - **Unklare Fälle** (Rubrik, Zielgruppe oder Datum nicht erkennbar): weglassen und im Protokoll vermerken.
 
 **Doppelte zusammenführen:** gleicher Ort, gleiches Datum und gleiche Uhrzeit mit erkennbar gleicher Veranstaltung → ein Eintrag, Link des **Veranstalters** bevorzugen, alle Quellen in `quellen` (hr-Quellenangabe bleibt immer erhalten). Im Zweifel getrennt lassen. Für Anbieter in der Alten Oper gilt zuerst der Abgleich aus Abschnitt 4.
@@ -178,7 +189,7 @@ Die Alte Oper ist Spielstätte vieler Anbieter (`museumsgesellschaft`, `proarte`
 - **Nie:** Preise, „kostenlos“, „ausverkauft“, „Restkarten“, „letzter Tag“, Bilder (`bild_url` und `bild_quelle` bleiben `null`).
 - `draussen: true` nur, wenn es klar aus Ort oder Angaben hervorgeht.
 - hr-Einträge: Quellenname genau **„hr-Sinfonieorchester“** mit Link.
-- `museumsufer`: nur Angaben zu den gelisteten Ausstellungen übernehmen (Titel, Laufzeit, Ort, Link), **keine eigenen Inhalte des Anbieters** (Texte, Bilder, Gestaltung). Jeder Eintrag bekommt in `quellen` den Namen **„Museumsufer Frankfurt“** mit Link zur gelesenen Seite.
+- `museumsufer`: aus der Liste nur die **Ausstellungsdaten** übernehmen (Titel, Laufzeit, Ort, Link), **keine eigenen Inhalte des Anbieters** (Texte, Bilder, Gestaltung). Die kurze Inhaltsangabe formuliert Claude beim Erstellen selbst; **kein Text von `museumsufer` wird übernommen**, auch nicht umformuliert. Die Ausnahme oben für Inhaltsangaben in Programmlisten **gilt für diese Quelle nicht**: beim Abruf keine Beschreibungstexte oder Stichworte daraus anfragen. Die Kurzbeschreibung stützt sich nur auf die Ausstellungsdaten (vor allem den Titel) oder auf Angaben einer Hausliste; ist daraus nichts Belegtes bekannt: `""`. Jeder Eintrag bekommt in `quellen` den Namen **„Museumsufer Frankfurt“** mit Link zur gelesenen Seite.
 - Fehlt die Uhrzeit oder ist sie unklar: `null`. Ohne sicheres Datum oder sicheren Zeitraum: nicht aufnehmen.
 
 ## 9. Tipps zum Wochenende
