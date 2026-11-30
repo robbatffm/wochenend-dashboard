@@ -5,7 +5,6 @@ Stand: 30.11.2026
 ## Aktueller Stand
 
 - **Drei Dashboard-Entwürfe** liegen in `entwuerfe/` (Übersicht: `entwuerfe/index.html`); noch keine Variante gewählt. Lokal committet am 30.11.; Push-Stand zeigt `git status -sb`.
-
 - Git-Archiv mit Hauptzweig `main`; öffentliches GitHub-Repo `robbatffm/wochenend-dashboard` als `origin` verbunden. GitHub Pages ist noch nicht eingerichtet (Schritt 6).
 - Git-Autor nur für dieses Projekt gesetzt: Name `robbatffm`, E-Mail = GitHub-noreply-Adresse.
 - Vorhanden: `CLAUDE.md`, `steuerung.json`, `.gitignore` und in `bauplan/`: `BRIEFING.md`, `STATUS.md`, `PRUEFUNGEN.md`, `QUELLEN.md`, `FESTE.md`, `DATENFORMAT.md`, `KAES_PROGRAMM.md`, `RECHERCHE.md`.
@@ -29,7 +28,20 @@ Stand: 30.11.2026
 
 ## Nächster Schritt
 
-**1. Schritt 5 abschließen:** Variante gemeinsam wählen (auch Mischung möglich), danach Tagesfilter und Bilder entscheiden. Dann die gewählte Variante als `index.html` mit `css/` und `js/` übernehmen, ohne `testdaten.js` (Plan vorher vorstellen). Bei Ja zu Bildern: Regel in `RECHERCHE.md` und `DATENFORMAT.md` ergänzen.
+**1. Schritt 5 abschließen.** Der Projektinhaber sieht sich die Entwürfe ausführlich an und **kommt mit einem eigenen Layoutkonzept zurück** (30.11.), vorgesehen in einer neuen Sitzung. Auf dessen Grundlage zuerst einen Plan vorstellen, noch nichts ändern.
+
+- Offen: Variante (auch Mischung möglich), Tagesfilter, Bilder.
+- **Empfehlungen von Claude, nicht beschlossen:** Variante C „Nachtliste“ (am kompaktesten, für den Blick unterwegs); zunächst ohne Bilder (geringer Nutzen, Rechte ungeklärt). Zum Tagesfilter gibt es noch keine Empfehlung.
+- Technik: Die Varianten nutzen dieselbe Anzeige-Logik (`entwuerfe/gemeinsam.js`, `basis.css`); das Aussehen steht je Variante in einer eigenen CSS-Datei. Die Symbole stecken in `gemeinsam.js` und sind nur in B sichtbar.
+- Ein als Datei übergebenes Konzept nicht committen, bevor geklärt ist, ob es lokal bleiben soll.
+- Nach der Wahl: die gewählte Gestaltung als `index.html` mit `css/` und `js/` übernehmen, ohne `testdaten.js` (Plan vorher vorstellen). Bei Ja zu Bildern: Regel in `RECHERCHE.md` und `DATENFORMAT.md` ergänzen.
+- Push: am 30.11. zurückgestellt; die Commits dieses Tages liegen zunächst nur lokal (`git status -sb`).
+
+**2. Terminiert, ca. 9.–11.12.2026: Nachtest Abgleich mit der Alten Oper** für das Wochenende 11.–13.12. Eigene Freigabe (geschätzt 2–4 Abrufe). Eine automatische Erinnerung gibt es nicht.
+
+- Zu prüfen: Deckt die Alte-Oper-Liste das Wochenende ab (letzter Termin nach dem 13.12.)? Zusammenführen nach `RECHERCHE.md` Abschnitt 4; `proarte` mit Ortsbeleg; neue Ausverkauft-Kennzeichen. Vergleich mit der lokalen Testdatei.
+- Ob 9.–11.12. früh bzw. spät genug ist, ist geschätzt, nicht belegt.
+- Vor `hr`-Abrufen die Programmversion prüfen (freigegeben: 2.1.330).
 
 ## Plan Schritt 5 (freigegeben am 30.11.2026)
 
@@ -39,12 +51,6 @@ Stand: 30.11.2026
 - Zustände, die live vorkommen (Auszug, Quellenausfall, Pause, leere Rubrik), nur über einen Zusatz in der Adresszeile auslösen, kein sichtbarer Knopf.
 - `bauplan/COLOR_PALETTES.md` noch nicht verwenden; Farben nah an den Vorlagen. Diese Datei und das Layout-Word-Dokument bleiben lokal (ausgeschlossen über `.git/info/exclude`, gilt nur für diese Kopie).
 - Danach gemeinsam wählen, dann Tagesfilter und Bilder entscheiden.
-
-**2. Terminiert, ca. 9.–11.12.2026: Nachtest Abgleich mit der Alten Oper** für dasselbe Wochenende. Eigene Freigabe (geschätzt 2–4 Abrufe). Eine automatische Erinnerung gibt es nicht.
-
-- Zu prüfen: Deckt die Alte-Oper-Liste das Wochenende ab (letzter Termin nach dem 13.12.)? Zusammenführen nach `RECHERCHE.md` Abschnitt 4; `proarte` mit Ortsbeleg; neue Ausverkauft-Kennzeichen. Vergleich mit der lokalen Testdatei.
-- Ob 9.–11.12. früh bzw. spät genug ist, ist geschätzt, nicht belegt.
-- Vor `hr`-Abrufen die Programmversion prüfen (freigegeben: 2.1.330).
 
 
 ## Prüfung Museumsufer-Ersatz (29.11.2026)
