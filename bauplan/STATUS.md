@@ -1,8 +1,10 @@
 # STATUS – Wochenend-Dashboard Frankfurt
 
-Stand: 29.11.2026
+Stand: 30.11.2026
 
 ## Aktueller Stand
+
+- **Drei Dashboard-Entwürfe** liegen in `entwuerfe/` (Übersicht: `entwuerfe/index.html`); noch keine Variante gewählt. Lokal committet am 30.11.; Push-Stand zeigt `git status -sb`.
 
 - Git-Archiv mit Hauptzweig `main`; öffentliches GitHub-Repo `robbatffm/wochenend-dashboard` als `origin` verbunden. GitHub Pages ist noch nicht eingerichtet (Schritt 6).
 - Git-Autor nur für dieses Projekt gesetzt: Name `robbatffm`, E-Mail = GitHub-noreply-Adresse.
@@ -13,11 +15,30 @@ Stand: 29.11.2026
 
 ## Letzter abgeschlossener Schritt
 
+**Schritt 5, erster Teil (30.11.): Bildtabelle und drei Entwürfe.**
+
+- Bildprüfung: 21 von höchstens 21 Abrufen, alle HTTP 200. Bildadressen je Eintrag: ja bei 6 Quellen, nein bei 8 (darunter `hr` und `oper`), nicht feststellbar bei 6. Tabelle in `QUELLEN.md`. Keine Quelle mit dokumentierter Erlaubnis zur Bildnutzung.
+- Nebenbefund: Die Alte-Oper-Liste reichte am Mo 30.11. laut Helfer bis 5.12.
+- Entwürfe geprüft: Tagesfilter Fr/Sa/So (51/48/50 Einträge, stimmt mit den Daten überein, nach Uhrzeit sortiert), Bilder erst beim Aufklappen, defektes Bild verschwindet, Zustände Auszug, Quellenausfall, Pause, leer, unvollständig, nicht aktuell. In Edge per `file://` und in 375 und 1200 px Breite ohne Fehler und ohne seitliches Scrollen; die geprüften Farbpaare erfüllen die Mindestkontraste.
+- Nicht geprüft: echtes Handy, andere Browser als Edge und Vorschau-Browser, Vorlesehilfe, Tastaturbedienung von Hand, echte fremde Bilder.
+- Zum Ansehen im Browser der App: Vorschau-Server `entwuerfe` aus `.claude/launch.json` (nur auf diesem Rechner erreichbar, über `.git/info/exclude` ausgeschlossen).
+
+## Früherer Schritt (29.11.)
+
 **Vier Museen als Ergänzung zu `museumsufer` aufgenommen** am 29.11. (nach der Prüfung, Ergebnis unten): `staedel`, `schirn`, `liebieghaus`, `historischesmuseum`. Nur die Regeln sind eingebaut; nichts davon ist erprobt, die Testdaten sind unverändert. Davor am selben Tag: Test des Klassik-Blocks. Push-Stand zeigt `git status -sb`.
 
 ## Nächster Schritt
 
-**1. Schritt 5** (Dashboard-Entwürfe, Bilder, Tagesfilter). Plan zuerst vorstellen.
+**1. Schritt 5 abschließen:** Variante gemeinsam wählen (auch Mischung möglich), danach Tagesfilter und Bilder entscheiden. Dann die gewählte Variante als `index.html` mit `css/` und `js/` übernehmen, ohne `testdaten.js` (Plan vorher vorstellen). Bei Ja zu Bildern: Regel in `RECHERCHE.md` und `DATENFORMAT.md` ergänzen.
+
+## Plan Schritt 5 (freigegeben am 30.11.2026)
+
+- Drei Varianten in `entwuerfe/` mit gemeinsamer Datenlogik, orientiert an drei Wix-Vorlagen des Projektinhabers (nur Stil, keine Bilder, Grafiken oder Texte von dort): A „Programm“ (`.../view/html/1875`), B „Kacheln“ (`.../2334`), C „Nachtliste“ (`.../wh-1276`), jeweils unter `https://de.wix.com/website-template/view/html/`.
+- Für alle: Reihenfolge nach Briefing Abschnitt 9, Tipps offen, Rubriken zunächst zu, Handy zuerst (375 px), Tagesfilter zum Ausprobieren, höchstens 5 beschriftete Platzhalter statt fremder Bilder, `noindex`, Doppelklick, keine fremden Schriften oder Programme.
+- Testdaten: Stand 27.–29.11.; nur in der Anzeige um 14 Tage verschoben (alle Datumsfelder), durch ein Testskript in `entwuerfe/`, das nicht in die Live-Version kommt. `daten/` bleibt unverändert. Kennzeichnung „Testdaten, Daten verschoben“. Der Klassik-Stand 11.–13.12. wird nicht verwendet.
+- Zustände, die live vorkommen (Auszug, Quellenausfall, Pause, leere Rubrik), nur über einen Zusatz in der Adresszeile auslösen, kein sichtbarer Knopf.
+- `bauplan/COLOR_PALETTES.md` noch nicht verwenden; Farben nah an den Vorlagen. Diese Datei und das Layout-Word-Dokument bleiben lokal (ausgeschlossen über `.git/info/exclude`, gilt nur für diese Kopie).
+- Danach gemeinsam wählen, dann Tagesfilter und Bilder entscheiden.
 
 **2. Terminiert, ca. 9.–11.12.2026: Nachtest Abgleich mit der Alten Oper** für dasselbe Wochenende. Eigene Freigabe (geschätzt 2–4 Abrufe). Eine automatische Erinnerung gibt es nicht.
 
@@ -45,7 +66,7 @@ Freigegeben: höchstens 22 Seitenabrufe und 3 Suchen, Schirn als Ausnahme von �
 - Aus `museumsufer` werden nur die Ausstellungsdaten der Liste übernommen. Die kurze Inhaltsangabe schreibt Claude selbst; kein Text von dort.
 - Städel, Schirn, Liebieghaus und Historisches Museum ergänzen `museumsufer`. Im Wochenlauf damit 5 statt 1 Listenabruf in Block F.
 
-**Von Claude ergänzt, noch nicht ausdrücklich bestätigt** (`RECHERCHE.md` Abschnitte 7 und 8):
+**Von Claude ergänzt, am 30.11.2026 alle vom Projektinhaber bestätigt** (`RECHERCHE.md` Abschnitte 7 und 8):
 
 - Auch Inhaltsstichworte aus der Liste von `museumsufer` dienen nicht als Grundlage der Kurzbeschreibung, und es wird kein Vorwissen verwendet. (Dass die Beschreibung ohne vorhandene Information leer bleiben kann, hat der Projektinhaber am 29.11. bestätigt: Der Titel ist oft aussagekräftig genug.)
 - Zusammenführen: gleiches Haus und Titel; Link zum Museum; bei Abweichung gilt das Haus; Fehlendes aus `museumsufer`.
@@ -253,7 +274,7 @@ Webabrufe vorher freigeben lassen. Einzelheiten in `QUELLEN.md` („Vorgemerkte 
 
 - Museumsufer: Ob „sonstige Inhalte“ im Impressum auch die Ausstellungsangaben erfasst, ist rechtlich nicht geprüft. Restrisiko am 29.11. bewusst in Kauf genommen.
 - Museumsufer: Zwei Enddaten weichen von den Angaben der Häuser ab (`QUELLEN.md`); welche stimmen, ist offen. Die Testdaten sind unverändert.
-- Schritt 5: Das Dashboard muss den Quellenlink bei `museumsufer`-Einträgen sichtbar anzeigen (`DATENFORMAT.md`).
+- Schritt 5: Das Dashboard muss den Quellenlink bei `museumsufer`-Einträgen sichtbar anzeigen (`DATENFORMAT.md`). In den Entwürfen erfüllt (37 von 37).
 - Die Käs: Hefte zeigen keine späteren Absagen oder Zusatztermine; `/aktuelles/` nannte am 27.11. nur Verschiebungen. Einzel-Links nicht bekannt. Impressum schränkt die Übernahme eigener Texte und Bilder ein. Einige Termine `unklar` oder „nur Übersicht“.
 - `FESTE.md`: Zeiträume stammen aus Vorwissen. Gespeicherte Festtermine zeigen spätere Absagen nicht.
 - Feste: Die Suche liefert Titel, Adressen und eine gemeinsame Zusammenfassung; die Zuordnung zu einem Treffer gelingt oft nur über den Titel.
@@ -266,7 +287,7 @@ Webabrufe vorher freigeben lassen. Einzelheiten in `QUELLEN.md` („Vorgemerkte 
 - Vor Schritt 7 die Hinweise zur Messung in `_backup/verbrauch.md` lesen.
 - „Sonstige Konzerte“ hat ohne PRINZ nur noch eine eigene Quelle.
 - Alte Oper: ohne Eventim keine Ergänzung; Abdeckung in Schritt 8 prüfen.
-- Bilder (Briefing Abschnitt 9): mit der Faktenregel noch nicht abgestimmt; in Schritt 5 besprechen.
+- Bilder (Briefing Abschnitt 9): Entscheidung offen (Tabelle in `QUELLEN.md`). Nur Platzhalter in den Entwürfen. Bildnachweise je Bild standen nur bei `buergerstiftung`.
 - hr: Bedingungen auf `hr.de` nicht geprüft.
 - Cloud-Lauf (Schritt 7): User-Agent und Erreichbarkeit der Quellen erneut prüfen.
 - Wöchentlicher Lauf: Ausnahme von der Push-Rückfrage muss in Schritt 7 festgelegt werden.

@@ -1,0 +1,52 @@
+/* Variante C "Nachtliste": fast schwarz, feine Linien, kompakte Zeilen, Vorschaubild nur wo vorhanden. */
+:root { --grund: #0e0e0e; --hell: #f2f2f0; --leise: #b8b8b4; --linie: #34342f; --serif: "Cormorant Garamond", Garamond, "EB Garamond", Cambria, Georgia, serif; }
+body { background: var(--grund); color: var(--hell); font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color-scheme: dark; }
+
+.kopf { padding: 3rem 0 2rem; text-align: center; }
+.kopf .marke { font-size: .75rem; letter-spacing: .18em; text-transform: uppercase; color: var(--leise); }
+.kopf h1 { font-size: clamp(1.9rem, 7vw, 3.6rem); font-weight: 300; text-transform: uppercase; line-height: 1.1; margin: .75rem 0; }
+#stand { font-family: var(--serif); font-size: 1.05rem; color: var(--leise); }
+.meldung { margin-top: .6rem; }
+.meldung.wichtig { border: 1px solid var(--hell); padding: .5rem .75rem; font-weight: 700; }
+.meldung.dezent { font-size: .85rem; color: var(--leise); }
+
+.filter { background: var(--grund); border-bottom: 1px solid var(--linie); }
+.filter .mitte { justify-content: center; }
+.filter button { background: transparent; color: var(--hell); border: 1px solid #77776f; font-weight: 400; }
+.filter button[aria-pressed="true"] { background: var(--hell); color: var(--grund); font-weight: 700; }
+
+.gruppe { padding-top: 1.75rem; }
+.gruppe h2 { font-size: .8rem; font-weight: 400; letter-spacing: .2em; text-transform: uppercase; color: var(--leise); margin-bottom: .25rem; }
+.rubrik { border-bottom: 1px solid var(--linie); }
+.rubrik > summary { font-size: 1.35rem; font-weight: 300; text-transform: uppercase; padding: .6rem 0; }
+.rubrik.ohne-treffer > summary { color: var(--leise); }
+.r-zahl { font-family: var(--serif); font-size: 1.1rem; color: var(--leise); }
+.r-auszug { color: var(--leise); font-weight: 400; }
+[data-rubrik="tipps"] > summary { font-size: 1.6rem; }
+
+.eintrag article { display: grid; grid-template-columns: minmax(0, 1fr); column-gap: .85rem; padding: .75rem 0 .35rem; border-top: 1px solid var(--linie); }
+.bild { grid-row: 1 / span 2; }
+.bild img { aspect-ratio: 1 / 1; }
+.bild figcaption { color: var(--leise); font-size: .65rem; line-height: 1.25; }
+.eintrag.mit-bild article { grid-template-columns: 5rem minmax(0, 1fr); }
+.eintrag.mit-bild .zeit, .eintrag.mit-bild .koerper { grid-column: 2; }
+.zeit { font-family: var(--serif); font-size: .95rem; color: var(--leise); line-height: 1.3; }
+.titel { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; line-height: 1.2; }
+.ort { font-family: var(--serif); font-size: .98rem; color: var(--leise); }
+.ort::before { content: "/ "; }
+.text { font-family: var(--serif); font-size: 1.05rem; line-height: 1.35; margin-top: .2rem; }
+a { color: inherit; }
+.meta { justify-content: space-between; margin-top: .35rem; }
+.mehr { font-family: var(--serif); font-size: 1rem; padding: 0 1rem; border: 1px solid #77776f; text-decoration: none; }
+.mehr:hover { background: var(--hell); color: var(--grund); }
+.quellen { color: var(--leise); }
+
+@media (min-width: 46rem) {
+  .eintrag.mit-bild article { grid-template-columns: 7rem minmax(0, 1fr); }
+  .koerper { display: grid; grid-template-columns: minmax(0, 1fr) 12rem; grid-template-rows: auto auto auto 1fr; column-gap: 1.5rem; align-content: start; }
+  .koerper > * { grid-column: 1; }
+  .koerper > .meta { grid-column: 2; grid-row: 1 / span 4; flex-direction: column; align-items: flex-end; align-self: start; margin: 0; text-align: right; }
+  .eintrag article { grid-template-rows: auto 1fr; }
+}
+
+.fuss { color: var(--leise); }

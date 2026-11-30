@@ -1,0 +1,78 @@
+/* Variante B "Kacheln": Nachtblau, Serifen-Überschriften, bunte Kacheln mit eigenen Symbolen. */
+:root { --nacht: #05247a; --tief: #03165a; --tinte: #0a0f45; --gold: #b3a96f; --rot: #f4573b; --gruen: #5c9d84; --rosa: #ffe0ef; --creme: #fffdf7; }
+body { background: var(--nacht); color: #fff; font-family: Poppins, "Segoe UI", system-ui, sans-serif; }
+.kopf h1, .gruppe h2, [data-rubrik="tipps"] > summary, .titel { font-family: "Playfair Display", "Bodoni MT", "Didot", Georgia, serif; }
+
+.kopf { padding: 2.5rem 0 2rem; text-align: center; background: var(--tief); }
+.kopf .marke { color: var(--gold); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-size: .8rem; }
+.kopf h1 { color: var(--gold); font-size: clamp(2rem, 7.5vw, 3.8rem); line-height: 1.1; margin: .6rem 0; }
+.meldung { margin-top: .6rem; }
+.meldung.wichtig { background: var(--rosa); color: var(--tinte); padding: .5rem .75rem; font-weight: 700; }
+.meldung.dezent { font-size: .85rem; }
+
+.filter { background: var(--tief); border-bottom: 3px solid var(--gold); }
+.filter .mitte { justify-content: center; }
+.filter button { background: transparent; color: #fff; border: 2px solid var(--gold); }
+.filter button[aria-pressed="true"] { background: var(--gold); color: var(--tinte); }
+
+.gruppe { padding: 1.25rem 0 .5rem; }
+.gruppe h2 { color: var(--gold); font-size: clamp(1.6rem, 6vw, 2.4rem); margin-bottom: .75rem; }
+.symbol { display: block; }
+.rubriken { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-flow: row dense; gap: .5rem; }
+
+/* Rubrik als Kachel; offen über die ganze Breite */
+.rubrik { background: var(--gold); color: var(--tinte); }
+.rubrik > summary { padding: 1rem 1rem 2.75rem; min-height: 8.5rem; flex-direction: column; flex-wrap: nowrap; align-items: flex-start; font-weight: 700; }
+.rubrik > summary::after { right: 1rem; top: auto; bottom: .9rem; transform: none; }
+.rubrik:last-child:nth-child(odd), .rubrik[open] { grid-column: 1 / -1; }
+.rubrik[open] > summary { flex-direction: row; flex-wrap: wrap; align-items: center; min-height: 3.5rem; padding: .75rem 3rem .75rem 1rem; }
+.rubrik[open] > summary::after { top: 50%; bottom: auto; transform: translateY(-50%); }
+.r-name { line-height: 1.25; }
+.r-zahl { font-weight: 400; }
+[data-rubrik="oper"], [data-rubrik="kabarett"] { background: var(--rot); }
+[data-rubrik="konzerte"] { background: var(--rosa); }
+[data-rubrik="theater"] { background: var(--gruen); }
+[data-rubrik="buehne_sonstiges"] { background: var(--rosa); }
+[data-rubrik="feste"] { background: var(--gruen); }
+[data-rubrik="ausstellungen"] { background: var(--gold); }
+[data-gruppe="sonstige"] .rubrik, [data-gruppe="laufend"] .rubrik { grid-column: 1 / -1; }
+
+.r-inhalt { background: var(--creme); color: var(--tinte); padding: .25rem 1rem .5rem; }
+.eintrag article { padding: .9rem 0 .5rem; }
+.eintrag + .eintrag article { border-top: 1px solid #d9d3bd; }
+.bild { margin-bottom: .6rem; }
+.zeit { font-size: .85rem; font-weight: 700; }
+.titel { font-size: 1.15rem; line-height: 1.3; margin-top: .15rem; }
+.ort { font-size: .9rem; }
+.text { margin-top: .35rem; font-size: .92rem; }
+a { color: inherit; }
+.mehr { padding: 0 1.1rem; background: var(--gold); color: var(--tinte); text-decoration: none; font-weight: 700; font-size: .88rem; }
+.mehr:hover { background: var(--tinte); color: #fff; }
+
+/* Tipps als Mosaik */
+[data-gruppe="tipps"] .rubriken { display: block; }
+[data-rubrik="tipps"] { background: transparent; color: #fff; }
+[data-rubrik="tipps"] > summary, [data-rubrik="tipps"][open] > summary { color: var(--gold); font-size: clamp(1.6rem, 6vw, 2.4rem); padding: .25rem 2rem .25rem 0; }
+[data-rubrik="tipps"] > summary::after, [data-rubrik="tipps"][open] > summary::after { right: 0; }
+[data-rubrik="tipps"] > summary .symbol { display: none; }
+[data-rubrik="tipps"] > summary .r-zahl { font-size: 1rem; }
+[data-rubrik="tipps"] .r-inhalt { background: transparent; padding: 0; }
+[data-rubrik="tipps"] .liste { display: grid; grid-template-columns: minmax(0, 1fr); gap: .5rem; }
+[data-rubrik="tipps"] .eintrag { background: var(--creme); color: var(--tinte); }
+[data-rubrik="tipps"] .eintrag:nth-child(5n+2) { background: var(--gold); }
+[data-rubrik="tipps"] .eintrag:nth-child(5n+3) { background: var(--rot); }
+[data-rubrik="tipps"] .eintrag:nth-child(5n+4) { background: var(--rosa); }
+[data-rubrik="tipps"] .eintrag:nth-child(5n+5) { background: var(--gruen); }
+[data-rubrik="tipps"] .eintrag article { border: 0; padding: 1.1rem; }
+[data-rubrik="tipps"] .mehr { background: var(--tinte); color: #fff; }
+[data-rubrik="tipps"] .leer { color: #fff; }
+
+@media (min-width: 46rem) {
+  .rubriken { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rubrik:last-child:nth-child(odd):not([open]) { grid-column: auto; }
+  [data-gruppe="sonstige"] .rubrik, [data-gruppe="laufend"] .rubrik { grid-column: 1 / -1 !important; }
+  .rubrik:not([data-rubrik="tipps"]) .bild { max-width: 28rem; }
+  [data-rubrik="tipps"] .liste { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-flow: row dense; }
+}
+
+.fuss { background: var(--tief); margin-top: 1.5rem; }

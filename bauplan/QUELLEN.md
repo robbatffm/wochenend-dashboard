@@ -165,6 +165,39 @@ Bei den übrigen 5 vergleichbaren Ausstellungen stimmte das Enddatum.
 | Reservix, auch `diekaes.reservix.de` | nicht nutzbar (27.11.): Abruf mit HTTP 403 abgelehnt |
 | Nicht nutzbar im Test 21.11. | Website der Käs als Programmquelle (nur Bilder; die Nutzung oben ist davon ausgenommen), Tigerpalast, Fritz Rémond, HfMDK, Dom-Konzertseite, frankfurt.de-Kalender, meinestadt.de, kindaling.de, mvp.de |
 
+## Bilder: Prüfung der Listen (30.11.2026)
+
+Grundlage für die Entscheidung in Schritt 5. **Noch keine Bilder-Regel; es gilt weiter „keine Bilder“.** 21 Abrufe über den Helfer `web-fetch` (20 Listen und die robots.txt von `hr`; `hr` mit `offset=79814`, Programmversion 2.1.330), alle HTTP 200. Keine Bilddateien, Detail- oder Rechtsseiten geladen.
+
+**Grenzen:** Der Helfer wandelt Seiten in Text um. „Nein“ heißt: In diesem Text stand bei den Einträgen keine Bildadresse; nachgeladene Bilder können fehlen. Keine Adresse wurde aufgerufen. **Bei keiner Quelle ist eine Erlaubnis zur Bildnutzung dokumentiert.** „Kein Verbot vermerkt“ ist keine Erlaubnis. Keine rechtliche Prüfung. Die Spalte „Einschränkung“ stammt aus den früheren Prüfungen.
+
+| ID | Bildadresse je Eintrag in der Liste? | Beobachtung (30.11.) | Bekannte Einschränkung |
+|---|---|---|---|
+| `buergerstiftung` | **ja** (7 von 7) | eigener Server, relativer Pfad; **Bildnachweis je Bild** („© …“ im Bildtitel) | kein Verbot vermerkt; Bildnutzung nicht eigens dokumentiert |
+| `alteoper` | **ja** (10 von 10) | eigener Server, relativer Pfad; kein Nachweis im Text | kein ausdrückliches Verbot vermerkt |
+| `proarte` | **ja** (18 von 18) | eigener Server; kein Nachweis im Text (nur in Dateinamen) | Urheberrecht; Kopien der Seite nur privat |
+| `jazzkeller` | **ja** (20 von 20, davon 10 dasselbe Standardbild) | **fremder Server** (Ticketanbieter); kein Nachweis | kommerzielle Nutzung von Inhalten braucht Lizenz |
+| `volksbuehne` | **ja** (alle, ca. 50) | eigener Server, kleine Vorschaubilder (120 × 80 laut Adresse); kein Nachweis | kein Verbot vermerkt |
+| `komoedie` | **ja** (alle, ca. 10) | eigener Server; kein Nachweis | kein Verbot vermerkt |
+| `hr` | nein | nur eingebettete Platzhalter statt Bildadressen (8 Einträge); Teil vor Zeichen 79814 nicht gelesen | hr-Bedingungen (nur Fakten); `hr.de` ungeprüft |
+| `museumsgesellschaft` | nein | nur Logo | kein Verbot vermerkt |
+| `bachkonzerte` | nein | nur durchsichtige Platzhalter | Kopien der Seite nur privat |
+| `drhochs` | nein | nur Logo und Symbole | englisches Imprint ohne Klausel; deutsches ungelesen |
+| `oper` | nein | nur Banner und Logo | kein Verbot vermerkt |
+| `stalburg` | nein | nur Logo | kein Verbot vermerkt |
+| `gallus` | nein | nur Kopfbild | keine einschlägige Klausel gefunden |
+| `schmiere` | nein | nur Dekobild | kein Verbot vermerkt |
+| `schauspiel` | nicht feststellbar | wörtlich nur bis ca. 39.900 Zeichen, darin keine Bilder | kein Verbot vermerkt |
+| `neuestheater` | nicht feststellbar | wörtlich nur bis ca. 39.900 von 53.498 Zeichen | kein Verbot vermerkt |
+| `staedel` | nicht feststellbar | Umwandlung liefert keine Bilder | „Alle Rechte vorbehalten“; Seite „Bildnachweise“ ungelesen |
+| `schirn` | nicht feststellbar | nur Logo | ©-Vermerk |
+| `liebieghaus` | nicht feststellbar | Umwandlung liefert keine Bilder | Copyright-Vermerk; Seite „Bildnachweise“ ungelesen |
+| `historischesmuseum` | nicht feststellbar | Umwandlung liefert keine Bilder | „Alle Rechte vorbehalten“ |
+| `mousonturm` | nicht abgerufen | – | Hinweis auf Urheberrecht an Fotos; „nutzen, ohne Bilder“ |
+| `museumsufer` | nicht abgerufen | – | Bilder nur privat, öffentliche Wiedergabe unzulässig |
+| `kaes` | gespeicherte Liste: keine | nicht abgerufen | eigene Grafiken nur mit Zustimmung |
+| Feste | keine Programmliste | – | nicht geprüft |
+
 ## Bewusst offene Lücken
 
 Kirchenmusik/Chor · Musical · Stand-up-Reihen an wechselnden Orten
