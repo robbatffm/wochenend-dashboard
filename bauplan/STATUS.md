@@ -1,6 +1,14 @@
 # STATUS – Wochenend-Dashboard Frankfurt
 
-Stand: 30.11.2026
+Stand: 01.12.2026
+
+## Zuletzt am 01.12.: English Theatre aufgenommen
+
+- Neue Quelle `englishtheatre` (`QUELLEN.md`, Regeln in `RECHERCHE.md` Abschnitte 3, 4 und 7). **Die Regel ist noch in keinem Lauf erprobt.**
+- Prüfung: 9 von höchstens 10 Abrufen, 1 von 2 Suchen, keine Ablehnung. Termine als Tabelle lesbar. Impressum verlangt Zustimmung für Texte, Textteile und Bildmaterial; Termindaten nennt es nicht.
+- **Entscheidung des Projektinhabers:** aufnehmen, nur Fakten, eigene Worte. **Keine Bilder** ohne vorherige Zustimmung des Theaters.
+- Testdaten: „Kinky Boots“ in `buehne_sonstiges` (Musical) nur als Laufzeit bis 21.03.2027. Einzelne Vorstellungen am 27.–29.11. sind nicht belegt (Terminliste begann am 1.12.). Damit 67 Einträge.
+- Die Layoutarbeit unten ist davon nicht berührt; die Zahlen zum Tagesfilter vom 30.11. gelten für den Stand mit 66 Einträgen.
 
 ## Aktueller Stand
 
@@ -9,7 +17,7 @@ Stand: 30.11.2026
 - Git-Autor nur für dieses Projekt gesetzt: Name `robbatffm`, E-Mail = GitHub-noreply-Adresse.
 - Vorhanden: `CLAUDE.md`, `steuerung.json`, `.gitignore` und in `bauplan/`: `BRIEFING.md`, `STATUS.md`, `PRUEFUNGEN.md`, `QUELLEN.md`, `FESTE.md`, `DATENFORMAT.md`, `KAES_PROGRAMM.md`, `RECHERCHE.md`.
 - Wo `PRUEFUNGEN.md`, `QUELLEN.md`, `RECHERCHE.md`, `DATENFORMAT.md` oder `FESTE.md` vom Briefing abweichen (Quellen, Regeln, Obergrenzen), gelten die neueren Dateien. Das Briefing bleibt unverändert.
-- Testrecherche für den 27.–29.11.2026 vorhanden: `daten/wochenende.js` (66 Einträge, 5 Tipps), `daten/protokoll.md`, `daten/feste_termine.json`.
+- Testrecherche für den 27.–29.11.2026 vorhanden: `daten/wochenende.js` (67 Einträge, 5 Tipps), `daten/protokoll.md`, `daten/feste_termine.json`.
 - Klassik-Test für den 11.–13.12.2026 liegt nur lokal (nicht im Repo): `_backup/test_klassik_2026-12-11.js` und `_backup/test_klassik_2026-12-11_protokoll.md`.
 
 ## Letzter abgeschlossener Schritt

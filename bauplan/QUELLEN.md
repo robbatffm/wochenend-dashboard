@@ -1,6 +1,6 @@
 # QUELLEN – feste Quellenliste
 
-Stand: 29.11.2026 · Grundlage: `BRIEFING.md` Abschnitt 8 (Test 21.11.2026) und `PRUEFUNGEN.md` (27.11.2026). Wie der Wochenlauf damit arbeitet, steht in `RECHERCHE.md`.
+Stand: 01.12.2026 · Grundlage: `BRIEFING.md` Abschnitt 8 (Test 21.11.2026) und `PRUEFUNGEN.md` (27.11.2026). Wie der Wochenlauf damit arbeitet, steht in `RECHERCHE.md`.
 
 **Spalte „Prüfstand“:**
 - *geprüft 27.11.* – robots.txt und, soweit genannt, Rechtsseiten in Schritt 2/3 geprüft.
@@ -79,6 +79,25 @@ Seit dem Wegfall von PRINZ ist das die einzige reine Quelle dieser Rubrik. Nicht
 | `mousonturm` | Mousonturm | `https://www.mousonturm.de/de/programm/spielplan/JJJJ/MM` | Auch Tanz (Tags). Konzerte aussortieren. Abruf einmal instabil. Keine Bilder. | geprüft 27.11. (robots.txt, englisches Impressum: kein Verbot gefunden); Spielplan: Test 21.11. |
 | `stalburg` | Stalburg Theater | `https://stalburg.de/programm/year:JJJJ/month:MM` | Sehr kompakt, auch Kleinkunst. | Test 21.11.: kein Verbot gefunden |
 | `gallus` | Gallus Theater | `https://www.gallustheater.de/prog/prog.php` | Gut lesbar, ca. 48 Termine, keine Blätterfunktion. Detail-Links `/JJJJ/MM/name.php` verwenden. **Gesperrt:** `/vob/`, `/prog/vob*` (Ticket-Links), `/pool/`. Kindertheater/Filme auf eigenen Seiten – nicht abrufen. | geprüft 27.11. (robots.txt, Impressum, Technik) |
+| `englishtheatre` | The English Theatre Frankfurt | `https://english-theatre.de/tickets/` | Tabelle mit Datum, Uhrzeit und Stück (am 1.12.: 01.12.2026 bis 20.06.2027), **ohne Gattung**; vergangene Tage standen nicht darin. Sprechstück → `theater`, Musical → `buehne_sonstiges`. Die Termin-Links führen in einen Eventim-Webshop: **nicht öffnen, nicht übernehmen**. Regeln in `RECHERCHE.md` Abschnitt 7. | geprüft 01.12. (robots.txt, Impressum, Hausregeln, Presseseite; unten), **aufgenommen** (Entscheidung 01.12.) |
+
+### English Theatre: Prüfung und Entscheidung (01.12.)
+
+9 Seitenabrufe über den Helfer `web-fetch` und 1 Suche (nur nach der offiziellen Website). Die Befunde stammen aus der Wiedergabe des Helfers. Keine rechtliche Prüfung.
+
+| Punkt | Befund |
+|---|---|
+| robots.txt | nur `/wp-admin/` gesperrt; keine Angaben zu KI, Bots oder Text- und Data-Mining |
+| Impressum (`/impressum/`) | Inhalt und Struktur der Website urheberrechtlich geschützt; die Verwendung von **Texten, Textteilen oder Bildmaterial** braucht vorherige Zustimmung, sofern nicht ausdrücklich anders gekennzeichnet; „Alle Rechte vorbehalten“ |
+| Nicht gefunden (gelesene Seiten) | Klauseln zu automatischem Abruf, KI, Text- und Data-Mining oder Datenbanken; Erlaubnis oder Verbot zum Verlinken; Link zu AGB |
+| Ungelesen | Datenschutzseite, Premierenfotos, Flickr-Album, Presse-PDF |
+| Technik | Ticketseite ca. 40.400 Zeichen, laut Helfer vollständig. Das liegt an der bisher beobachteten Grenze für wörtliche Wiedergabe (ca. 40.000) |
+
+**Entscheidung des Projektinhabers (01.12.):** aufnehmen, nur Titel, Datum, Uhrzeit, Ort, Link; Beschreibungen in eigenen Worten. Offen bleibt, ob „Inhalt und Struktur“ auch die Termindaten erfasst; die Zustimmungspflicht nennt sie nicht.
+
+**Bilder:** nicht ohne vorherige Zustimmung (Impressum). Die Presseseite bietet Fotos mit Fotografenangabe und einer Anleitung zum Herunterladen; Nutzungsbedingungen oder eine Erlaubnis zur Dekoration wurden dort nicht gefunden.
+
+**Bekannte Stücke** (Gattung belegt am 01.12.): „Kinky Boots“, Musical, laut Stückseite `https://english-theatre.de/kinky-boots/` vom 21.11.2026 bis 21.03.2027.
 
 ## Kabarett und Comedy (Schwerpunkt)
 
@@ -100,7 +119,7 @@ Seit dem Wegfall von PRINZ ist das die einzige reine Quelle dieser Rubrik. Nicht
 
 - Tanz: `mousonturm` (Tag „Tanz“)
 - Varieté: `neuestheater`
-- Musical: keine Quelle (bewusst offen)
+- Musical: `englishtheatre`, wenn dort ein Musical läuft (sonst keine Quelle)
 
 ## Gerade laufen (Ausstellungen)
 
@@ -187,6 +206,7 @@ Grundlage für die Entscheidung in Schritt 5. **Noch keine Bilder-Regel; es gilt
 | `stalburg` | nein | nur Logo | kein Verbot vermerkt |
 | `gallus` | nein | nur Kopfbild | keine einschlägige Klausel gefunden |
 | `schmiere` | nein | nur Dekobild | kein Verbot vermerkt |
+| `englishtheatre` | nicht geprüft (Ticketseite) | nachgetragen 01.12.: Bilder auf Start-, Stück- und Presseseite | **Bildmaterial nur mit vorheriger Zustimmung** (Impressum) |
 | `schauspiel` | nicht feststellbar | wörtlich nur bis ca. 39.900 Zeichen, darin keine Bilder | kein Verbot vermerkt |
 | `neuestheater` | nicht feststellbar | wörtlich nur bis ca. 39.900 von 53.498 Zeichen | kein Verbot vermerkt |
 | `staedel` | nicht feststellbar | Umwandlung liefert keine Bilder | „Alle Rechte vorbehalten“; Seite „Bildnachweise“ ungelesen |
@@ -200,7 +220,7 @@ Grundlage für die Entscheidung in Schritt 5. **Noch keine Bilder-Regel; es gilt
 
 ## Bewusst offene Lücken
 
-Kirchenmusik/Chor · Musical · Stand-up-Reihen an wechselnden Orten
+Kirchenmusik/Chor · Musical außerhalb des English Theatre · Stand-up-Reihen an wechselnden Orten
 
 ## Vorgemerkte Kandidaten (noch keine Quellen, nicht abrufen)
 

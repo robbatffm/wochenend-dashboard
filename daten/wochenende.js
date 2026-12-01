@@ -728,6 +728,30 @@ window.WOCHENEND_DATEN = {
       "bild_quelle": null
     },
     {
+      "id": "2026-11-27-englishtheatre-kinky-boots",
+      "wochenende": "2026-11-27",
+      "rubrik": "buehne_sonstiges",
+      "titel": "Kinky Boots",
+      "zeitraum": {
+        "von": "2026-11-21",
+        "bis": "2027-03-21"
+      },
+      "ort": "The English Theatre Frankfurt",
+      "link": "https://english-theatre.de/kinky-boots/",
+      "beschreibung": "Musical mit Musik von Cyndi Lauper und Buch von Harvey Fierstein; es geht um den Erben einer Schuhfabrik und die Drag-Kunst.",
+      "quellen": [
+        {
+          "id": "englishtheatre",
+          "name": "The English Theatre Frankfurt",
+          "link": "https://english-theatre.de/kinky-boots/"
+        }
+      ],
+      "draussen": false,
+      "tipp": false,
+      "bild_url": null,
+      "bild_quelle": null
+    },
+    {
       "id": "2026-11-27-jazzkeller-keys-n-sticks",
       "wochenende": "2026-11-27",
       "rubrik": "konzerte",

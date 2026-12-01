@@ -1,6 +1,6 @@
 # RECHERCHE – Anweisung für den wöchentlichen Lauf
 
-Stand: 29.11.2026 · Einmal von Hand erprobt (Schritt 4, lokal, Abrufe über den Helfer `web-fetch`), danach angepasst. Am 29.11. wurde nur Block A getestet (Wochenende 11.–13.12.), danach erneut angepasst. Die `hr`-Regel mit `offset` wurde an zwei Tagen getestet; das Nachlesen ist ungetestet. Der **Abgleich mit der Alten Oper ist noch nicht erprobt**, die Regeln für `proarte` damit nur teilweise. Die **Ergänzung durch vier Museen** (Abschnitt 7) ist neu und nicht erprobt. Die geänderten Regeln sind noch nicht in einem ganzen Lauf erprobt.
+Stand: 01.12.2026 (Regel für `englishtheatre` neu, noch in keinem Lauf erprobt) · Einmal von Hand erprobt (Schritt 4, lokal, Abrufe über den Helfer `web-fetch`), danach angepasst. Am 29.11. wurde nur Block A getestet (Wochenende 11.–13.12.), danach erneut angepasst. Die `hr`-Regel mit `offset` wurde an zwei Tagen getestet; das Nachlesen ist ungetestet. Der **Abgleich mit der Alten Oper ist noch nicht erprobt**, die Regeln für `proarte` damit nur teilweise. Die **Ergänzung durch vier Museen** (Abschnitt 7) ist neu und nicht erprobt. Die geänderten Regeln sind noch nicht in einem ganzen Lauf erprobt.
 
 **Auftrag:** Zeige, was am kommenden Wochenende (Freitag bis Sonntag) in **Frankfurt am Main** los ist, aus festen Quellen. Vollständigkeit für ganz Frankfurt ist nicht das Ziel.
 
@@ -38,7 +38,7 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 | Block | Quellen | Danach fertig (aus `offene_rubriken` entfernen) |
 |---|---|---|
 | A Klassik und Oper | `hr`, `alteoper`, `museumsgesellschaft`, `proarte`, `bachkonzerte`, `drhochs`, `buergerstiftung`, `oper` | `klassik`, `oper` |
-| B Theater | `schauspiel`, `volksbuehne`, `komoedie`, `stalburg`, `gallus`, `mousonturm` | – |
+| B Theater | `schauspiel`, `volksbuehne`, `komoedie`, `englishtheatre`, `stalburg`, `gallus`, `mousonturm` | – |
 | C Kabarett | `kaes`, `neuestheater`, `schmiere` | `theater`, `kabarett`, `buehne_sonstiges` |
 | D Konzerte | `jazzkeller` | `konzerte` |
 | E Feste | nach `FESTE.md` | `feste` |
@@ -61,7 +61,7 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
   - a) Komödie, immer (Abschnitt 7). **2 Abrufe bleiben für sie reserviert**, bis sie erledigt ist.
   - b) `museumsgesellschaft`, wenn nach dem Abgleich (bei Sinfoniekonzerten auch nach dem Blick in den `oper`-Spielplan) die Uhrzeit fehlt oder (außer bei Sinfoniekonzerten) der Ort.
   - c) `drhochs`, für Ort und Gattung jedes Wochenend-Konzerts, bei dem das nach dem Abgleich offen ist.
-  - d) sonst nur, wenn Name oder Link fehlen.
+  - d) sonst nur, wenn Name oder Link fehlen (bei `englishtheatre` auch, wenn die Gattung eines noch nicht bekannten Stücks fehlt).
   - Reicht die Zahl nicht: Reihenfolge b, c, d; dabei Orchester- und Kammermusik zuerst. Nicht Belegtes nach den Regeln weglassen und im Protokoll nennen. Die Zahl der Detailseiten ins Protokoll.
 - **Links** nur übernehmen, wie sie auf der abgerufenen Seite stehen (relative Links vervollständigen). Nie raten; sonst die Programmseite der Quelle verlinken.
 - **Ausfall:** Bei Zeitüberschreitung oder Serverfehler (5xx) höchstens ein zweiter Versuch. Danach weitermachen und in `quellen_fehler` eintragen (`nicht_erreichbar`). Liefert eine erreichbare Seite überraschend gar keine lesbaren Termine: `unvollstaendig`.
@@ -163,6 +163,13 @@ Die Alte Oper ist Spielstätte vieler Anbieter (`museumsgesellschaft`, `proarte`
 
 - Gemischte Programme (Neues Theater Höchst, Stalburg, Gallus) je Veranstaltung selbst zuordnen. Was in keine Rubrik passt (z. B. reine Lesung, Filmvorführung), weglassen.
 - **Mousonturm:** Konzerte weglassen; Tag „Tanz“ → `buehne_sonstiges`.
+- **English Theatre** (`englishtheatre`): **ein Abruf** der Ticketseite (Tabelle mit Datum TT.MM.JJJJ, Uhrzeit, Stück). Die Regel „Gekürzte Seiten“ (Abschnitt 4) beachten: Die Seite lag am 1.12. an der Grenze der wörtlichen Wiedergabe.
+  - Je Stück ein Eintrag mit allen Wochenend-Terminen. `ort` = „The English Theatre Frankfurt“.
+  - **Gattung** steht nicht in der Tabelle: zuerst „Bekannte Stücke“ in `QUELLEN.md`; bei neuem Stück Detailseite (Fall d). Sprechstück → `theater`, Musical → `buehne_sonstiges`; nicht erkennbar → weglassen.
+  - **Link:** Seite zum Stück, wenn sie auf einer in diesem Lauf abgerufenen Seite steht, sonst die Ticketseite. **Die Termin-Links der Tabelle führen zu Eventim: nicht öffnen, nicht übernehmen.**
+  - Weglassen: „Poetry Slam für Kinder“ und andere Kinderangebote, Filmvorführungen, alles nicht Erkennbare. Eine Vorstellung mit anschließender Feier (z. B. Silvester) zählt als Vorstellung.
+  - Vergangene Tage standen am 1.12. nicht in der Tabelle. Läuft der Lauf erst am Wochenende, können Tage fehlen: im Protokoll vermerken.
+  - **Nur Fakten und eigene Worte, keine Bilder** (Impressum, siehe `QUELLEN.md`).
 - **Die Komödie** (`theater`): Für **jede** Produktion, deren Laufzeit laut Startseite das Wochenende berührt, **immer die Detailseite abrufen** (meist eine, beim Stückwechsel zwei). Stehen dort Tage und Uhrzeiten des Wochenendes und passt der Titel: als `termine` eintragen, Link zur Detailseite. **Rückfall:** Ist die Seite nicht erreichbar, passt der Titel nicht oder fehlen die Termine: `zeitraum` („läuft bis …“) nach der Startseite, im Zweifel Startseite verlinken, Grund ins Protokoll. Laufzeiten ohne Jahresangabe, die sich nicht sicher zuordnen lassen: weglassen, im Protokoll vermerken.
 - **Ausstellungen:** Laufzeit mit dem Wochenende abgleichen; Häuser außerhalb Frankfurts weglassen; als `zeitraum`. Wochenend-unabhängig, aber je Wochenende eingetragen. **Keine Obergrenze:** alle Frankfurter Ausstellungen (Kinderangebote weiterhin aussortieren), **sortiert nach Enddatum**, die zuerst endende oben, ohne genaues Ende zuletzt.
 - **Museen als Ergänzung** (`staedel`, `schirn`, `liebieghaus`, `historischesmuseum`): erst alle fünf Listen lesen, dann zusammenführen. Je Haus **ein Listenabruf**, keine Detailseiten. Diese Regeln sind noch nicht erprobt.
