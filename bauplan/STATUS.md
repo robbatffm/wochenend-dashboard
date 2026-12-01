@@ -2,6 +2,13 @@
 
 Stand: 01.12.2026
 
+## Zuletzt am 01.12.: Originalbilder umbenannt und von Git ausgeschlossen
+
+- 209 Bilder in `Bilder-Original/` (207 PNG, 2 JPG, ca. 1,6 GB) umbenannt nach Ordner_Unterordner_Nummer, z. B. `Buehne_Theater_01.png`; Nummern je Ordner ab 01. Geprüft: Anzahl, Namensschema, lückenlose Nummern, unveränderte Inhalte (Prüfsummen). Die Bilder wurden nicht angesehen.
+- Sicherung mit alten Namen und Zuordnungsliste `umbenennung.csv` nur lokal: `_backup/2026-12-01_172330_vor_bilder_umbenennen/`.
+- **Entscheidung des Projektinhabers:** `Bilder-Original/` bleibt lokal (in `.gitignore`). Für das Web werden später verkleinerte Kopien in einem eigenen Ordner erstellt, der auf GitHub kommt. Ordnername, Bildgröße und Format sind noch offen.
+- Die Originale sind damit nicht über GitHub gesichert.
+
 ## Zuletzt am 01.12.: English Theatre aufgenommen
 
 - Neue Quelle `englishtheatre` (`QUELLEN.md`, Regeln in `RECHERCHE.md` Abschnitte 3, 4 und 7). **Die Regel ist noch in keinem Lauf erprobt.**
@@ -9,6 +16,15 @@ Stand: 01.12.2026
 - **Entscheidung des Projektinhabers:** aufnehmen, nur Fakten, eigene Worte. **Keine Bilder** ohne vorherige Zustimmung des Theaters.
 - Testdaten: „Kinky Boots“ in `buehne_sonstiges` (Musical) nur als Laufzeit bis 21.03.2027. Einzelne Vorstellungen am 27.–29.11. sind nicht belegt (Terminliste begann am 1.12.). Damit 67 Einträge.
 - Die Layoutarbeit unten ist davon nicht berührt; die Zahlen zum Tagesfilter vom 30.11. gelten für den Stand mit 66 Einträgen.
+
+## 01.12.: Bildregeln von vier Häusern geprüft
+
+- Klarstellung des Projektinhabers zu den Bildern: einzelne Veranstalterbilder **beim jeweiligen Termin** im Inhaltsblock (nicht als Schmuck des Layouts), möglichst 1–2 Quellen je Block (Musik, Theater, Feste, Ausstellungen).
+- 16 von höchstens 18 Abrufen, keine Suchen. **Alte Oper und Volksbühne: nur mit Zustimmung** (Pressebilder nur für journalistische Berichterstattung). **Bürgerstiftung und Komödie: keine Regel gefunden** (das ist keine Erlaubnis). Einzelheiten in `QUELLEN.md`.
+- Bei keiner Quelle ist eine Erlaubnis zur Bildnutzung dokumentiert.
+- **Entscheidung:** keine Bilder der Veranstalter, keine Genehmigungs- oder Musteranfragen (zu aufwändig bei privater Nutzung). Angedacht sind selbst erstellte KI-Bilder; **das Konzept überlegt der Projektinhaber noch.**
+- **Entscheidung:** `alteoper` und `volksbuehne` bleiben trotz der Klausel „Downloads und Kopien nur privat, nicht kommerziell“ Terminquellen: nur Termine, keine Kopien der Seiten; Restrisiko in Kauf genommen (nicht rechtlich geprüft).
+- Einordnung zur Nutzung: Gedacht ist das Dashboard für den privaten Gebrauch in der Familie. Repo und spätere GitHub-Pages-Seite sind technisch trotzdem öffentlich abrufbar.
 
 ## Aktueller Stand
 
@@ -38,12 +54,12 @@ Stand: 01.12.2026
 
 **1. Schritt 5 abschließen.** Der Projektinhaber sieht sich die Entwürfe ausführlich an und **kommt mit einem eigenen Layoutkonzept zurück** (30.11.), vorgesehen in einer neuen Sitzung. Auf dessen Grundlage zuerst einen Plan vorstellen, noch nichts ändern.
 
-- Offen: Variante (auch Mischung möglich), Tagesfilter, Bilder.
+- Offen: Variante (auch Mischung möglich), Tagesfilter, Konzept für eigene KI-Bilder (Veranstalterbilder sind seit 01.12. ausgeschlossen).
 - **Empfehlungen von Claude, nicht beschlossen:** Variante C „Nachtliste“ (am kompaktesten, für den Blick unterwegs); zunächst ohne Bilder (geringer Nutzen, Rechte ungeklärt). Zum Tagesfilter gibt es noch keine Empfehlung.
 - Technik: Die Varianten nutzen dieselbe Anzeige-Logik (`entwuerfe/gemeinsam.js`, `basis.css`); das Aussehen steht je Variante in einer eigenen CSS-Datei. Die Symbole stecken in `gemeinsam.js` und sind nur in B sichtbar.
 - Ein als Datei übergebenes Konzept nicht committen, bevor geklärt ist, ob es lokal bleiben soll.
-- Nach der Wahl: die gewählte Gestaltung als `index.html` mit `css/` und `js/` übernehmen, ohne `testdaten.js` (Plan vorher vorstellen). Bei Ja zu Bildern: Regel in `RECHERCHE.md` und `DATENFORMAT.md` ergänzen.
-- Push: am 30.11. zurückgestellt; die Commits dieses Tages liegen zunächst nur lokal (`git status -sb`).
+- Nach der Wahl: die gewählte Gestaltung als `index.html` mit `css/` und `js/` übernehmen, ohne `testdaten.js` (Plan vorher vorstellen). Bei Ja zu eigenen Bildern: `DATENFORMAT.md` (und falls nötig `RECHERCHE.md`) ergänzen.
+- Push: Die Commits vom 30.11. wurden am 01.12. nach Zustimmung gepusht. Den Stand zeigt `git status -sb`.
 
 **2. Terminiert, ca. 9.–11.12.2026: Nachtest Abgleich mit der Alten Oper** für das Wochenende 11.–13.12. Eigene Freigabe (geschätzt 2–4 Abrufe). Eine automatische Erinnerung gibt es nicht.
 
@@ -301,7 +317,7 @@ Webabrufe vorher freigeben lassen. Einzelheiten in `QUELLEN.md` („Vorgemerkte 
 - Vor Schritt 7 die Hinweise zur Messung in `_backup/verbrauch.md` lesen.
 - „Sonstige Konzerte“ hat ohne PRINZ nur noch eine eigene Quelle.
 - Alte Oper: ohne Eventim keine Ergänzung; Abdeckung in Schritt 8 prüfen.
-- Bilder (Briefing Abschnitt 9): Entscheidung offen (Tabelle in `QUELLEN.md`). Nur Platzhalter in den Entwürfen. Bildnachweise je Bild standen nur bei `buergerstiftung`.
+- Bilder (Briefing Abschnitt 9): Veranstalterbilder ausgeschlossen (01.12.; Prüfungen in `QUELLEN.md`). Konzept für eigene KI-Bilder offen. Nur Platzhalter in den Entwürfen. In den Programmlisten standen Bildnachweise je Bild nur bei `buergerstiftung`.
 - hr: Bedingungen auf `hr.de` nicht geprüft.
 - Cloud-Lauf (Schritt 7): User-Agent und Erreichbarkeit der Quellen erneut prüfen.
 - Wöchentlicher Lauf: Ausnahme von der Push-Rückfrage muss in Schritt 7 festgelegt werden.

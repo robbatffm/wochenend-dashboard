@@ -1,2 +1,5 @@
 # Lokale Sicherungskopien
 _backup/
+
+# Originalbilder bleiben lokal; nur verkleinerte Web-Kopien kommen spaeter in einen eigenen Ordner
+/Bilder-Original/

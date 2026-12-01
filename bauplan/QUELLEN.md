@@ -8,7 +8,7 @@ Stand: 01.12.2026 · Grundlage: `BRIEFING.md` Abschnitt 8 (Test 21.11.2026) und 
 
 „Kein Verbot gefunden“ ist keine rechtliche Freigabe.
 
-**Gilt für alle Quellen:** nur Titel, Datum, Uhrzeit, Ort, Link übernehmen; Kurzbeschreibung in eigenen Worten (darf eine in der Liste stehende Inhaltsangabe sinngemäß verwenden, Regel in `RECHERCHE.md` Abschnitt 8; **nicht bei `museumsufer`**); keine kopierten Texte, keine Bilder (Bilder erst nach Entscheidung in Schritt 5).
+**Gilt für alle Quellen:** nur Titel, Datum, Uhrzeit, Ort, Link übernehmen; Kurzbeschreibung in eigenen Worten (darf eine in der Liste stehende Inhaltsangabe sinngemäß verwenden, Regel in `RECHERCHE.md` Abschnitt 8; **nicht bei `museumsufer`**); keine kopierten Texte, keine Bilder der Veranstalter (Entscheidung 01.12., Abschnitt „Bilder“).
 
 **Testlauf 27.11. (Schritt 4):** Die robots.txt von `museumsgesellschaft`, `alteoper`, `oper`, `schauspiel`, `volksbuehne`, `komoedie`, `stalburg`, `schmiere`, `museumsufer` und `hr` wurde gelesen (bei diesen gilt das auch, wo unten noch „Test 21.11.“ steht). Für die genutzten Adressen ist `Claude-User` nirgends gesperrt. `schmiere` erlaubt KI-Eingabe ausdrücklich (`ai-input=yes`); die Datei von `schauspiel` ist leer; `alteoper` sperrt Adressen mit `?`; Sonderfall `museumsufer` siehe unten. Die Dateien wurden über den Helfer `web-fetch` gelesen, der längere Texte nur sinngemäß wiedergibt. Alle genutzten Quellenseiten außer `hr` lieferten brauchbare Daten.
 
@@ -21,7 +21,7 @@ Stand: 01.12.2026 · Grundlage: `BRIEFING.md` Abschnitt 8 (Test 21.11.2026) und 
 | `hr` | hr-Sinfonieorchester | `https://www.hr-sinfonieorchester.de/konzerte/veranstaltungen-110~_month-JJJJ-MM.html` | Nur unter den hr-Bedingungen (unten). **Mit `offset=79814` abrufen** (Regel in `RECHERCHE.md` Abschnitt 4). Gastspiele außerhalb Frankfurts filtern. | geprüft 27.11. (robots.txt); Bedingungen auf `hr.de` offen |
 | `museumsgesellschaft` | Frankfurter Museums-Gesellschaft | `https://www.museumskonzerte.de/konzerte/` | Kompakte Saisonliste, **ohne Uhrzeit und Ort**; Jahr aus der Saison ableiten. Ort- und Zeitregel in `RECHERCHE.md` Abschnitt 4. Einzel-Links vorhanden. | geprüft 27.11. (robots.txt, Liste); Test 21.11.: kein Verbot gefunden |
 | `buergerstiftung` | Frankfurter Bürgerstiftung (Holzhausenschlösschen) | `https://www.frankfurter-buergerstiftung.de/programm/veranstaltungen/musik` | Kammermusik, Liederabende. Liste enthält auch Vergangenes. Monatsform `/musik/JJJJ-MM` gesehen, nicht einzeln getestet. Einzel-Links vorhanden. | geprüft 27.11. (robots.txt, Technik); Test 21.11.: kein Verbot gefunden |
-| `alteoper` | Alte Oper | `https://www.alteoper.de/de/programm/` | Nur ca. 10 nächste Termine. robots.txt sperrt Parameter-Adressen: nicht filtern, nicht blättern. **Drehscheibe für den Abgleich** mit den Anbietern (`RECHERCHE.md` Abschnitt 4). Abdeckung bei jedem Lauf protokollieren; Messpunkte: am Fr 27.11. und am So 29.11. reichte die Liste jeweils bis 3.12. | Test 21.11.: kein ausdrückliches Verbot gefunden |
+| `alteoper` | Alte Oper | `https://www.alteoper.de/de/programm/` | Nur ca. 10 nächste Termine. robots.txt sperrt Parameter-Adressen: nicht filtern, nicht blättern. **Drehscheibe für den Abgleich** mit den Anbietern (`RECHERCHE.md` Abschnitt 4). Abdeckung bei jedem Lauf protokollieren; Messpunkte: am Fr 27.11. und am So 29.11. reichte die Liste jeweils bis 3.12. | Test 21.11.: kein ausdrückliches Verbot gefunden; 01.12.: Impressum mit Klausel zu Kopien (unten, „Rechtsseiten zu Bildern“) |
 | `proarte` | PRO ARTE (Frankfurter Konzertdirektion) | `https://proarte-frankfurt.de/konzerte/` | Eine Seite, 18 Konzerte. **Ohne Jahr und Ort**, nicht ganz sortiert, kennzeichnet „Ausverkauft“. Ort nur über den Abgleich. Einzel-Links vorhanden. | geprüft 27.11. (robots.txt, Impressum, AGB; unten) |
 | `bachkonzerte` | Frankfurter Bachkonzerte | `https://www.frankfurter-bachkonzerte.de/` | **Ein Abruf je Lauf.** Datum mit Jahr, Uhrzeit, Spielstätte, Einzel-Link; keine Stadt. „Casals Forum“ weglassen. Wenige Wochenendtermine (Saison: 3 von 11 an Fr–So). | geprüft 27.11. (robots.txt, Impressum; unten) |
 | `drhochs` | Dr. Hoch's Konservatorium | `https://www.dr-hochs.de/en/veranstaltungen/JJJJMM` | Monatsseite, Datum im US-Format. **Ohne Ort** in der Liste; Ort je Konzert über die Detailseite (`/de/content/…`). Auch Studierenden-Konzerte. Getestet: Dezember 2026 (`202612`). | geprüft 27.11. (robots.txt, englisches Imprint; unten) |
@@ -74,7 +74,7 @@ Seit dem Wegfall von PRINZ ist das die einzige reine Quelle dieser Rubrik. Nicht
 | ID | Quelle | Adresse | Besonderheiten | Prüfstand |
 |---|---|---|---|---|
 | `schauspiel` | Schauspiel Frankfurt | `https://www.schauspielfrankfurt.de/spielplan/kalender/JJJJ-MM/` | Monatsansicht nutzen (Standardseite sehr groß). | Test 21.11.: kein Verbot gefunden |
-| `volksbuehne` | Volksbühne im Großen Hirschgraben | `https://www.volksbuehne.net/termine/` | **Feste Quelle.** Eine Liste bis Ende 2027. | Test 21.11.: kein Verbot gefunden |
+| `volksbuehne` | Volksbühne im Großen Hirschgraben | `https://www.volksbuehne.net/termine/` | **Feste Quelle.** Eine Liste bis Ende 2027. | Test 21.11.: kein Verbot gefunden; 01.12.: Impressum mit Klausel zu Kopien (unten, „Rechtsseiten zu Bildern“) |
 | `komoedie` | Die Komödie (Boulevard) | `https://diekomoedie.de/` | **Feste Quelle.** Startseite zeigt Produktionen mit Laufzeit, teils ohne Textitel und ohne Jahr. **Detailseite jeder am Wochenende laufenden Produktion immer abrufen** (genaue Tage und Uhrzeiten; Regel in `RECHERCHE.md` Abschnitt 7). Links der Startseite passen teils nicht zum Titel: den zum Titel passenden Link nehmen. Rückfall: „läuft bis …“. | Test 21.11.: kein Verbot gefunden (Impressum, AGB); 27.11. eine Detailseite erfolgreich gelesen |
 | `mousonturm` | Mousonturm | `https://www.mousonturm.de/de/programm/spielplan/JJJJ/MM` | Auch Tanz (Tags). Konzerte aussortieren. Abruf einmal instabil. Keine Bilder. | geprüft 27.11. (robots.txt, englisches Impressum: kein Verbot gefunden); Spielplan: Test 21.11. |
 | `stalburg` | Stalburg Theater | `https://stalburg.de/programm/year:JJJJ/month:MM` | Sehr kompakt, auch Kleinkunst. | Test 21.11.: kein Verbot gefunden |
@@ -186,7 +186,7 @@ Bei den übrigen 5 vergleichbaren Ausstellungen stimmte das Enddatum.
 
 ## Bilder: Prüfung der Listen (30.11.2026)
 
-Grundlage für die Entscheidung in Schritt 5. **Noch keine Bilder-Regel; es gilt weiter „keine Bilder“.** 21 Abrufe über den Helfer `web-fetch` (20 Listen und die robots.txt von `hr`; `hr` mit `offset=79814`, Programmversion 2.1.330), alle HTTP 200. Keine Bilddateien, Detail- oder Rechtsseiten geladen.
+**Entscheidung des Projektinhabers (01.12.): keine Bilder der Veranstalter und keine Genehmigungsanfragen**, der Aufwand lohnt sich für die private Nutzung nicht. Angedacht sind selbst erstellte KI-Bilder; das Konzept ist offen. Die folgenden Prüfungen waren die Grundlage. 21 Abrufe über den Helfer `web-fetch` (20 Listen und die robots.txt von `hr`; `hr` mit `offset=79814`, Programmversion 2.1.330), alle HTTP 200. Keine Bilddateien, Detail- oder Rechtsseiten geladen.
 
 **Grenzen:** Der Helfer wandelt Seiten in Text um. „Nein“ heißt: In diesem Text stand bei den Einträgen keine Bildadresse; nachgeladene Bilder können fehlen. Keine Adresse wurde aufgerufen. **Bei keiner Quelle ist eine Erlaubnis zur Bildnutzung dokumentiert.** „Kein Verbot vermerkt“ ist keine Erlaubnis. Keine rechtliche Prüfung. Die Spalte „Einschränkung“ stammt aus den früheren Prüfungen.
 
@@ -217,6 +217,21 @@ Grundlage für die Entscheidung in Schritt 5. **Noch keine Bilder-Regel; es gilt
 | `museumsufer` | nicht abgerufen | – | Bilder nur privat, öffentliche Wiedergabe unzulässig |
 | `kaes` | gespeicherte Liste: keine | nicht abgerufen | eigene Grafiken nur mit Zustimmung |
 | Feste | keine Programmliste | – | nicht geprüft |
+
+### Rechtsseiten zu Bildern: vier Häuser (01.12.)
+
+16 von höchstens 18 Seitenabrufen, keine Suchen, alle HTTP 200, über den Helfer `web-fetch`. Die robots.txt wurden nicht erneut gelesen (Stand 27.11.). Keine Bilder oder Dateien geladen. Befunde aus der Wiedergabe des Helfers, nicht am Original gegengelesen. Keine rechtliche Prüfung. Für diese vier gilt dieser Abschnitt zusätzlich zur Tabelle oben.
+
+| Haus | Gelesen | Befund zu Bildern | Einordnung |
+|---|---|---|---|
+| `alteoper` | Programmseite, Impressum, AGB mit Hausordnung, Presseseite | Impressum: Nutzung über die Grenzen des Urheberrechts hinaus nur mit schriftlicher Zustimmung der Urheber; Downloads und Kopien der Seite nur privat, nicht kommerziell. Pressebilder: kostenfrei nur für die Presse zur Illustration aktueller journalistischer Berichterstattung über das Haus, mit Fotograf und Quelle; alle sonstigen Nutzungen nicht gestattet; Belegexemplar erbeten | **nur mit Zustimmung** |
+| `volksbuehne` | Terminliste, Impressum, Presseseite (nur Anfang wörtlich), Disclaimer | dieselbe Klausel wie oben (Zustimmung; Downloads und Kopien nur privat). Pressebilder: Veröffentlichung nur durch Medienvertreter zur aktuellen Berichterstattung (§ 50 UrhG), mit Urheber- und Rechteangabe, Beleg erbeten; andere Zwecke nur mit ausdrücklicher Erlaubnis der Rechteinhaber; sonstige Verbreitung kostenpflichtig und nur nach Rücksprache | **nur mit Zustimmung** |
+| `buergerstiftung` | Programmseite, Impressum, Presseseite, Mediathek (nur teilweise wörtlich), Fotogalerien | keine Regel zur Bildnutzung gefunden; Bildnachweise („©“ mit Namen) an Veranstaltungsbildern und einzelnen Fotos | **keine Regel gefunden** (keine Erlaubnis) |
+| `komoedie` | Startseite, Impressum, AGB | keine Regel zur Nutzung der Website-Bilder gefunden (AGB regeln Aufnahmen im Theater); Impressum nennt für Szenenfotos u. a. einen Fotografen; keine Presseseite verlinkt gefunden | **keine Regel gefunden** (keine Erlaubnis) |
+
+- **Nicht gefunden** (gelesene Seiten aller vier): Klauseln zum Einbinden fremder Bildadressen, zu automatischem Abruf, KI, Text- und Data-Mining oder Datenbanken; eine Erlaubnis, die eine Anzeige auf einer fremden, nicht journalistischen Seite abdeckt.
+- **Ungelesen:** Datenschutz- und Kontaktseiten, englische Fassungen, Presse-PDFs, Reste der gekürzten Seiten.
+- **Nebenbefund zu den Termindaten:** Bei `alteoper` und `volksbuehne` steht die Klausel „Downloads und Kopien nur privat, nicht kommerziell“, die auch `proarte` und `bachkonzerte` haben. Bisher war für beide „kein (ausdrückliches) Verbot“ vermerkt (Test 21.11.). **Entscheidung des Projektinhabers (01.12.):** `alteoper` und `volksbuehne` bleiben Terminquellen. Begründung: Übernommen werden nur die Termine, die Seiten werden nicht kopiert. Das Restrisiko wird in Kauf genommen. Nicht rechtlich geprüft.
 
 ## Bewusst offene Lücken
 
