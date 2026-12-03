@@ -2,7 +2,17 @@
 
 Stand: 03.12.2026
 
-## Zuletzt am 03.12.: zweiter Testlauf für das Wochenende 4.–6.12.
+## Zuletzt am 03.12.: dritter Testlauf für das Wochenende 11.–13.12.
+
+- Auftrag des Projektinhabers: Ergebnisse für den 11.–13.12. zeigen, sonst recherchieren. Vorhanden war nur der Klassik-Test vom 29.11.; die Entwürfe zeigen unter diesem Datum die verschobenen Daten vom 27.–29.11.
+- Neue Datei `daten/wochenende_2026-12-11.js` (72 Einträge, 5 Tipps). Die anderen Datendateien sind unverändert.
+- Anzahl: Klassik 5, Oper 3, Sonstige Konzerte 5, Theater 10, Kabarett und Comedy 5, Bühne Sonstiges 2, Feste 1, Ausstellungen 41. Kein „Auszug“, keine Quellenfehler.
+- Nur 2 neue Seitenabrufe (Detailseiten), keine Suchen. Alles Übrige aus den am selben Tag für den 4.–6.12. gelesenen Seiten.
+- Gegenüber dem Klassik-Test: Klassik 4 → 5 (neu: Konzert in der Volksbühne), Oper 2 → 3 („Die Nacht vor Weihnachten“ jetzt mit Restkarten).
+- **Einschränkungen:** Lauf 8 Tage vor dem Wochenende; Alte-Oper-Liste nur bis 6.12.; Komödie nur als Laufzeit; Angaben nicht am Original geprüft.
+- Der terminierte Nachtest des Abgleichs mit der Alten Oper (ca. 9.–11.12.) steht weiter aus.
+
+## 03.12.: zweiter Testlauf für das Wochenende 4.–6.12.
 
 - Auftrag des Projektinhabers: Testdaten eines weiteren Wochenendes, zum Beispiel für Layoutentwürfe.
 - Neue Datei `daten/wochenende_2026-12-04.js` (gleiches Format, 71 Einträge, 5 Tipps). `daten/wochenende.js` (27.–29.11.) ist unverändert; Protokollzeile in `daten/protokoll.md`; `daten/feste_termine.json` unverändert.
@@ -51,6 +61,7 @@ Stand: 03.12.2026
 - Wo `PRUEFUNGEN.md`, `QUELLEN.md`, `RECHERCHE.md`, `DATENFORMAT.md` oder `FESTE.md` vom Briefing abweichen (Quellen, Regeln, Obergrenzen), gelten die neueren Dateien. Das Briefing bleibt unverändert.
 - Testrecherche für den 27.–29.11.2026 vorhanden: `daten/wochenende.js` (67 Einträge, 5 Tipps), `daten/protokoll.md`, `daten/feste_termine.json`.
 - Zweite Testrecherche für den 4.–6.12.2026: `daten/wochenende_2026-12-04.js` (71 Einträge, 5 Tipps).
+- Dritte Testrecherche für den 11.–13.12.2026: `daten/wochenende_2026-12-11.js` (72 Einträge, 5 Tipps).
 - Klassik-Test für den 11.–13.12.2026 liegt nur lokal (nicht im Repo): `_backup/test_klassik_2026-12-11.js` und `_backup/test_klassik_2026-12-11_protokoll.md`.
 
 ## Letzter abgeschlossener Schritt
