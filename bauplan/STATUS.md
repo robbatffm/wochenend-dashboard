@@ -1,8 +1,24 @@
 # STATUS – Wochenend-Dashboard Frankfurt
 
-Stand: 01.12.2026
+Stand: 03.12.2026
 
-## Zuletzt am 01.12.: Originalbilder umbenannt und von Git ausgeschlossen
+## Zuletzt am 03.12.: zweiter Testlauf für das Wochenende 4.–6.12.
+
+- Auftrag des Projektinhabers: Testdaten eines weiteren Wochenendes, zum Beispiel für Layoutentwürfe.
+- Neue Datei `daten/wochenende_2026-12-04.js` (gleiches Format, 71 Einträge, 5 Tipps). `daten/wochenende.js` (27.–29.11.) ist unverändert; Protokollzeile in `daten/protokoll.md`; `daten/feste_termine.json` unverändert.
+- Anzahl: Klassik 4, Oper 2, Sonstige Konzerte 1, Theater 10, Kabarett und Comedy 8, Bühne Sonstiges 4, Feste 1, Ausstellungen 41. Kein „Auszug“, keine Quellenfehler.
+- Verbrauch an Abrufen: 28 Seitenabrufe (über den Helfer `web-fetch`, Programmversion 2.1.330), 2 Suchen, keine Ablehnung, 1 Seite mit 404; 3 Detailseiten.
+- Erstmals in einem ganzen Lauf angewendet: Abgleich mit der Alten Oper (1 Zusammenführung), die neuen Klassikquellen, English Theatre, Museen als Ergänzung.
+- **Befunde (Regeln nicht geändert):**
+  - Die Alte-Oper-Liste reichte am Do 3.12. nur bis So 6.12., 12:00; das Wochenende galt als nicht abgedeckt. Spätere Sonntagstermine dort können fehlen.
+  - „Sonstige Konzerte“ nur 1 Eintrag; beide Jazzkeller-Termine waren ausverkauft.
+  - Die Liste von `neuestheater` nannte keine Gattung; zwei Einträge wurden nach Vorwissen als `kabarett` eingeordnet. Dafür gibt es keine ausdrückliche Regel.
+  - Komödie: „Kalter weißer Mann“ weggelassen (Laufzeit ohne Jahr, Detailseite 404).
+  - Die Ticketseite des English Theatre (ca. 45.500 Zeichen) kam laut Helfer vollständig.
+- Nicht geprüft: Angaben am Original (keine Stichproben); Darstellung in den Entwürfen. Die Entwürfe laden weiterhin nur `daten/wochenende.js`; für die neuen Daten wäre eine Umstellung in `entwuerfe/` nötig (`testdaten.js` verschiebt Daten um 14 Tage).
+- Sicherung der vorherigen Dateien lokal: `_backup/` mit Zusatz `_vor_testlauf_1204`.
+
+## 01.12.: Originalbilder umbenannt und von Git ausgeschlossen
 
 - 209 Bilder in `Bilder-Original/` (207 PNG, 2 JPG, ca. 1,6 GB) umbenannt nach Ordner_Unterordner_Nummer, z. B. `Buehne_Theater_01.png`; Nummern je Ordner ab 01. Geprüft: Anzahl, Namensschema, lückenlose Nummern, unveränderte Inhalte (Prüfsummen). Die Bilder wurden nicht angesehen.
 - Sicherung mit alten Namen und Zuordnungsliste `umbenennung.csv` nur lokal: `_backup/2026-12-01_172330_vor_bilder_umbenennen/`.
@@ -34,6 +50,7 @@ Stand: 01.12.2026
 - Vorhanden: `CLAUDE.md`, `steuerung.json`, `.gitignore` und in `bauplan/`: `BRIEFING.md`, `STATUS.md`, `PRUEFUNGEN.md`, `QUELLEN.md`, `FESTE.md`, `DATENFORMAT.md`, `KAES_PROGRAMM.md`, `RECHERCHE.md`.
 - Wo `PRUEFUNGEN.md`, `QUELLEN.md`, `RECHERCHE.md`, `DATENFORMAT.md` oder `FESTE.md` vom Briefing abweichen (Quellen, Regeln, Obergrenzen), gelten die neueren Dateien. Das Briefing bleibt unverändert.
 - Testrecherche für den 27.–29.11.2026 vorhanden: `daten/wochenende.js` (67 Einträge, 5 Tipps), `daten/protokoll.md`, `daten/feste_termine.json`.
+- Zweite Testrecherche für den 4.–6.12.2026: `daten/wochenende_2026-12-04.js` (71 Einträge, 5 Tipps).
 - Klassik-Test für den 11.–13.12.2026 liegt nur lokal (nicht im Repo): `_backup/test_klassik_2026-12-11.js` und `_backup/test_klassik_2026-12-11_protokoll.md`.
 
 ## Letzter abgeschlossener Schritt
@@ -312,7 +329,7 @@ Webabrufe vorher freigeben lassen. Einzelheiten in `QUELLEN.md` („Vorgemerkte 
 - `proarte`: Am 29.11. nannte die Liste bei einem Termin den Ort in der Programmzeile („in der Alten Oper“, beim ausverkauften Konzert am 12.12.). Die Regel (Ort nur über den Abgleich) ist unverändert; im Nachtest darauf achten.
 - `drhochs`: „Song meets Scene“ ließ sich erst auf der Detailseite als Kurs erkennen (kostet eine Detailseite).
 - `hr`: Regel mit `offset` eingebaut, Dauerhaftigkeit in der Testphase prüfen; `hr` liefert an den Dezember-Wochenenden nach der Monatsliste nur etwa ein Frankfurter Konzert.
-- Die geänderten Regeln sind noch in keinem ganzen Lauf erprobt (auch Komödie-Detailseite nur einmal).
+- Die geänderten Regeln wurden am 03.12. erstmals in einem ganzen Lauf von Hand angewendet (Befunde oben); in der Cloud ist nichts erprobt.
 - Abrufe über den Helfer: Angaben gehen durch eine Zwischenstation; ob er in der Cloud verfügbar ist, ist offen.
 - Vor Schritt 7 die Hinweise zur Messung in `_backup/verbrauch.md` lesen.
 - „Sonstige Konzerte“ hat ohne PRINZ nur noch eine eigene Quelle.
