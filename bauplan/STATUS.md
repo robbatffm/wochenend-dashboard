@@ -2,7 +2,26 @@
 
 Stand: 04.12.2026
 
-## Zuletzt am 04.12.: Entwurf D „Farbwelten“ gebaut (ohne Schriftauswahl)
+## Zuletzt am 04.12.: Auswahlfeld im gelben Band von Entwurf D
+
+- Auftrag des Projektinhabers: drei Knöpfe für die Palettendatei (`basis`, `wada`, `wada108`), Zahlenfeld „Woche“ und Knopf „Anzeigen“. Nur Testhilfe, nicht für die Live-Version.
+- Die Wahl steht danach in der Adresszeile; `daten`, `zustand`, `schrift` bleiben erhalten, `welten` wird entfernt. Leeres Feld = Startwert aus der Wochenend-Kennung. Das gelbe Band nutzt jetzt ebenfalls die gewählte Schrift.
+- Geprüft: Bedienung per Klick im Vorschau-Browser; per `file://` in Edge ohne Fenster (Formular ausgelöst); 375 px ohne seitliches Scrollen.
+- Sicherungen lokal: `_backup/2026-12-04_vor_testauswahl/`.
+
+## 04.12.: drei Schrift-Kandidaten in Entwurf D
+
+- **Entscheidung des Projektinhabers (04.12.): Schrift ist TeX Gyre Adventor.** Im Entwurf ist sie Standard; die anderen Kandidaten bleiben dort vorerst umschaltbar. Die Palettendatei ist noch offen.
+
+- Mit Zustimmung: 31 Seitenabrufe zu Lizenzen, Schnitten und Größen (Helfer `web-fetch`; GUST, CTAN und Spiegelserver, GitHub), danach Download von 7 Dateien (zusammen 582.584 Bytes; Größen wie angekündigt).
+- Abgelegt in `entwuerfe/d-farbwelten/schrift/` mit Lizenzdateien und `HERKUNFT.md`; Schriftdateien unverändert. TeX Gyre Adventor 2.609 (GUST Font License, nur Normal und Fett aus dem Paket), Jost (OFL 1.1, variable Datei von Google Fonts), Outfit (OFL 1.1; Projekt seit 02/2025 archiviert). Die Lizenzdateien wurden gelesen; kein geschützter Schriftname (Reserved Font Name) bei den OFL-Schriften.
+- Umschalter `schrift=adventor` (Standard), `jost`, `outfit`, `geraet` (installierte Century Gothic, nur zum Vergleich); Regeln in `schriften.css`.
+- **Geprüft:** alle 110 verschiedenen Zeichen aus beiden Testdateien und die Sonderzeichen in Normal und Fett vorhanden (alle drei, Vorschau-Browser); 375, 768, 1200 px ohne seitliches Scrollen und ohne übergelaufene Texte; per `file://` in Edge ohne Fenster sichtbar verschiedene Schriften.
+- **Beobachtungen (Sichtung durch Claude):** Adventor kommt Century Gothic am nächsten; bei kleiner Schrift unter Windows etwas ungleiche Buchstabenabstände, Knopftext sitzt leicht hoch. Jost wirkt kräftiger. Outfit läuft am schmalsten. Dateigrößen: Adventor 355 kB (2 Dateien), Jost 135 kB, Outfit 57 kB.
+- **Noch offen:** Wahl der Palettendatei; Feinschliff bei Adventor (Knopftext sitzt leicht hoch).
+- Sicherungen lokal: `_backup/2026-12-04_vor_schriften/`.
+
+## 04.12.: Entwurf D „Farbwelten“ gebaut (ohne Schriftauswahl)
 
 - Plan freigegeben vom Projektinhaber; Schritte 1–4 umgesetzt in `entwuerfe/d-farbwelten/`. Link und Erklärung der Testschalter in `entwuerfe/index.html`.
 - Dateien: `index.html`, `stil.css`, `app.js` (Anzeige, Filter), `farben.js` (Zufall, Auslosung, Kontrast), `bilder.js` (4 Beispielbilder mit Mittelpunkt und je 8 Bildstellen, von Hand), `paletten.js` (erzeugt mit `paletten_erzeugen.py` aus den drei Palettendateien).
@@ -134,7 +153,7 @@ Stand: 04.12.2026
 
 ## Nächster Schritt
 
-**1. Schritt 5 fortsetzen: Entwurf D ansehen (Projektinhaber), dann Schriften.** Für die 2–3 Schrift-Kandidaten (vorgesehen: TeX Gyre Adventor, Jost, Outfit) zuerst fragen, ob Lizenz und Dateigröße im Netz nachgesehen werden dürfen, vor dem Download noch einmal. Danach `schrift=` einbauen und gemeinsam Palette und Schrift wählen.
+**1. Schritt 5 fortsetzen: Entwurf D ansehen (Projektinhaber) und die Palettendatei wählen** (`palette=basis`, `wada`, `wada108`; Schrift ist entschieden: Adventor). Dabei auch die Beobachtungen zum Layout (Abschnitt zu Entwurf D oben) entscheiden.
 
 - Das Layoutkonzept des Projektinhabers ersetzt die Wahl zwischen A, B und C (Tagesfilter: ja; Bilder: eigene KI-Bilder). Die frühere Empfehlung „Variante C, ohne Bilder“ ist damit erledigt.
 - Technik: Die Varianten nutzen dieselbe Anzeige-Logik (`entwuerfe/gemeinsam.js`, `basis.css`); das Aussehen steht je Variante in einer eigenen CSS-Datei. Die Symbole stecken in `gemeinsam.js` und sind nur in B sichtbar.

@@ -163,6 +163,7 @@ Nicht anzeigen: „draußen“ (Entscheidung 04.12.; das Feld `draussen` bleibt 
 - Nötig: Normal und Fett.
 - **2–3 Kandidaten** zum Vergleich vorschlagen, umschaltbar im Entwurf. Ideen aus Vorwissen, vor dem Vorschlag Lizenz und Schnitte prüfen: TeX Gyre Adventor (sehr nah an Century Gothic, mit Fett), Questrial (ähnlich, aber nur Normal), Jost, Outfit oder Urbanist (geometrisch, mehrere Stärken).
 - Download erst nach Rückfrage (Abschnitt 1).
+- **Gewählt am 04.12.2026: TeX Gyre Adventor** (Normal und Fett). Dateien, Herkunft und Lizenz: `entwuerfe/d-farbwelten/schrift/`.
 
 ## 12. Wöchentliche Auslosung (für später – in den Entwürfen nur nachgestellt)
 
@@ -249,7 +250,6 @@ Danach `STATUS.md` aktualisieren und einen lokalen Commit vorschlagen.
 ## 15. Offen
 
 - Welche Palettendatei verwendet wird (beim Entwerfen entscheiden).
-- Schrift (aus den Kandidaten wählen).
 - Höhe der feststehenden Bilder am PC; ob die Technik auf echten Handys überzeugt.
 - Anzeige mehrerer Wochenenden (`vorschau_wochenenden` 3) – das Layout zeigt bisher eines.
 - Ob die Recherche das Feld `draussen` weiter füllt.

@@ -1,0 +1,13 @@
+/* Schrift-Kandidaten, unverändert aus den Originaldateien (Herkunft und Lizenzen: schrift/HERKUNFT.md).
+   Auswahl über ?schrift=, ohne Zusatz gilt Adventor. */
+@font-face { font-family: "D Adventor"; src: url("schrift/adventor/texgyreadventor-regular.otf") format("opentype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "D Adventor"; src: url("schrift/adventor/texgyreadventor-bold.otf") format("opentype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "D Jost"; src: url("schrift/jost/Jost-wght.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "D Outfit"; src: url("schrift/outfit/Outfit-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "D Outfit"; src: url("schrift/outfit/Outfit-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+
+:root { --schriftart: "D Adventor", system-ui, sans-serif; }
+:root[data-schrift="jost"] { --schriftart: "D Jost", system-ui, sans-serif; }
+:root[data-schrift="outfit"] { --schriftart: "D Outfit", system-ui, sans-serif; }
+/* Nur zum Vergleich: die auf dem Gerät installierte Century Gothic, falls vorhanden */
+:root[data-schrift="geraet"] { --schriftart: "Century Gothic", CenturyGothic, Futura, system-ui, sans-serif; }

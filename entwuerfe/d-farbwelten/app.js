@@ -11,6 +11,11 @@
     "04": "../../daten/wochenende_2026-12-04.js"
   };
 
+  // Kürzel für ?schrift= (Schriftdateien: schriften.css)
+  var SCHRIFTEN = { adventor: "TeX Gyre Adventor", jost: "Jost", outfit: "Outfit", geraet: "Century Gothic des Geräts" };
+  var schrift = Object.prototype.hasOwnProperty.call(SCHRIFTEN, param.get("schrift")) ? param.get("schrift") : "adventor";
+  document.documentElement.dataset.schrift = schrift;
+
   var BEREICHE = [
     { id: "tipps", titel: "Tipps zum Wochenende", offen: true },
     { id: "musik", titel: "Musik", bild: true, bildkacheln: true, filter: true,
@@ -414,7 +419,7 @@
     var los = F.auslosen(palette, startwert, BEREICHE.map(function (b) { return b.id; }),
       (param.get("welten") || "").split(","));
 
-    document.getElementById("testband").textContent = "Testdaten " + titelZeitraum(we) + " · " + palette.datei +
+    document.getElementById("testband").textContent = "Testdaten " + titelZeitraum(we) + " · Schrift " + SCHRIFTEN[schrift] + " · " + palette.datei +
       " · Startwert " + startwert + " · Farbwelten: " + BEREICHE.map(function (b) {
         var w = los[b.id].welt;
         return (b.id === "feste" ? "Sonstige" : b.id.charAt(0).toUpperCase() + b.id.slice(1)) + " " + w.id +
@@ -534,6 +539,22 @@
   /* Palette und Testdaten nach Adresszeile wählen; das Datenskript wird nachgeladen (geht auch per file://). */
   var wunschPalette = param.get("palette");
   var einstellung = { palette: window.WOCHEND_PALETTEN[wunschPalette] ? wunschPalette : "wada" };
+
+  /* Auswahlfeld im gelben Band: schreibt die Wahl in die Adresszeile und lädt neu.
+     Übrige Zusätze (daten, zustand, schrift) bleiben erhalten. */
+  var wahl = document.getElementById("testwahl");
+  wahl.elements.palette.value = einstellung.palette;
+  wahl.elements.woche.value = param.get("woche") || "";
+  wahl.addEventListener("submit", function (ereignis) {
+    ereignis.preventDefault();
+    var neu = new URLSearchParams(window.location.search);
+    neu.set("palette", wahl.elements.palette.value);
+    if (wahl.elements.woche.value) neu.set("woche", wahl.elements.woche.value);
+    else neu.delete("woche");
+    neu.delete("welten"); // fest vorgegebene Welten würden die neue Auswahl überdecken
+    window.location.search = neu.toString();
+  });
+
   var wunschDaten = (param.get("daten") || "11").slice(-2);
   var skript = document.createElement("script");
   skript.src = DATEN[wunschDaten] || DATEN["11"];

@@ -6,10 +6,24 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
 <title>Wochenende in Frankfurt – Entwurf D „Farbwelten“</title>
+<link rel="stylesheet" href="schriften.css">
 <link rel="stylesheet" href="stil.css">
 </head>
 <body>
-<p class="testband" id="testband">Testdaten</p>
+<!-- Nur Testhilfe des Entwurfs, kommt nicht in die Live-Version -->
+<div class="testband">
+  <form id="testwahl" aria-label="Testauswahl">
+    <fieldset>
+      <legend>Palette</legend>
+      <label><input type="radio" name="palette" value="basis"><span>basis</span></label>
+      <label><input type="radio" name="palette" value="wada"><span>wada</span></label>
+      <label><input type="radio" name="palette" value="wada108"><span>wada108</span></label>
+    </fieldset>
+    <label class="wochenfeld">Woche <input type="number" name="woche" min="0" step="1" inputmode="numeric" placeholder="Standard"></label>
+    <button type="submit">Anzeigen</button>
+  </form>
+  <p id="testband">Testdaten</p>
+</div>
 <header class="kopf" id="kopf">
   <div class="mitte">
     <p class="marke">Wochenende in Frankfurt</p>
