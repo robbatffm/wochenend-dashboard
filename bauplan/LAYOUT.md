@@ -1,0 +1,258 @@
+# LAYOUT – Gestaltung des Wochenend-Dashboards
+
+Stand: 04.12.2026 · Grundlage: Layout-Konzept des Projektinhabers (Word, nur lokal) und Besprechung am 04.12.2026.
+
+Diese Datei ergänzt `BRIEFING.md` Abschnitt 9. Wo sie abweicht, gilt diese Datei. Das Briefing bleibt unverändert.
+
+## 1. Zweck und Arbeitsregeln
+
+Diese Datei ist der Auftrag für eine eigene Sitzung, die **Layout-Entwürfe** baut. Eine Live-Version entsteht erst, wenn der Projektinhaber eine Variante gewählt hat.
+
+Für die Entwurfs-Sitzung gilt zusätzlich zu `CLAUDE.md`:
+
+- Zu Beginn `bauplan/STATUS.md` und diese Datei lesen, dann einen kurzen Plan vorstellen und auf Freigabe warten.
+- Nicht verändern: `daten/`, `Bilder-Original/`, die vorhandenen Entwürfe A, B, C in `entwuerfe/`, die Palettendateien.
+- **Downloads** (z. B. Schriftdateien) nur nach Rückfrage: Dateiname, Quelle, Größe und Lizenz nennen.
+- Keine Webseiten abrufen ohne Zustimmung. Kein `git push` ohne Rückfrage.
+- Wenn etwas in dieser Datei nicht umsetzbar oder widersprüchlich ist: nachfragen, nicht still abweichen. Abweichungen und Ergebnisse in `STATUS.md` festhalten.
+
+## 2. Vorlagen
+
+Nur Stil übernehmen, keine Bilder, Grafiken oder Texte von dort.
+
+**Vorlage 1 – Farbflächen und feststehende Bilder:** https://de.wix.com/website-template/view/html/1875 (direkt: `https://www.wix.com/templatesde/designuxmeetup-de`)
+
+- Jeder Abschnitt ist eine einzige kräftige Vollfarbe (dort Blau, darunter Koralle).
+- Zwischen den Abschnitten ein **schwarz-weißes Foto über die ganze Breite**, das stehen bleibt; man scrollt darüber hinweg.
+- Große weiße Überschriften in einer geometrischen Schrift, viel Luft, eckige Knöpfe mit Rahmen („Details“).
+- Unsere Entwurfsvariante A („Programm“) beruht schon auf dieser Vorlage; ihr Kopfbereich gefällt dem Projektinhaber.
+
+**Vorlage 2 – Kachelmosaik:** https://de.wix.com/website-template/view/html/2334, Unterseite „Info“ (direkt: `https://www.wix.com/templatesde/new-years-party-de/info`)
+
+- PC: **4 Spalten gleich großer Kacheln, hochkant** (etwa 5 : 8), **ohne Fugen**, die Kacheln stoßen direkt aneinander.
+- Textkacheln in Vollfarben aus einer kleinen Palette; darin oben eine kleine Zeile („Highlight:“), darunter ein Titel in Großbuchstaben, dann kurzer Text, alles etwa mittig.
+- Etwa jede dritte Kachel ist ein **Foto in Farbe**, das die ganze Kachel füllt.
+- Das Mosaik steht vor einem dunklen Seitenhintergrund, der links und rechts schmal sichtbar bleibt.
+- Handy: **eine Spalte**; Textkacheln so hoch wie ihr Inhalt, Bildkacheln groß und fast quadratisch.
+
+Wix-Seiten bauen sich erst im Browser auf; ein reiner Textabruf liefert fast nichts. Die Beschreibung oben genügt für die Arbeit.
+
+## 3. Seitenaufbau
+
+Von oben nach unten. Die Seite hat **fünf Bereiche**, jeder in einer eigenen **Farbwelt** (Abschnitt 10).
+
+| Nr. | Bereich | Titel | Unterbereiche (Rubrik-Kennungen) | Bild davor | Bildkacheln | Anfangszustand |
+|---|---|---|---|---|---|---|
+| 1 | Kopf und Tipps | Seitentitel, darunter „Tipps zum Wochenende“ | – (Einträge mit `tipp: true`) | nein | nein | aufgeklappt |
+| 2 | Musik | „Musik“ | Klassische Musik (`klassik`), Oper (`oper`), Sonstige Konzerte (`konzerte`) | ja, Ordner `Musik` | ja | zugeklappt |
+| 3 | Bühne | „Bühne“ | Theater (`theater`), Kabarett und Comedy (`kabarett`), Sonstiges (`buehne_sonstiges`) | ja, Ordner `Buehne` | ja | zugeklappt |
+| 4 | Sonstige Veranstaltungen | „Sonstige Veranstaltungen“ | nur Untertitel „Feste, Märkte, Kulinarik“ (`feste`), **ohne Filter** | ja, Ordner `Feste` | ja | zugeklappt |
+| 5 | Ausstellungen | „Gerade laufen“ | nur Untertitel „Ausstellungen“ (`ausstellungen`), **ohne Filter** | ja, Ordner `Ausstellung` | nein (Liste) | zugeklappt |
+
+**Kopfbereich (Bereich 1):**
+
+- Kleine Zeile „Wochenende in Frankfurt“, darunter groß der Zeitraum („Fr 11. – So 13. Dezember 2026“), darunter „Stand vom …“ – Aufbau wie Entwurf A.
+- Darunter auffällig die wichtigen Hinweise: Pause, „Recherche unvollständig“, „nicht aktuell“, Hinweise aus `hinweise` (z. B. Käs-Liste endet).
+- Darunter der **Tagesfilter** „Alle / Fr / Sa / So“. Er bleibt beim Scrollen **oben am Fensterrand stehen** (in den Farben von Bereich 1).
+- Darunter die Tipps als Kacheln.
+
+**Seitenende:** „Quelle X war nicht erreichbar“ dezent (aus `quellen_fehler`), dazu die Erklärung zu „Auszug“ und der Hinweis, dass die Seite keine vollständige Übersicht ist (Texte wie in den bisherigen Entwürfen).
+
+## 4. Filter, Auf- und Zuklappen
+
+- **Tagesfilter** (oben) wirkt auf alle Bereiche, auch auf Tipps und Ausstellungen. Mehrtägige Einträge (`zeitraum`) erscheinen an jedem passenden Tag. Er ist dem Unterfilter **übergeordnet**: Fr + Oper zeigt nur die Oper am Freitag.
+- **Unterfilter** je Bereich (nur Musik und Bühne): eine Zeile mit „Alle“ und den Unterbereichen, gestaltet wie der Tagesfilter. Hinter jedem die **Anzahl in Klammern**; die Zahlen richten sich nach dem aktiven Tagesfilter.
+- Titel und Unterfilter-Zeile sind **auch im zugeklappten Zustand sichtbar**.
+- Klick auf den **Bereichstitel** klappt auf und wieder zu (Zeichen + / −).
+- Klick auf einen **Unterfilter** im zugeklappten Zustand klappt den Bereich auf und filtert.
+- Beim Aufklappen ist „Alle“ aktiv. Beim Zuklappen springt der Unterfilter auf „Alle“ zurück.
+- Bei Sonstige Veranstaltungen und Ausstellungen steht nur der Untertitel mit Anzahl in Klammern, ohne Filterfunktion.
+- „**Auszug**“ steht beim Unterbereich hinter der Zahl, wenn die Rubrik-Kennung in `auszug` des Wochenendes steht.
+- Ergibt ein Filter nichts: kurzer Satz statt Kacheln, z. B. „Am Samstag keine Oper.“
+
+## 5. Veranstaltungskacheln
+
+Inhalt von oben nach unten:
+
+1. **Rubrik als kleine Zeile** (z. B. „Oper“) – bei den Tipps immer, in Musik und Bühne nur, wenn der Unterfilter „Alle“ aktiv ist.
+2. **Tag, Datum, Uhrzeit** groß (z. B. „Sa 12.12. · 20:00“). Mehrere Termine untereinander; bei aktivem Tagesfilter nur die Termine dieses Tages. Mehrtägiges als Zeitspanne bzw. „läuft bis …“ (wie in den bisherigen Entwürfen).
+3. **Titel**
+4. **Ort**
+5. **Kurzbeschreibung** (kann leer sein)
+6. Knopf **„Zum Termin“** (`link`) und daneben/darunter **„Quelle: …“** als Link – **bei jeder Veranstaltung** (aus `quellen`, alle Quellen eines Eintrags).
+
+Nicht anzeigen: „draußen“ (Entscheidung 04.12.; das Feld `draussen` bleibt vorerst in den Daten). Die ganze Kachel ist **nicht** als Ganzes anklickbar, nur Knopf und Quellenlinks.
+
+## 6. Raster
+
+- **Alle Kacheln gleich groß**, **ohne Fugen** (stoßen direkt aneinander, wie Vorlage 2).
+- **Handy (bis ca. 600 px): eine Spalte**, Textkacheln so hoch wie ihr Inhalt, Bildkacheln etwa quadratisch.
+- **Tablet: 2 Spalten**, **PC: 3–4 Spalten**, Kacheln **hochkant** (etwa 5 : 8). Langer Inhalt darf die Kachel nicht sprengen: Kachelhöhe so wählen, dass der übliche Inhalt passt; notfalls wächst die ganze Reihe gleichmäßig mit (Raster mit gleich hohen Reihen).
+- **Reihenfolge chronologisch** (Tag und Uhrzeit), von links nach rechts und von oben nach unten. Laufendes ohne Uhrzeit wie bisher einsortieren.
+- Kachelfarben siehe Abschnitt 10.
+
+## 7. Bildkacheln
+
+- In den Bereichen Musik, Bühne und Sonstige Veranstaltungen ist **etwa jede fünfte Kachel eine Bildkachel** (ca. 20 %).
+- **Jede Bildkachel gehört zur Veranstaltungskachel direkt davor** und wird mit ihr ein- und ausgeblendet (Tagesfilter und Unterfilter). Dadurch verteilen sich die Bildkacheln automatisch wie die Veranstaltungen, es stehen nie zwei Bildkacheln nacheinander und keine Bildkachel steht ohne Veranstaltung.
+- Welche Veranstaltungskacheln eine Bildkachel bekommen, wird **zufällig, aber fest für die Woche** bestimmt (Startwert = Wochenend-Kennung, Abschnitt 12).
+- Inhalt: ein **Ausschnitt aus dem Bild des Bereichs** in **Originalfarbe** (keine Einfärbung, kein Schwarz-Weiß). Jede Bildkachel zeigt eine andere Bildstelle.
+- **Kein KI-Zeichen** auf den Bildkacheln.
+- Technik: ein Ausschnitt ist eine **Bildstelle** (Mittelpunkt in Prozent von Breite und Höhe) plus eine **Vergrößerung** (ca. 2- bis 3-fach gegenüber „Bild füllt Kachel“). Umsetzung z. B. über `background-size` / `background-position`. Der Ausschnitt darf nicht über den Bildrand hinausragen; den Mittelpunkt dafür notfalls nach innen verschieben.
+- Bildkacheln haben keinen Link und sind für Vorlesehilfen unsichtbar (reine Dekoration).
+- Lädt das Bild nicht, verschwinden die Bildkacheln ganz (keine leeren Felder).
+
+## 8. Feststehende Bilder zwischen den Bereichen
+
+- Vor den Bereichen 2–5 je ein Bild über die ganze Breite, das stehen bleibt, während man darüber scrollt (wie Vorlage 1).
+- **Schwarz-weiß** per CSS (`filter: grayscale(1)`), damit sich die Farbwelten klar trennen. Keine eigene Schwarz-Weiß-Datei.
+- **KI-Zeichen** am Rand des Bildes: kleiner Kreis mit den Buchstaben „AI“, unaufdringlich, aber auffindbar. Für Vorlesehilfen: „KI-generiertes Bild“.
+- Höhe: **Handy ca. 60 %** der Fensterhöhe, PC ca. 70–100 % (ausprobieren). Die Bilder sind sehr breit (Original 3168 × 1344, etwa 2,4 : 1); auf dem Handy ist nur ein Ausschnitt sichtbar. Er richtet sich nach einem **Mittelpunkt je Bild** (`object-position` bzw. `background-position`).
+- Technik: `background-attachment: fixed` funktioniert auf iPhones nicht. Einen Weg wählen, der dort auch geht (z. B. Behälter mit `clip-path: inset(0)` und darin ein Element mit `position: fixed`, oder `position: sticky`). Bei „Bewegung reduzieren“ (`prefers-reduced-motion`) steht das Bild einfach im Fluss.
+- Das Bild ist dasselbe, aus dem die Bildkacheln des folgenden Bereichs ihre Ausschnitte nehmen.
+- Gestaltung kann nach dem ersten Eindruck noch geändert werden (Projektinhaber, 04.12.).
+
+## 9. Ausstellungen (Bereich 5)
+
+- **Keine Kacheln, keine Bildkacheln**, sondern eine **Liste**: eine Zeile je Ausstellung, sortiert nach Enddatum (zuerst endende oben, ohne Enddatum zuletzt; Reihenfolge der Daten beibehalten).
+- Jede Zeile in einer der Kachelfarben der Farbwelt, zufällig, aber **nie dieselbe Farbe in zwei benachbarten Zeilen**.
+- Inhalt je Zeile: „läuft bis …“, Titel, Museum/Ort, Kurzbeschreibung, Link, Quelle(n).
+
+## 10. Farbwelten
+
+**Grundsatz:** Die Seitenstruktur bleibt jede Woche gleich, die **Farben wechseln wöchentlich**. Jeder der 5 Bereiche bekommt eine eigene Farbwelt aus der gewählten Palettendatei.
+
+**Palettendateien** (in `bauplan/`; welche verwendet wird, ist noch offen und wird beim Entwerfen entschieden):
+
+| Datei | Farbwelten | Farben je Welt |
+|---|---|---|
+| `COLOR_PALETTES.md` | 40 | 6 (1–5 Grundfarben, 6 Signalfarbe) |
+| `COLOR_PALETTES_WADA_EXTENDED.md` | 40 | 6 (1–4 Basis, 5 Ergänzung, 6 Signal) |
+| `COLOR_PALETTES_WADA_ORIGINAL_108.md` | 108 | 4 |
+
+**Vorrang:** Die Arbeitsanweisungen in den Palettendateien sind allgemein. **Die Entscheidungen in dieser Datei gehen vor** (Projektinhaber, 04.12.). Die HEX-Werte werden unverändert übernommen.
+
+**Rollen bei 6 Farben:**
+
+- **Signalfarbe 6 = Hintergrund des ganzen Bereichs** (inkl. Titel und Filterzeile).
+- Farben 1–5 = Farben der Kacheln (bzw. Listenzeilen).
+
+**Rollen bei 4 Farben (108er-Datei):** eine der 4 Farben wird **zufällig** Hintergrund, die anderen 3 färben die Kacheln.
+
+**Kachelfarben:**
+
+- Zufällig, aber fest für die Woche (Startwert, Abschnitt 12), einmal festgelegt in der Reihenfolge bei „Alle“; beim Filtern behalten die Kacheln ihre Farbe.
+- **Nicht dieselbe Farbe wie die vorherige Veranstaltungskachel.** Bei 5 Kachelfarben zusätzlich möglichst nicht dieselbe wie die Kachel 3 und 4 Plätze davor (liegt am PC meist direkt darüber). Bildkacheln trennen; die Regel gilt zwischen Veranstaltungskacheln.
+- Ergibt sich durch Filtern doch eine Wiederholung nebeneinander, ist das in Ordnung.
+- Weil es keine Fugen gibt, ist diese Regel die wichtigste Trennung. Ein Rahmen oder Schatten ist nur nötig, wenn eine Kachel sich kaum vom Bereichshintergrund abhebt (z. B. am Rand des Mosaiks); dann dezent.
+
+**Schriftfarbe und Kontrast (Entscheidung 04.12.):**
+
+- Der Browser **berechnet für jede Fläche** (Kachel, Listenzeile, Bereichshintergrund, Filterknöpfe) die Schriftfarbe nach dem Kontrast (WCAG 2.2 AA: 4,5 : 1 für normalen Text, 3 : 1 für große Schrift und Rahmen von Knöpfen).
+- Zuerst die Farbe **aus derselben Farbwelt** mit dem besten Kontrast.
+- Reicht keine: **fast Schwarz oder fast Weiß** als neutrale Ausnahme (freigegeben).
+- Im Entwurf eine Prüfausgabe (z. B. in der Konsole), welche Paare die neutrale Ausnahme brauchten.
+
+**Austauschbar:** Welche Palettendatei gilt, soll sich später an einer Stelle ändern lassen. Der Browser kann `.md`-Dateien bei Doppelklick (`file://`) nicht lesen; deshalb kommen die Farbwerte immer als JS-Datei ins Dashboard (Entwürfe: aus den Palettendateien erzeugt; live: über `daten/gestaltung.js`, Abschnitt 12).
+
+## 11. Schrift
+
+- Gewünscht ist die Schrift, die Entwurf A auf dem Rechner des Projektinhabers zeigt; das ist sehr wahrscheinlich **Century Gothic**. Sie darf nicht mitgeliefert werden.
+- Stattdessen eine **freie, ähnliche Schrift als Datei im Repo** mitliefern (keine fremden Server zur Laufzeit), damit sie auf allen Geräten gleich aussieht.
+- Lizenz muss Webnutzung und Weitergabe in einem öffentlichen Repo erlauben (z. B. SIL Open Font License, GUST Font License). Lizenzdatei mit ablegen.
+- Nötig: Normal und Fett.
+- **2–3 Kandidaten** zum Vergleich vorschlagen, umschaltbar im Entwurf. Ideen aus Vorwissen, vor dem Vorschlag Lizenz und Schnitte prüfen: TeX Gyre Adventor (sehr nah an Century Gothic, mit Fett), Questrial (ähnlich, aber nur Normal), Jost, Outfit oder Urbanist (geometrisch, mehrere Stärken).
+- Download erst nach Rückfrage (Abschnitt 1).
+
+## 12. Wöchentliche Auslosung (für später – in den Entwürfen nur nachgestellt)
+
+Damit das Dashboard jede Woche anders aussieht, lost ein **kleines Programm** im Wochenlauf aus (nicht Claude „per Zufall“). Es schreibt das Ergebnis in `daten/gestaltung.js`.
+
+**Farbwelten:**
+
+1. Checkliste aller Farbwelten der gewählten Palettendatei, mit Vermerk „verwendet“.
+2. Jede Woche 5 noch nicht verwendete Farbwelten zufällig ziehen und zufällig den 5 Bereichen zuordnen.
+3. Diese 5 als verwendet markieren.
+4. Sind alle verwendet (bei 40 Welten nach 8 Wochen), Checkliste zurücksetzen. Reichen die übrigen nicht für 5, wird zurückgesetzt und neu gezogen.
+
+**Bilder:**
+
+1. Je Bildordner (Musik, Bühne, Feste, Ausstellung) eine Checkliste der Bilder.
+2. Jede Woche je Ordner 1 nicht verwendetes Bild zufällig ziehen, als verwendet markieren. Also 4 Bilder pro Woche.
+3. Sind alle verwendet, Checkliste dieses Ordners zurücksetzen (Ordner werden zu unterschiedlichen Zeiten zurückgesetzt).
+4. **Weihnachtsmarktbilder** (Unterordner `Weihnachtsmaerkte`) nur von **November bis Januar**. „Alle verwendet“ zählt nur die gerade erlaubten Bilder.
+
+**Im Browser** (keine Speicherung je Kachel nötig): Kachelfarben, Plätze der Bildkacheln und Zuordnung der Bildstellen zu den Bildkacheln per Zufallsgenerator mit **Startwert = Wochenend-Kennung**. So bleibt alles die ganze Woche gleich.
+
+**Bildstellen:** Werden **einmal beim Umwandeln** jedes Bildes automatisch gemessen (Stellen mit Kontrast und Details, keine leere Wand) und in einer Bilderliste gespeichert (6–8 Stellen je Bild, in Prozent). Der Wochenlauf nimmt sie von dort. Wenn eine Sichtprüfung im Browser möglich ist, tauscht Claude einen offensichtlich leeren Ausschnitt aus; nicht perfekte Ausschnitte sind in Ordnung. Der Projektinhaber muss sich wöchentlich um nichts kümmern.
+
+**Skizze `daten/gestaltung.js`** (Format wird bei der Umsetzung festgelegt):
+
+```js
+window.WOCHEND_GESTALTUNG = {
+  "version": 1,
+  "wochenende": "2026-12-11",
+  "palette_datei": "COLOR_PALETTES_WADA_EXTENDED.md",
+  "bereiche": {
+    "tipps":   { "welt": "WADA-07", "farben": ["#...", "..."], "hintergrund": "#..." },
+    "musik":   { "welt": "...", "farben": [...], "hintergrund": "#...",
+                 "bild": { "datei": "Bilder-webp/Musik/...webp", "mitte": [50, 40], "stellen": [[20, 35], [64, 50]] } },
+    "buehne":  { ... }, "feste": { ... }, "ausstellungen": { ... }
+  }
+};
+```
+
+## 13. Bilder (für später)
+
+- Für das Web werden alle Originale **einmal vorab** in WebP umgewandelt, **2400 × 1018 px**, eine Größe für alles (großes Bild und Ausschnitte). Dateigröße beim Umwandeln messen; ist sie fürs Handy zu groß, später eine 1200er-Version ergänzen.
+- Ordnerstruktur wie `Bilder-Original/` (Bereich/Unterordner). Neue Bilder werden einzeln nachgezogen.
+- Dabei entsteht die **Bilderliste** mit Bereich, Unterordner, Weihnachts-Kennzeichen, Mittelpunkt und Bildstellen.
+- Das Umwandlungsprogramm ist eine **eigene Aufgabe**, nicht Teil der Entwürfe (siehe `STATUS.md`).
+
+## 14. Umsetzung der Entwürfe
+
+**Ordner:** `entwuerfe/d-farbwelten/` (eigene HTML-, CSS- und JS-Dateien). Datenlogik aus `entwuerfe/gemeinsam.js` (Datumsfunktionen, Tagesfilter, Zustände, sichere Links) übernehmen oder anpassen, wo es passt; die Dateien von A, B, C nicht ändern. Link auf der Übersicht `entwuerfe/index.html` ergänzen.
+
+**Testdaten:**
+
+- Standard: `daten/wochenende_2026-12-11.js` (11.–13.12.2026). Umschaltbar auf `daten/wochenende_2026-12-04.js`.
+- Keine Datumsverschiebung. Weil die Wochenenden bald vorbei sind, im Entwurf „nicht aktuell“ nur über den Zusatz `zustand=alt` auslösen.
+- Kennzeichnung „Testdaten“ sichtbar.
+- Zustände wie bisher über die Adresszeile: `zustand=auszug,ausfall,pause,leer,unvollstaendig,alt`.
+
+**Testschalter in der Adresszeile** (Namen dürfen abweichen, dann in der Übersicht erklären):
+
+- `palette=` Palettendatei (alle drei)
+- `woche=` Startwert für eine simulierte Auslosung (anderes `woche` → andere Farbwelten, Kachelfarben, Bildkachel-Plätze)
+- `welten=` feste Farbwelten für die 5 Bereiche in der Reihenfolge Tipps, Musik, Bühne, Sonstige, Ausstellungen
+- `schrift=` Schrift-Kandidat
+- `daten=` Testwochenende
+
+**Farbwerte:** Aus allen drei Palettendateien eine JS-Datei mit den HEX-Werten erzeugen (am besten mit einem kleinen Skript, damit ein Austausch leicht bleibt). Die Werte exakt übernehmen.
+
+**Beispielbilder:** Je Bereich 1 Bild **direkt aus `Bilder-Original/`** laden (relativer Pfad `../../Bilder-Original/...`), keine Kopie, nichts davon committen. Vorschlag: `Musik/Klassische-Konzerte/Musik_Klassische-Konzerte_01.png`, `Buehne/Theater/Buehne_Theater_01.png`, `Feste/Weihnachtsmaerkte/Feste_Weihnachtsmaerkte_01.png`, `Ausstellung/Ausstellung_01.png`. Die Bilder vorher ansehen; Mittelpunkt und 6–8 Bildstellen für diese 4 **von Hand** festlegen. Die Originale sind groß (PNG, mehrere MB); für Entwürfe auf diesem Rechner ist das in Ordnung. Online würden diese Bilder fehlen.
+
+**Muss weiter gelten** (wie bisher): `noindex`, `referrer: no-referrer`, keine fremden Server zur Laufzeit, läuft per Doppelklick (`file://`) und über den Vorschau-Server `entwuerfe` (`.claude/launch.json`), barrierearm bedienbar (Knöpfe mit `aria-pressed` / `aria-expanded`, sichtbarer Fokus, Ansage der Trefferzahl nach dem Filtern, Tastaturbedienung).
+
+**Prüfen vor der Übergabe:**
+
+- Breiten 375, 768 und 1200 px: kein seitliches Scrollen, Raster wie in Abschnitt 6.
+- Tagesfilter und Unterfilter zusammen, Auf- und Zuklappen, Rücksprung auf „Alle“.
+- Zahlen in Klammern stimmen mit den Daten überein.
+- Bildkacheln verschwinden mit ihrer Veranstaltung; nie zwei Bildkacheln nacheinander.
+- Kontrastausgabe: alle Paare mindestens AA.
+- Mehrere `woche`-Werte und alle drei Palettendateien durchsehen; Screenshots für den Projektinhaber.
+- Nicht Geprüftes ausdrücklich nennen (z. B. echtes iPhone).
+
+Danach `STATUS.md` aktualisieren und einen lokalen Commit vorschlagen.
+
+## 15. Offen
+
+- Welche Palettendatei verwendet wird (beim Entwerfen entscheiden).
+- Schrift (aus den Kandidaten wählen).
+- Höhe der feststehenden Bilder am PC; ob die Technik auf echten Handys überzeugt.
+- Anzeige mehrerer Wochenenden (`vorschau_wochenenden` 3) – das Layout zeigt bisher eines.
+- Ob die Recherche das Feld `draussen` weiter füllt.
+- Wo die gewählte Palettendatei eingestellt wird (z. B. `steuerung.json`), Format von `daten/gestaltung.js` und der Checklisten.
+- Gemessene Dateigrößen der WebP-Bilder; ob eine Handy-Version nötig ist.
+- Ob der Wochenlauf in der Cloud einen Browser für die Sichtprüfung hat (Schritt 7).

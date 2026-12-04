@@ -2,6 +2,15 @@
 
 Stand: 04.12.2026
 
+## Zuletzt am 04.12.: Layoutkonzept besprochen, Layout-Briefing geschrieben
+
+- Grundlage: Layout-Konzept des Projektinhabers (Word, v01, gespeichert 04.12. 12:09, bleibt lokal). Alle Entscheidungen dazu stehen in **`bauplan/LAYOUT.md`**; sie ergänzt Briefing Abschnitt 9 und geht bei Abweichungen vor.
+- Wix-Vorlagen 1875 und 2334 („Info“) im Browser der App angesehen (PC- und Handy-Ansicht, Cookies abgelehnt); Beschreibung in `LAYOUT.md` Abschnitt 2.
+- **Kernpunkte (alle vom Projektinhaber bestätigt):** fünf Bereiche (Kopf mit Tipps, Musik, Bühne, Sonstige Veranstaltungen, Gerade laufen) mit je eigener, wöchentlich ausgeloster Farbwelt; Signalfarbe als Bereichshintergrund; davor je ein feststehendes Schwarz-Weiß-Bild mit KI-Zeichen; Veranstaltungen als gleich große Kacheln ohne Fugen (Handy 1 Spalte, sonst hochkant); ca. 20 % Bildkacheln mit Ausschnitten in Originalfarbe, jeweils an die Veranstaltung davor gebunden; Unterfilter nur bei Musik und Bühne; Ausstellungen als Liste; Rubrik als kleine Zeile; Quelle bei jeder Veranstaltung; kein „draußen“.
+- **Weitere Entscheidungen:** Schriftfarbe automatisch nach Kontrast, notfalls fast Schwarz/Weiß; Layout-Entscheidungen gehen den Anweisungen der Palettendateien vor; freie, Century-Gothic-ähnliche Schrift im Repo (2–3 Kandidaten zum Vergleich); Bilder als WebP 2400 × 1018 in einer Größe; Bildstellen werden einmal beim Umwandeln gemessen und in einer Bilderliste gespeichert; Weihnachtsmarktbilder nur November bis Januar; Auslosung durch ein kleines Programm, Ergebnis in `daten/gestaltung.js`.
+- **Palettendateien freigegeben:** Alle drei (`COLOR_PALETTES.md`, `COLOR_PALETTES_WADA_EXTENDED.md`, `COLOR_PALETTES_WADA_ORIGINAL_108.md`) kommen ins Repo (Entscheidung des Projektinhabers). Eintrag in `.git/info/exclude` auskommentiert (Sicherung `_backup/exclude_vor_paletten_freigabe`).
+- Sicherung der vorherigen STATUS-Datei: `_backup/STATUS_vor_layoutbriefing.md`.
+
 ## 04.12.: Word-Dateien bleiben lokal
 
 - **Entscheidung des Projektinhabers:** Word-Dateien kommen nicht ins Repo. Das gilt auch für das Layout-Konzept.
@@ -12,11 +21,11 @@ Stand: 04.12.2026
 
 - **Entscheidung des Projektinhabers:** Für das Web wird das Format **WebP** verwendet.
 - **Aufgabe (noch nicht begonnen):** ein kleines Programm schreiben, das die Ordner mit den Originalbildern in `Bilder-Original/` spiegelt und die Bilder dabei in WebP umwandelt.
-- **Genaue Formate und Größen werden besprochen, wenn das Layout geklärt ist.** Erst danach den ganzen Bestand umwandeln.
+- **Genaue Formate und Größen werden besprochen, wenn das Layout geklärt ist.** Erst danach den ganzen Bestand umwandeln. (Seit 04.12.: 2400 × 1018 in einer Größe, Bilderliste mit Bildstellen; siehe `LAYOUT.md` Abschnitt 13.)
 - **Entscheidung des Projektinhabers:** zuerst ein fester Bildervorrat; später soll ein wöchentlicher Lauf über den MCP-Konnektor von Magnific neue Bilder liefern. Der Konnektor ist vorher auszuprobieren.
 - Technik (lokal geprüft am 04.12.): Python 3.14.3 mit Pillow 12.1.1 und WebP-Unterstützung vorhanden; Cloud ungeprüft.
 - **Noch nicht beschlossen (aus der Besprechung):** Zielordner `Bilder-webp/` (kommt auf GitHub, erst nach Sichtprüfung committen); nur neue oder geänderte Bilder umwandeln; nichts automatisch löschen; Bilderliste miterzeugen, weil das Dashboard keine Ordner auslesen kann.
-- **Layout-Idee des Projektinhabers, zu besprechen:** ein Header-Bild über die ganze Breite und an anderen Stellen Ausschnitte daraus. Einschätzung von Claude: machbar; Positionen besser in Prozent, je Bild eigene Ausschnittpunkte oder fester Bildaufbau; für starke Vergrößerungen eventuell die volle Originalbreite nötig.
+- **Layout-Idee des Projektinhabers (am 04.12. besprochen, umgesetzt als feststehende Bilder und Bildkacheln in `LAYOUT.md`):** ein Header-Bild über die ganze Breite und an anderen Stellen Ausschnitte daraus. Einschätzung von Claude: machbar; Positionen besser in Prozent, je Bild eigene Ausschnittpunkte oder fester Bildaufbau; für starke Vergrößerungen eventuell die volle Originalbreite nötig.
 
 ## Zuletzt am 04.12.: Nachlauf für das Wochenende 4.–6.12. (Frage nach einem Zeitfenster)
 
@@ -88,7 +97,7 @@ Stand: 04.12.2026
 - **Drei Dashboard-Entwürfe** liegen in `entwuerfe/` (Übersicht: `entwuerfe/index.html`); noch keine Variante gewählt. Lokal committet am 30.11.; Push-Stand zeigt `git status -sb`.
 - Git-Archiv mit Hauptzweig `main`; öffentliches GitHub-Repo `robbatffm/wochenend-dashboard` als `origin` verbunden. GitHub Pages ist noch nicht eingerichtet (Schritt 6).
 - Git-Autor nur für dieses Projekt gesetzt: Name `robbatffm`, E-Mail = GitHub-noreply-Adresse.
-- Vorhanden: `CLAUDE.md`, `steuerung.json`, `.gitignore` und in `bauplan/`: `BRIEFING.md`, `STATUS.md`, `PRUEFUNGEN.md`, `QUELLEN.md`, `FESTE.md`, `DATENFORMAT.md`, `KAES_PROGRAMM.md`, `RECHERCHE.md`.
+- Vorhanden: `CLAUDE.md`, `steuerung.json`, `.gitignore` und in `bauplan/`: `BRIEFING.md`, `STATUS.md`, `PRUEFUNGEN.md`, `QUELLEN.md`, `FESTE.md`, `DATENFORMAT.md`, `KAES_PROGRAMM.md`, `RECHERCHE.md`, `LAYOUT.md` (seit 04.12.) und die drei Palettendateien `COLOR_PALETTES*.md` (seit 04.12. im Repo).
 - Wo `PRUEFUNGEN.md`, `QUELLEN.md`, `RECHERCHE.md`, `DATENFORMAT.md` oder `FESTE.md` vom Briefing abweichen (Quellen, Regeln, Obergrenzen), gelten die neueren Dateien. Das Briefing bleibt unverändert.
 - Testrecherche für den 27.–29.11.2026 vorhanden: `daten/wochenende.js` (67 Einträge, 5 Tipps), `daten/protokoll.md`, `daten/feste_termine.json`.
 - Zweite Testrecherche für den 4.–6.12.2026: `daten/wochenende_2026-12-04.js` (71 Einträge, 5 Tipps); Nachlauf vom 4.12.: `daten/wochenende_2026-12-04_nachlauf.js` (71 Einträge).
@@ -111,11 +120,11 @@ Stand: 04.12.2026
 
 ## Nächster Schritt
 
-**1. Schritt 5 abschließen.** Der Projektinhaber sieht sich die Entwürfe ausführlich an und **kommt mit einem eigenen Layoutkonzept zurück** (30.11.), vorgesehen in einer neuen Sitzung. Auf dessen Grundlage zuerst einen Plan vorstellen, noch nichts ändern.
+**1. Schritt 5 fortsetzen: Entwurf D „Farbwelten“ nach `bauplan/LAYOUT.md` bauen**, in einer eigenen Sitzung (vorgesehen mit Sonnet). Dort zuerst `STATUS.md` und `LAYOUT.md` lesen, Plan vorstellen, auf Freigabe warten. Ergebnis: `entwuerfe/d-farbwelten/` mit Testschaltern für Palette, Woche, Farbwelten und Schrift; danach gemeinsam Palette und Schrift wählen.
 
-- Offen: Variante (auch Mischung möglich), Tagesfilter, Konzept für eigene KI-Bilder (Veranstalterbilder sind seit 01.12. ausgeschlossen).
-- **Empfehlungen von Claude, nicht beschlossen:** Variante C „Nachtliste“ (am kompaktesten, für den Blick unterwegs); zunächst ohne Bilder (geringer Nutzen, Rechte ungeklärt). Zum Tagesfilter gibt es noch keine Empfehlung.
+- Das Layoutkonzept des Projektinhabers ersetzt die Wahl zwischen A, B und C (Tagesfilter: ja; Bilder: eigene KI-Bilder). Die frühere Empfehlung „Variante C, ohne Bilder“ ist damit erledigt.
 - Technik: Die Varianten nutzen dieselbe Anzeige-Logik (`entwuerfe/gemeinsam.js`, `basis.css`); das Aussehen steht je Variante in einer eigenen CSS-Datei. Die Symbole stecken in `gemeinsam.js` und sind nur in B sichtbar.
+- Danach (eigene Aufgaben): Umwandlungsprogramm für die Bilder mit Bilderliste und Bildstellen (`LAYOUT.md` Abschnitt 13); Auslosungsprogramm und `daten/gestaltung.js` (Abschnitt 12).
 - Ein als Datei übergebenes Konzept nicht committen, bevor geklärt ist, ob es lokal bleiben soll (für Word-Dateien seit 04.12. geklärt: lokal).
 - Nach der Wahl: die gewählte Gestaltung als `index.html` mit `css/` und `js/` übernehmen, ohne `testdaten.js` (Plan vorher vorstellen). Bei Ja zu eigenen Bildern: `DATENFORMAT.md` (und falls nötig `RECHERCHE.md`) ergänzen.
 - Push: Die Commits vom 30.11. wurden am 01.12. nach Zustimmung gepusht. Den Stand zeigt `git status -sb`.
@@ -132,7 +141,7 @@ Stand: 04.12.2026
 - Für alle: Reihenfolge nach Briefing Abschnitt 9, Tipps offen, Rubriken zunächst zu, Handy zuerst (375 px), Tagesfilter zum Ausprobieren, höchstens 5 beschriftete Platzhalter statt fremder Bilder, `noindex`, Doppelklick, keine fremden Schriften oder Programme.
 - Testdaten: Stand 27.–29.11.; nur in der Anzeige um 14 Tage verschoben (alle Datumsfelder), durch ein Testskript in `entwuerfe/`, das nicht in die Live-Version kommt. `daten/` bleibt unverändert. Kennzeichnung „Testdaten, Daten verschoben“. Der Klassik-Stand 11.–13.12. wird nicht verwendet.
 - Zustände, die live vorkommen (Auszug, Quellenausfall, Pause, leere Rubrik), nur über einen Zusatz in der Adresszeile auslösen, kein sichtbarer Knopf.
-- `bauplan/COLOR_PALETTES.md` noch nicht verwenden; Farben nah an den Vorlagen. Diese Datei und das Layout-Word-Dokument bleiben lokal (ausgeschlossen über `.git/info/exclude`, gilt nur für diese Kopie).
+- `bauplan/COLOR_PALETTES.md` noch nicht verwenden; Farben nah an den Vorlagen. Diese Datei und das Layout-Word-Dokument bleiben lokal (ausgeschlossen über `.git/info/exclude`, gilt nur für diese Kopie). **Überholt am 04.12.:** Die Palettendateien kommen ins Repo; Word-Dateien bleiben lokal über `.gitignore`.
 - Danach gemeinsam wählen, dann Tagesfilter und Bilder entscheiden.
 
 
@@ -307,6 +316,9 @@ Die temporären Käs-PDFs und der daraus ausgelesene Text wurden am 27.11.2026 i
 | 27.11.2026 | Käs-Hinweis erst, wenn die gespeicherte Liste in weniger als 4 Wochen endet und kein Folgeheft eingelesen ist | Kein Fehlalarm, wenn das nächste Heft schon erfasst ist |
 | 27.11.2026 | In Schritt 3 nach jeder Datei Status und lokaler Commit; Push erst am Ende nach Rückfrage | Nach Sitzungsabbruch an derselben Stelle weitermachen |
 | 04.12.2026 | `hr`: Programmprüfung vor jedem Lauf statt Freigabe je Programmversion; Ergebnis ins Protokoll | `hr` soll nach Updates nicht ausfallen; die `robots.txt` des `hr` unterscheidet nur Namen, keine Versionen |
+| 04.12.2026 | Layout nach dem Konzept des Projektinhabers; Einzelheiten in `bauplan/LAYOUT.md` | Jede Woche anderes Aussehen bei gleicher Struktur; Grundlage für die Entwurfs-Sitzung |
+| 04.12.2026 | Layout-Entscheidungen gehen den Anweisungen der Palettendateien vor; Schrift notfalls fast Schwarz/Weiß | Palettendateien sind allgemein gehalten; Lesbarkeit hat Vorrang |
+| 04.12.2026 | Palettendateien kommen ins Repo | Werden jetzt für das Layout gebraucht; Sonderstatus nicht mehr nötig |
 
 **Von Claude in Schritt 3 vorgeschlagen, am 27.11.2026 alle bestätigt** (Einzelheiten in `DATENFORMAT.md` und `RECHERCHE.md`):
 
@@ -377,7 +389,8 @@ Webabrufe vorher freigeben lassen. Einzelheiten in `QUELLEN.md` („Vorgemerkte 
 - Vor Schritt 7 die Hinweise zur Messung in `_backup/verbrauch.md` lesen.
 - „Sonstige Konzerte“ hat ohne PRINZ nur noch eine eigene Quelle.
 - Alte Oper: ohne Eventim keine Ergänzung; Abdeckung in Schritt 8 prüfen.
-- Bilder (Briefing Abschnitt 9): Veranstalterbilder ausgeschlossen (01.12.; Prüfungen in `QUELLEN.md`). Konzept für eigene KI-Bilder offen. Nur Platzhalter in den Entwürfen. In den Programmlisten standen Bildnachweise je Bild nur bei `buergerstiftung`.
+- Bilder (Briefing Abschnitt 9): Veranstalterbilder ausgeschlossen (01.12.; Prüfungen in `QUELLEN.md`). Konzept für eigene KI-Bilder seit 04.12. in `LAYOUT.md`. In den Entwürfen A–C nur Platzhalter.
+- Layout: offene Punkte in `LAYOUT.md` Abschnitt 15 (u. a. Palette, Schrift, Format von `daten/gestaltung.js`). `DATENFORMAT.md` nennt `bild_url`/`bild_quelle` noch als reserviert; mit den eigenen Bildern werden sie wohl nicht gebraucht – bei der Live-Umsetzung klären. In den Programmlisten standen Bildnachweise je Bild nur bei `buergerstiftung`.
 - hr: Bedingungen auf `hr.de` nicht geprüft.
 - Cloud-Lauf (Schritt 7): User-Agent und Erreichbarkeit der Quellen erneut prüfen.
 - Wöchentlicher Lauf: Ausnahme von der Push-Rückfrage muss in Schritt 7 festgelegt werden.
