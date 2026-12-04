@@ -1,8 +1,23 @@
 # STATUS – Wochenend-Dashboard Frankfurt
 
-Stand: 03.12.2026
+Stand: 04.12.2026
 
-## Zuletzt am 03.12.: dritter Testlauf für das Wochenende 11.–13.12.
+## Zuletzt am 04.12.: Nachlauf für das Wochenende 4.–6.12. (Frage nach einem Zeitfenster)
+
+- Auftrag des Projektinhabers: Recherche rund 20 Stunden nach dem Lauf vom 3.12. wiederholen und Unterschiede zeigen. Anlass: Überlegung, den Wochenlauf schon in der Nacht zum Mittwoch zu starten.
+- Neue Datei `daten/wochenende_2026-12-04_nachlauf.js` (71 Einträge mit `hr`-Nachtrag, 5 Tipps, Format geprüft, keine Quellenfehler). Der Stand vom 3.12. ist unverändert.
+- Anzahl (3.12. → 4.12.): Klassik 4 → 4, Oper 2 → 2, Sonstige Konzerte 1 → 3, Theater 10 → 9, Kabarett und Comedy 8 → 7, Bühne Sonstiges 4 → 4, Feste 1 → 1, Ausstellungen 41 → 41.
+- Unterschiede: neu am So 6.12. „Drei Haselnüsse für Aschenbrödel“ (15:00, 18:30) und „German Gents“ (15:00), beide Alte Oper. Jetzt ausverkauft: „Andere Leute“ (Fr), „Christian Ehring“ (Sa).
+- **Befund Alte Oper: kein 72-Stunden-Fenster, sondern eine Liste mit nur etwa den nächsten 10 Terminen.** An beiden Tagen genau 10; die 3 Termine vom Donnerstag fielen weg, 3 Sonntagstermine rückten nach. Frühere Messpunkte (letzter Tag der Liste): Fr 27.11. → 3.12.; Mo 30.11. → 5.12.; Do 3.12. → So 6.12. 12:00; Fr 4.12. → So 6.12. 18:30. Blättern und Filtern sperrt die robots.txt.
+- Folgerung für einen Lauf in der Nacht zum Mittwoch (**Einschätzung, nicht erprobt**): Die Alte-Oper-Liste würde das Wochenende vor allem im Advent wahrscheinlich nur teilweise oder gar nicht erreichen; damit fehlt auch der Abgleich für `proarte` und `museumsgesellschaft`. Die meisten anderen Quellen zeigen Monate oder Spielzeiten. Komödie-Detailseite: am 3.12. Termine bis 9.12., am 4.12. bis 10.12. (nur zwei Messpunkte). Ausverkauft-Stände ändern sich kurzfristig.
+- **Vorschlag von Claude, nicht beschlossen:** Hauptlauf Mittwoch, dazu am Freitag ein kurzes Update (Alte Oper und Ausverkauft-Stände).
+- **`hr` nachgeholt:** Zuerst ausgelassen, weil Programmversion 2.1.334 nicht freigegeben war. Nur-Lese-Prüfung der Programmdatei: `Claude-User` vorhanden (2 Fundstellen), `ClaudeBot` in keiner Schreibweise; keine Messung im Netz. Der Projektinhaber hat am 04.12. freigegeben; `RECHERCHE.md` (Tabelle) und `QUELLEN.md` (hr-Bedingung 1) ergänzt. Danach `robots.txt` und Monatsliste (`offset=79814`) abgerufen; „Winterträume“ unverändert.
+- Zur Kennung: Laut Programmcode lautet sie `Claude-User (claude-code/<Version>; +https://support.anthropic.com/)`; die Version setzt das Programm selbst. Die `robots.txt` des `hr` (Stand dort 19.05.2026) nennt nur Namen ohne Versionsnummern: `claudebot` ist gesperrt, `Claude-User` hat keinen eigenen Eintrag. Die Versionsliste ist eine eigene Vorsichtsregel des Projekts.
+- **Regel geändert (Entscheidung des Projektinhabers, 04.12.):** Statt der Versionsliste wird vor jedem `hr`-Lauf das Programm geprüft (`Claude-User` vorhanden, `claudebot` nicht); Version und Ergebnis kommen ins Protokoll (`RECHERCHE.md` Abschnitt 4, `QUELLEN.md` hr-Bedingung 1). Befehle am 04.12. ausgeführt: bestanden (2 / 0). Gegenprobe: Eine nicht vorhandene Datei ergibt ebenfalls 0, deshalb muss die erste Zahl mindestens 1 sein. Die Cloud bleibt für `hr` gesperrt, bis Schritt 7 sie prüft.
+- Zusammen 28 Seitenabrufe, 2 Suchen, keine Ablehnung, 1 Seite mit 404; 3 Detailseiten. `daten/feste_termine.json` unverändert.
+- Sicherungen der vorherigen Dateien lokal: `_backup/` mit Zusätzen `_vor_nachlauf_protokoll`, `_vor_hr_2.1.334` und `_vor_hr_regel`.
+
+## 03.12.: dritter Testlauf für das Wochenende 11.–13.12.
 
 - Auftrag des Projektinhabers: Ergebnisse für den 11.–13.12. zeigen, sonst recherchieren. Vorhanden war nur der Klassik-Test vom 29.11.; die Entwürfe zeigen unter diesem Datum die verschobenen Daten vom 27.–29.11.
 - Neue Datei `daten/wochenende_2026-12-11.js` (72 Einträge, 5 Tipps). Die anderen Datendateien sind unverändert.
@@ -60,7 +75,7 @@ Stand: 03.12.2026
 - Vorhanden: `CLAUDE.md`, `steuerung.json`, `.gitignore` und in `bauplan/`: `BRIEFING.md`, `STATUS.md`, `PRUEFUNGEN.md`, `QUELLEN.md`, `FESTE.md`, `DATENFORMAT.md`, `KAES_PROGRAMM.md`, `RECHERCHE.md`.
 - Wo `PRUEFUNGEN.md`, `QUELLEN.md`, `RECHERCHE.md`, `DATENFORMAT.md` oder `FESTE.md` vom Briefing abweichen (Quellen, Regeln, Obergrenzen), gelten die neueren Dateien. Das Briefing bleibt unverändert.
 - Testrecherche für den 27.–29.11.2026 vorhanden: `daten/wochenende.js` (67 Einträge, 5 Tipps), `daten/protokoll.md`, `daten/feste_termine.json`.
-- Zweite Testrecherche für den 4.–6.12.2026: `daten/wochenende_2026-12-04.js` (71 Einträge, 5 Tipps).
+- Zweite Testrecherche für den 4.–6.12.2026: `daten/wochenende_2026-12-04.js` (71 Einträge, 5 Tipps); Nachlauf vom 4.12.: `daten/wochenende_2026-12-04_nachlauf.js` (71 Einträge).
 - Dritte Testrecherche für den 11.–13.12.2026: `daten/wochenende_2026-12-11.js` (72 Einträge, 5 Tipps).
 - Klassik-Test für den 11.–13.12.2026 liegt nur lokal (nicht im Repo): `_backup/test_klassik_2026-12-11.js` und `_backup/test_klassik_2026-12-11_protokoll.md`.
 
@@ -93,7 +108,7 @@ Stand: 03.12.2026
 
 - Zu prüfen: Deckt die Alte-Oper-Liste das Wochenende ab (letzter Termin nach dem 13.12.)? Zusammenführen nach `RECHERCHE.md` Abschnitt 4; `proarte` mit Ortsbeleg; neue Ausverkauft-Kennzeichen. Vergleich mit der lokalen Testdatei.
 - Ob 9.–11.12. früh bzw. spät genug ist, ist geschätzt, nicht belegt.
-- Vor `hr`-Abrufen die Programmversion prüfen (freigegeben: 2.1.330).
+- Vor `hr`-Abrufen die Programmprüfung nach `RECHERCHE.md` Abschnitt 4 (seit 04.12.).
 
 ## Plan Schritt 5 (freigegeben am 30.11.2026)
 
@@ -275,6 +290,7 @@ Die temporären Käs-PDFs und der daraus ausgelesene Text wurden am 27.11.2026 i
 | 27.11.2026 | Käs-Abgleich mit `/aktuelles/` bei jedem Lauf | Verschiebungen fehlen in den Heften |
 | 27.11.2026 | Käs-Hinweis erst, wenn die gespeicherte Liste in weniger als 4 Wochen endet und kein Folgeheft eingelesen ist | Kein Fehlalarm, wenn das nächste Heft schon erfasst ist |
 | 27.11.2026 | In Schritt 3 nach jeder Datei Status und lokaler Commit; Push erst am Ende nach Rückfrage | Nach Sitzungsabbruch an derselben Stelle weitermachen |
+| 04.12.2026 | `hr`: Programmprüfung vor jedem Lauf statt Freigabe je Programmversion; Ergebnis ins Protokoll | `hr` soll nach Updates nicht ausfallen; die `robots.txt` des `hr` unterscheidet nur Namen, keine Versionen |
 
 **Von Claude in Schritt 3 vorgeschlagen, am 27.11.2026 alle bestätigt** (Einzelheiten in `DATENFORMAT.md` und `RECHERCHE.md`):
 
@@ -349,5 +365,7 @@ Webabrufe vorher freigeben lassen. Einzelheiten in `QUELLEN.md` („Vorgemerkte 
 - hr: Bedingungen auf `hr.de` nicht geprüft.
 - Cloud-Lauf (Schritt 7): User-Agent und Erreichbarkeit der Quellen erneut prüfen.
 - Wöchentlicher Lauf: Ausnahme von der Push-Rückfrage muss in Schritt 7 festgelegt werden.
+- Zeitpunkt des Wochenlaufs: Das Briefing nennt die Nacht Do → Fr; überlegt wird die Nacht zum Mittwoch (Befund vom 04.12. oben). Noch nicht entschieden.
+- `hr`-Programmprüfung (seit 04.12.): Nennt eine spätere Programmversion `claudebot` an irgendeiner Stelle, auch in einem bloßen Hilfetext, wird `hr` ausgelassen und muss von Hand angesehen werden.
 - Das Repo ist öffentlich: Vor jedem Commit darauf achten, dass keine persönlichen Angaben oder Zugangsdaten enthalten sind. Die Pages-Voraussetzung wird in Schritt 6 überprüft.
 - GitHub-Kommandozeilenwerkzeug `gh` ist nicht installiert; bisher nicht nötig.

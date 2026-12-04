@@ -1,6 +1,6 @@
 # RECHERCHE – Anweisung für den wöchentlichen Lauf
 
-Stand: 01.12.2026 (Regel für `englishtheatre` neu, noch in keinem Lauf erprobt) · Einmal von Hand erprobt (Schritt 4, lokal, Abrufe über den Helfer `web-fetch`), danach angepasst. Am 29.11. wurde nur Block A getestet (Wochenende 11.–13.12.), danach erneut angepasst. Die `hr`-Regel mit `offset` wurde an zwei Tagen getestet; das Nachlesen ist ungetestet. Der **Abgleich mit der Alten Oper ist noch nicht erprobt**, die Regeln für `proarte` damit nur teilweise. Die **Ergänzung durch vier Museen** (Abschnitt 7) ist neu und nicht erprobt. Die geänderten Regeln sind noch nicht in einem ganzen Lauf erprobt.
+Stand: 04.12.2026 (`hr`: Programmprüfung statt Versionsliste, Befehle am 04.12. einmal ausgeführt, noch in keinem ganzen Lauf) · 01.12. Regel für `englishtheatre` neu · Einmal von Hand erprobt (Schritt 4, lokal, Abrufe über den Helfer `web-fetch`), danach angepasst. Am 29.11. wurde nur Block A getestet (Wochenende 11.–13.12.), danach erneut angepasst. Die `hr`-Regel mit `offset` wurde an zwei Tagen getestet; das Nachlesen ist ungetestet. Der **Abgleich mit der Alten Oper ist noch nicht erprobt**, die Regeln für `proarte` damit nur teilweise. Die **Ergänzung durch vier Museen** (Abschnitt 7) ist neu und nicht erprobt. Die geänderten Regeln sind noch nicht in einem ganzen Lauf erprobt.
 
 **Auftrag:** Zeige, was am kommenden Wochenende (Freitag bis Sonntag) in **Frankfurt am Main** los ist, aus festen Quellen. Vollständigkeit für ganz Frankfurt ist nicht das Ziel.
 
@@ -68,14 +68,25 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 
 ### hr – zusätzliche Prüfung
 
-| Umgebung | hr freigegeben | Beleg |
-|---|---|---|
-| Claude Code 2.1.330, Desktop, lokal (auch Helfer `web-fetch`, dessen einziges Werkzeug derselbe Web-Abruf ist) | ja | Kennung `Claude-User` im Programmcode, erneut geprüft in Schritt 4; `ClaudeBot` kommt im Programm nicht vor. Keine Messung im Netz |
-| Geplante Cloud-Aufgabe | **nein** | noch nicht geprüft (Schritt 7) |
+Gilt vor **jedem** Lauf mit hr. Seit 04.12.2026 ersetzt die Programmprüfung die frühere Liste freigegebener Programmversionen (Entscheidung des Projektinhabers).
 
-- Steht deine Umgebung nicht mit „ja“ in der Tabelle (auch andere Version): hr **nicht abrufen**, Quellenfehler `ausgelassen`. Dasselbe gilt, wenn dein Web-Abruf die Eingabe `offset` nicht kennt.
-- Sonst zuerst `https://www.hr-sinfonieorchester.de/robots.txt` abrufen. hr auslassen (`ausgelassen`, Protokoll), wenn die Datei nicht lesbar ist, `Claude-User` oder alle Kennungen für die Konzertseite sperrt oder die Ausnahme für RAG/Grounding mit Quellenangabe fehlt oder geändert wurde.
-- Alle Bedingungen aus `QUELLEN.md` einhalten.
+| Umgebung | hr möglich | Bedingung |
+|---|---|---|
+| Claude Code, Desktop, lokal (auch Helfer `web-fetch`, dessen einziges Werkzeug derselbe Web-Abruf ist) | ja, wenn die Prüfungen unten bestehen | keine Freigabe je Version nötig |
+| Geplante Cloud-Aufgabe | **nein** | noch nicht geprüft (Schritt 7), auch wenn die Programmprüfung dort bestehen würde |
+
+1. **Programmprüfung** (nur lesend, mit dem Bash-Werkzeug; kein Webabruf). `CLAUDE_CODE_EXECPATH` zeigt auf das laufende Programm:
+
+   ```
+   "$CLAUDE_CODE_EXECPATH" --version
+   grep -a -o 'Claude-User' "$CLAUDE_CODE_EXECPATH" | wc -l
+   grep -a -i -o 'claudebot' "$CLAUDE_CODE_EXECPATH" | wc -l
+   ```
+
+   **Bestanden nur,** wenn die Versionsnummer ausgegeben wird, die erste Zahl **mindestens 1** und die zweite **0** ist. Die 0 allein sagt nichts: Auch eine nicht lesbare Datei ergibt 0. In allen anderen Fällen (Variable leer, Datei nicht gefunden, Fehlermeldung, kein Bash-Werkzeug): hr **nicht abrufen**, Quellenfehler `ausgelassen`. Die Prüfung nicht lockern oder durch andere Wege ersetzen. Sie zeigt, was im Programm steht; im Netz gemessen ist die Kennung nicht.
+2. **Ins Protokoll**, bei jedem Lauf, auch wenn hr danach ausgelassen wird: „hr-Prüfung: Version X, Claude-User N, claudebot M, bestanden“ oder „nicht bestanden“ mit Grund.
+3. Erst nach bestandener Prüfung `https://www.hr-sinfonieorchester.de/robots.txt` abrufen. hr auslassen (`ausgelassen`, Protokoll), wenn die Datei nicht lesbar ist, `Claude-User` oder alle Kennungen für die Konzertseite sperrt oder die Ausnahme für RAG/Grounding mit Quellenangabe fehlt oder geändert wurde.
+4. hr auch auslassen, wenn dein Web-Abruf die Eingabe `offset` nicht kennt. Alle Bedingungen aus `QUELLEN.md` einhalten.
 
 ### hr – Abruf der Konzertliste
 

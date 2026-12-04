@@ -1,6 +1,6 @@
 # QUELLEN – feste Quellenliste
 
-Stand: 01.12.2026 · Grundlage: `BRIEFING.md` Abschnitt 8 (Test 21.11.2026) und `PRUEFUNGEN.md` (27.11.2026). Wie der Wochenlauf damit arbeitet, steht in `RECHERCHE.md`.
+Stand: 04.12.2026 (hr-Bedingung 1) · Grundlage: `BRIEFING.md` Abschnitt 8 (Test 21.11.2026) und `PRUEFUNGEN.md` (27.11.2026). Wie der Wochenlauf damit arbeitet, steht in `RECHERCHE.md`.
 
 **Spalte „Prüfstand“:**
 - *geprüft 27.11.* – robots.txt und, soweit genannt, Rechtsseiten in Schritt 2/3 geprüft.
@@ -41,7 +41,7 @@ robots.txt aller drei: für die genutzten Seiten keine Sperre, keine eigenen Reg
 
 ### hr-Bedingungen (verbindlich)
 
-1. Nur abrufen mit einem Web-Abruf-Werkzeug, dessen Kennung geprüft ist und **nicht** `ClaudeBot` lautet (geprüft: `Claude-User`, Claude Code 2.1.330, Programmcode). Kennt der Lauf seine Kennung nicht als geprüft: **hr auslassen**. Nie mit `curl` oder anderen Programmen.
+1. Nur mit dem Web-Abruf-Werkzeug von Claude Code abrufen, und erst nachdem die Programmprüfung in `RECHERCHE.md` Abschnitt 4 bestanden ist (Kennung `Claude-User` vorhanden, `claudebot` nicht). Sonst **hr auslassen**. Nie mit `curl` oder anderen Programmen.
 2. Jeder hr-Eintrag nennt die Quelle „hr-Sinfonieorchester“ mit Link.
 3. Nur Fakten, Kurzbeschreibung in eigenen Worten.
 4. Gesperrte Pfade nicht abrufen: `/noindex/`, `/suche/…`, Adressen mit `query=`, `sophoraSSI=true`, `at_campaign=hr3_kopf_hoch`.
