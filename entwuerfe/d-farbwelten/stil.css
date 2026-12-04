@@ -42,7 +42,11 @@ ul { list-style: none; margin: 0; padding: 0; }
 .tagesfilter button { flex: 1; max-width: 8rem; }
 .knoepfe button { min-height: 2.75rem; padding: .4rem .9rem; border: 2px solid var(--schrift); background: transparent; color: var(--schrift); font: inherit; font-size: .9rem; font-weight: 700; cursor: pointer; }
 .knoepfe button[aria-pressed="true"] { background: var(--schrift); color: var(--flaeche); }
-.bereich-kopf .knoepfe { margin-top: 1rem; }
+.bereich-kopf .knoepfe { align-items: center; margin-top: 1rem; }
+/* Dreieck: Spitze unten = aufklappen, Spitze oben = zuklappen */
+.knoepfe button.dreieck { display: grid; place-items: center; width: 2.75rem; padding: 0; }
+.dreieck span { width: 1.1rem; height: .85rem; background: currentColor; clip-path: polygon(0 0, 100% 0, 50% 100%); }
+.dreieck[aria-expanded="true"] span { clip-path: polygon(50% 0, 100% 100%, 0 100%); }
 
 :focus-visible { outline: 3px solid var(--schrift); outline-offset: 3px; }
 
@@ -53,7 +57,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 .bereich h2 { font-size: clamp(1.75rem, 5vw, 3.25rem); line-height: 1.15; }
 .auf { display: inline-flex; align-items: center; justify-content: center; gap: 0 .75rem; max-width: 100%; min-height: 3.5rem; padding: .25rem .5rem; border: 0; background: transparent; color: var(--gross); font: inherit; font-weight: 700; text-align: center; cursor: pointer; }
 .zeichen { min-width: 1ch; }
-.untertitel { margin-top: .5rem; font-weight: 700; letter-spacing: .06em; }
+.untertitel { padding-left: .25rem; font-weight: 700; letter-spacing: .06em; }
 .bereich-inhalt { margin-top: 1.75rem; }
 .leer { padding: 1rem; text-align: center; font-weight: 700; }
 

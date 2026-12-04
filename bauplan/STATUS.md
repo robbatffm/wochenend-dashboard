@@ -2,7 +2,16 @@
 
 Stand: 04.12.2026
 
-## Zuletzt am 04.12.: Auswahlfeld im gelben Band von Entwurf D
+## Zuletzt am 04.12.: Dreieck-Knopf zum Auf- und Zuklappen (zum Ausprobieren)
+
+- Anlass (Projektinhaber): Beim zugeklappten Bereich ist nicht klar, dass man auf Filter oder Plus tippen soll; das Plus kann wie Schmuck wirken.
+- Eingebaut in Entwurf D: Knopf mit Dreieck links neben „Alle“; Spitze unten = aufklappen, Spitze oben = zuklappen. Verhält sich wie der Titel (Unterfilter springt beim Zuklappen auf „Alle“). Das Plus/Minus am Titel bleibt.
+- **Von Claude ergänzt, nicht ausdrücklich bestätigt:** derselbe Knopf auch bei den Bereichen ohne Filter (links neben dem Untertitel) und bei den Tipps (unter dem Titel).
+- Noch nicht in `LAYOUT.md` übernommen, solange es ein Versuch ist.
+- Geprüft im Vorschau-Browser: alle fünf Bereiche, Klick und Eingabetaste, 375 und 1200 px.
+- Sicherungen lokal: `_backup/2026-12-04_vor_dreieckknopf/`.
+
+## 04.12.: Auswahlfeld im gelben Band von Entwurf D
 
 - Auftrag des Projektinhabers: drei Knöpfe für die Palettendatei (`basis`, `wada`, `wada108`), Zahlenfeld „Woche“ und Knopf „Anzeigen“. Nur Testhilfe, nicht für die Live-Version.
 - Die Wahl steht danach in der Adresszeile; `daten`, `zustand`, `schrift` bleiben erhalten, `welten` wird entfernt. Leeres Feld = Startwert aus der Wochenend-Kennung. Das gelbe Band nutzt jetzt ebenfalls die gewählte Schrift.

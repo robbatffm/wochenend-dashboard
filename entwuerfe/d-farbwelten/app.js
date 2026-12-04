@@ -299,9 +299,17 @@
     inhalt.id = "inhalt-" + b.id;
     auf.setAttribute("aria-controls", inhalt.id);
 
+    // Zeile unter dem Titel: Dreieck zum Auf- und Zuklappen, daneben Filter oder Untertitel
+    var gruppe = el("div", "knoepfe");
+    var dreieck = knopf(null, "dreieck");
+    dreieck.setAttribute("aria-controls", inhalt.id);
+    var spitze = el("span");
+    spitze.setAttribute("aria-hidden", "true");
+    dreieck.appendChild(spitze);
+    gruppe.appendChild(dreieck);
+
     b.knoepfe = [];
     if (b.filter) {
-      var gruppe = el("div", "knoepfe");
       gruppe.setAttribute("role", "group");
       gruppe.setAttribute("aria-label", b.titel + " filtern");
       [null].concat(b.rubriken).forEach(function (id) {
@@ -309,11 +317,11 @@
         gruppe.appendChild(k);
         b.knoepfe.push({ element: k, id: id });
       });
-      kopf.appendChild(gruppe);
     } else if (b.rubriken) {
       b.untertitel = el("p", "untertitel");
-      kopf.appendChild(b.untertitel);
+      gruppe.appendChild(b.untertitel);
     }
+    kopf.appendChild(gruppe);
     section.appendChild(kopf);
 
     var rahmen = el("div", "rahmen");
@@ -326,6 +334,7 @@
 
     b.section = section;
     b.auf = auf;
+    b.dreieck = dreieck;
     b.zeichen = zeichen;
     b.inhalt = inhalt;
     b.we = we;
@@ -335,6 +344,9 @@
   function klappen(b, offen) {
     b.offen = offen;
     b.auf.setAttribute("aria-expanded", offen ? "true" : "false");
+    b.dreieck.setAttribute("aria-expanded", offen ? "true" : "false");
+    b.dreieck.title = b.titel + (offen ? " zuklappen" : " aufklappen");
+    b.dreieck.setAttribute("aria-label", b.dreieck.title);
     b.zeichen.textContent = offen ? "−" : "+";
     b.inhalt.hidden = !offen;
   }
@@ -504,10 +516,12 @@
     }
 
     bereiche.forEach(function (b) {
-      b.auf.addEventListener("click", function () {
-        klappen(b, !b.offen);
-        if (!b.offen) b.unter = null;
-        zeigen(b, tag);
+      [b.auf, b.dreieck].forEach(function (schalter) {
+        schalter.addEventListener("click", function () {
+          klappen(b, !b.offen);
+          if (!b.offen) b.unter = null;
+          zeigen(b, tag);
+        });
       });
       b.knoepfe.forEach(function (k) {
         k.element.addEventListener("click", function () {
