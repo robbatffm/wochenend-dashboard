@@ -3,3 +3,9 @@ _backup/
 
 # Originalbilder bleiben lokal; nur verkleinerte Web-Kopien kommen spaeter in einen eigenen Ordner
 /Bilder-Original/
+
+# Word-Dateien bleiben lokal, auch Sperr- und Zwischendateien von Word
+*.doc
+*.docx
+~$*
+~WRL*.tmp

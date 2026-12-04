@@ -2,6 +2,22 @@
 
 Stand: 04.12.2026
 
+## 04.12.: Word-Dateien bleiben lokal
+
+- **Entscheidung des Projektinhabers:** Word-Dateien kommen nicht ins Repo. Das gilt auch für das Layout-Konzept.
+- Eingetragen in `.gitignore` (`*.doc`, `*.docx`, dazu Sperr- und Zwischendateien `~$*`, `~WRL*.tmp`). Am 04.12. war keine solche Datei im Repo oder in dessen Geschichte.
+- Folge: Word-Dateien sind nicht über GitHub gesichert.
+
+## 04.12.: Bilder – WebP entschieden, Umwandlungsprogramm vorgemerkt
+
+- **Entscheidung des Projektinhabers:** Für das Web wird das Format **WebP** verwendet.
+- **Aufgabe (noch nicht begonnen):** ein kleines Programm schreiben, das die Ordner mit den Originalbildern in `Bilder-Original/` spiegelt und die Bilder dabei in WebP umwandelt.
+- **Genaue Formate und Größen werden besprochen, wenn das Layout geklärt ist.** Erst danach den ganzen Bestand umwandeln.
+- **Entscheidung des Projektinhabers:** zuerst ein fester Bildervorrat; später soll ein wöchentlicher Lauf über den MCP-Konnektor von Magnific neue Bilder liefern. Der Konnektor ist vorher auszuprobieren.
+- Technik (lokal geprüft am 04.12.): Python 3.14.3 mit Pillow 12.1.1 und WebP-Unterstützung vorhanden; Cloud ungeprüft.
+- **Noch nicht beschlossen (aus der Besprechung):** Zielordner `Bilder-webp/` (kommt auf GitHub, erst nach Sichtprüfung committen); nur neue oder geänderte Bilder umwandeln; nichts automatisch löschen; Bilderliste miterzeugen, weil das Dashboard keine Ordner auslesen kann.
+- **Layout-Idee des Projektinhabers, zu besprechen:** ein Header-Bild über die ganze Breite und an anderen Stellen Ausschnitte daraus. Einschätzung von Claude: machbar; Positionen besser in Prozent, je Bild eigene Ausschnittpunkte oder fester Bildaufbau; für starke Vergrößerungen eventuell die volle Originalbreite nötig.
+
 ## Zuletzt am 04.12.: Nachlauf für das Wochenende 4.–6.12. (Frage nach einem Zeitfenster)
 
 - Auftrag des Projektinhabers: Recherche rund 20 Stunden nach dem Lauf vom 3.12. wiederholen und Unterschiede zeigen. Anlass: Überlegung, den Wochenlauf schon in der Nacht zum Mittwoch zu starten.
@@ -47,7 +63,7 @@ Stand: 04.12.2026
 
 - 209 Bilder in `Bilder-Original/` (207 PNG, 2 JPG, ca. 1,6 GB) umbenannt nach Ordner_Unterordner_Nummer, z. B. `Buehne_Theater_01.png`; Nummern je Ordner ab 01. Geprüft: Anzahl, Namensschema, lückenlose Nummern, unveränderte Inhalte (Prüfsummen). Die Bilder wurden nicht angesehen.
 - Sicherung mit alten Namen und Zuordnungsliste `umbenennung.csv` nur lokal: `_backup/2026-12-01_172330_vor_bilder_umbenennen/`.
-- **Entscheidung des Projektinhabers:** `Bilder-Original/` bleibt lokal (in `.gitignore`). Für das Web werden später verkleinerte Kopien in einem eigenen Ordner erstellt, der auf GitHub kommt. Ordnername, Bildgröße und Format sind noch offen.
+- **Entscheidung des Projektinhabers:** `Bilder-Original/` bleibt lokal (in `.gitignore`). Für das Web werden später verkleinerte Kopien in einem eigenen Ordner erstellt, der auf GitHub kommt. Format seit 04.12.: WebP (oben); Ordnername und Bildgrößen sind noch offen.
 - Die Originale sind damit nicht über GitHub gesichert.
 
 ## Zuletzt am 01.12.: English Theatre aufgenommen
@@ -100,7 +116,7 @@ Stand: 04.12.2026
 - Offen: Variante (auch Mischung möglich), Tagesfilter, Konzept für eigene KI-Bilder (Veranstalterbilder sind seit 01.12. ausgeschlossen).
 - **Empfehlungen von Claude, nicht beschlossen:** Variante C „Nachtliste“ (am kompaktesten, für den Blick unterwegs); zunächst ohne Bilder (geringer Nutzen, Rechte ungeklärt). Zum Tagesfilter gibt es noch keine Empfehlung.
 - Technik: Die Varianten nutzen dieselbe Anzeige-Logik (`entwuerfe/gemeinsam.js`, `basis.css`); das Aussehen steht je Variante in einer eigenen CSS-Datei. Die Symbole stecken in `gemeinsam.js` und sind nur in B sichtbar.
-- Ein als Datei übergebenes Konzept nicht committen, bevor geklärt ist, ob es lokal bleiben soll.
+- Ein als Datei übergebenes Konzept nicht committen, bevor geklärt ist, ob es lokal bleiben soll (für Word-Dateien seit 04.12. geklärt: lokal).
 - Nach der Wahl: die gewählte Gestaltung als `index.html` mit `css/` und `js/` übernehmen, ohne `testdaten.js` (Plan vorher vorstellen). Bei Ja zu eigenen Bildern: `DATENFORMAT.md` (und falls nötig `RECHERCHE.md`) ergänzen.
 - Push: Die Commits vom 30.11. wurden am 01.12. nach Zustimmung gepusht. Den Stand zeigt `git status -sb`.
 
