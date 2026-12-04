@@ -2,7 +2,21 @@
 
 Stand: 04.12.2026
 
-## Zuletzt am 04.12.: Layoutkonzept besprochen, Layout-Briefing geschrieben
+## Zuletzt am 04.12.: Entwurf D „Farbwelten“ gebaut (ohne Schriftauswahl)
+
+- Plan freigegeben vom Projektinhaber; Schritte 1–4 umgesetzt in `entwuerfe/d-farbwelten/`. Link und Erklärung der Testschalter in `entwuerfe/index.html`.
+- Dateien: `index.html`, `stil.css`, `app.js` (Anzeige, Filter), `farben.js` (Zufall, Auslosung, Kontrast), `bilder.js` (4 Beispielbilder mit Mittelpunkt und je 8 Bildstellen, von Hand), `paletten.js` (erzeugt mit `paletten_erzeugen.py` aus den drei Palettendateien).
+- Testschalter: `palette=basis|wada|wada108` (Standard `wada`), `woche=`, `welten=`, `daten=11|04`, `zustand=`, dazu `bilder=kaputt`. `schrift=` fehlt noch.
+- Schrift vorläufig: die auf dem Rechner installierte Century Gothic (nicht mitgeliefert), sonst Ersatz des Geräts.
+- **Mit dem Plan freigegeben (in `LAYOUT.md` nicht geregelt):** Jeder Bereich mit Bildkacheln hat mindestens eine, sobald es eine Veranstaltung gibt. Sonst eine je 4 Veranstaltungen, zufällig im Viererblock.
+- **Von Claude festgelegt, nicht ausdrücklich bestätigt:** neutrale Schrift `#050505` / `#FFFFFF` (weichere Töne verfehlen bei mittelhellen Flächen 4,5 : 1); große Schrift (Überschriften, Datum, Titel) darf farbig bleiben ab 3 : 1; Titel in Großbuchstaben wie Vorlage 2; Seitenende in den Farben des letzten Bereichs; auch „Tipps“ lässt sich zuklappen; Testband oben nennt Palette, Startwert und Farbwelten.
+- **Geprüft** (Vorschau-Browser): Breiten 375, 768, 1200 px ohne seitliches Scrollen; Raster 1 / 2 / 4 Spalten; für das Wochenende 11.–13.12. Zahlen und Trefferzahlen für alle Tages- und Unterfilter gegen die Daten (keine Abweichung); keine zwei Bildkacheln nacheinander; keine gleichen Nachbarfarben bei „Alle“; Zuklappen setzt den Unterfilter zurück; Zustände per Adresszeile; defektes Bild entfernt Trennbild und Bildkacheln; Kontrast aller Flächen aller drei Paletten rechnerisch mindestens AA. Per `file://` in Edge ohne Fenster: Inhalte und Bildkacheln werden erzeugt (Aussehen dort nicht angesehen).
+- **Neutrale Ausnahme bei normaler Schrift** (rechnerisch, alle Farben als Fläche): `basis` 161 von 240, `wada` 103 von 240, `wada108` 266 von 432. Die Konsole listet die in der Auslosung verwendeten Fälle.
+- **Nicht geprüft:** echtes Handy, iPhone/Safari (feststehende Bilder), andere Breiten dazwischen von Hand, Vorlesehilfe, vollständige Tastaturbedienung (nur Tagesfilter), „Bewegung reduzieren“.
+- **Beobachtungen zum Entscheiden:** „Sonstige Veranstaltungen“ mit nur einem Eintrag steht am PC links mit viel freier Fläche; bei `wada108` (3 Kachelfarben) liegen am PC öfter gleiche Farben übereinander; bei 2 Spalten haben die Kacheln viel Luft; einzelne Ausschnitte zeigen wenig (Bühnenbild).
+- Sicherungen lokal: `_backup/STATUS_vor_entwurf_d.md`, `_backup/entwuerfe_index_vor_entwurf_d.html`.
+
+## 04.12.: Layoutkonzept besprochen, Layout-Briefing geschrieben
 
 - Grundlage: Layout-Konzept des Projektinhabers (Word, v01, gespeichert 04.12. 12:09, bleibt lokal). Alle Entscheidungen dazu stehen in **`bauplan/LAYOUT.md`**; sie ergänzt Briefing Abschnitt 9 und geht bei Abweichungen vor.
 - Wix-Vorlagen 1875 und 2334 („Info“) im Browser der App angesehen (PC- und Handy-Ansicht, Cookies abgelehnt); Beschreibung in `LAYOUT.md` Abschnitt 2.
@@ -120,7 +134,7 @@ Stand: 04.12.2026
 
 ## Nächster Schritt
 
-**1. Schritt 5 fortsetzen: Entwurf D „Farbwelten“ nach `bauplan/LAYOUT.md` bauen**, in einer eigenen Sitzung (vorgesehen mit Sonnet). Dort zuerst `STATUS.md` und `LAYOUT.md` lesen, Plan vorstellen, auf Freigabe warten. Ergebnis: `entwuerfe/d-farbwelten/` mit Testschaltern für Palette, Woche, Farbwelten und Schrift; danach gemeinsam Palette und Schrift wählen.
+**1. Schritt 5 fortsetzen: Entwurf D ansehen (Projektinhaber), dann Schriften.** Für die 2–3 Schrift-Kandidaten (vorgesehen: TeX Gyre Adventor, Jost, Outfit) zuerst fragen, ob Lizenz und Dateigröße im Netz nachgesehen werden dürfen, vor dem Download noch einmal. Danach `schrift=` einbauen und gemeinsam Palette und Schrift wählen.
 
 - Das Layoutkonzept des Projektinhabers ersetzt die Wahl zwischen A, B und C (Tagesfilter: ja; Bilder: eigene KI-Bilder). Die frühere Empfehlung „Variante C, ohne Bilder“ ist damit erledigt.
 - Technik: Die Varianten nutzen dieselbe Anzeige-Logik (`entwuerfe/gemeinsam.js`, `basis.css`); das Aussehen steht je Variante in einer eigenen CSS-Datei. Die Symbole stecken in `gemeinsam.js` und sind nur in B sichtbar.
