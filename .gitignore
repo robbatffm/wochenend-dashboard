@@ -4,6 +4,9 @@ _backup/
 # Originalbilder bleiben lokal; nur verkleinerte Web-Kopien kommen spaeter in einen eigenen Ordner
 /Bilder-Original/
 
+# WebP-Kopien der Beispielbilder in Entwurf D, vorerst nur lokal
+/entwuerfe/d-farbwelten/test-webp/
+
 # Word-Dateien bleiben lokal, auch Sperr- und Zwischendateien von Word
 *.doc
 *.docx

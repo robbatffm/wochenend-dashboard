@@ -234,7 +234,7 @@
   /* Ausschnitt: Bildstelle in die Kachelmitte, aber nie über den Bildrand hinaus. */
   function ausschnitt(k, bild) {
     var b = k.li.clientWidth, h = k.li.clientHeight;
-    if (!b || !h) return;
+    if (!b || !h || !bild.naturalWidth) return;
     var faktor = Math.max(b / bild.naturalWidth, h / bild.naturalHeight) * k.vergroesserung;
     var bb = bild.naturalWidth * faktor, bh = bild.naturalHeight * faktor;
     var x = Math.min(0, Math.max(b - bb, b / 2 - bb * k.stelle[0] / 100));
@@ -258,23 +258,26 @@
     rahmen.appendChild(ki);
 
     var kacheln = bereich.eintraege.map(function (x) { return x.bildkachel; }).filter(Boolean);
+    var beobachter = new ResizeObserver(function (treffer) {
+      treffer.forEach(function (t) { ausschnitt(t.target.kachel, img); });
+    });
     img.addEventListener("load", function () {
-      var beobachter = new ResizeObserver(function (treffer) {
-        treffer.forEach(function (t) { ausschnitt(t.target.kachel, img); });
-      });
       kacheln.forEach(function (k) {
         k.li.kachel = k;
         k.li.style.backgroundImage = "url(\"" + img.src + "\")";
         beobachter.observe(k.li);
       });
     });
-    // Ohne Bild weder Trennbild noch leere Bildkacheln
+    // Fehlt die WebP-Kopie (z. B. auf einem anderen Rechner), das Original nehmen.
+    // Ohne Bild weder Trennbild noch leere Bildkacheln.
+    var ersatz = bereich.bild.datei;
     img.addEventListener("error", function () {
+      if (ersatz) { img.src = ersatz; ersatz = null; return; }
       rahmen.remove();
       kacheln.forEach(function (k) { k.li.remove(); });
       bereich.eintraege.forEach(function (x) { delete x.bildkachel; });
     });
-    img.src = bereich.bild.datei;
+    img.src = bereich.bild.webp;
     return rahmen;
   }
 
@@ -479,7 +482,7 @@
 
       var bild = b.bild ? window.WOCHEND_BILDER[b.id] : null;
       if (bild) {
-        if (param.get("bilder") === "kaputt" && b.id === "musik") bild = Object.assign({}, bild, { datei: "gibt-es-nicht.png" });
+        if (param.get("bilder") === "kaputt" && b.id === "musik") bild = Object.assign({}, bild, { datei: "gibt-es-nicht.png", webp: "gibt-es-nicht.webp" });
         b.bild = bild;
         if (b.bildkacheln) bildkachelnVerteilen(b, startwert);
         main.appendChild(trennbild(b));

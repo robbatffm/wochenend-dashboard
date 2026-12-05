@@ -205,7 +205,9 @@ window.WOCHEND_GESTALTUNG = {
 
 ## 13. Bilder (für später)
 
-- Für das Web werden alle Originale **einmal vorab** in WebP umgewandelt, **2400 × 1018 px**, eine Größe für alles (großes Bild und Ausschnitte). Dateigröße beim Umwandeln messen; ist sie fürs Handy zu groß, später eine 1200er-Version ergänzen.
+- Für das Web werden alle Originale **einmal vorab** in WebP umgewandelt, **in Originalgröße (3168 × 1344 px; alle 209 Originale am 05.12. so gemessen) mit Qualitätsstufe 82**, eine Fassung für alles (großes Bild und Ausschnitte). **Entscheidung des Projektinhabers vom 05.12.2026** nach Sichtvergleich in Entwurf D; sie ersetzt die frühere Vorgabe 2400 × 1018 px (dort etwas unschärfer).
+- Gemessen an den 4 Beispielbildern: 372 bis 1.006 kB je Bild (zusammen 2,8 MB statt 32 MB). Hochgerechnet auf den ganzen Bestand grob 150 MB. Ist das fürs Handy zu groß, später eine kleinere Fassung ergänzen.
+- Umwandlung mit Pillow, Verfahren 6; Farbprofil übernehmen (so in `entwuerfe/d-farbwelten/webp_testkopien.py` erprobt).
 - Ordnerstruktur wie `Bilder-Original/` (Bereich/Unterordner). Neue Bilder werden einzeln nachgezogen.
 - Dabei entsteht die **Bilderliste** mit Bereich, Unterordner, Weihnachts-Kennzeichen, Mittelpunkt und Bildstellen.
 - Das Umwandlungsprogramm ist eine **eigene Aufgabe**, nicht Teil der Entwürfe (siehe `STATUS.md`).
@@ -231,7 +233,7 @@ window.WOCHEND_GESTALTUNG = {
 
 **Farbwerte:** Aus allen drei Palettendateien eine JS-Datei mit den HEX-Werten erzeugen (am besten mit einem kleinen Skript, damit ein Austausch leicht bleibt). Die Werte exakt übernehmen.
 
-**Beispielbilder:** Je Bereich 1 Bild **direkt aus `Bilder-Original/`** laden (relativer Pfad `../../Bilder-Original/...`), keine Kopie, nichts davon committen. Vorschlag: `Musik/Klassische-Konzerte/Musik_Klassische-Konzerte_01.png`, `Buehne/Theater/Buehne_Theater_01.png`, `Feste/Weihnachtsmaerkte/Feste_Weihnachtsmaerkte_01.png`, `Ausstellung/Ausstellung_01.png`. Die Bilder vorher ansehen; Mittelpunkt und 6–8 Bildstellen für diese 4 **von Hand** festlegen. Die Originale sind groß (PNG, mehrere MB); für Entwürfe auf diesem Rechner ist das in Ordnung. Online würden diese Bilder fehlen.
+**Beispielbilder:** Je Bereich 1 Bild **direkt aus `Bilder-Original/`** laden (relativer Pfad `../../Bilder-Original/...`), keine Kopie, nichts davon committen. Vorschlag: `Musik/Klassische-Konzerte/Musik_Klassische-Konzerte_01.png`, `Buehne/Theater/Buehne_Theater_01.png`, `Feste/Weihnachtsmaerkte/Feste_Weihnachtsmaerkte_01.png`, `Ausstellung/Ausstellung_01.png`. Die Bilder vorher ansehen; Mittelpunkt und 6–8 Bildstellen für diese 4 **von Hand** festlegen. Die Originale sind groß (PNG, mehrere MB); für Entwürfe auf diesem Rechner ist das in Ordnung. Online würden diese Bilder fehlen. **Seit 05.12.:** Der Entwurf zeigt lokale WebP-Kopien nach Abschnitt 13 (`test-webp/`, nicht in Git); das Original dient als Ersatz, falls die Kopie fehlt.
 
 **Muss weiter gelten** (wie bisher): `noindex`, `referrer: no-referrer`, keine fremden Server zur Laufzeit, läuft per Doppelklick (`file://`) und über den Vorschau-Server `entwuerfe` (`.claude/launch.json`), barrierearm bedienbar (Knöpfe mit `aria-pressed` / `aria-expanded`, sichtbarer Fokus, Ansage der Trefferzahl nach dem Filtern, Tastaturbedienung).
 
@@ -254,5 +256,5 @@ Danach `STATUS.md` aktualisieren und einen lokalen Commit vorschlagen.
 - Anzeige mehrerer Wochenenden (`vorschau_wochenenden` 3) – das Layout zeigt bisher eines.
 - Ob die Recherche das Feld `draussen` weiter füllt.
 - Wo die gewählte Palettendatei eingestellt wird (z. B. `steuerung.json`), Format von `daten/gestaltung.js` und der Checklisten.
-- Gemessene Dateigrößen der WebP-Bilder; ob eine Handy-Version nötig ist.
+- Ob eine kleinere Handy-Fassung der WebP-Bilder nötig ist (Größen der 4 Beispielbilder: Abschnitt 13).
 - Ob der Wochenlauf in der Cloud einen Browser für die Sichtprüfung hat (Schritt 7).

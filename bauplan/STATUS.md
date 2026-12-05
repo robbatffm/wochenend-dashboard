@@ -1,8 +1,37 @@
 # STATUS – Wochenend-Dashboard Frankfurt
 
-Stand: 04.12.2026
+Stand: 05.12.2026
 
-## Zuletzt am 04.12.: Dreieck-Knopf zum Auf- und Zuklappen (zum Ausprobieren)
+## Zuletzt am 05.12.: Bildformat entschieden – WebP in Originalgröße, Stufe 82
+
+- **Entscheidung des Projektinhabers:** WebP in Originalgröße (3168 × 1344) mit Qualitätsstufe 82 „passt am besten“. Eingetragen in `LAYOUT.md` Abschnitt 13; ersetzt 2400 × 1018. Alle 209 Originale haben 3168 × 1344 (207 PNG, 2 JPG; nur Maße gelesen).
+- Auf Wunsch den Bildumschalter wieder entfernt (Knopf, Tasten B und 1–4, `ansicht=`, Größenzeile im Band). Palette und Woche bleiben.
+- Entwurf D zeigt jetzt die gewählte Fassung aus `test-webp/3168-q82/`; fehlt sie, das Original. `webp_testkopien.py` erzeugt nur noch diese Fassung. Nicht in Git.
+- Die übrigen Testkopien (`test-webp/` oberste Ebene = 2400, `3168-q90/`) liegen noch lokal, werden nicht mehr gebraucht und wurden nicht gelöscht.
+- Die zwei Abschnitte darunter beschreiben den Vergleich; der Umschalter darin besteht nicht mehr.
+- Geprüft im Vorschau-Browser: alle 4 Bilder und die Bildkacheln laden die WebP-Fassung; fehlt eine Kopie, erscheint das Original; fehlt beides, verschwinden Bild und Bildkacheln. Nach diesem Umbau nicht per `file://` geprüft.
+- Sicherungen lokal: `_backup/2026-12-05_vor_webp_entscheidung/`.
+
+## Zuletzt am 05.12.: WebP-Vergleich um Originalgröße erweitert
+
+- Sichtprüfung des Projektinhabers: WebP 2400 ist etwas unschärfer als das Original. Auftrag: zusätzlich die 4 Bilder in Originalgröße 3168 × 1344 mit Stufe 82 und 90.
+- Vier Ansichten in Entwurf D, Schaltreihenfolge seit 05.12. auf Wunsch: Original (ohne Zusatz), `ansicht=webp90`, `webp82`, `webp2400`. Knopf im gelben Band und Taste B schalten reihum, Tasten 1–4 direkt (Tasten 1–4 nicht verlangt, Zusatz von Claude). Neue Kopien in `test-webp/3168-q82/` und `test-webp/3168-q90/` (nicht in Git).
+- Gemessen, 4 Bilder zusammen: Original 32.067.294 Bytes; 2400/82: 1.531.250; 3168/82: 2.809.448; 3168/90: 4.408.988. Hochgerechnet auf 209 Bilder (grob, aus nur 4): etwa 80, 150 und 230 MB.
+- Geprüft: Vorschau-Browser (alle Ansichten laden die richtige Datei und Pixelgröße, gleicher Ausschnitt, Formular behält die Ansicht, 375 px) und per `file://` in Edge ohne Fenster. Schärfe nicht von Claude beurteilt.
+- Sicherungen lokal: `_backup/2026-12-05_vor_webp_varianten/`.
+- **Offen:** Wahl der Variante. Weicht sie von 2400 × 1018 ab, `LAYOUT.md` Abschnitt 13 ändern.
+
+## 05.12.: WebP-Vergleich in Entwurf D
+
+- Auftrag des Projektinhabers: Kopien der 4 Beispielbilder in WebP 2400 × 1018 als zweite Ansicht, umschaltbar im gelben Band, zur Sichtprüfung **vor** einer allgemeinen Umwandlung.
+- `entwuerfe/d-farbwelten/webp_testkopien.py` erzeugt die Kopien in `test-webp/` (Pillow, Qualität 82, Verfahren 6, LANCZOS); Originale nur gelesen. `test-webp/` steht in `.gitignore`, die Kopien sind **nicht committet** (weicht auf Wunsch von „keine Kopie“ in `LAYOUT.md` Abschnitt 14 ab). Auf einem anderen Rechner erst das Programm ausführen.
+- Gemessen: Originale zusammen 32.067.294 Bytes, Kopien 1.531.250 Bytes. Je Bild: Musik 346.972, Bühne 373.900, Feste 582.594, Ausstellung 227.784 Bytes.
+- Umschalten per Knopf im gelben Band oder Taste B, ohne Neuladen (Scrollstelle und aufgeklappte Bereiche bleiben); `ansicht=webp` in der Adresszeile. Das Band zeigt die tatsächlich geladene Pixelgröße. Taste B war nicht verlangt (Zusatz von Claude).
+- Geprüft: Vorschau-Browser (Wechsel, gleicher Ausschnitt, Formular behält die Ansicht, 375 px ohne seitliches Scrollen) und per `file://` in Edge ohne Fenster. Die Bildschärfe beurteilt der Projektinhaber.
+- Sicherungen lokal: `_backup/2026-12-05_vor_webp_ansicht/`.
+- **Offen:** Sichtprüfung; danach Qualität, Größe und ob eine Handy-Version nötig ist; dann das eigentliche Umwandlungsprogramm.
+
+## 04.12.: Dreieck-Knopf zum Auf- und Zuklappen (zum Ausprobieren)
 
 - Anlass (Projektinhaber): Beim zugeklappten Bereich ist nicht klar, dass man auf Filter oder Plus tippen soll; das Plus kann wie Schmuck wirken.
 - Eingebaut in Entwurf D: Knopf mit Dreieck links neben „Alle“; Spitze unten = aufklappen, Spitze oben = zuklappen. Verhält sich wie der Titel (Unterfilter springt beim Zuklappen auf „Alle“). Das Plus/Minus am Titel bleibt.
