@@ -88,6 +88,17 @@ a.mehr:hover { background: var(--schrift); color: var(--flaeche); }
 @media (min-width: 900px) { .raster { --spalten: 3; } }
 @media (min-width: 1150px) { .raster { --spalten: 4; } }
 
+/* Tipps (höchstens 4): nie eine einzelne Kachel links in neuer Zeile. Kacheln so breit wie in den
+   anderen Bereichen, die Reihe steht mittig. --reihe = Kacheln je Zeile, data-anzahl = sichtbare Tipps. */
+.raster.tipps { --reihe: 1; display: flex; flex-wrap: wrap; justify-content: center; width: calc(100% * var(--reihe) / var(--spalten)); margin: 0 auto; }
+.raster.tipps > .kachel { flex: 0 0 calc(100% / var(--reihe)); }
+@media (min-width: 600px) {
+  .raster.tipps > .kachel { min-height: calc(100cqw / var(--spalten) * 1.6); }
+  .raster.tipps[data-anzahl="2"], .raster.tipps[data-anzahl="3"], .raster.tipps[data-anzahl="4"] { --reihe: 2; }
+}
+@media (min-width: 900px) { .raster.tipps[data-anzahl="3"] { --reihe: 3; } }
+@media (min-width: 1150px) { .raster.tipps[data-anzahl="4"] { --reihe: 4; } }
+
 /* Ausstellungen als Liste */
 .zeile { display: grid; gap: .5rem 1.5rem; padding: 1.25rem; }
 .zeile .zeit { font-size: 1.2rem; }

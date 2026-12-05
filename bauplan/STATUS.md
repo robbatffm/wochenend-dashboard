@@ -2,7 +2,16 @@
 
 Stand: 05.12.2026
 
-## Zuletzt am 05.12.: Bildumwandlung abgeschlossen – alle 209 Bilder in `Bilder-webp/`
+## Zuletzt am 05.12.: höchstens 4 Tipps
+
+- **Entscheidung des Projektinhabers:** 3–4 Tipps statt 3–5, weil bei 5 am PC eine einzelne Kachel auf eine neue Zeile rutschte. Geändert: `RECHERCHE.md` (Abschnitte 9 und 10), `DATENFORMAT.md`, `LAYOUT.md` (Abschnitte 3 und 6). `BRIEFING.md` bleibt unverändert und nennt noch 3–5.
+- Entwurf D: Tipps-Kacheln so breit wie in den anderen Bereichen, Reihe mittig. 4 Tipps: ab ca. 1150 px eine Reihe, darunter bis 600 px 2 × 2; 3 Tipps: ab ca. 900 px eine Reihe, am Tablet 2 + 1 mittig; Handy untereinander. Auch bei aktivem Tagesfilter mittig.
+- Die Testdaten haben weiter 5 Tipps (`daten/` nicht verändert). Der Entwurf zeigt 4. **Auswahlregel von Claude, nicht ausdrücklich bestätigt:** Es fällt eine doppelt vertretene Rubrik am am stärksten besetzten Tag weg, bei Gleichstand der spätere Eintrag. 11.–13.12.: oben fehlt „Das Deutschlandherz“; 4.–6.12.: „Die 12 Cellisten“. Beide stehen weiter in ihrer Rubrik.
+- Geprüft im Vorschau-Browser: beide Testwochen bei 375, 768, 1000, 1200 und 1600 px mit allen Tagesfiltern; der Fall mit 3 Tipps nur nachgestellt (eine Kachel ausgeblendet). Nicht per `file://` und nicht auf einem echten Handy geprüft. Entwürfe A–C unverändert.
+- Beim Start dieses Schritts waren die Commits bis `5c49aeb` auf GitHub (`main` gleich `origin/main`); die „Offen: Commit“-Angabe im Abschnitt darunter ist damit erledigt.
+- Sicherungen lokal: `_backup/2026-12-05_vor_tipps/`.
+
+## 05.12.: Bildumwandlung abgeschlossen – alle 209 Bilder in `Bilder-webp/`
 
 - **Voller Lauf** nach Durchsicht der Test-Prüfseite und Freigabe des Projektinhabers: 194 umgewandelt, 15 übersprungen (Testlauf), **0 Fehler**, 293 s. **Gesamtgröße 149,7 MB (156.929.626 Bytes)**, je Bild 249 bis 1.084 kB; alle 3168 × 1344. Die 2 JPG-Bilder (Buehne_Theater_16, Musik_Sonstige-Konzerte_04) ohne Auffälligkeiten.
 - Bildstellen: 208 Bilder mit 8, eines mit 7 (Musik_Oper_02: großes leeres Bühnenbild; 2 der 7 Ausschnitte zeigen überwiegend Wand). Keines unter 6. 10 Bilder mit `weihnachten: true`.

@@ -1,6 +1,6 @@
 # LAYOUT – Gestaltung des Wochenend-Dashboards
 
-Stand: 04.12.2026 · Grundlage: Layout-Konzept des Projektinhabers (Word, nur lokal) und Besprechung am 04.12.2026.
+Stand: 05.12.2026 · Grundlage: Layout-Konzept des Projektinhabers (Word, nur lokal) und Besprechung am 04.12.2026.
 
 Diese Datei ergänzt `BRIEFING.md` Abschnitt 9. Wo sie abweicht, gilt diese Datei. Das Briefing bleibt unverändert.
 
@@ -54,7 +54,7 @@ Von oben nach unten. Die Seite hat **fünf Bereiche**, jeder in einer eigenen **
 - Kleine Zeile „Wochenende in Frankfurt“, darunter groß der Zeitraum („Fr 11. – So 13. Dezember 2026“), darunter „Stand vom …“ – Aufbau wie Entwurf A.
 - Darunter auffällig die wichtigen Hinweise: Pause, „Recherche unvollständig“, „nicht aktuell“, Hinweise aus `hinweise` (z. B. Käs-Liste endet).
 - Darunter der **Tagesfilter** „Alle / Fr / Sa / So“. Er bleibt beim Scrollen **oben am Fensterrand stehen** (in den Farben von Bereich 1).
-- Darunter die Tipps als Kacheln.
+- Darunter die Tipps als Kacheln: **3 bis 4, nie mehr** (Entscheidung des Projektinhabers vom 05.12.2026; ersetzt „3–5“ im Briefing). So steht am PC nie eine einzelne Kachel auf einer neuen Zeile. Anordnung siehe Abschnitt 6.
 
 **Seitenende:** „Quelle X war nicht erreichbar“ dezent (aus `quellen_fehler`), dazu die Erklärung zu „Auszug“ und der Hinweis, dass die Seite keine vollständige Übersicht ist (Texte wie in den bisherigen Entwürfen).
 
@@ -90,6 +90,7 @@ Nicht anzeigen: „draußen“ (Entscheidung 04.12.; das Feld `draussen` bleibt 
 - **Tablet: 2 Spalten**, **PC: 3–4 Spalten**, Kacheln **hochkant** (etwa 5 : 8). Langer Inhalt darf die Kachel nicht sprengen: Kachelhöhe so wählen, dass der übliche Inhalt passt; notfalls wächst die ganze Reihe gleichmäßig mit (Raster mit gleich hohen Reihen).
 - **Reihenfolge chronologisch** (Tag und Uhrzeit), von links nach rechts und von oben nach unten. Laufendes ohne Uhrzeit wie bisher einsortieren.
 - Kachelfarben siehe Abschnitt 10.
+- **Tipps (seit 05.12.):** Kacheln so breit wie in den anderen Bereichen, die Reihe steht **mittig** (auch wenn der Tagesfilter nur 1–2 Tipps übrig lässt). 4 Tipps: breiter PC eine Reihe, schmaler PC und Tablet 2 × 2. 3 Tipps: ab ca. 900 px eine Reihe, am Tablet 2 + 1 mittig. Handy untereinander. Stehen in den Daten mehr als 4, zeigt die Seite 4 und lässt zuerst eine doppelt vertretene Rubrik am am stärksten besetzten Tag weg.
 
 ## 7. Bildkacheln
 

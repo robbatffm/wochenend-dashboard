@@ -1,6 +1,6 @@
 # DATENFORMAT – Aufbau der Ergebnisdaten
 
-Stand: 29.11.2026 · Format-Version 1
+Stand: 05.12.2026 (höchstens 4 Tipps) · Format-Version 1
 
 ## Datei `daten/wochenende.js`
 
@@ -50,7 +50,7 @@ Zeichenkodierung UTF-8. Datum immer `JJJJ-MM-TT`, Uhrzeit `HH:MM` (24 Stunden), 
 | `beschreibung` | ja | eigene Worte, höchstens 160 Zeichen; `""`, wenn nichts Belegtes bekannt ist |
 | `quellen` | ja, mind. 1 | Liste `{ "id", "name", "link" }`; `id` aus `QUELLEN.md`, bei Festen `feste` |
 | `draussen` | ja | `true` nur, wenn aus Ort oder Angaben klar ersichtlich |
-| `tipp` | ja | `true` für die 3–5 Tipps |
+| `tipp` | ja | `true` für die 3–4 Tipps, höchstens 4 (seit 05.12.2026; die früheren Testdaten haben noch 5) |
 | `bild_url`, `bild_quelle` | nein | **reserviert, bis zur Entscheidung in Schritt 5 immer `null`** |
 
 **Regeln:**
@@ -67,7 +67,7 @@ Zeichenkodierung UTF-8. Datum immer `JJJJ-MM-TT`, Uhrzeit `HH:MM` (24 Stunden), 
 
 | Kennung | Anzeige | Oberrubrik | Obergrenze |
 |---|---|---|---|
-| (`tipp: true`) | Tipps zum Wochenende | Tipps | 3–5 |
+| (`tipp: true`) | Tipps zum Wochenende | Tipps | 3–4 |
 | `klassik` | Klassische Musik | Musik | 20 |
 | `oper` | Oper | Musik | 10 |
 | `konzerte` | Sonstige Konzerte | Musik | 10 |

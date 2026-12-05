@@ -116,6 +116,27 @@
     });
   }
 
+  var HOECHSTENS_TIPPS = 4;
+
+  /* Sicherung für Daten mit mehr als 4 Tipps (ältere Testdaten haben 5): Es fällt eine doppelt
+     vertretene Rubrik weg, und zwar am am stärksten besetzten Tag, bei Gleichstand der spätere Eintrag. */
+  function tippsAuswahl(tipps, we) {
+    var rest = tipps.slice();
+    function zeitpunkt(e) { return sortierSchluessel(e, null, we); }
+    function anzahl(wert, von) { return rest.filter(function (e) { return von(e) === wert; }).length; }
+    function rubrik(e) { return e.rubrik; }
+    function tag(e) { return zeitpunkt(e).slice(0, 10); }
+    while (rest.length > HOECHSTENS_TIPPS) {
+      var doppelt = rest.filter(function (e) { return anzahl(rubrik(e), rubrik) > 1; });
+      var weg = (doppelt.length ? doppelt : rest.slice()).sort(function (a, b) {
+        return anzahl(tag(b), tag) - anzahl(tag(a), tag) || zeitpunkt(b).localeCompare(zeitpunkt(a));
+      })[0];
+      console.log("Mehr als " + HOECHSTENS_TIPPS + " Tipps in den Daten, nicht oben gezeigt: " + weg.titel);
+      rest.splice(rest.indexOf(weg), 1);
+    }
+    return rest;
+  }
+
   /* ---------- Farben ---------- */
 
   var pruefliste = [];
@@ -328,7 +349,7 @@
     section.appendChild(kopf);
 
     var rahmen = el("div", "rahmen");
-    b.ul = el("ul", b.liste ? "liste" : "raster");
+    b.ul = el("ul", b.liste ? "liste" : b.id === "tipps" ? "raster tipps" : "raster");
     rahmen.appendChild(b.ul);
     inhalt.appendChild(rahmen);
     b.leer = el("p", "leer");
@@ -393,6 +414,7 @@
       var id = b.rubriken[0];
       b.untertitel.textContent = mitAuszug(b.we, id, RUBRIKEN[id].name + " (" + passende.length + ")");
     }
+    if (b.id === "tipps") b.ul.setAttribute("data-anzahl", sichtbare); // steuert die Reihen (stil.css)
     b.leer.hidden = sichtbare > 0;
     b.leer.textContent = sichtbare ? "" : leerText(b, tag);
     return sichtbare;
@@ -468,7 +490,7 @@
       faerben(section, farben.hintergrund, farben.welt, b.titel);
 
       var auswahl = b.id === "tipps"
-        ? eintraege.filter(function (e) { return e.tipp; })
+        ? tippsAuswahl(eintraege.filter(function (e) { return e.tipp; }), we)
         : eintraege.filter(function (e) { return b.rubriken.indexOf(e.rubrik) >= 0; });
       b.eintraege = auswahl.map(function (e, nr) { return (b.liste ? ausstellung : veranstaltung)(e, nr, we); });
 

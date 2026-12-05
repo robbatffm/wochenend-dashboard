@@ -212,7 +212,7 @@ Die Alte Oper ist Spielstätte vieler Anbieter (`museumsgesellschaft`, `proarte`
 
 ## 9. Tipps zum Wochenende
 
-3–5 Einträge je Wochenende mit `tipp: true`, **nur aus bereits Recherchiertem, ohne weitere Abrufe**.
+3–4 Einträge je Wochenende mit `tipp: true`, **nur aus bereits Recherchiertem, ohne weitere Abrufe**. Höchstens 4, damit die Tipps am PC in eine Reihe passen (Entscheidung 05.12.2026; vorher 3–5, wie noch im Briefing).
 
 Kriterien (hier anpassbar):
 
@@ -225,7 +225,7 @@ Gibt es weniger als 3 geeignete Einträge, weniger Tipps setzen.
 
 ## 10. Abschluss
 
-1. **Prüfen:** `feste_termine.json` (falls vorhanden) ist gültiges JSON und jeder Eintrag hat einen Beleg; Ausstellungen nach Enddatum sortiert; kein als ausverkauft gekennzeichneter Termin enthalten. In `wochenende.js`: Teil hinter `=` ist gültiges JSON; Pflichtfelder vorhanden; je Eintrag genau `termine` oder `zeitraum`; Termine liegen im Wochenende; Links beginnen mit `https://` oder `http://`; kein HTML in Texten; Obergrenzen eingehalten; 3–5 Tipps (oder begründet weniger); jeder hr-Eintrag mit Quellenangabe; jeder `ort` nach den Regeln belegt (oder ausdrücklich erlaubter Standard-Ort); höchstens 8 Detailseiten abgerufen.
+1. **Prüfen:** `feste_termine.json` (falls vorhanden) ist gültiges JSON und jeder Eintrag hat einen Beleg; Ausstellungen nach Enddatum sortiert; kein als ausverkauft gekennzeichneter Termin enthalten. In `wochenende.js`: Teil hinter `=` ist gültiges JSON; Pflichtfelder vorhanden; je Eintrag genau `termine` oder `zeitraum`; Termine liegen im Wochenende; Links beginnen mit `https://` oder `http://`; kein HTML in Texten; Obergrenzen eingehalten; 3–4 Tipps (oder begründet weniger, nie mehr); jeder hr-Eintrag mit Quellenangabe; jeder `ort` nach den Regeln belegt (oder ausdrücklich erlaubter Standard-Ort); höchstens 8 Detailseiten abgerufen.
 2. `vollstaendig: true`, `offene_rubriken: []`, `stand` setzen. Wurde nicht alles geschafft, bleibt `vollstaendig: false`.
 3. Zeile in `daten/protokoll.md` anhängen (Format in `DATENFORMAT.md`): Treffer je Rubrik, Quellenfehler, Hinweise (unbestätigte Feste, unsichere Fälle, Käs-Listenende, Alte-Oper-Abdeckung, Zahl der Detailseiten).
 4. Vor einem Commit mit `git status` prüfen, dass nur Dateien in `daten/` geändert sind. Commit und Push nach Regel 0.7.
