@@ -2,7 +2,15 @@
 
 Stand: 05.12.2026
 
-## Zuletzt am 05.12.: Bildformat entschieden – WebP in Originalgröße, Stufe 82
+## Zuletzt am 05.12.: Briefing für die Bildumwandlung geschrieben
+
+- Neue Datei **`bauplan/BILDER.md`**: Auftrag für eine eigene Sitzung. Ein Programm `werkzeuge/bilder_umwandeln.py` wandelt alle 209 Originale in WebP um (Originalgröße, Stufe 82, Verfahren 6, Farbprofil), analysiert jedes Bild (Mittelpunkt und 6–8 Bildstellen nach Detail und Kontrast) und schreibt `Bilder-webp/bilderliste.json`.
+- **Vom Projektinhaber bestätigt (05.12.):** Ordner `Bilder-webp/` mit derselben Struktur wie `Bilder-Original/`, kommt ins Repo; nur neue oder geänderte Bilder umwandeln; nichts automatisch löschen; vom Programm erzeugte Prüfseite (nicht im Repo), erst nach deren Durchsicht committen; die 4 Bilder mit Werten von Hand dienen als Vergleich.
+- Hinweis zur Größe: hochgerechnet ca. 150 MB im Repo. Ein späterer Lauf in der Cloud lädt das Repo zu Beginn herunter; das kostet Zeit, aber nach Kenntnisstand von Claude kein Kontingent, weil Claude die Bilder dabei nicht liest (in Schritt 7 zu prüfen).
+- Davor committet: offene Änderungen der Entwurfs-Sitzung zur WebP-Entscheidung (`c0f6548`).
+- Sicherungen lokal: `_backup/2026-12-05_vor_bilder_briefing/`.
+
+## 05.12.: Bildformat entschieden – WebP in Originalgröße, Stufe 82
 
 - **Entscheidung des Projektinhabers:** WebP in Originalgröße (3168 × 1344) mit Qualitätsstufe 82 „passt am besten“. Eingetragen in `LAYOUT.md` Abschnitt 13; ersetzt 2400 × 1018. Alle 209 Originale haben 3168 × 1344 (207 PNG, 2 JPG; nur Maße gelesen).
 - Auf Wunsch den Bildumschalter wieder entfernt (Knopf, Tasten B und 1–4, `ansicht=`, Größenzeile im Band). Palette und Woche bleiben.
@@ -168,7 +176,7 @@ Stand: 05.12.2026
 - **Drei Dashboard-Entwürfe** liegen in `entwuerfe/` (Übersicht: `entwuerfe/index.html`); noch keine Variante gewählt. Lokal committet am 30.11.; Push-Stand zeigt `git status -sb`.
 - Git-Archiv mit Hauptzweig `main`; öffentliches GitHub-Repo `robbatffm/wochenend-dashboard` als `origin` verbunden. GitHub Pages ist noch nicht eingerichtet (Schritt 6).
 - Git-Autor nur für dieses Projekt gesetzt: Name `robbatffm`, E-Mail = GitHub-noreply-Adresse.
-- Vorhanden: `CLAUDE.md`, `steuerung.json`, `.gitignore` und in `bauplan/`: `BRIEFING.md`, `STATUS.md`, `PRUEFUNGEN.md`, `QUELLEN.md`, `FESTE.md`, `DATENFORMAT.md`, `KAES_PROGRAMM.md`, `RECHERCHE.md`, `LAYOUT.md` (seit 04.12.) und die drei Palettendateien `COLOR_PALETTES*.md` (seit 04.12. im Repo).
+- Vorhanden: `CLAUDE.md`, `steuerung.json`, `.gitignore` und in `bauplan/`: `BRIEFING.md`, `STATUS.md`, `PRUEFUNGEN.md`, `QUELLEN.md`, `FESTE.md`, `DATENFORMAT.md`, `KAES_PROGRAMM.md`, `RECHERCHE.md`, `LAYOUT.md` (seit 04.12.), `BILDER.md` (seit 05.12.) und die drei Palettendateien `COLOR_PALETTES*.md` (seit 04.12. im Repo).
 - Wo `PRUEFUNGEN.md`, `QUELLEN.md`, `RECHERCHE.md`, `DATENFORMAT.md` oder `FESTE.md` vom Briefing abweichen (Quellen, Regeln, Obergrenzen), gelten die neueren Dateien. Das Briefing bleibt unverändert.
 - Testrecherche für den 27.–29.11.2026 vorhanden: `daten/wochenende.js` (67 Einträge, 5 Tipps), `daten/protokoll.md`, `daten/feste_termine.json`.
 - Zweite Testrecherche für den 4.–6.12.2026: `daten/wochenende_2026-12-04.js` (71 Einträge, 5 Tipps); Nachlauf vom 4.12.: `daten/wochenende_2026-12-04_nachlauf.js` (71 Einträge).
@@ -195,7 +203,7 @@ Stand: 05.12.2026
 
 - Das Layoutkonzept des Projektinhabers ersetzt die Wahl zwischen A, B und C (Tagesfilter: ja; Bilder: eigene KI-Bilder). Die frühere Empfehlung „Variante C, ohne Bilder“ ist damit erledigt.
 - Technik: Die Varianten nutzen dieselbe Anzeige-Logik (`entwuerfe/gemeinsam.js`, `basis.css`); das Aussehen steht je Variante in einer eigenen CSS-Datei. Die Symbole stecken in `gemeinsam.js` und sind nur in B sichtbar.
-- Danach (eigene Aufgaben): Umwandlungsprogramm für die Bilder mit Bilderliste und Bildstellen (`LAYOUT.md` Abschnitt 13); Auslosungsprogramm und `daten/gestaltung.js` (Abschnitt 12).
+- Eigene Aufgaben: **Bildumwandlung nach `bauplan/BILDER.md`** in einer neuen Sitzung (Briefing fertig, 05.12.); danach Auslosungsprogramm und `daten/gestaltung.js` (`LAYOUT.md` Abschnitt 12).
 - Ein als Datei übergebenes Konzept nicht committen, bevor geklärt ist, ob es lokal bleiben soll (für Word-Dateien seit 04.12. geklärt: lokal).
 - Nach der Wahl: die gewählte Gestaltung als `index.html` mit `css/` und `js/` übernehmen, ohne `testdaten.js` (Plan vorher vorstellen). Bei Ja zu eigenen Bildern: `DATENFORMAT.md` (und falls nötig `RECHERCHE.md`) ergänzen.
 - Push: Die Commits vom 30.11. wurden am 01.12. nach Zustimmung gepusht. Den Stand zeigt `git status -sb`.

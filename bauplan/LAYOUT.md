@@ -210,7 +210,7 @@ window.WOCHEND_GESTALTUNG = {
 - Umwandlung mit Pillow, Verfahren 6; Farbprofil übernehmen (so in `entwuerfe/d-farbwelten/webp_testkopien.py` erprobt).
 - Ordnerstruktur wie `Bilder-Original/` (Bereich/Unterordner). Neue Bilder werden einzeln nachgezogen.
 - Dabei entsteht die **Bilderliste** mit Bereich, Unterordner, Weihnachts-Kennzeichen, Mittelpunkt und Bildstellen.
-- Das Umwandlungsprogramm ist eine **eigene Aufgabe**, nicht Teil der Entwürfe (siehe `STATUS.md`).
+- Das Umwandlungsprogramm ist eine **eigene Aufgabe**, nicht Teil der Entwürfe. Auftrag mit allen Einzelheiten: **`bauplan/BILDER.md`** (05.12.).
 
 ## 14. Umsetzung der Entwürfe
 
