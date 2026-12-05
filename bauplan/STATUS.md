@@ -13,7 +13,7 @@ Stand: 05.12.2026
 - Geprüft: Abhaklisten rechnerisch (keine Wiederholung innerhalb einer Runde), Wochen 1, 2, 3, 60 und ungültige Eingabe im Vorschau-Browser, Weihnachtsfilter mit nachgestelltem Juni-Datum (1 Fall), 375 px, defektes Bild; Wochen 2 und 5 per `file://` in Edge. Nicht jedes der 209 Bilder im Entwurf angesehen; die Qualität der automatischen Ausschnitte beurteilt der Projektinhaber.
 - **Offen:** auffällige Ausschnitte melden (Bildname aus dem Band), dann Eintrag in `bilderliste.json` mit `von_hand: true`. Das echte Auslosungsprogramm mit gespeicherten Checklisten und `daten/gestaltung.js` steht weiter aus.
 - Sicherungen lokal: `_backup/2026-12-05_vor_wochenauslosung/`.
-- Nachtrag auf Wunsch des Projektinhabers: oberste Zeile im Kopf heißt jetzt „Am Wochenende in Frankfurt…“ (`LAYOUT.md` Abschnitt 3; der Titel im Browser-Reiter ist unverändert). Sicherung: `_backup/2026-12-05_vor_kopfzeile/`.
+- Nachtrag auf Wunsch des Projektinhabers: oberste Zeile im Kopf heißt jetzt „Am Wochenende in Frankfurt“ (zuerst mit Auslassungspunkten, die der Projektinhaber wieder streichen ließ) (`LAYOUT.md` Abschnitt 3; der Titel im Browser-Reiter ist unverändert). Sicherung: `_backup/2026-12-05_vor_kopfzeile/`.
 
 ## 05.12.: höchstens 4 Tipps
 
