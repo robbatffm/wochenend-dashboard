@@ -52,7 +52,7 @@ Ziel: Ausschnitte, auf denen **etwas zu sehen ist** (Menschen, Instrumente, Lich
 1. Für die Analyse eine verkleinerte Graustufen-Kopie verwenden (z. B. 1/8 der Größe).
 2. Je Bildpunkt ein **Detailmaß** bilden, z. B. aus Kantenstärke und örtlicher Helligkeitsstreuung.
 3. Ein Fenster von etwa **15 % Breite × 45 % Höhe** über das Bild schieben und je Lage den Mittelwert des Detailmaßes bilden. Fenster abwerten, die überwiegend sehr hell, sehr dunkel oder fast einfarbig sind.
-4. **8 Bildstellen** auswählen: die besten Fensterlagen, aber mit **Mindestabstand** (Fenster sollen sich höchstens etwa zur Hälfte überdecken), damit die Kacheln Verschiedenes zeigen. Findet sich weniger Brauchbares, sind 6 genug; weniger als 6 im Ergebnis melden.
+4. **8 Bildstellen** auswählen: die besten Fensterlagen, aber mit **Mindestabstand** (Fenster sollen sich höchstens etwa zur Hälfte überdecken), damit die Kacheln Verschiedenes zeigen. **Umgesetzt (05.12.):** höchstens ein Viertel Überdeckung (Analyseversion 2); bei der Hälfte zeigten benachbarte Stellen im Testlauf oft fast dasselbe. Findet sich weniger Brauchbares, sind 6 genug; weniger als 6 im Ergebnis melden.
 5. **Mittelpunkt** (für das große Schwarz-Weiß-Bild, vor allem den schmalen Handy-Ausschnitt): Schwerpunkt des Detailmaßes über das ganze Bild, waagerecht auf 20–80 %, senkrecht auf 30–70 % begrenzt.
 6. Alle Werte als **ganze Prozent** `[x, y]` von Breite und Höhe (0 = links/oben).
 7. Auch für die Ausstellungsbilder Bildstellen berechnen (dort zurzeit keine Bildkacheln, aber so ist die Liste vollständig).
@@ -103,6 +103,7 @@ UTF-8, eingerückt, nach Pfad sortiert. Vorschlag (Feldnamen dürfen begründet 
 - `unterordner`: Name des Unterordners, bei `Ausstellung` `null`.
 - `weihnachten`: `true` für den Unterordner `Weihnachtsmaerkte` (nur November bis Januar verwenden, `LAYOUT.md` Abschnitt 12).
 - `von_hand: true`: Mittelpunkt und Bildstellen wurden von Hand gesetzt; ein späterer Lauf **überschreibt sie nie**, auch wenn sich das Original ändert (dann nur melden).
+- `analyse_version` (je Bild und in `einstellungen`, ergänzt am 05.12.): Version des Analyseverfahrens. Ist sie kleiner als die des Programms, berechnet ein Lauf Mittelpunkt und Bildstellen neu, ohne die WebP-Datei neu umzuwandeln (außer bei `von_hand: true`).
 - Keine Angaben über Verwendung oder Checklisten in dieser Datei; die führt später das Auslosungsprogramm getrennt.
 
 ## 8. Ablauf in der Sitzung

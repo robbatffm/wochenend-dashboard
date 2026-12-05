@@ -12,3 +12,6 @@ _backup/
 *.docx
 ~$*
 ~WRL*.tmp
+
+# Pruefseite der Bildumwandlung (vom Programm erzeugt, nur lokal)
+/werkzeuge/pruefseite_bilder.html

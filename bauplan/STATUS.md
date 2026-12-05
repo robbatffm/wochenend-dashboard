@@ -2,6 +2,25 @@
 
 Stand: 05.12.2026
 
+## Zuletzt am 05.12.: Bildumwandlung abgeschlossen – alle 209 Bilder in `Bilder-webp/`
+
+- **Voller Lauf** nach Durchsicht der Test-Prüfseite und Freigabe des Projektinhabers: 194 umgewandelt, 15 übersprungen (Testlauf), **0 Fehler**, 293 s. **Gesamtgröße 149,7 MB (156.929.626 Bytes)**, je Bild 249 bis 1.084 kB; alle 3168 × 1344. Die 2 JPG-Bilder (Buehne_Theater_16, Musik_Sonstige-Konzerte_04) ohne Auffälligkeiten.
+- Bildstellen: 208 Bilder mit 8, eines mit 7 (Musik_Oper_02: großes leeres Bühnenbild; 2 der 7 Ausschnitte zeigen überwiegend Wand). Keines unter 6. 10 Bilder mit `weihnachten: true`.
+- Gegenprobe: zweiter voller Aufruf überspringt alle 209 (2 s), Bilderliste bytegleich.
+- Prüfseite mit allen 209 Bildern erzeugt; Stichproben durch Claude (Oper_02, JPG-Bilder). Eine Durchsicht aller 209 durch den Projektinhaber steht frei; gewünschte Änderungen trägt Claude mit `von_hand: true` ein.
+- **Offen:** Commit (Vorschlag gemacht), Push nach Rückfrage (ca. 150 MB). Danach: Auslosungsprogramm und `daten/gestaltung.js`; Entwurf D auf `Bilder-webp/` umstellen (Vorschlag, nicht Teil dieser Aufgabe).
+
+## 05.12.: Bildumwandlung – Programm geschrieben, Testlauf mit 15 Bildern
+
+- Plan nach `BILDER.md` vom Projektinhaber freigegeben. Neues Programm **`werkzeuge/bilder_umwandeln.py`** (Umwandlung, Analyse, Bilderliste, Prüfseite); `.gitignore` um `werkzeuge/pruefseite_bilder.html` ergänzt.
+- **Testlauf `--test`** (4 Beispielbilder + je Ordner 1 weiteres = 15): keine Fehler, alle mit 8 Bildstellen, zusammen 10,6 MB (11.076.362 Bytes), 21 s. Die WebP-Datei von Musik_Klassische-Konzerte_01 ist bytegleich mit der gewählten Testkopie.
+- **Analyse angepasst:** Bei höchstens halber Überdeckung lagen Stellen oft dicht beieinander (zweimal Celli, zweimal Pianistin). Jetzt höchstens ein Viertel (Analyseversion 2). Der Neulauf rechnete nur die Stellen neu (2 s, keine neue Umwandlung).
+- **Abweichung von `BILDER.md`, mit dem Plan freigegeben:** Feld `analyse_version` statt eines eigenen Schalters (in `BILDER.md` Abschnitt 7 nachgetragen). Der Testlauf schreibt direkt nach `Bilder-webp/`; der volle Lauf überspringt diese 15.
+- Gegenprobe: zweiter Aufruf überspringt alle 15, Bilderliste bytegleich.
+- Prüfseite im Browser der App angesehen (Vorschau-Server, Port 8765, Adresse `/werkzeuge/pruefseite_bilder.html`): Ausschnitte zeigen Menschen, Instrumente, Buden, Vitrinen; einzelne Stellen auf hellen Projektionswänden (Buehne_Theater_01). Beurteilung durch Claude, Durchsicht des Projektinhabers steht aus.
+- Noch **nichts committet**. Sicherungen lokal: `_backup/2026-12-05_vor_bilder_umwandeln/`.
+- Test-Prüfseite vom Projektinhaber durchgesehen: „passt soweit“; voller Lauf freigegeben (Abschnitt darüber).
+
 ## Zuletzt am 05.12.: Briefing für die Bildumwandlung geschrieben
 
 - Neue Datei **`bauplan/BILDER.md`**: Auftrag für eine eigene Sitzung. Ein Programm `werkzeuge/bilder_umwandeln.py` wandelt alle 209 Originale in WebP um (Originalgröße, Stufe 82, Verfahren 6, Farbprofil), analysiert jedes Bild (Mittelpunkt und 6–8 Bildstellen nach Detail und Kontrast) und schreibt `Bilder-webp/bilderliste.json`.
@@ -203,7 +222,7 @@ Stand: 05.12.2026
 
 - Das Layoutkonzept des Projektinhabers ersetzt die Wahl zwischen A, B und C (Tagesfilter: ja; Bilder: eigene KI-Bilder). Die frühere Empfehlung „Variante C, ohne Bilder“ ist damit erledigt.
 - Technik: Die Varianten nutzen dieselbe Anzeige-Logik (`entwuerfe/gemeinsam.js`, `basis.css`); das Aussehen steht je Variante in einer eigenen CSS-Datei. Die Symbole stecken in `gemeinsam.js` und sind nur in B sichtbar.
-- Eigene Aufgaben: **Bildumwandlung nach `bauplan/BILDER.md`** in einer neuen Sitzung (Briefing fertig, 05.12.); danach Auslosungsprogramm und `daten/gestaltung.js` (`LAYOUT.md` Abschnitt 12).
+- Eigene Aufgaben: Bildumwandlung nach `bauplan/BILDER.md` **erledigt am 05.12.** (`Bilder-webp/`, 209 Bilder); als Nächstes Auslosungsprogramm und `daten/gestaltung.js` (`LAYOUT.md` Abschnitt 12).
 - Ein als Datei übergebenes Konzept nicht committen, bevor geklärt ist, ob es lokal bleiben soll (für Word-Dateien seit 04.12. geklärt: lokal).
 - Nach der Wahl: die gewählte Gestaltung als `index.html` mit `css/` und `js/` übernehmen, ohne `testdaten.js` (Plan vorher vorstellen). Bei Ja zu eigenen Bildern: `DATENFORMAT.md` (und falls nötig `RECHERCHE.md`) ergänzen.
 - Push: Die Commits vom 30.11. wurden am 01.12. nach Zustimmung gepusht. Den Stand zeigt `git status -sb`.
