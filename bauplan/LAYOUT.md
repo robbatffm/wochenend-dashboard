@@ -227,14 +227,14 @@ window.WOCHEND_GESTALTUNG = {
 **Testschalter in der Adresszeile** (Namen dürfen abweichen, dann in der Übersicht erklären):
 
 - `palette=` Palettendatei (alle drei)
-- `woche=` Startwert für eine simulierte Auslosung (anderes `woche` → andere Farbwelten, Kachelfarben, Bildkachel-Plätze)
+- `woche=` Wochennummer ab 1 für eine simulierte Auslosung mit Abhakliste wie in Abschnitt 12 (andere Woche → andere Farbwelten, Bilder, Kachelfarben, Bildkachel-Plätze; seit 05.12.)
 - `welten=` feste Farbwelten für die 5 Bereiche in der Reihenfolge Tipps, Musik, Bühne, Sonstige, Ausstellungen
 - `schrift=` Schrift-Kandidat
 - `daten=` Testwochenende
 
 **Farbwerte:** Aus allen drei Palettendateien eine JS-Datei mit den HEX-Werten erzeugen (am besten mit einem kleinen Skript, damit ein Austausch leicht bleibt). Die Werte exakt übernehmen.
 
-**Beispielbilder:** Je Bereich 1 Bild **direkt aus `Bilder-Original/`** laden (relativer Pfad `../../Bilder-Original/...`), keine Kopie, nichts davon committen. Vorschlag: `Musik/Klassische-Konzerte/Musik_Klassische-Konzerte_01.png`, `Buehne/Theater/Buehne_Theater_01.png`, `Feste/Weihnachtsmaerkte/Feste_Weihnachtsmaerkte_01.png`, `Ausstellung/Ausstellung_01.png`. Die Bilder vorher ansehen; Mittelpunkt und 6–8 Bildstellen für diese 4 **von Hand** festlegen. Die Originale sind groß (PNG, mehrere MB); für Entwürfe auf diesem Rechner ist das in Ordnung. Online würden diese Bilder fehlen. **Seit 05.12.:** Der Entwurf zeigt lokale WebP-Kopien nach Abschnitt 13 (`test-webp/`, nicht in Git); das Original dient als Ersatz, falls die Kopie fehlt.
+**Beispielbilder:** Je Bereich 1 Bild **direkt aus `Bilder-Original/`** laden (relativer Pfad `../../Bilder-Original/...`), keine Kopie, nichts davon committen. Vorschlag: `Musik/Klassische-Konzerte/Musik_Klassische-Konzerte_01.png`, `Buehne/Theater/Buehne_Theater_01.png`, `Feste/Weihnachtsmaerkte/Feste_Weihnachtsmaerkte_01.png`, `Ausstellung/Ausstellung_01.png`. Die Bilder vorher ansehen; Mittelpunkt und 6–8 Bildstellen für diese 4 **von Hand** festlegen. Die Originale sind groß (PNG, mehrere MB); für Entwürfe auf diesem Rechner ist das in Ordnung. Online würden diese Bilder fehlen. **Seit 05.12.:** Der Entwurf zeigt lokale WebP-Kopien nach Abschnitt 13 (`test-webp/`, nicht in Git); das Original dient als Ersatz, falls die Kopie fehlt. **Überholt noch am 05.12.:** Der Entwurf nimmt je Woche ein Bild je Ordner aus `Bilder-webp/`, mit Mittelpunkt und Bildstellen aus der Bilderliste.
 
 **Muss weiter gelten** (wie bisher): `noindex`, `referrer: no-referrer`, keine fremden Server zur Laufzeit, läuft per Doppelklick (`file://`) und über den Vorschau-Server `entwuerfe` (`.claude/launch.json`), barrierearm bedienbar (Knöpfe mit `aria-pressed` / `aria-expanded`, sichtbarer Fokus, Ansage der Trefferzahl nach dem Filtern, Tastaturbedienung).
 

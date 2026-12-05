@@ -252,6 +252,17 @@
     });
   }
 
+  var WEIHNACHTSMONATE = [11, 12, 1];
+
+  /* Ein Bild je Bereich und Woche, nach Abhakliste. Weihnachtsmarktbilder nur November bis Januar
+     (Monat des gezeigten Wochenendes). */
+  function bildDerWoche(bereich, woche, monat) {
+    var erlaubt = window.WOCHEND_BILDER[bereich].filter(function (b) {
+      return !b.weihnachten || WEIHNACHTSMONATE.indexOf(monat) >= 0;
+    });
+    return F.abhakliste(erlaubt, 1, woche, "bild:" + bereich)[0];
+  }
+
   /* Ausschnitt: Bildstelle in die Kachelmitte, aber nie über den Bildrand hinaus. */
   function ausschnitt(k, bild) {
     var b = k.li.clientWidth, h = k.li.clientHeight;
@@ -289,16 +300,13 @@
         beobachter.observe(k.li);
       });
     });
-    // Fehlt die WebP-Kopie (z. B. auf einem anderen Rechner), das Original nehmen.
-    // Ohne Bild weder Trennbild noch leere Bildkacheln.
-    var ersatz = bereich.bild.datei;
+    // Ohne Bild weder Trennbild noch leere Bildkacheln
     img.addEventListener("error", function () {
-      if (ersatz) { img.src = ersatz; ersatz = null; return; }
       rahmen.remove();
       kacheln.forEach(function (k) { k.li.remove(); });
       bereich.eintraege.forEach(function (x) { delete x.bildkachel; });
     });
-    img.src = bereich.bild.webp;
+    img.src = bereich.bild.datei;
     return rahmen;
   }
 
@@ -442,6 +450,12 @@
     }
   }
 
+  /* ?woche= zählt wie aufeinanderfolgende Wochen ab 1; ohne gültige Zahl gilt Woche 1. */
+  function wochennummer(text) {
+    var n = parseInt(text, 10);
+    return n >= 1 ? Math.min(n, 100000) : 1;
+  }
+
   function start(einstellung) {
     var daten = window.WOCHENEND_DATEN;
     var main = document.getElementById("inhalt");
@@ -451,17 +465,23 @@
 
     var we = daten.wochenenden[0];
     var eintraege = daten.eintraege.filter(function (e) { return e.wochenende === we.id; });
-    var startwert = param.get("woche") || we.id;
+    var woche = wochennummer(param.get("woche"));
+    var startwert = "woche-" + woche; // für Kachelfarben, Bildkachel-Plätze und Ausschnitte
     var palette = window.WOCHEND_PALETTEN[einstellung.palette];
-    var los = F.auslosen(palette, startwert, BEREICHE.map(function (b) { return b.id; }),
+    var los = F.auslosen(palette, woche, startwert, BEREICHE.map(function (b) { return b.id; }),
       (param.get("welten") || "").split(","));
+    var bilder = {};
+    BEREICHE.forEach(function (b) { if (b.bild) bilder[b.id] = bildDerWoche(b.id, woche, +we.von.slice(5, 7)); });
+    function kurzname(id) { return id === "feste" ? "Sonstige" : id === "buehne" ? "Bühne" : id.charAt(0).toUpperCase() + id.slice(1); }
 
     document.getElementById("testband").textContent = "Testdaten " + titelZeitraum(we) + " · Schrift " + SCHRIFTEN[schrift] + " · " + palette.datei +
-      " · Startwert " + startwert + " · Farbwelten: " + BEREICHE.map(function (b) {
+      " · Woche " + woche + " · Farbwelten: " + BEREICHE.map(function (b) {
         var w = los[b.id].welt;
-        return (b.id === "feste" ? "Sonstige" : b.id.charAt(0).toUpperCase() + b.id.slice(1)) + " " + w.id +
-          (w.name ? " " + w.name : "");
+        return kurzname(b.id) + " " + w.id + (w.name ? " " + w.name : "");
       }).join(", ");
+    document.getElementById("bildnamen").textContent = "Bilder: " + Object.keys(bilder).map(function (id) {
+      return kurzname(id) + " " + bilder[id].name;
+    }).join(", ");
 
     /* Kopf (Bereich 1) */
     var tippsLos = los.tipps;
@@ -502,9 +522,9 @@
         if (F.kontrast(toene[i], farben.hintergrund) < 1.25) x.li.classList.add("abheben");
       });
 
-      var bild = b.bild ? window.WOCHEND_BILDER[b.id] : null;
+      var bild = bilder[b.id];
       if (bild) {
-        if (param.get("bilder") === "kaputt" && b.id === "musik") bild = Object.assign({}, bild, { datei: "gibt-es-nicht.png", webp: "gibt-es-nicht.webp" });
+        if (param.get("bilder") === "kaputt" && b.id === "musik") bild = Object.assign({}, bild, { datei: "gibt-es-nicht.webp" });
         b.bild = bild;
         if (b.bildkacheln) bildkachelnVerteilen(b, startwert);
         main.appendChild(trennbild(b));

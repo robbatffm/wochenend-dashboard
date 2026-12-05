@@ -68,9 +68,19 @@
 
   function kennzahl(text) { var m = /(\d+)\s*$/.exec(text); return m ? parseInt(m[1], 10) : NaN; }
 
-  /* 5 Farbwelten ziehen; "fest" (aus ?welten=) überschreibt einzelne Plätze. */
-  function auslosen(palette, startwert, bereiche, fest) {
-    var gezogen = mischen(palette.welten, zufall(startwert + ":welten"));
+  /* Abhakliste (LAYOUT.md Abschnitt 12): Woche n (ab 1) bekommt "je" Einträge. Nichts wiederholt
+     sich, bis nicht mehr genug unbenutzte übrig sind; dann wird zurückgesetzt und neu gemischt.
+     Ohne gespeicherte Liste: Jede Runde hat eine eigene, feste Reihenfolge. */
+  function abhakliste(liste, je, woche, name) {
+    var wochenJeRunde = Math.floor(liste.length / je);
+    var runde = Math.floor((woche - 1) / wochenJeRunde);
+    var stelle = ((woche - 1) % wochenJeRunde) * je;
+    return mischen(liste, zufall(name + ":runde:" + runde)).slice(stelle, stelle + je);
+  }
+
+  /* 5 Farbwelten der Woche ziehen; "fest" (aus ?welten=) überschreibt einzelne Plätze. */
+  function auslosen(palette, woche, startwert, bereiche, fest) {
+    var gezogen = abhakliste(palette.welten, bereiche.length, woche, "welten:" + palette.datei);
     var gewuenscht = bereiche.map(function (_, i) {
       var wunsch = (fest[i] || "").trim();
       if (!wunsch) return null;
@@ -110,6 +120,6 @@
 
   window.Farben = {
     zufall: zufall, mischen: mischen, kontrast: kontrast, schrift: schrift,
-    auslosen: auslosen, farbfolge: farbfolge
+    abhakliste: abhakliste, auslosen: auslosen, farbfolge: farbfolge
   };
 })();

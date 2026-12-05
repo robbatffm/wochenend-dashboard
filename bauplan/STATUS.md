@@ -2,7 +2,19 @@
 
 Stand: 05.12.2026
 
-## Zuletzt am 05.12.: höchstens 4 Tipps
+## Zuletzt am 05.12.: Entwurf D lost je Woche Farbwelten und Bilder
+
+- Auftrag des Projektinhabers: Bei Änderung der Wochenzahl sollen auch Bilder und Bildkacheln wechseln. Gewählt: **Variante B**, Auslosung wie im Betrieb (Abhakliste).
+- `woche=` ist jetzt eine **Wochennummer ab 1** (leer oder ungültig = 1), kein freier Startwert mehr. Dieselbe Zahl zeigt deshalb andere Farben als vorher; die Farbwelt-Nummern im Band bleiben gültig.
+- Abhakliste nachgestellt in `farben.js` (`abhakliste`), ohne gespeicherte Datei: 5 Farbwelten je Woche (Runde: `basis`/`wada` 8 Wochen, `wada108` 21 Wochen), je Ordner 1 Bild (Runde: Musik 56, Bühne 48, Feste 47, Ausstellung 58 Wochen). Nach dem Zurücksetzen kann etwas aus der Vorwoche wiederkommen.
+- Weihnachtsmarktbilder nur November bis Januar, nach dem Monat des gezeigten Testwochenendes (die Wochennummer verschiebt den Monat nicht).
+- Bilder kommen aus `Bilder-webp/`; Mittelpunkt und Bildstellen aus `bilderliste.json` (automatisch gemessen; die Werte von Hand für die 4 Beispielbilder gelten nicht mehr). `bilder.js` wird mit `bilder_erzeugen.py` erzeugt; nach Änderungen an der Liste neu aufrufen. Das gelbe Band nennt die gezogenen Bildnamen.
+- `webp_testkopien.py` und `test-webp/` werden nicht mehr gebraucht; nichts gelöscht.
+- Geprüft: Abhaklisten rechnerisch (keine Wiederholung innerhalb einer Runde), Wochen 1, 2, 3, 60 und ungültige Eingabe im Vorschau-Browser, Weihnachtsfilter mit nachgestelltem Juni-Datum (1 Fall), 375 px, defektes Bild; Wochen 2 und 5 per `file://` in Edge. Nicht jedes der 209 Bilder im Entwurf angesehen; die Qualität der automatischen Ausschnitte beurteilt der Projektinhaber.
+- **Offen:** auffällige Ausschnitte melden (Bildname aus dem Band), dann Eintrag in `bilderliste.json` mit `von_hand: true`. Das echte Auslosungsprogramm mit gespeicherten Checklisten und `daten/gestaltung.js` steht weiter aus.
+- Sicherungen lokal: `_backup/2026-12-05_vor_wochenauslosung/`.
+
+## 05.12.: höchstens 4 Tipps
 
 - **Entscheidung des Projektinhabers:** 3–4 Tipps statt 3–5, weil bei 5 am PC eine einzelne Kachel auf eine neue Zeile rutschte. Geändert: `RECHERCHE.md` (Abschnitte 9 und 10), `DATENFORMAT.md`, `LAYOUT.md` (Abschnitte 3 und 6). `BRIEFING.md` bleibt unverändert und nennt noch 3–5.
 - Entwurf D: Tipps-Kacheln so breit wie in den anderen Bereichen, Reihe mittig. 4 Tipps: ab ca. 1150 px eine Reihe, darunter bis 600 px 2 × 2; 3 Tipps: ab ca. 900 px eine Reihe, am Tablet 2 + 1 mittig; Handy untereinander. Auch bei aktivem Tagesfilter mittig.
