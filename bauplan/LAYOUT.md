@@ -51,7 +51,7 @@ Von oben nach unten. Die Seite hat **fünf Bereiche**, jeder in einer eigenen **
 
 **Kopfbereich (Bereich 1):**
 
-- Kleine Zeile „Wochenende in Frankfurt“, darunter groß der Zeitraum („Fr 11. – So 13. Dezember 2026“), darunter „Stand vom …“ – Aufbau wie Entwurf A.
+- Kleine Zeile „Am Wochenende in Frankfurt…“ (Wortlaut seit 05.12.2026), darunter groß der Zeitraum („Fr 11. – So 13. Dezember 2026“), darunter „Stand vom …“ – Aufbau wie Entwurf A.
 - Darunter auffällig die wichtigen Hinweise: Pause, „Recherche unvollständig“, „nicht aktuell“, Hinweise aus `hinweise` (z. B. Käs-Liste endet).
 - Darunter der **Tagesfilter** „Alle / Fr / Sa / So“. Er bleibt beim Scrollen **oben am Fensterrand stehen** (in den Farben von Bereich 1).
 - Darunter die Tipps als Kacheln: **3 bis 4, nie mehr** (Entscheidung des Projektinhabers vom 05.12.2026; ersetzt „3–5“ im Briefing). So steht am PC nie eine einzelne Kachel auf einer neuen Zeile. Anordnung siehe Abschnitt 6.
