@@ -2,6 +2,24 @@
 
 Stand: 06.12.2026
 
+## Zuletzt am 06.12.: Ausschnitte mit angeschnittenen Köpfen – alle 209 Bilder durchgesehen
+
+- Probe (Abschnitt darunter) vom Projektinhaber freigegeben: „passen alle so“. Ein angeschnittenes Gesicht ist in Ordnung, solange ein Teil davon zu sehen ist (z. B. der singende Mund); störend ist ein Schnitt am Hals.
+- Danach alle übrigen 199 Bilder auf 100 Arbeitsblättern durchgesehen (Sichtprüfung durch Claude, kein Programm zur Gesichtserkennung). **Ergebnis zusammen mit der Probe: 527 Bildstellen in 172 Bildern verschoben** (Musik 53, Bühne 47, Feste 23, Ausstellung 49 Bilder; bei Ausstellungen auch Köpfe von Statuen). Meist einige Prozentpunkte nach oben. 35 Verschiebungen über 12 Punkte wurden ein zweites Mal angesehen, 8 davon nachgebessert.
+- Kein Fall blieb so unsicher, dass er dem Projektinhaber vorgelegt werden musste; deshalb keine Entscheidungsseite. Bewusst anders als nur „ein wenig verschoben“: Buehne_Comedy-Kabarett_04 Ausschnitt 1 zeigt jetzt den lachenden Zuschauer statt des Comedian-Oberkörpers (dessen Gesicht zeigt schon Ausschnitt 4).
+- Eingetragen in `Bilder-webp/bilderliste.json`: nur `stellen` geändert und bei den 172 Bildern `von_hand: true` (ein späterer Lauf überschreibt sie nicht). Mittelpunkt und Helligkeit unverändert. Die übrigen 37 Bilder sind ebenfalls geprüft, aber unverändert und weiter `von_hand: false`.
+- Geprüft: Umwandlungsprogramm danach erneut aufgerufen, 209 übersprungen, Liste bytegleich; Prüfseite neu erzeugt (zeigt die neuen Werte); `entwuerfe/d-farbwelten/bilder.js` mit `bilder_erzeugen.py` neu erzeugt und gegen die Liste abgeglichen (0 Abweichungen); Entwurf D lädt im Vorschau-Browser ohne Fehler. Nicht im Entwurf jede Bildkachel angesehen.
+- Grenzen: Sichtprüfung auf verkleinerten Arbeitsblättern; bei kleinen Köpfen in Menschenmengen (Stadtfeste) wurde nicht jeder Rand-Anschnitt korrigiert. Die Hilfsprogramme für die Arbeitsblätter lagen nur im temporären Ordner.
+- Sicherungen lokal: `_backup/2026-12-06_vor_ausschnitt_korrektur/` (Bilderliste, `bilder.js`, `.gitignore`, `BILDER.md`, STATUS-Stände).
+
+## 06.12.: Ausschnitte mit angeschnittenen Köpfen – Probe an 10 Bildern
+
+- Auftrag des Projektinhabers: Bildstellen, bei denen ein Kopf oder Gesicht gerade so abgeschnitten ist, ein wenig verschieben; nur Körperteile im Ausschnitt sind in Ordnung. Einmalig von Claude per Sichtprüfung, **kein Gesichtserkennungsprogramm** (es kommen voraussichtlich keine weiteren Bilder hinzu). Unsichere Fälle entscheidet der Projektinhaber über eine eigene Seite.
+- Vorgehen: Arbeitsblätter je Bild (Hilfsprogramm nur lokal) zeigen jeden Ausschnitt in der größten (Handy, 2-fach, quadratisch) und kleinsten Fassung (2,8-fach, hochkant), dazu die Prüfseiten-Fassung. Ziel: der Kopf liegt auch in der kleinsten Fassung im Bild.
+- **Probe an den 10 gemeldeten Bildern: 35 Ausschnitte verschoben** (die 14 gemeldeten und 21 weitere), meist 3–12 Prozentpunkte nach oben. Vergleichsseite alt/neu: `werkzeuge/probe_ausschnitte.html` (nicht im Repo; `.gitignore` ergänzt, auch für die spätere Entscheidungsseite). **Die Bilderliste ist noch unverändert.**
+- Nicht verschoben (Einschätzung Claude): Köpfe, die nur in der breiten Handy-Fassung am Rand angeschnitten sind (z. B. Musik_Oper_08 Ausschnitt 2, Musik_Oper_13 Ausschnitt 8); bei dicht stehenden Personen bleibt ein Nachbar am Rand oft halb im Bild.
+- Sicherungen lokal: `_backup/2026-12-06_vor_ausschnitt_korrektur/`.
+
 ## Zuletzt am 06.12.: Linienfarbe des Knopfes „nach oben“ über Bildern (Variante B)
 
 - Auftrag des Projektinhabers: Der Knopf gefiel mit wechselnden Bereichsfarben; **über den Schwarz-Weiß-Bildern ohne Füllfeld**, Linien weiß oder schwarz je nach Helligkeit des Bildes. Gewählt: **B**, die Helligkeit beim Umwandeln messen und in die Bilderliste schreiben.
