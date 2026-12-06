@@ -450,6 +450,88 @@
     }
   }
 
+  var LINIEN_WEISS = "#FFFFFF";
+  var LINIEN_SCHWARZ = "#050505";
+  var KNOPF_RAND = 10; // px um den Knopf, die ebenfalls mitgemessen werden
+
+  /* Das Bild steht fest im Fenster (object-fit: cover, Mittelpunkt als object-position). Daraus folgt, welche
+     Felder des Helligkeitsrasters unter dem Knopf liegen. Gewaehlt wird die Linienfarbe mit dem besseren
+     Kontrast bei der mittleren Helligkeit unter dem Knopf. */
+  function linienfarbe(bereich, rahmen, knopf) {
+    var bild = bereich.bild, img = rahmen.querySelector("img"), fest = rahmen.querySelector(".trennbild-fest");
+    if (!bild || !bild.helligkeit || !img || !img.naturalWidth) return LINIEN_WEISS;
+    var feld = fest.getBoundingClientRect(), k = knopf.getBoundingClientRect();
+    var iw = img.naturalWidth, ih = img.naturalHeight;
+    var s = Math.max(feld.width / iw, feld.height / ih);
+    var ox = feld.left + (feld.width - iw * s) * bild.mitte[0] / 100;
+    var oy = feld.top + (feld.height - ih * s) * bild.mitte[1] / 100;
+    var h = bild.helligkeit, zeichen = "0123456789abcdefghijklmnopqrstuvwxyz";
+    // Mittlere Leuchtdichte unter dem Knopf (samt Rand), jedes Feld nach seiner Überdeckung gewichtet
+    var bx0 = (k.left - KNOPF_RAND - ox) / s, bx1 = (k.right + KNOPF_RAND - ox) / s;
+    var by0 = (k.top - KNOPF_RAND - oy) / s, by1 = (k.bottom + KNOPF_RAND - oy) / s;
+    var fw = iw / h.spalten, fh = ih / h.zeilen, summe = 0, gewicht = 0;
+    for (var r = 0; r < h.zeilen; r++) {
+      var dy = Math.min(by1, (r + 1) * fh) - Math.max(by0, r * fh);
+      if (dy <= 0) continue;
+      for (var c = 0; c < h.spalten; c++) {
+        var dx = Math.min(bx1, (c + 1) * fw) - Math.max(bx0, c * fw);
+        if (dx <= 0) continue;
+        summe += dx * dy * Math.pow(zeichen.indexOf(h.werte.charAt(r * h.spalten + c)) / 35, 2.2);
+        gewicht += dx * dy;
+      }
+    }
+    if (!gewicht) return LINIEN_WEISS; // Knopf liegt außerhalb des Bildes (sollte nicht vorkommen)
+    // Gleicher Kontrast mit Weiß und Schwarz bei Y = 0,179: darunter Weiß, darüber Schwarz
+    return summe / gewicht < 0.179 ? LINIEN_WEISS : LINIEN_SCHWARZ;
+  }
+
+  /* Knopf unten rechts, sobald der Anfang von Musik (Titel mit Filtern) oben aus dem Fenster ist.
+     Er trägt die Farben des Bereichs, über dem er gerade schwebt; ein Bild gehört zum Bereich danach. */
+  function nachObenEinrichten(bereiche) {
+    var knopf = document.getElementById("nachoben");
+    var leiste = document.getElementById("tagesfilter");
+    var musikKopf = bereiche.filter(function (b) { return b.id === "musik"; })[0].section.querySelector(".bereich-kopf");
+    var wartet = false;
+
+    function aktualisieren() {
+      wartet = false;
+      var sichtbar = musikKopf.getBoundingClientRect().bottom <= leiste.offsetHeight;
+      knopf.hidden = !sichtbar;
+      if (!sichtbar) return;
+      var y = window.innerHeight - 38; // Mitte des Knopfes
+      var darunter = bereiche[0];
+      var ueberBild = null;
+      bereiche.forEach(function (b) {
+        var davor = b.section.previousElementSibling;
+        var hatBild = davor && davor.classList.contains("trennbild");
+        var anfang = (hatBild ? davor : b.section).getBoundingClientRect().top;
+        if (anfang <= y) darunter = b;
+        if (hatBild && anfang <= y && davor.getBoundingClientRect().bottom > y) ueberBild = { bereich: b, rahmen: davor };
+      });
+      if (ueberBild) {
+        // Ueber einem Schwarz-Weiss-Bild: keine Fuellung, Linien weiss oder schwarz nach der Helligkeit unter dem Knopf
+        knopf.style.setProperty("--flaeche", "transparent");
+        knopf.style.setProperty("--schrift", linienfarbe(ueberBild.bereich, ueberBild.rahmen, knopf));
+      } else {
+        knopf.style.setProperty("--flaeche", darunter.section.style.getPropertyValue("--flaeche"));
+        knopf.style.setProperty("--schrift", darunter.section.style.getPropertyValue("--schrift"));
+      }
+    }
+    function planen() { if (!wartet) { wartet = true; window.requestAnimationFrame(aktualisieren); } }
+
+    window.addEventListener("scroll", planen, { passive: true });
+    window.addEventListener("resize", planen);
+    new ResizeObserver(planen).observe(document.body); // Auf- und Zuklappen verschiebt die Bereiche
+    knopf.addEventListener("click", function () {
+      var ruhig = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var titel = document.getElementById("zeitraum");
+      titel.tabIndex = -1;
+      titel.focus({ preventScroll: true });
+      window.scrollTo({ top: 0, behavior: ruhig ? "auto" : "smooth" });
+    });
+    aktualisieren();
+  }
+
   /* ?woche= zählt wie aufeinanderfolgende Wochen ab 1; ohne gültige Zahl gilt Woche 1. */
   function wochennummer(text) {
     var n = parseInt(text, 10);
@@ -593,6 +675,7 @@
 
     alles();
     pruefausgabe();
+    nachObenEinrichten(bereiche);
   }
 
   /* Palette und Testdaten nach Adresszeile wählen; das Datenskript wird nachgeladen (geht auch per file://). */

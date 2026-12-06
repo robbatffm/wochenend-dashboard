@@ -121,6 +121,10 @@ a.mehr:hover { background: var(--schrift); color: var(--flaeche); }
   .trennbild-fest { position: absolute; height: 100%; }
 }
 
+/* Knopf "nach oben": unten rechts fest, Farben setzt app.js je nach Bereich darunter */
+.nachoben { --flaeche: #fff; --schrift: #050505; position: fixed; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); z-index: 20; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; border: 2px solid var(--schrift); background: var(--flaeche); color: var(--schrift); cursor: pointer; transition: background-color .2s, border-color .2s, color .2s; }
+.nachoben svg { width: 1.4rem; height: 1.4rem; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: square; stroke-linejoin: miter; }
+
 /* Seitenende */
 .fuss { padding: 2rem 0 3rem; font-size: .85rem; text-align: center; }
 .fuss p { max-width: 45rem; margin: .5rem auto 0; }

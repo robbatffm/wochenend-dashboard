@@ -1,6 +1,27 @@
 # STATUS – Wochenend-Dashboard Frankfurt
 
-Stand: 05.12.2026
+Stand: 06.12.2026
+
+## Zuletzt am 06.12.: Linienfarbe des Knopfes „nach oben“ über Bildern (Variante B)
+
+- Auftrag des Projektinhabers: Der Knopf gefiel mit wechselnden Bereichsfarben; **über den Schwarz-Weiß-Bildern ohne Füllfeld**, Linien weiß oder schwarz je nach Helligkeit des Bildes. Gewählt: **B**, die Helligkeit beim Umwandeln messen und in die Bilderliste schreiben.
+- `werkzeuge/bilder_umwandeln.py` erweitert: neues Feld `helligkeit` je Bild (Raster 48 × 20, Leuchtdichte, 36 Stufen), `helligkeit_version` 1 in `einstellungen`; Aufbau in `BILDER.md` Abschnitt 7. Lauf über alle **209 Bilder**: 0 Fehler, 98 s; Gegenprobe (zweiter Aufruf) übersprang alle 209. Es wurde nichts umgewandelt: Prüfsummen aller 209 WebP-Dateien vor und nach dem Lauf gleich, alle bisherigen Felder (Mittelpunkt, Bildstellen usw.) unverändert. Eine Stichprobe von 6 Feldern stimmt mit den echten Bildpunkten überein (Abweichung höchstens 0,013). `bilderliste.json` wuchs von 120 auf 345 kB.
+- Der Hilfsteil „Werte von Hand“ im Programm (liest `bilder.js`) wurde tolerant gemacht, weil `bilder.js` seit 05.12. aus der Liste erzeugt wird und diese Werte nicht mehr enthält; die Prüfseite zeigt sie daher nicht mehr.
+- Entwurf D: `bilder_erzeugen.py` schreibt die Helligkeit in `bilder.js` (jetzt 263 kB); der Knopf ist über Bildern **ohne Füllung** und wählt Weiß oder Schwarz nach der **mittleren Leuchtdichte unter dem Knopf** (gewichtet nach Überdeckung, mit 10 px Rand). Der erste Ansatz (hellstes/dunkelstes Feld) war bei gemischten Stellen zu streng und wurde ersetzt.
+- **Geprüft** in einem echten Edge-Lauf ohne Fenster gegen die echten Bildpunkte (60 Fälle: 4 Fenstergrößen von 375 bis 1920 px, 5 Wochen, Bühne, Feste, Ausstellungen; Musik entfällt, dort ist der Knopf noch nicht sichtbar): nie eine Füllung; mittlerer Kontrast der gewählten Farbe in allen 60 Fällen mindestens 3:1, in 58 mindestens 4,5:1; in 43 der 60 Fälle erreichen mindestens 90 % der Bildpunkte unter dem Knopf 3:1, in 8 Fällen aber unter 70 % und in einem unter 50 % (gemischt helle und dunkle Stellen, meist Feste und Ausstellungen); in 3 Fällen wäre die andere Farbe um mehr als 10 Prozentpunkte besser gewesen. **Eine feine Gegenfarbe als Rand (Schatten) würde diese Fälle entschärfen; nicht eingebaut, nur vorgeschlagen.**
+- Rechnerisch (Bilderliste, alle 209 Bilder, 5 Fenstergrößen): Die Wahl schwankt je Größe und Bild (am PC überwiegend Weiß, auf dem Handy öfter Schwarz).
+- Nicht geprüft: echtes Handy, Safari; Übergang halb über zwei Flächen (gewählt wird nach der Knopfmitte); die Prüfseite nach der Programmänderung.
+- Der Vorschau-Browser ist in dieser Sitzung verdeckt: dort laufen keine Animationsbilder, deshalb wurde mit Edge ohne Fenster geprüft. Testseite nur lokal in `_backup/2026-12-06_testseite_knopf.html`.
+- Sicherungen lokal: `_backup/2026-12-06_vor_helligkeit/`.
+
+## 06.12.: Knopf „nach oben“ in Entwurf D (Versuch mit wechselnden Farben)
+
+- Auftrag des Projektinhabers: Knopf unten rechts, der ganz nach oben bringt; Aussehen wie die Aufklapp-Knöpfe, darin zwei Winkel nach oben. **Variante A** gewählt: Er erscheint, sobald der Anfang von Musik (Titel mit Filtern) oben aus dem Fenster ist, und verschwindet beim Zurückscrollen wieder.
+- **Farbvariante 1, zum Ansehen:** Der Knopf trägt die Farben des Bereichs, über dem er schwebt (ein Bild gehört zum Bereich danach). Möglich bleibt Variante 2, feste Farben des Kopfbereichs; der Projektinhaber entscheidet nach dem Ansehen.
+- Klick: sanftes Hochscrollen (bei „Bewegung reduzieren“ sofort), Fokus auf die Zeitraum-Überschrift. Beschriftung „Nach oben“.
+- Geprüft im Vorschau-Browser: unsichtbar am Anfang und vor der Grenze, sichtbar danach; Farben je Bereich; Klick bringt auf Position 0; 1200 und 375 px ohne seitliches Scrollen. Nicht geprüft: echtes Handy, „Bewegung reduzieren“, Öffnen per `file://` nach diesem Umbau.
+- Noch nicht in `LAYOUT.md` übernommen, solange es ein Versuch ist.
+- Sicherungen lokal: `_backup/2026-12-06_vor_nach_oben/`.
 
 ## Zuletzt am 05.12.: Entwurf D lost je Woche Farbwelten und Bilder
 

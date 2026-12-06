@@ -25,6 +25,8 @@ def main():
             "weihnachten": eintrag["weihnachten"],
             "mitte": eintrag["mitte"],
             "stellen": eintrag["stellen"],
+            # Helligkeitsraster: Zeichenkette mit 1 Zeichen je Feld (36 Stufen), siehe bauplan/BILDER.md
+            "helligkeit": {k: eintrag["helligkeit"][k] for k in ("spalten", "zeilen", "werte")},
         })
     leer = [bereich for bereich, liste in ergebnis.items() if not liste]
     if leer:
@@ -35,7 +37,7 @@ def main():
     )
     text = (
         "/* Automatisch erzeugt von bilder_erzeugen.py aus Bilder-webp/bilderliste.json - nicht von Hand ändern.\n"
-        "   mitte und stellen in Prozent von Breite und Höhe. */\n"
+        "   mitte und stellen in Prozent von Breite und Höhe; helligkeit = Raster der Leuchtdichte, Y = (stufe / 35) ** 2.2. */\n"
         "window.WOCHEND_BILDER = {\n" + zeilen + "\n};\n"
     )
     (ORDNER / "bilder.js").write_text(text, encoding="utf-8", newline="\n")

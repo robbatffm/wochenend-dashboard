@@ -9,6 +9,8 @@ Was das Programm tut (Auftrag: bauplan/BILDER.md):
 - WebP in Originalgröße, Qualität 82, Verfahren 6, Farbprofil übernommen,
 - überspringt Bilder, deren WebP-Datei existiert und deren Original unverändert ist (Prüfsumme SHA-256),
 - sucht je Bild einen Mittelpunkt und bis zu 8 Bildstellen mit viel Detail (ohne Zufall),
+- misst je Bild ein grobes Helligkeitsraster (48 x 20 Felder), damit das Dashboard weiß, ob Linien
+  über einer Bildstelle weiß oder schwarz sein müssen (Version siehe HELLIGKEIT_VERSION),
 - schreibt Bilder-webp/bilderliste.json und die Prüfseite werkzeuge/pruefseite_bilder.html (nicht im Repo),
 - löscht nie etwas: Fehlt ein Original, wird sein Eintrag nur markiert.
 """
@@ -37,6 +39,13 @@ METHODE = 6
 # Wird erhöht, wenn sich das Analyseverfahren ändert: dann rechnet ein Lauf die Bildstellen neu,
 # ohne die WebP-Dateien neu umzuwandeln. Werte mit "von_hand": true bleiben immer unverändert.
 ANALYSE_VERSION = 2
+# Wie ANALYSE_VERSION, aber für das Helligkeitsraster. Gilt auch bei "von_hand": true, denn es betrifft
+# nur die Anzeige, nicht die Wahl der Bildstellen. Ein Lauf misst es nach, ohne WebP neu zu schreiben.
+HELLIGKEIT_VERSION = 1
+HELLIGKEIT_SPALTEN = 48
+HELLIGKEIT_ZEILEN = 20
+HELLIGKEIT_ZEICHEN = "0123456789abcdefghijklmnopqrstuvwxyz"  # 36 Stufen
+HELLIGKEIT_GAMMA = 2.2   # gespeichert wird (mittlere Leuchtdichte) ** (1 / 2.2), Rückrechnung: (stufe / 35) ** 2.2
 
 ENDUNGEN = {".png", ".jpg", ".jpeg"}
 BEREICHE = {"Musik": "musik", "Buehne": "buehne", "Feste": "feste", "Ausstellung": "ausstellungen"}
@@ -148,6 +157,25 @@ def analysieren(rgb):
     return mitte, stellen
 
 
+def helligkeitsraster(rgb):
+    """Mittlere Leuchtdichte (WCAG, 0 = schwarz, 1 = weiß) je Feld eines 48 x 20 Rasters.
+
+    Ergebnis: Eintrag für die Bilderliste mit einer Zeichenkette (Zeile für Zeile, 1 Zeichen je Feld,
+    36 Stufen). Für Kontrastrechnungen im Browser: Y = (stufe / 35) ** 2.2.
+    """
+    a = np.asarray(rgb, np.float64) / 255.0
+    linear = np.where(a <= 0.04045, a / 12.92, ((a + 0.055) / 1.055) ** 2.4)
+    y = (0.2126 * linear[..., 0] + 0.7152 * linear[..., 1] + 0.0722 * linear[..., 2]).astype(np.float32)
+    felder = Image.fromarray(y, mode="F").resize((HELLIGKEIT_SPALTEN, HELLIGKEIT_ZEILEN), Image.BOX)
+    stufen = np.rint(np.clip(np.asarray(felder, np.float64), 0, 1) ** (1 / HELLIGKEIT_GAMMA) * 35).astype(int)
+    return {
+        "version": HELLIGKEIT_VERSION,
+        "spalten": HELLIGKEIT_SPALTEN,
+        "zeilen": HELLIGKEIT_ZEILEN,
+        "werte": "".join(HELLIGKEIT_ZEICHEN[v] for v in stufen.reshape(-1)),
+    }
+
+
 def liste_laden():
     if LISTE.exists():
         with open(LISTE, encoding="utf-8") as f:
@@ -161,7 +189,7 @@ def liste_text(eintraege):
         "version": 1,
         "erzeugt": datetime.now().astimezone().isoformat(timespec="seconds"),
         "einstellungen": {"format": "webp", "qualitaet": QUALITAET, "methode": METHODE,
-                          "analyse_version": ANALYSE_VERSION},
+                          "analyse_version": ANALYSE_VERSION, "helligkeit_version": HELLIGKEIT_VERSION},
         "bilder": sorted(eintraege.values(), key=lambda e: e["datei"]),
     }
     text = json.dumps(daten, ensure_ascii=False, indent=2)
@@ -188,6 +216,8 @@ def handwerte_laden():
         return {}
     werte = {}
     for b in daten.values():
+        if not isinstance(b, dict):  # seit 05.12.: bilder.js ist aus der Bilderliste erzeugt, ohne Werte von Hand
+            return {}
         orig = b["datei"].split("Bilder-Original/", 1)[-1]
         werte[orig] = {"mitte": b.get("mitte"), "stellen": b.get("stellen", [])}
     return werte
@@ -258,7 +288,8 @@ def main():
             unveraendert = alt is not None and alt.get("original_pruefsumme") == summe and ziel.exists()
             von_hand = bool(alt and alt.get("von_hand"))
             analyse_noetig = not von_hand and (not unveraendert or alt.get("analyse_version") != ANALYSE_VERSION)
-            if unveraendert and not analyse_noetig:
+            helligkeit_noetig = not unveraendert or (alt.get("helligkeit") or {}).get("version") != HELLIGKEIT_VERSION
+            if unveraendert and not analyse_noetig and not helligkeit_noetig:
                 uebersprungen.append(rel)
                 print(f"{vorher}: übersprungen", flush=True)
                 continue
@@ -279,6 +310,7 @@ def main():
                 mitte, stellen = analysieren(rgb)
             else:
                 mitte, stellen = alt["mitte"], alt["stellen"]
+            helligkeit = helligkeitsraster(rgb) if helligkeit_noetig else alt["helligkeit"]
 
             eintrag = {
                 "datei": datei,
@@ -292,6 +324,7 @@ def main():
                 "original_pruefsumme": summe,
                 "mitte": mitte,
                 "stellen": stellen,
+                "helligkeit": helligkeit,
                 "von_hand": von_hand,
                 "analyse_version": ANALYSE_VERSION if analyse_noetig else (alt or {}).get("analyse_version"),
             }
@@ -299,7 +332,7 @@ def main():
             sicher_schreiben(LISTE, liste_text(eintraege))  # nach jedem Bild sichern
             if unveraendert:
                 neu_analysiert.append(rel)
-                print(f"{vorher}: neu analysiert, {len(stellen)} Stellen", flush=True)
+                print(f"{vorher}: neu gemessen/analysiert, {len(stellen)} Stellen", flush=True)
             else:
                 umgewandelt.append(rel)
                 print(f"{vorher}: {kb(quelle.stat().st_size)} -> {kb(eintrag['bytes'])}, "
