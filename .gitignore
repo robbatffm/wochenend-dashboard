@@ -19,3 +19,6 @@ _backup/
 # Vergleichs- und Entscheidungsseiten zu den Bildausschnitten (nur lokal)
 /werkzeuge/probe_ausschnitte.html
 /werkzeuge/entscheidung_ausschnitte.html
+
+# Zwischendateien von Python
+__pycache__/

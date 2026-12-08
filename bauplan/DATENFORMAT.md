@@ -1,6 +1,6 @@
 # DATENFORMAT – Aufbau der Ergebnisdaten
 
-Stand: 05.12.2026 (höchstens 4 Tipps) · Format-Version 1
+Stand: 08.12.2026 (Bildfelder entfallen; neue Dateien `daten/gestaltung.js` und `daten/auslosung.json`; Feld `palette` in `steuerung.json`) · 05.12.2026 (höchstens 4 Tipps) · Format-Version 1
 
 ## Datei `daten/wochenende.js`
 
@@ -49,9 +49,8 @@ Zeichenkodierung UTF-8. Datum immer `JJJJ-MM-TT`, Uhrzeit `HH:MM` (24 Stunden), 
 | `link` | ja | Adresse mit `https://` oder `http://`; Veranstalter bevorzugt |
 | `beschreibung` | ja | eigene Worte, höchstens 160 Zeichen; `""`, wenn nichts Belegtes bekannt ist |
 | `quellen` | ja, mind. 1 | Liste `{ "id", "name", "link" }`; `id` aus `QUELLEN.md`, bei Festen `feste` |
-| `draussen` | ja | `true` nur, wenn aus Ort oder Angaben klar ersichtlich |
+| `draussen` | ja | `true` nur, wenn aus Ort oder Angaben klar ersichtlich. Das Dashboard zeigt es nicht an (`LAYOUT.md` Abschnitt 5); das Feld bleibt für später (Entscheidung 08.12.2026) |
 | `tipp` | ja | `true` für die 3–4 Tipps, höchstens 4 (seit 05.12.2026; die früheren Testdaten haben noch 5) |
-| `bild_url`, `bild_quelle` | nein | **reserviert, bis zur Entscheidung in Schritt 5 immer `null`** |
 
 **Regeln:**
 
@@ -62,6 +61,7 @@ Zeichenkodierung UTF-8. Datum immer `JJJJ-MM-TT`, Uhrzeit `HH:MM` (24 Stunden), 
 - Jeder hr-Eintrag hat in `quellen` den Namen **`hr-Sinfonieorchester`** mit Link; das Dashboard zeigt die Quelle sichtbar an.
 - Jeder Eintrag mit Angaben aus `museumsufer` hat in `quellen` den Namen **`Museumsufer Frankfurt`** mit Link; das Dashboard zeigt die Quelle bei jedem solchen Eintrag sichtbar als anklickbaren Link an (Entscheidung 29.11.2026).
 - Keine Felder für Preise, „kostenlos“, Restkarten oder „letzter Tag“.
+- **Keine Bildfelder** (Entscheidung 08.12.2026): Die früher reservierten Felder `bild_url` und `bild_quelle` entfallen, weil keine Bilder der Veranstalter verwendet werden (01.12.). Ältere Testdaten enthalten sie noch mit `null`; das Dashboard beachtet sie nicht.
 
 ## Rubrik-Kennungen und Obergrenzen (je Wochenende)
 
@@ -123,9 +123,7 @@ window.WOCHENEND_DATEN = {
       "beschreibung": "Kammermusikabend mit Streichquartett.",
       "quellen": [ { "id": "beispielquelle", "name": "Beispielquelle", "link": "https://example.org/" } ],
       "draussen": false,
-      "tipp": true,
-      "bild_url": null,
-      "bild_quelle": null
+      "tipp": true
     },
     {
       "id": "2030-05-03-beispielquelle-erfundene-schau",
@@ -138,9 +136,7 @@ window.WOCHENEND_DATEN = {
       "beschreibung": "",
       "quellen": [ { "id": "beispielquelle", "name": "Beispielquelle", "link": "https://example.org/" } ],
       "draussen": false,
-      "tipp": false,
-      "bild_url": null,
-      "bild_quelle": null
+      "tipp": false
     }
   ]
 };
@@ -172,3 +168,45 @@ Eine Tabellenzeile je Lauf, neue Zeilen unten anhängen:
 ```
 
 `Ergebnis`: `ok`, `unvollstaendig` oder `pausiert`. Unter „Hinweise“ stehen z. B. „Termin nicht bestätigt: …“ oder „Käs-Liste endet am …“.
+
+## Feld `palette` in `steuerung.json`
+
+Seit 08.12.2026: Dateiname der gültigen Palettendatei in `bauplan/`, zurzeit `"COLOR_PALETTES_WADA_EXTENDED.md"` (`LAYOUT.md` Abschnitt 10). Nur das Auslosungsprogramm liest das Feld. Möglich sind Palettendateien mit 6 oder 4 Farben je Farbwelt. Ein Wechsel gilt ab der nächsten Auslosung; die Liste der Farbwelten beginnt dann von vorn.
+
+## Datei `daten/gestaltung.js`
+
+Ergebnis der wöchentlichen Auslosung (`LAYOUT.md` Abschnitt 12), geschrieben nur von `werkzeuge/auslosung.py`, **nie von Hand**. JavaScript mit genau einer Zuweisung, der Teil hinter `=` ist gültiges JSON (wie `wochenende.js`).
+
+| Feld | Bedeutung |
+|---|---|
+| `version` | `1` |
+| `wochenende` | Wochenend-Kennung, für die gelost wurde |
+| `gelost_am` | Zeitpunkt der Auslosung |
+| `palette_datei` | verwendete Palettendatei |
+| `bereiche` | je Bereich `tipps`, `musik`, `buehne`, `feste`, `ausstellungen` ein Objekt (unten) |
+
+Je Bereich:
+
+| Feld | Bedeutung |
+|---|---|
+| `welt`, `name` | Kennung und Name der Farbwelt (`name` bei der 108er-Datei leer) |
+| `farben` | alle Farben der Welt, unverändert aus der Palettendatei (für die Wahl der Schriftfarbe) |
+| `hintergrund` | Bereichshintergrund: bei 6 Farben Farbe 6, bei 4 Farben eine zufällig gezogene |
+| `kacheln` | Kachelfarben: bei 6 Farben Farben 1–5, bei 4 Farben die übrigen 3 |
+| `bild` | nur bei `musik`, `buehne`, `feste`, `ausstellungen`: `datei` (Pfad ab Hauptordner, z. B. `Bilder-webp/Musik/Oper/Musik_Oper_13.webp`), `name`, `mitte`, `stellen`, `helligkeit` (unverändert aus `Bilder-webp/bilderliste.json`, Aufbau in `BILDER.md` Abschnitt 7) |
+
+Kachelfarben je Kachel, Plätze der Bildkacheln und Zuordnung der Bildstellen stehen **nicht** in der Datei; die rechnet der Browser mit dem Startwert = Wochenend-Kennung.
+
+## Datei `daten/auslosung.json`
+
+Abhakliste und Verlauf der Auslosung, reines JSON, UTF-8, geschrieben nur von `werkzeuge/auslosung.py`. Geht sie verloren, beginnen die Listen von vorn; sonst passiert nichts.
+
+| Feld | Bedeutung |
+|---|---|
+| `version` | `1` |
+| `palette` | Palettendatei, zu der `welten_verwendet` gehört |
+| `welten_verwendet` | Kennungen der Farbwelten, die in der laufenden Runde schon gezogen wurden |
+| `bilder_verwendet` | je Bereich die Bilddateien (Pfad ab `Bilder-webp/`), die in der laufenden Runde schon gezogen wurden |
+| `verlauf` | ein Eintrag je Wochenende, nach Kennung sortiert: `wochenende`, `gelost_am`, `palette`, `welten` (je Bereich), `hintergrund` (je Bereich), `bilder` (je Bildbereich) |
+
+Der Verlauf sorgt dafür, dass ein zweiter Aufruf für dasselbe Wochenende dasselbe Ergebnis liefert und nichts zusätzlich abhakt.

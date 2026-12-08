@@ -26,16 +26,16 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 **Was vorhanden ist:**
 
 - Entwurf D in `entwuerfe/d-farbwelten/`, mit gelbem Testband (Palette, Woche) und nachgestellter wöchentlicher Auslosung. Übersicht: `entwuerfe/index.html`; die Entwürfe A–C sind überholt, aber noch vorhanden.
-- Programme: `werkzeuge/bilder_umwandeln.py`; im Entwurfsordner `paletten_erzeugen.py`, `bilder_erzeugen.py`, `icons_erzeugen.py`.
+- Programme: `werkzeuge/bilder_umwandeln.py`, **`werkzeuge/auslosung.py`** (wöchentliche Auslosung, seit 08.12., noch nicht im echten `daten/` aufgerufen); im Entwurfsordner `paletten_erzeugen.py`, `bilder_erzeugen.py`, `icons_erzeugen.py`.
 - Bauplan: `BRIEFING.md`, `STATUS.md`, `LAYOUT.md`, `BILDER.md`, `RECHERCHE.md`, `QUELLEN.md`, `FESTE.md`, `DATENFORMAT.md`, `KAES_PROGRAMM.md`, `PRUEFUNGEN.md`, drei Palettendateien. Wo neuere Dateien vom Briefing abweichen, gelten die neueren; das Briefing bleibt unverändert.
 - Testdaten in `daten/` für die Wochenenden 27.–29.11., 4.–6.12. (mit Nachlauf) und 11.–13.12.2026. Ein Klassik-Test für den 11.–13.12. liegt nur lokal in `_backup/`.
 - Öffentliches Repo `robbatffm/wochenend-dashboard`; Git-Autor nur für dieses Projekt (`robbatffm`, noreply-Adresse). Push-Stand zeigt `git status -sb`.
 
-**Nicht vorhanden:** `index.html` im Hauptordner (Live-Version), Auslosungsprogramm mit gespeicherten Abhaklisten, `daten/gestaltung.js`, `EINRICHTUNG.md`, GitHub Pages, geplante Aufgabe.
+**Nicht vorhanden:** `index.html` im Hauptordner (Live-Version), `daten/gestaltung.js` und `daten/auslosung.json` (entstehen beim ersten echten Aufruf der Auslosung), `EINRICHTUNG.md`, GitHub Pages, geplante Aufgabe.
 
 ## Letzter abgeschlossener Schritt
 
-**08.12.2026: Layout abgeschlossen (Schritt 5).** Die letzten fünf Layoutpunkte nach Vergleichsbildern entschieden und umgesetzt (Verlauf, oberster Eintrag).
+**08.12.2026: Auslosungsprogramm `werkzeuge/auslosung.py`** geschrieben und in einer Testkopie geprüft; Bauplan nachgezogen (Verlauf, oberster Eintrag). Davor am selben Tag: Layout abgeschlossen (Schritt 5).
 
 ## Nächster Schritt
 
@@ -46,8 +46,8 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 
 **Für das Projekt, vorgeschlagene Reihenfolge** (von Claude, noch nicht freigegeben; vor jedem Punkt Plan vorstellen):
 
-1. **Auslosungsprogramm** mit gespeicherten Abhaklisten, schreibt `daten/gestaltung.js` (`LAYOUT.md` Abschnitt 12). Dabei festlegen, wo die Palettendatei eingestellt wird.
-2. **Live-Version** `index.html` mit `css/` und `js/` aus Entwurf D: ohne gelbes Band, Testschalter und die nicht gewählten Paletten und Schriften; liest `daten/wochenende.js` und `daten/gestaltung.js`; wählt das früheste nicht vergangene Wochenende (der Entwurf nimmt einfach das erste); „nicht aktuell“ nach Datum; `noindex`; Quellenlink bei jedem Eintrag; Icons und Manifest übernehmen, `start_url`/`scope` anpassen. Dabei `DATENFORMAT.md` (Bildfelder, `draussen`) nachziehen.
+1. ~~Auslosungsprogramm~~ erledigt 08.12.
+2. **Live-Version (als Nächstes, Plan am 08.12. freigegeben)** `index.html` mit `css/` und `js/` aus Entwurf D: ohne gelbes Band, Testschalter und die nicht gewählten Paletten und Schriften; liest `daten/wochenende.js` und `daten/gestaltung.js`; wählt das früheste nicht vergangene Wochenende (der Entwurf nimmt einfach das erste); „nicht aktuell“ nach Datum; `noindex`; Quellenlink bei jedem Eintrag; Icons und Manifest übernehmen, `start_url`/`scope` prüfen; Startwert = Wochenend-Kennung; fehlt `gestaltung.js`, feste Ersatzfarben ohne Bilder. Entwurf D bleibt unverändert. Prüfung mit Kopien der Daten in einem Testordner. Vor Schritt 6 (beschlossen 08.12.): `wochenende_2026-12-11.js` als `daten/wochenende.js` übernehmen und die Auslosung dafür einmal aufrufen.
 3. **GitHub Pages** (Schritt 6), danach Test auf echten Handys.
 4. **Geplante Aufgabe** und `EINRICHTUNG.md` (Schritt 7). In der Cloud prüfen: Seitenabruf, Erreichbarkeit der Quellen, Kennung für `hr`, Programme (Python), Commit und Push, Kontingent.
 5. **Testphase** (Schritt 8), danach Entscheidung über Stufe 2 (Schritt 9).
@@ -62,10 +62,9 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 **Layout und Technik:**
 
 - Nicht auf echten Handys geprüft (vor allem iPhone/Safari: feststehende Bilder, Knopf, Icon, Installation als App, Ladezeit). Geht sinnvoll erst nach Schritt 6.
-- Offen laut `LAYOUT.md` Abschnitt 15: Anzeige mehrerer Wochenenden; Feld `draussen`; Format von `daten/gestaltung.js` und der Abhaklisten; kleinere Handy-Fassung der Bilder.
-- `DATENFORMAT.md` nennt `bild_url`/`bild_quelle` noch als reserviert; mit den eigenen Bildern werden sie wohl nicht gebraucht. Veranstalterbilder sind ausgeschlossen (01.12.).
+- Offen laut `LAYOUT.md` Abschnitt 15: Anzeige mehrerer Wochenenden; kleinere Handy-Fassung der Bilder.
+- Auslosung: Python in der Cloud ungeprüft (Schritt 7). Mit 10 Weihnachtsmarktbildern wiederholen sich in jeder Weihnachtszeit (rund 13 Wochenenden) etwa 3 Bilder im Bereich Feste.
 - Die Originalbilder (`Bilder-Original/`) und Word-Dateien liegen nicht auf GitHub und müssen separat gesichert werden.
-- `werkzeuge/__pycache__/` ist nicht in `.gitignore` und erscheint als unversionierte Datei.
 
 **Recherche und Wochenlauf:**
 
@@ -121,6 +120,10 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 | 08.12.2026 | Farbpalette des Dashboards: `COLOR_PALETTES_WADA_EXTENDED.md` | Wahl des Projektinhabers nach Ansehen der drei Dateien in Entwurf D |
 | 08.12.2026 | Icon „ffm / WE“, `#FF408C` mit `#111314` | Edler als Neongelb/Blau, ausreichender Kontrast |
 | 08.12.2026 | **Layout beschlossen: Entwurf D** | Projektinhaber nach Ausprobieren |
+| 08.12.2026 | Palettendatei wird in `steuerung.json` eingestellt (Feld `palette`) | Eine Stelle, auch auf GitHub änderbar |
+| 08.12.2026 | `bild_url`/`bild_quelle` entfallen; `draussen` bleibt in den Daten, wird nicht angezeigt | Keine Veranstalterbilder; `draussen` kostet nichts und bleibt für später |
+| 08.12.2026 | Bereich Feste: vom ersten November- bis zum letzten Januarwochenende nur Weihnachtsmarktbilder, sonst nie | Wunsch des Projektinhabers; vorher wurden sie im Advent nur selten gezogen |
+| 08.12.2026 | Vor Schritt 6 die Daten vom 11.–13.12. als `daten/wochenende.js` übernehmen | Die Seite soll beim Handytest echte, nicht schon vergangene Daten zeigen |
 | 08.12.2026 | Wenige Kacheln mittig; Tablet-Kacheln niedriger; Knopftext 2 px tiefer; kein Rand am Knopf „nach oben“; Bildhöhe am PC bleibt 80 % | Vergleichsbilder „jetzt / Vorschlag“, Empfehlungen übernommen |
 
 **Von Claude in Schritt 3 vorgeschlagen, am 27.11.2026 alle bestätigt** (Einzelheiten in `DATENFORMAT.md` und `RECHERCHE.md`):
@@ -169,6 +172,18 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 **Offen zu den Testdaten:** Die neuen Klassikquellen sind nicht in `daten/wochenende.js` (27.–29.11.) eingearbeitet.
 
 ## Verlauf (neueste zuerst)
+
+### 08.12.: Auslosungsprogramm
+
+- Einschätzung des Projektinhabers zum Stand geprüft und Plan für Auslosung und Live-Version vorgelegt; **freigegeben „wie empfohlen“** (drei Entscheidungen in der Tabelle, 08.12.).
+- Neues Programm **`werkzeuge/auslosung.py`** (nur Standardbibliothek): liest `steuerung.json` (neues Feld `palette`), die Palettendatei, `Bilder-webp/bilderliste.json` und das Wochenende aus `daten/wochenende.js`; schreibt `daten/gestaltung.js` und `daten/auslosung.json`. Regeln nach `LAYOUT.md` Abschnitt 12; **von Claude ergänzt, nicht ausdrücklich bestätigt:** je Wochenende nur einmal losen, nach dem Zurücksetzen die Vorwoche meiden, Palettenwechsel setzt die Welten zurück, fehlende Bilddateien werden übersprungen.
+- `gestaltung.js` enthält nur die 5 Farbwelten und 4 Bilder der Woche (rund 9 kB statt `paletten.js` 29 kB und `bilder.js` 263 kB im Entwurf).
+- **Geprüft** in einer Testkopie im temporären Ordner (Platzhalter statt Bilddateien): 120 Wochen nacheinander, jede 8-Wochen-Runde mit allen 40 Welten genau einmal, nie Welt oder Bild der Vorwoche, Bilder je Ordner bis zum Zurücksetzen verschieden, zweiter Aufruf bytegleich, Fehlerfälle (kein Freitag, kein Datum, Palette fehlt oder mit Pfad) schreiben nichts, 108er-Datei mit gelostem Hintergrund, fehlende Bilddateien werden nicht gezogen. Am echten Projektordner nur ein Aufruf, der absichtlich vor dem Schreiben abbricht. **`daten/` ist unverändert**; die echte Abhakliste entsteht erst beim ersten Aufruf.
+- **Regel nachträglich geändert (Projektinhaber):** Im Bereich Feste vom ersten November- bis zum letzten Januarwochenende nur und ausschließlich Weihnachtsmarktbilder, sonst nie. Maßgeblich ist der Monat des Freitags (von Claude festgelegt). Weihnachtsmarktbilder und übrige Feste-Bilder haben je eine eigene Abhakliste. Nachtest mit 120 Wochen bestanden (34 Weihnachtswochen, 86 übrige; je Gruppe keine Wiederholung innerhalb einer Runde). Sicherung: `_backup/2026-12-08_vor_weihnachtsregel/`. Der Entwurf D (nachgestellte Auslosung) folgt noch der alten Regel und bleibt unverändert.
+- Zwei Fehler beim Testen gefunden und behoben: falscher Name der Datenvariablen (`WOCHENEND_DATEN`); Umlaute in der Ausgabe unter Windows (Ausgabe jetzt fest UTF-8).
+- Bauplan nachgezogen: `LAYOUT.md` (10, 12, 15), `DATENFORMAT.md` (Bildfelder gestrichen, `draussen` erläutert, neue Abschnitte zu `palette`, `gestaltung.js`, `auslosung.json`), `RECHERCHE.md` (Regel 0.5, Aufruf in Abschnitt 3, Abschnitte 8 und 10). `.gitignore` um `__pycache__/` ergänzt.
+- Nicht geprüft: in der Cloud (Python vorhanden?); Darstellung im Dashboard (kommt mit der Live-Version).
+- Sicherungen lokal: `_backup/2026-12-08_vor_auslosung/`.
 
 ### 08.12.: Layout abgeschlossen – fünf letzte Punkte
 

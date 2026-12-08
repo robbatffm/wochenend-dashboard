@@ -1,6 +1,6 @@
 # LAYOUT – Gestaltung des Wochenend-Dashboards
 
-Stand: 08.12.2026 · Grundlage: Layout-Konzept des Projektinhabers (Word, nur lokal) und Besprechung am 04.12.2026.
+Stand: 08.12.2026 (Auslosungsprogramm, Abschnitt 12) · Grundlage: Layout-Konzept des Projektinhabers (Word, nur lokal) und Besprechung am 04.12.2026.
 
 Diese Datei ergänzt `BRIEFING.md` Abschnitt 9. Wo sie abweicht, gilt diese Datei. Das Briefing bleibt unverändert.
 
@@ -162,7 +162,7 @@ Nicht anzeigen: „draußen“ (Entscheidung 04.12.; das Feld `draussen` bleibt 
 - Reicht keine: **fast Schwarz oder fast Weiß** als neutrale Ausnahme (freigegeben).
 - Im Entwurf eine Prüfausgabe (z. B. in der Konsole), welche Paare die neutrale Ausnahme brauchten.
 
-**Austauschbar:** Welche Palettendatei gilt, soll sich später an einer Stelle ändern lassen. Der Browser kann `.md`-Dateien bei Doppelklick (`file://`) nicht lesen; deshalb kommen die Farbwerte immer als JS-Datei ins Dashboard (Entwürfe: aus den Palettendateien erzeugt; live: über `daten/gestaltung.js`, Abschnitt 12).
+**Austauschbar:** Welche Palettendatei gilt, soll sich später an einer Stelle ändern lassen. Der Browser kann `.md`-Dateien bei Doppelklick (`file://`) nicht lesen; deshalb kommen die Farbwerte immer als JS-Datei ins Dashboard (Entwürfe: aus den Palettendateien erzeugt; live: über `daten/gestaltung.js`, Abschnitt 12). **Eingestellt wird die Palettendatei in `steuerung.json`, Feld `palette`** (Entscheidung 08.12.2026).
 
 ## 11. Schrift
 
@@ -180,9 +180,9 @@ Nicht anzeigen: „draußen“ (Entscheidung 04.12.; das Feld `draussen` bleibt 
 - Farben fest: Hintergrund `#FF408C`, Schrift `#111314` (Variante 3 von vier; gewählt, weil edler als Neongelb/Blau und mit ausreichendem Kontrast, 5,6 : 1). Das Icon wechselt nicht mit den wöchentlichen Farbwelten.
 - Dateien in `entwuerfe/d-farbwelten/icons/`, erzeugt mit `icons_erzeugen.py`: Favicon (`.ico` 16/32/48, PNG 32), Apple-Touch-Icon 180, Web-App 192 und 512, dazu 512 für den Zuschnitt auf Android; `manifest.webmanifest` (öffnet ohne Browserleisten). Beim Übernehmen in die Live-Version mitnehmen und `start_url`/`scope` anpassen.
 
-## 12. Wöchentliche Auslosung (für später – in den Entwürfen nur nachgestellt)
+## 12. Wöchentliche Auslosung
 
-Damit das Dashboard jede Woche anders aussieht, lost ein **kleines Programm** im Wochenlauf aus (nicht Claude „per Zufall“). Es schreibt das Ergebnis in `daten/gestaltung.js`.
+**Umgesetzt am 08.12.2026: `werkzeuge/auslosung.py`** (nur Python-Standardbibliothek, keine Webabrufe). Damit das Dashboard jede Woche anders aussieht, lost dieses kleine Programm im Wochenlauf aus (nicht Claude „per Zufall“; Aufruf in `RECHERCHE.md` Abschnitt 3). Es liest die Palettendatei aus `steuerung.json` (Feld `palette`), die Bilderliste und das Wochenende aus `daten/wochenende.js` und schreibt `daten/gestaltung.js` (Ergebnis) und `daten/auslosung.json` (Abhakliste und Verlauf). Aufbau beider Dateien: `DATENFORMAT.md`. In den Entwürfen ist die Auslosung nur nachgestellt.
 
 **Farbwelten:**
 
@@ -196,27 +196,22 @@ Damit das Dashboard jede Woche anders aussieht, lost ein **kleines Programm** im
 1. Je Bildordner (Musik, Bühne, Feste, Ausstellung) eine Checkliste der Bilder.
 2. Jede Woche je Ordner 1 nicht verwendetes Bild zufällig ziehen, als verwendet markieren. Also 4 Bilder pro Woche.
 3. Sind alle verwendet, Checkliste dieses Ordners zurücksetzen (Ordner werden zu unterschiedlichen Zeiten zurückgesetzt).
-4. **Weihnachtsmarktbilder** (Unterordner `Weihnachtsmaerkte`) nur von **November bis Januar**. „Alle verwendet“ zählt nur die gerade erlaubten Bilder.
+4. **Weihnachtszeit im Bereich Feste** (Projektinhaber, 08.12.2026): **vom ersten November- bis zum letzten Januarwochenende nur und ausschließlich Weihnachtsmarktbilder** (Unterordner `Weihnachtsmaerkte`), in der übrigen Zeit nie. Maßgeblich ist der Monat des Freitags (Wochenend-Kennung): Das Wochenende Fr 30.10. bis So 1.11. zählt noch nicht dazu, Fr 29.1. bis So 31.1. noch ja (Festlegung von Claude). Weihnachtsmarktbilder und übrige Feste-Bilder haben **je eine eigene Abhakliste**; zurückgesetzt wird nur die gerade verwendete, so geht der Stand der anderen nicht verloren. Bei 10 Weihnachtsmarktbildern und rund 13 Wochenenden von November bis Januar wiederholen sich in jeder Weihnachtszeit etwa 3 Bilder.
+
+**Bei der Umsetzung ergänzt (08.12.2026, von Claude, nicht ausdrücklich bestätigt):**
+
+- **Je Wochenende nur einmal losen.** Ein zweiter Aufruf für dasselbe Wochenende (Nachlauf, Wiederholung nach Abbruch) schreibt dasselbe Ergebnis und hakt nichts zusätzlich ab.
+- **Nach dem Zurücksetzen die Vorwoche meiden:** Farbwelten und Bild der Vorwoche werden in der neuen Runde nicht gleich wieder gezogen, wenn genug andere da sind.
+- **Palettenwechsel** in `steuerung.json`: Die Liste der Farbwelten beginnt von vorn.
+- Bilder, deren Datei fehlt, werden nicht gezogen (Meldung). Neue Bilder in der Bilderliste kommen von selbst dazu.
+- Der Zufall hat als Startwert Wochenend-Kennung und Palettendatei; so ist jedes Ergebnis nachvollziehbar.
+- Bei der 108er-Datei (4 Farben) lost das Programm auch die Hintergrundfarbe (Abschnitt 10).
 
 **Im Browser** (keine Speicherung je Kachel nötig): Kachelfarben, Plätze der Bildkacheln und Zuordnung der Bildstellen zu den Bildkacheln per Zufallsgenerator mit **Startwert = Wochenend-Kennung**. So bleibt alles die ganze Woche gleich.
 
-**Bildstellen:** Werden **einmal beim Umwandeln** jedes Bildes automatisch gemessen (Stellen mit Kontrast und Details, keine leere Wand) und in einer Bilderliste gespeichert (6–8 Stellen je Bild, in Prozent). Der Wochenlauf nimmt sie von dort. Wenn eine Sichtprüfung im Browser möglich ist, tauscht Claude einen offensichtlich leeren Ausschnitt aus; nicht perfekte Ausschnitte sind in Ordnung. Der Projektinhaber muss sich wöchentlich um nichts kümmern.
+**Bildstellen:** Werden **einmal beim Umwandeln** jedes Bildes automatisch gemessen (Stellen mit Kontrast und Details, keine leere Wand) und in einer Bilderliste gespeichert (6–8 Stellen je Bild, in Prozent). Das Auslosungsprogramm übernimmt sie von dort. Wenn eine Sichtprüfung im Browser möglich ist, tauscht Claude einen offensichtlich leeren Ausschnitt aus; nicht perfekte Ausschnitte sind in Ordnung. Der Projektinhaber muss sich wöchentlich um nichts kümmern.
 
-**Skizze `daten/gestaltung.js`** (Format wird bei der Umsetzung festgelegt):
-
-```js
-window.WOCHEND_GESTALTUNG = {
-  "version": 1,
-  "wochenende": "2026-12-11",
-  "palette_datei": "COLOR_PALETTES_WADA_EXTENDED.md",
-  "bereiche": {
-    "tipps":   { "welt": "WADA-07", "farben": ["#...", "..."], "hintergrund": "#..." },
-    "musik":   { "welt": "...", "farben": [...], "hintergrund": "#...",
-                 "bild": { "datei": "Bilder-webp/Musik/...webp", "mitte": [50, 40], "stellen": [[20, 35], [64, 50]] } },
-    "buehne":  { ... }, "feste": { ... }, "ausstellungen": { ... }
-  }
-};
-```
+**Geprüft (08.12.2026)** in einer Testkopie mit 120 aufeinanderfolgenden Wochen: jede Runde aus 8 Wochen enthält alle 40 Farbwelten genau einmal; nie eine Farbwelt oder ein Bild der Vorwoche; in Musik, Bühne und Ausstellung die ersten 56 / 48 / 58 Wochen alle Bilder verschieden; im Bereich Feste von November bis Januar ausschließlich und sonst nie Weihnachtsmarktbilder, beide Gruppen je Runde ohne Wiederholung (Nachtest nach der Regeländerung, 08.12.); zweiter Aufruf ändert nichts; Fehlerfälle (kein Freitag, Palette fehlt) schreiben nichts; 108er-Datei mit gelostem Hintergrund. Nicht geprüft: in der Cloud.
 
 ## 13. Bilder (für später)
 
@@ -268,7 +263,7 @@ Danach `STATUS.md` aktualisieren und einen lokalen Commit vorschlagen.
 
 - Ob die feststehenden Bilder auf echten Handys überzeugen (erst nach dem Online-Gehen prüfbar).
 - Anzeige mehrerer Wochenenden (`vorschau_wochenenden` 3) – das Layout zeigt bisher eines.
-- Ob die Recherche das Feld `draussen` weiter füllt.
-- Wo die gewählte Palettendatei (`COLOR_PALETTES_WADA_EXTENDED.md`, Abschnitt 10) technisch eingestellt wird (z. B. `steuerung.json`), Format von `daten/gestaltung.js` und der Checklisten.
+- ~~Ob die Recherche das Feld `draussen` weiter füllt.~~ Entschieden 08.12.2026: Das Feld bleibt in den Daten, wird nicht angezeigt.
+- ~~Wo die Palettendatei eingestellt wird, Format von `daten/gestaltung.js` und der Checklisten.~~ Erledigt 08.12.2026: `steuerung.json` (Abschnitt 10), Formate in `DATENFORMAT.md`.
 - Ob eine kleinere Handy-Fassung der WebP-Bilder nötig ist (Größen der 4 Beispielbilder: Abschnitt 13).
 - Ob der Wochenlauf in der Cloud einen Browser für die Sichtprüfung hat (Schritt 7).

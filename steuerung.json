@@ -1,5 +1,6 @@
 {
   "aktiv": true,
   "pausiert_bis": null,
-  "vorschau_wochenenden": 1
+  "vorschau_wochenenden": 1,
+  "palette": "COLOR_PALETTES_WADA_EXTENDED.md"
 }

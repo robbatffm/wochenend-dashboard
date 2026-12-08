@@ -101,7 +101,7 @@ UTF-8, eingerückt, nach Pfad sortiert. Vorschlag (Feldnamen dürfen begründet 
 - `datei` und `original`: relativ zu `Bilder-webp/` bzw. `Bilder-Original/`.
 - `bereich`: dieselben Kennungen wie in `LAYOUT.md` Abschnitt 12 – Ordner `Musik` → `musik`, `Buehne` → `buehne`, `Feste` → `feste`, `Ausstellung` → `ausstellungen`.
 - `unterordner`: Name des Unterordners, bei `Ausstellung` `null`.
-- `weihnachten`: `true` für den Unterordner `Weihnachtsmaerkte` (nur November bis Januar verwenden, `LAYOUT.md` Abschnitt 12).
+- `weihnachten`: `true` für den Unterordner `Weihnachtsmaerkte` (im Bereich Feste von November bis Januar ausschließlich diese, sonst nie; `LAYOUT.md` Abschnitt 12).
 - `von_hand: true`: Mittelpunkt und Bildstellen wurden von Hand gesetzt; ein späterer Lauf **überschreibt sie nie**, auch wenn sich das Original ändert (dann nur melden).
   Stand 06.12.2026: 172 Bilder tragen `von_hand: true`, weil Claude dort Bildstellen mit knapp angeschnittenen Köpfen von Hand verschoben hat (Sichtprüfung aller 209 Bilder, Einzelheiten in `STATUS.md`). Ihr Mittelpunkt ist weiter der automatisch gemessene.
 - `analyse_version` (je Bild und in `einstellungen`, ergänzt am 05.12.): Version des Analyseverfahrens. Ist sie kleiner als die des Programms, berechnet ein Lauf Mittelpunkt und Bildstellen neu, ohne die WebP-Datei neu umzuwandeln (außer bei `von_hand: true`).
