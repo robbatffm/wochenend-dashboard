@@ -6,13 +6,13 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 
 ## Aktueller Stand
 
-**Das Layout ist beschlossen (Entwurf D „Farbwelten“), und die Live-Version steht im Hauptordner (08.12.2026).** Sie zeigt die Testrecherche für den 11.–13.12. (Stand 3.12.) mit der ersten echten Auslosung. Noch nicht online, nichts läuft von selbst.
+**Das Dashboard ist online (08.12.2026): https://robbatffm.github.io/wochenend-dashboard/** – Live-Version nach Entwurf D „Farbwelten“, auf dem iPhone geprüft. Sie zeigt die Testrecherche für den 11.–13.12. (Stand 3.12.) mit der ersten echten Auslosung; ab Mo 14.12. „nicht aktuell“, bis neue Daten kommen. Noch läuft nichts von selbst.
 
 | Schritt (Briefing Abschnitt 12) | Stand |
 |---|---|
 | 1–4 Repo, Prüfungen, Bauplan-Dateien, Testrecherche | erledigt |
 | 5 Dashboard gestalten und auswählen | erledigt (08.12.) |
-| 6 GitHub Pages einrichten | offen |
+| 6 GitHub Pages einrichten | erledigt (08.12.) |
 | 7 Geplante Aufgabe, `EINRICHTUNG.md` | offen |
 | 8 Testphase (3–4 Läufe) | offen |
 | 9 Entscheidung über Stufe 2 (3 Wochenenden) | offen |
@@ -32,11 +32,11 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 - Daten: `daten/wochenende.js` = Testrecherche 11.–13.12. (seit 08.12., Kopie von `wochenende_2026-12-11.js`); `daten/gestaltung.js` und `daten/auslosung.json` aus der ersten Auslosung. Weitere Testdaten: `wochenende_2026-11-27.js` (bis 08.12. die Datei `wochenende.js`), `wochenende_2026-12-04.js` (mit Nachlauf). Ein Klassik-Test für den 11.–13.12. liegt nur lokal in `_backup/`.
 - Öffentliches Repo `robbatffm/wochenend-dashboard`; Git-Autor nur für dieses Projekt (`robbatffm`, noreply-Adresse). Push-Stand zeigt `git status -sb`.
 
-**Nicht vorhanden:** `EINRICHTUNG.md`, GitHub Pages, geplante Aufgabe.
+**Nicht vorhanden:** geplante Aufgabe. `EINRICHTUNG.md` (seit 08.12.) beschreibt Repo und GitHub Pages; der Abschnitt zur geplanten Aufgabe folgt in Schritt 7.
 
 ## Letzter abgeschlossener Schritt
 
-**08.12.2026: Live-Version** im Hauptordner gebaut und geprüft, Daten auf den 11.–13.12. umgestellt, erste echte Auslosung (Verlauf, oberster Eintrag). Davor am selben Tag: Auslosungsprogramm, Layout abgeschlossen (Schritt 5).
+**08.12.2026: GitHub Pages (Schritt 6)** eingerichtet, online und auf dem iPhone geprüft (Verlauf, oberster Eintrag). Davor am selben Tag: Live-Version, Auslosungsprogramm, Layout abgeschlossen (Schritt 5).
 
 ## Nächster Schritt
 
@@ -49,8 +49,8 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 
 1. ~~Auslosungsprogramm~~ erledigt 08.12.
 2. ~~Live-Version~~ erledigt 08.12. Ursprünglicher Plan: mit `css/` und `js/` aus Entwurf D: ohne gelbes Band, Testschalter und die nicht gewählten Paletten und Schriften; liest `daten/wochenende.js` und `daten/gestaltung.js`; wählt das früheste nicht vergangene Wochenende (der Entwurf nimmt einfach das erste); „nicht aktuell“ nach Datum; `noindex`; Quellenlink bei jedem Eintrag; Icons und Manifest übernehmen, `start_url`/`scope` prüfen; Startwert = Wochenend-Kennung; fehlt `gestaltung.js`, feste Ersatzfarben ohne Bilder. Entwurf D bleibt unverändert. Prüfung mit Kopien der Daten in einem Testordner. Vor Schritt 6 (beschlossen 08.12.): `wochenende_2026-12-11.js` als `daten/wochenende.js` übernehmen und die Auslosung dafür einmal aufrufen.
-3. **GitHub Pages (Schritt 6, als Nächstes)**, danach Test auf echten Handys. Ab Montag 14.12. zeigt die Seite „nicht aktuell“, bis es neue Daten gibt.
-4. **Geplante Aufgabe** und `EINRICHTUNG.md` (Schritt 7). In der Cloud prüfen: Seitenabruf, Erreichbarkeit der Quellen, Kennung für `hr`, Programme (Python), Commit und Push, Kontingent.
+3. ~~GitHub Pages~~ erledigt 08.12.
+4. **Geplante Aufgabe (als Nächstes)** und `EINRICHTUNG.md` (Schritt 7). In der Cloud prüfen: Seitenabruf, Erreichbarkeit der Quellen, Kennung für `hr`, Programme (Python), Commit und Push, Kontingent.
 5. **Testphase** (Schritt 8), danach Entscheidung über Stufe 2 (Schritt 9).
 
 ## Offene Fragen und bekannte Probleme
@@ -62,8 +62,8 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 
 **Layout und Technik:**
 
-- Nicht auf echten Handys geprüft (vor allem iPhone/Safari: feststehende Bilder, Knopf, Icon, Installation als App, Ladezeit). Geht sinnvoll erst nach Schritt 6.
-- Offen laut `LAYOUT.md` Abschnitt 15: Anzeige mehrerer Wochenenden; kleinere Handy-Fassung der Bilder.
+- Auf dem iPhone geprüft (08.12., alles in Ordnung); **Android nicht geprüft**, schwaches Netz nicht geprüft.
+- Offen laut `LAYOUT.md` Abschnitt 15: Anzeige mehrerer Wochenenden.
 - Auslosung: Python in der Cloud ungeprüft (Schritt 7). Mit 10 Weihnachtsmarktbildern wiederholen sich in jeder Weihnachtszeit (rund 13 Wochenenden) etwa 3 Bilder im Bereich Feste.
 - Die Originalbilder (`Bilder-Original/`) und Word-Dateien liegen nicht auf GitHub und müssen separat gesichert werden.
 
@@ -124,6 +124,7 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 | 08.12.2026 | Palettendatei wird in `steuerung.json` eingestellt (Feld `palette`) | Eine Stelle, auch auf GitHub änderbar |
 | 08.12.2026 | `bild_url`/`bild_quelle` entfallen; `draussen` bleibt in den Daten, wird nicht angezeigt | Keine Veranstalterbilder; `draussen` kostet nichts und bleibt für später |
 | 08.12.2026 | Bereich Feste: vom ersten November- bis zum letzten Januarwochenende nur Weihnachtsmarktbilder, sonst nie | Wunsch des Projektinhabers; vorher wurden sie im Advent nur selten gezogen |
+| 08.12.2026 | GitHub Pages aus `main`, Hauptordner; `.nojekyll` im Repo; Pages vom Projektinhaber selbst eingeschaltet | Dateien unverändert ausliefern; Kontoeinstellung bleibt beim Projektinhaber |
 | 08.12.2026 | Live-Version: Ersatzfarben WADA-01 bis -05 ohne Bilder, wenn `gestaltung.js` fehlt; Datentausch und erste Auslosung schon mit der Live-Version | Seite bleibt bedienbar; Live-Seite gleich mit dem richtigen Wochenende prüfbar |
 | 08.12.2026 | Vor Schritt 6 die Daten vom 11.–13.12. als `daten/wochenende.js` übernehmen | Die Seite soll beim Handytest echte, nicht schon vergangene Daten zeigen |
 | 08.12.2026 | Wenige Kacheln mittig; Tablet-Kacheln niedriger; Knopftext 2 px tiefer; kein Rand am Knopf „nach oben“; Bildhöhe am PC bleibt 80 % | Vergleichsbilder „jetzt / Vorschlag“, Empfehlungen übernommen |
@@ -174,6 +175,16 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 **Offen zu den Testdaten:** Die neuen Klassikquellen sind nicht in `daten/wochenende.js` (27.–29.11.) eingearbeitet.
 
 ## Verlauf (neueste zuerst)
+
+### 08.12.: GitHub Pages (Schritt 6)
+
+- Plan vom Projektinhaber freigegeben (alle Empfehlungen), Punkte einzeln nacheinander abgearbeitet.
+- `.nojekyll` angelegt, committet und gepusht (`d00bb35`). Danach hat der Projektinhaber Pages eingeschaltet (Settings → Pages → Deploy from a branch, `main`, `/ (root)`). Kein Kosten- oder Upgrade-Hinweis; „Visibility“ (Enterprise) nicht genutzt.
+- **Adresse: https://robbatffm.github.io/wochenend-dashboard/**
+- **Online geprüft durch Claude** (2 Abrufe der eigenen Seite im Browser der App, mit Freigabe): HTTPS, `noindex`, alle 11 Dateien der Seite und Manifest mit 6 Icon-Dateien mit Status 200, Startadresse und Bereich des Manifests richtig; 35 Kacheln, 41 Ausstellungen, 4 Bilder. Erster Aufruf rund 3,2 MB (Bilder 0,5–1 MB je Bild, Schrift 0,2 MB), am PC 1,4 s. Zwischenspeicher `max-age=600`.
+- **Handytest des Projektinhabers** (iPhone, 5G ohne WLAN): Seite gefühlt sofort komplett da; Schwarz-Weiß-Bilder bleiben beim Scrollen stehen; Tages- und Unterfilter funktionieren; Knopf „nach oben“ funktioniert; Installation auf dem Home-Bildschirm hat funktioniert. Nicht geprüft: Android.
+- Neue Datei `bauplan/EINRICHTUNG.md` (Repo, Pages; geplante Aufgabe folgt). `LAYOUT.md` Abschnitte 15 und 16 ergänzt.
+- Sicherungen lokal: `_backup/2026-12-08_vor_pages_doku/`.
 
 ### 08.12.: Live-Version
 

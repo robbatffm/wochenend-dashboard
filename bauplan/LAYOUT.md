@@ -261,11 +261,11 @@ Danach `STATUS.md` aktualisieren und einen lokalen Commit vorschlagen.
 
 ## 15. Offen
 
-- Ob die feststehenden Bilder auf echten Handys überzeugen (erst nach dem Online-Gehen prüfbar).
+- ~~Ob die feststehenden Bilder auf echten Handys überzeugen.~~ iPhone geprüft am 08.12.2026 (Projektinhaber): bleiben beim Scrollen stehen. Android nicht geprüft.
 - Anzeige mehrerer Wochenenden (`vorschau_wochenenden` 3) – das Layout zeigt bisher eines.
 - ~~Ob die Recherche das Feld `draussen` weiter füllt.~~ Entschieden 08.12.2026: Das Feld bleibt in den Daten, wird nicht angezeigt.
 - ~~Wo die Palettendatei eingestellt wird, Format von `daten/gestaltung.js` und der Checklisten.~~ Erledigt 08.12.2026: `steuerung.json` (Abschnitt 10), Formate in `DATENFORMAT.md`.
-- Ob eine kleinere Handy-Fassung der WebP-Bilder nötig ist (Größen der 4 Beispielbilder: Abschnitt 13).
+- Ob eine kleinere Handy-Fassung der WebP-Bilder nötig ist. Stand 08.12.2026: nicht nötig, auf dem iPhone im 5G-Netz war die Seite sofort da (erster Aufruf rund 3,2 MB). Bei schwachem Netz nicht geprüft.
 - Ob der Wochenlauf in der Cloud einen Browser für die Sichtprüfung hat (Schritt 7).
 
 ## 16. Live-Version (08.12.2026)
@@ -295,4 +295,5 @@ Gebaut nach dem am 08.12. freigegebenen Plan, als **Kopie von Entwurf D** im Hau
 - Per Doppelklick (`file://`) in Edge ohne Fenster: Zeitraum, 35 Kacheln, 41 Ausstellungen, 4 Bilder.
 - Sonderfälle in einer Testkopie: Wochenende vorbei, Datei mit zwei Wochenenden, `gestaltung.js` fehlt / unvollständig / für ein anderes Wochenende, Bilder fehlen, Pause mit Hinweisen, Quellenfehlern, „Auszug“ und „unvollständig“, `wochenende.js` fehlt. Keine Skriptfehler.
 - Icons und Manifest werden geladen.
-- **Nicht geprüft:** echte Handys, Safari, Installation als App, Ladezeit online (erst nach Schritt 6); Vorlesehilfe und Tastatur nur wie im Entwurf.
+- **Online (08.12., nach Schritt 6):** am PC alle Dateien geladen; auf einem iPhone im 5G-Netz vom Projektinhaber geprüft: sofort da, feststehende Bilder, Filter, Knopf „nach oben“, Installation auf dem Home-Bildschirm in Ordnung (`EINRICHTUNG.md` Abschnitt 3).
+- **Nicht geprüft:** Android; schwaches Netz; Vorlesehilfe und Tastatur nur wie im Entwurf.
