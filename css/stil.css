@@ -1,0 +1,134 @@
+/* Wochenend-Dashboard Frankfurt, Live-Version (Gestaltung: bauplan/LAYOUT.md, Vorlage: Entwurf D "Farbwelten").
+   Farben kommen je Fläche als --flaeche, --schrift (klein, 4,5 : 1) und --gross (große Schrift, 3 : 1)
+   aus js/app.js. Alles, was --gross nutzt, muss mindestens 18,66 px fett sein. */
+
+/* Schrift TeX Gyre Adventor, unverändert (Herkunft und Lizenz: schrift/HERKUNFT.md) */
+@font-face { font-family: "Adventor"; src: url("../schrift/adventor/texgyreadventor-regular.otf") format("opentype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Adventor"; src: url("../schrift/adventor/texgyreadventor-bold.otf") format("opentype"); font-weight: 700; font-display: swap; }
+:root { --schriftart: "Adventor", system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: var(--schriftart); font-size: 1rem; line-height: 1.45; overflow-wrap: break-word; background: #050505; }
+[hidden] { display: none !important; }
+h1, h2, h3, p { margin: 0; }
+ul { list-style: none; margin: 0; padding: 0; }
+.nur-vorlesen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.mitte { max-width: 78rem; margin: 0 auto; padding-left: .5rem; padding-right: .5rem; }
+
+.kopf, .tagesfilter, .bereich, .fuss, .kachel, .zeile { background: var(--flaeche); color: var(--schrift); }
+
+/* Kopf */
+.kopf { padding: 3rem 0 1.5rem; text-align: center; }
+.marke { font-size: .85rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+.kopf h1 { margin: .5rem 0; color: var(--gross); font-size: clamp(2rem, 7vw, 4.25rem); line-height: 1.1; }
+#stand { font-size: .9rem; }
+.meldung { max-width: 40rem; margin: .75rem auto 0; padding: .5rem .75rem; text-align: left; }
+.meldung.wichtig { border: 3px solid currentColor; font-weight: 700; }
+
+/* Filterknöpfe: Tagesfilter und Unterfilter gleich gestaltet; gedrückt = umgekehrt */
+.tagesfilter { position: sticky; top: 0; z-index: 10; }
+.knoepfe { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+.tagesfilter .knoepfe { padding-top: .5rem; padding-bottom: .5rem; }
+.tagesfilter button { flex: 1; max-width: 8rem; }
+.knoepfe button { min-height: 2.75rem; padding: calc(.4rem + 2px) .9rem calc(.4rem - 2px); border: 2px solid var(--schrift); background: transparent; color: var(--schrift); font: inherit; font-size: .9rem; font-weight: 700; cursor: pointer; }
+.knoepfe button[aria-pressed="true"] { background: var(--schrift); color: var(--flaeche); }
+.bereich-kopf .knoepfe { align-items: center; margin-top: 1rem; }
+/* Dreieck: Spitze unten = aufklappen, Spitze oben = zuklappen */
+.knoepfe button.dreieck { display: grid; place-items: center; width: 2.75rem; padding: 0; }
+.dreieck span { width: 1.1rem; height: .85rem; background: currentColor; clip-path: polygon(0 0, 100% 0, 50% 100%); }
+.dreieck[aria-expanded="true"] span { clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+
+:focus-visible { outline: 3px solid var(--schrift); outline-offset: 3px; }
+
+/* Bereiche */
+.bereich { padding: 2.5rem 0; scroll-margin-top: 4rem; }
+#tipps { padding-top: .5rem; }
+.bereich-kopf { text-align: center; }
+.bereich h2 { font-size: clamp(1.75rem, 5vw, 3.25rem); line-height: 1.15; }
+.auf { display: inline-flex; align-items: center; justify-content: center; gap: 0 .75rem; max-width: 100%; min-height: 3.5rem; padding: .25rem .5rem; border: 0; background: transparent; color: var(--gross); font: inherit; font-weight: 700; text-align: center; cursor: pointer; }
+.zeichen { min-width: 1ch; }
+.untertitel { padding-left: .25rem; font-weight: 700; letter-spacing: .06em; }
+.bereich-inhalt { margin-top: 1.75rem; }
+.leer { padding: 1rem; text-align: center; font-weight: 700; }
+
+/* Raster: gleich große Kacheln ohne Fugen */
+.rahmen { container-type: inline-size; }
+.raster { --spalten: 1; display: grid; grid-template-columns: repeat(var(--spalten), minmax(0, 1fr)); }
+.kachel { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .75rem; min-width: 0; padding: 2rem 1.25rem; text-align: center; }
+.rubrik { font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.zeit { color: var(--gross); font-size: 1.35rem; font-weight: 700; line-height: 1.35; }
+.termin { display: block; }
+.titel { color: var(--gross); font-size: 1.2rem; line-height: 1.25; text-transform: uppercase; hyphens: auto; max-width: 100%; }
+.ort { font-size: .9rem; font-weight: 700; }
+.text { font-size: .9rem; max-width: 28rem; }
+.meta { display: flex; flex-direction: column; align-items: center; gap: .25rem; max-width: 100%; }
+.mehr { display: inline-flex; align-items: center; min-height: 2.75rem; padding: calc(.4rem + 2px) 1.25rem calc(.4rem - 2px); border: 2px solid currentColor; color: inherit; font-size: .9rem; font-weight: 700; text-decoration: none; }
+a.mehr:hover { background: var(--schrift); color: var(--flaeche); }
+.quellen { font-size: .75rem; }
+.quellen a { display: inline-block; padding: .35rem 0; color: inherit; }
+.abheben { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--schrift) 45%, transparent); }
+
+.bildkachel { aspect-ratio: 1; background-repeat: no-repeat; min-width: 0; }
+
+@media (min-width: 600px) {
+  .mitte { padding-left: 1rem; padding-right: 1rem; }
+  .raster { --spalten: 2; --format: 1.6; grid-auto-rows: minmax(calc(100cqw / var(--spalten) * var(--format)), auto); }
+  .bildkachel { aspect-ratio: auto; }
+}
+@media (min-width: 900px) { .raster { --spalten: 3; } }
+@media (min-width: 1150px) { .raster { --spalten: 4; } }
+
+/* Tipps (höchstens 4): nie eine einzelne Kachel links in neuer Zeile. Kacheln so breit wie in den
+   anderen Bereichen, die Reihe steht mittig. --reihe = Kacheln je Zeile, data-anzahl = sichtbare Tipps. */
+.raster.tipps { --reihe: 1; display: flex; flex-wrap: wrap; justify-content: center; width: calc(100% * var(--reihe) / var(--spalten)); margin: 0 auto; }
+.raster.tipps > .kachel { flex: 0 0 calc(100% / var(--reihe)); }
+@media (min-width: 600px) {
+  .raster.tipps > .kachel { min-height: calc(100cqw / var(--spalten) * var(--format)); }
+  .raster.tipps[data-anzahl="2"], .raster.tipps[data-anzahl="3"], .raster.tipps[data-anzahl="4"] { --reihe: 2; }
+}
+@media (min-width: 900px) { .raster.tipps[data-anzahl="3"] { --reihe: 3; } }
+@media (min-width: 1150px) { .raster.tipps[data-anzahl="4"] { --reihe: 4; } }
+
+/* Tablet (2 Spalten): Kacheln weniger hochkant, damit nicht so viel Luft bleibt */
+@media (min-width: 600px) and (max-width: 899.98px) { .raster { --format: 1.2; } }
+
+/* Weniger Kacheln als eine Reihe: mittig, in gleicher Breite. Ab voller Reihe linksbuendig. */
+@media (min-width: 600px) {
+  .raster:not(.tipps)[data-anzahl="1"] { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: calc(100% / var(--spalten)); justify-content: center; }
+}
+@media (min-width: 900px) {
+  .raster:not(.tipps)[data-anzahl="2"] { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: calc(100% / var(--spalten)); justify-content: center; }
+}
+@media (min-width: 1150px) {
+  .raster:not(.tipps)[data-anzahl="3"] { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: calc(100% / var(--spalten)); justify-content: center; }
+}
+
+/* Ausstellungen als Liste */
+.zeile { display: grid; gap: .5rem 1.5rem; padding: 1.25rem; }
+.zeile .zeit { font-size: 1.2rem; }
+.zeile .titel { font-size: 1.2rem; }
+.zeile-inhalt { display: flex; flex-direction: column; gap: .35rem; min-width: 0; }
+.zeile .text { max-width: 40rem; }
+.zeile .meta { align-items: flex-start; }
+@media (min-width: 800px) {
+  .zeile { grid-template-columns: 12rem minmax(0, 1fr) 15rem; align-items: center; }
+}
+
+/* Feststehende Bilder: Der Rahmen schneidet das fest stehende Bild zu. Anders als
+   background-attachment: fixed soll das auch auf iPhones gehen (dort noch nicht geprüft). */
+.trennbild { position: relative; height: 60vh; height: 60svh; clip-path: inset(0); }
+.trennbild-fest { position: fixed; top: 0; left: 0; width: 100%; height: 100vh; height: 100lvh; }
+.trennbild img { display: block; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1); }
+.ki { position: absolute; right: .6rem; bottom: .6rem; display: grid; place-items: center; width: 1.9rem; height: 1.9rem; border-radius: 50%; border: 1px solid #fff; background: rgba(0, 0, 0, .55); color: #fff; font: 700 .65rem/1 system-ui, sans-serif; }
+@media (min-width: 900px) { .trennbild { height: 80vh; } }
+@media (prefers-reduced-motion: reduce) {
+  .trennbild-fest { position: absolute; height: 100%; }
+}
+
+/* Knopf "nach oben": unten rechts fest, Farben setzt app.js je nach Bereich darunter */
+.nachoben { --flaeche: #fff; --schrift: #050505; position: fixed; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); z-index: 20; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; border: 2px solid var(--schrift); background: var(--flaeche); color: var(--schrift); cursor: pointer; transition: background-color .2s, border-color .2s, color .2s; }
+.nachoben svg { width: 1.4rem; height: 1.4rem; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: square; stroke-linejoin: miter; }
+
+/* Seitenende */
+.fuss { padding: 2rem 0 3rem; font-size: .85rem; text-align: center; }
+.fuss p { max-width: 45rem; margin: .5rem auto 0; }

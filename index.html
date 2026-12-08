@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Wochenende in Frankfurt</title>
+<!-- Icons "ffm / WE" (erzeugt mit entwuerfe/d-farbwelten/icons_erzeugen.py): Browser-Reiter, iPhone-Home-Bildschirm, Web-App -->
+<link rel="icon" href="icons/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="icons/manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="ffm WE">
+<link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+<header class="kopf" id="kopf">
+  <div class="mitte">
+    <p class="marke">Am Wochenende in Frankfurt</p>
+    <h1 id="zeitraum">Wochenende</h1>
+    <p id="stand"></p>
+    <div id="meldungen"></div>
+    <noscript><p>Diese Seite braucht JavaScript.</p></noscript>
+  </div>
+</header>
+<nav class="tagesfilter" id="tagesfilter" aria-label="Nach Tag filtern">
+  <div class="mitte knoepfe" id="tage"></div>
+</nav>
+<p class="nur-vorlesen" id="filter-status" role="status"></p>
+<main id="inhalt"></main>
+<footer class="fuss" id="fuss">
+  <div class="mitte">
+    <div id="quellenfehler"></div>
+    <p>„Auszug“ heißt: Es gab mehr Treffer, als gezeigt werden. Ohne diesen Hinweis kam aus den festgelegten Quellen nicht mehr.</p>
+    <p>Die Seite ist keine vollständige Übersicht für ganz Frankfurt. Maßgeblich sind die Angaben der Veranstalter.</p>
+  </div>
+</footer>
+<button type="button" id="nachoben" class="nachoben" hidden aria-label="Nach oben" title="Nach oben">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11l7-7 7 7"/><path d="M5 20l7-7 7 7"/></svg>
+</button>
+<!-- Daten als JS-Dateien, damit die Seite auch per Doppelklick läuft. Fehlt eine, zeigt app.js einen Hinweis bzw. Ersatzfarben. -->
+<script src="daten/wochenende.js"></script>
+<script src="daten/gestaltung.js"></script>
+<script src="js/farben.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

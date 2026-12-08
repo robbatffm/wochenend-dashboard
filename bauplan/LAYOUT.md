@@ -1,6 +1,6 @@
 # LAYOUT – Gestaltung des Wochenend-Dashboards
 
-Stand: 08.12.2026 (Auslosungsprogramm, Abschnitt 12) · Grundlage: Layout-Konzept des Projektinhabers (Word, nur lokal) und Besprechung am 04.12.2026.
+Stand: 08.12.2026 (Auslosungsprogramm, Abschnitt 12; Live-Version, Abschnitt 16) · Grundlage: Layout-Konzept des Projektinhabers (Word, nur lokal) und Besprechung am 04.12.2026.
 
 Diese Datei ergänzt `BRIEFING.md` Abschnitt 9. Wo sie abweicht, gilt diese Datei. Das Briefing bleibt unverändert.
 
@@ -267,3 +267,32 @@ Danach `STATUS.md` aktualisieren und einen lokalen Commit vorschlagen.
 - ~~Wo die Palettendatei eingestellt wird, Format von `daten/gestaltung.js` und der Checklisten.~~ Erledigt 08.12.2026: `steuerung.json` (Abschnitt 10), Formate in `DATENFORMAT.md`.
 - Ob eine kleinere Handy-Fassung der WebP-Bilder nötig ist (Größen der 4 Beispielbilder: Abschnitt 13).
 - Ob der Wochenlauf in der Cloud einen Browser für die Sichtprüfung hat (Schritt 7).
+
+## 16. Live-Version (08.12.2026)
+
+Gebaut nach dem am 08.12. freigegebenen Plan, als **Kopie von Entwurf D** im Hauptordner; der Entwurf bleibt unverändert als Vorlage.
+
+| Datei | Inhalt |
+|---|---|
+| `index.html` | Seite; lädt `daten/wochenende.js`, `daten/gestaltung.js`, `js/farben.js`, `js/app.js` |
+| `css/stil.css` | aus `stil.css` und `schriften.css` des Entwurfs, nur TeX Gyre Adventor, ohne gelbes Band |
+| `js/farben.js` | Zufall mit Startwert, Kachelfarben, Schriftkontrast (ohne die nachgestellte Auslosung) |
+| `js/app.js` | Anzeige, Filter, Bilder, Knopf „nach oben“ |
+| `schrift/` | Adventor Normal und Fett mit Lizenz und `HERKUNFT.md` |
+| `icons/` | Kopie der Icons und des Manifests; Startadresse und Bereich zeigen relativ auf den Hauptordner |
+
+**Unterschiede zum Entwurf:**
+
+- Kein gelbes Band, keine Schalter in der Adresszeile, keine Kontrollausgabe in der Konsole, keine Schriftkandidaten außer Adventor.
+- **Wochenende:** das früheste, dessen Sonntag nach dem Datum des Geräts noch nicht vorbei ist; sind alle vorbei, das letzte mit „Nicht aktuell: Dieses Wochenende ist vorbei.“
+- **Farbwelten und Bilder** aus `daten/gestaltung.js` (Abschnitt 12). **Startwert** für Kachelfarben, Plätze der Bildkacheln und Ausschnitte ist die Wochenend-Kennung.
+- **Fehlt `gestaltung.js` oder ist sie unvollständig:** feste Ersatzfarben WADA-01 bis -05, keine Bilder (Entscheidung 08.12.). Gehört sie zu einem anderen Wochenende, wird sie trotzdem verwendet.
+- **Fehlt `wochenende.js`:** Hinweis „Zurzeit sind keine Daten vorhanden.“, kein Tagesfilter.
+
+**Geprüft (08.12.2026):**
+
+- Vorschau-Browser bei 375, 768, 1200 und 1600 px mit allen Tagesfiltern und aufgeklappten Bereichen: kein seitliches Scrollen, 1 / 2 / 4 Spalten; Zahlen in allen Filterknöpfen und die Ansagen gleich wie Entwurf D mit denselben Daten (Vergleich bei 375 px).
+- Per Doppelklick (`file://`) in Edge ohne Fenster: Zeitraum, 35 Kacheln, 41 Ausstellungen, 4 Bilder.
+- Sonderfälle in einer Testkopie: Wochenende vorbei, Datei mit zwei Wochenenden, `gestaltung.js` fehlt / unvollständig / für ein anderes Wochenende, Bilder fehlen, Pause mit Hinweisen, Quellenfehlern, „Auszug“ und „unvollständig“, `wochenende.js` fehlt. Keine Skriptfehler.
+- Icons und Manifest werden geladen.
+- **Nicht geprüft:** echte Handys, Safari, Installation als App, Ladezeit online (erst nach Schritt 6); Vorlesehilfe und Tastatur nur wie im Entwurf.

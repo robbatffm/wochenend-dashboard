@@ -82,7 +82,7 @@ Bei `ausstellungen` gibt es keine Obergrenze und nie „Auszug“. Sie sind nach
 ## Anzeigeregeln, die das Dashboard selbst ableitet
 
 - Liegt `bis` eines Wochenendes vor dem heutigen Datum: als „nicht aktuell“ kennzeichnen.
-- Bei `vorschau_wochenenden` 1 nur das früheste nicht vergangene Wochenende zeigen. Dafür genügt es, dass der Lauf nur die gewünschten Wochenenden schreibt.
+- Bei `vorschau_wochenenden` 1 nur das früheste nicht vergangene Wochenende zeigen. Dafür genügt es, dass der Lauf nur die gewünschten Wochenenden schreibt. Die Live-Version (08.12.2026) zeigt immer das früheste Wochenende, dessen Sonntag noch nicht vorbei ist (Datum des Geräts); sind alle vorbei, das letzte mit dem Hinweis „nicht aktuell“.
 - `vollstaendig: false` oder `offene_rubriken` nicht leer: Hinweis „Recherche unvollständig“.
 
 ## Erfundenes Beispiel

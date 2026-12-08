@@ -6,7 +6,7 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 
 ## Aktueller Stand
 
-**Das Layout ist beschlossen und abgeschlossen (Projektinhaber, 08.12.2026): Entwurf D „Farbwelten“.** Es gibt das Dashboard bisher nur als Entwurf mit Testdaten; es ist noch nicht online und nichts läuft von selbst.
+**Das Layout ist beschlossen (Entwurf D „Farbwelten“), und die Live-Version steht im Hauptordner (08.12.2026).** Sie zeigt die Testrecherche für den 11.–13.12. (Stand 3.12.) mit der ersten echten Auslosung. Noch nicht online, nichts läuft von selbst.
 
 | Schritt (Briefing Abschnitt 12) | Stand |
 |---|---|
@@ -25,17 +25,18 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 
 **Was vorhanden ist:**
 
+- **Live-Version** im Hauptordner: `index.html`, `css/`, `js/`, `schrift/`, `icons/` (`LAYOUT.md` Abschnitt 16). Lokal ansehen per Doppelklick auf `index.html` oder über den Vorschau-Server `live` (Port 8766, nur dieser Rechner).
 - Entwurf D in `entwuerfe/d-farbwelten/`, mit gelbem Testband (Palette, Woche) und nachgestellter wöchentlicher Auslosung. Übersicht: `entwuerfe/index.html`; die Entwürfe A–C sind überholt, aber noch vorhanden.
-- Programme: `werkzeuge/bilder_umwandeln.py`, **`werkzeuge/auslosung.py`** (wöchentliche Auslosung, seit 08.12., noch nicht im echten `daten/` aufgerufen); im Entwurfsordner `paletten_erzeugen.py`, `bilder_erzeugen.py`, `icons_erzeugen.py`.
+- Programme: `werkzeuge/bilder_umwandeln.py`, **`werkzeuge/auslosung.py`** (wöchentliche Auslosung, seit 08.12.; erster echter Aufruf für den 11.–13.12.); im Entwurfsordner `paletten_erzeugen.py`, `bilder_erzeugen.py`, `icons_erzeugen.py`.
 - Bauplan: `BRIEFING.md`, `STATUS.md`, `LAYOUT.md`, `BILDER.md`, `RECHERCHE.md`, `QUELLEN.md`, `FESTE.md`, `DATENFORMAT.md`, `KAES_PROGRAMM.md`, `PRUEFUNGEN.md`, drei Palettendateien. Wo neuere Dateien vom Briefing abweichen, gelten die neueren; das Briefing bleibt unverändert.
-- Testdaten in `daten/` für die Wochenenden 27.–29.11., 4.–6.12. (mit Nachlauf) und 11.–13.12.2026. Ein Klassik-Test für den 11.–13.12. liegt nur lokal in `_backup/`.
+- Daten: `daten/wochenende.js` = Testrecherche 11.–13.12. (seit 08.12., Kopie von `wochenende_2026-12-11.js`); `daten/gestaltung.js` und `daten/auslosung.json` aus der ersten Auslosung. Weitere Testdaten: `wochenende_2026-11-27.js` (bis 08.12. die Datei `wochenende.js`), `wochenende_2026-12-04.js` (mit Nachlauf). Ein Klassik-Test für den 11.–13.12. liegt nur lokal in `_backup/`.
 - Öffentliches Repo `robbatffm/wochenend-dashboard`; Git-Autor nur für dieses Projekt (`robbatffm`, noreply-Adresse). Push-Stand zeigt `git status -sb`.
 
-**Nicht vorhanden:** `index.html` im Hauptordner (Live-Version), `daten/gestaltung.js` und `daten/auslosung.json` (entstehen beim ersten echten Aufruf der Auslosung), `EINRICHTUNG.md`, GitHub Pages, geplante Aufgabe.
+**Nicht vorhanden:** `EINRICHTUNG.md`, GitHub Pages, geplante Aufgabe.
 
 ## Letzter abgeschlossener Schritt
 
-**08.12.2026: Auslosungsprogramm `werkzeuge/auslosung.py`** geschrieben und in einer Testkopie geprüft; Bauplan nachgezogen (Verlauf, oberster Eintrag). Davor am selben Tag: Layout abgeschlossen (Schritt 5).
+**08.12.2026: Live-Version** im Hauptordner gebaut und geprüft, Daten auf den 11.–13.12. umgestellt, erste echte Auslosung (Verlauf, oberster Eintrag). Davor am selben Tag: Auslosungsprogramm, Layout abgeschlossen (Schritt 5).
 
 ## Nächster Schritt
 
@@ -47,8 +48,8 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 **Für das Projekt, vorgeschlagene Reihenfolge** (von Claude, noch nicht freigegeben; vor jedem Punkt Plan vorstellen):
 
 1. ~~Auslosungsprogramm~~ erledigt 08.12.
-2. **Live-Version (als Nächstes, Plan am 08.12. freigegeben)** `index.html` mit `css/` und `js/` aus Entwurf D: ohne gelbes Band, Testschalter und die nicht gewählten Paletten und Schriften; liest `daten/wochenende.js` und `daten/gestaltung.js`; wählt das früheste nicht vergangene Wochenende (der Entwurf nimmt einfach das erste); „nicht aktuell“ nach Datum; `noindex`; Quellenlink bei jedem Eintrag; Icons und Manifest übernehmen, `start_url`/`scope` prüfen; Startwert = Wochenend-Kennung; fehlt `gestaltung.js`, feste Ersatzfarben ohne Bilder. Entwurf D bleibt unverändert. Prüfung mit Kopien der Daten in einem Testordner. Vor Schritt 6 (beschlossen 08.12.): `wochenende_2026-12-11.js` als `daten/wochenende.js` übernehmen und die Auslosung dafür einmal aufrufen.
-3. **GitHub Pages** (Schritt 6), danach Test auf echten Handys.
+2. ~~Live-Version~~ erledigt 08.12. Ursprünglicher Plan: mit `css/` und `js/` aus Entwurf D: ohne gelbes Band, Testschalter und die nicht gewählten Paletten und Schriften; liest `daten/wochenende.js` und `daten/gestaltung.js`; wählt das früheste nicht vergangene Wochenende (der Entwurf nimmt einfach das erste); „nicht aktuell“ nach Datum; `noindex`; Quellenlink bei jedem Eintrag; Icons und Manifest übernehmen, `start_url`/`scope` prüfen; Startwert = Wochenend-Kennung; fehlt `gestaltung.js`, feste Ersatzfarben ohne Bilder. Entwurf D bleibt unverändert. Prüfung mit Kopien der Daten in einem Testordner. Vor Schritt 6 (beschlossen 08.12.): `wochenende_2026-12-11.js` als `daten/wochenende.js` übernehmen und die Auslosung dafür einmal aufrufen.
+3. **GitHub Pages (Schritt 6, als Nächstes)**, danach Test auf echten Handys. Ab Montag 14.12. zeigt die Seite „nicht aktuell“, bis es neue Daten gibt.
 4. **Geplante Aufgabe** und `EINRICHTUNG.md` (Schritt 7). In der Cloud prüfen: Seitenabruf, Erreichbarkeit der Quellen, Kennung für `hr`, Programme (Python), Commit und Push, Kontingent.
 5. **Testphase** (Schritt 8), danach Entscheidung über Stufe 2 (Schritt 9).
 
@@ -123,6 +124,7 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 | 08.12.2026 | Palettendatei wird in `steuerung.json` eingestellt (Feld `palette`) | Eine Stelle, auch auf GitHub änderbar |
 | 08.12.2026 | `bild_url`/`bild_quelle` entfallen; `draussen` bleibt in den Daten, wird nicht angezeigt | Keine Veranstalterbilder; `draussen` kostet nichts und bleibt für später |
 | 08.12.2026 | Bereich Feste: vom ersten November- bis zum letzten Januarwochenende nur Weihnachtsmarktbilder, sonst nie | Wunsch des Projektinhabers; vorher wurden sie im Advent nur selten gezogen |
+| 08.12.2026 | Live-Version: Ersatzfarben WADA-01 bis -05 ohne Bilder, wenn `gestaltung.js` fehlt; Datentausch und erste Auslosung schon mit der Live-Version | Seite bleibt bedienbar; Live-Seite gleich mit dem richtigen Wochenende prüfbar |
 | 08.12.2026 | Vor Schritt 6 die Daten vom 11.–13.12. als `daten/wochenende.js` übernehmen | Die Seite soll beim Handytest echte, nicht schon vergangene Daten zeigen |
 | 08.12.2026 | Wenige Kacheln mittig; Tablet-Kacheln niedriger; Knopftext 2 px tiefer; kein Rand am Knopf „nach oben“; Bildhöhe am PC bleibt 80 % | Vergleichsbilder „jetzt / Vorschlag“, Empfehlungen übernommen |
 
@@ -172,6 +174,17 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 **Offen zu den Testdaten:** Die neuen Klassikquellen sind nicht in `daten/wochenende.js` (27.–29.11.) eingearbeitet.
 
 ## Verlauf (neueste zuerst)
+
+### 08.12.: Live-Version
+
+- Plan vom Projektinhaber freigegeben („wie empfohlen“, Entscheidungen in der Tabelle). Einzelheiten zu Dateien, Unterschieden zum Entwurf und Prüfung: **`LAYOUT.md` Abschnitt 16**.
+- Neu im Hauptordner: `index.html`, `css/stil.css`, `js/app.js`, `js/farben.js`, `schrift/` (Adventor mit Lizenz), `icons/` (Kopie). Entwurf D unverändert; `entwuerfe/index.html` verlinkt die Live-Version.
+- **Daten umgestellt:** `daten/wochenende.js` (27.–29.11.) als `daten/wochenende_2026-11-27.js` behalten; `wochenende_2026-12-11.js` nach `daten/wochenende.js` kopiert. Die Entwürfe A–C zeigen dadurch jetzt das Wochenende 11.–13.12. (um 14 Tage verschoben).
+- **Erste echte Auslosung** (`python werkzeuge/auslosung.py`): 11.–13.12. mit Tipps WADA-21, Musik WADA-11, Bühne WADA-09, Feste WADA-28, Ausstellungen WADA-06; Bilder Musik_Oper_13, Buehne_Theater_15, Feste_Weihnachtsmaerkte_02, Ausstellung_54.
+- **Fehler beim Prüfen gefunden und behoben:** im neuen Startteil wieder der falsche Variablenname (`WOCHEND_DATEN`); die Seite meldete „keine Daten“.
+- **Geprüft:** Vorschau-Browser bei 375, 768, 1200, 1600 px (kein seitliches Scrollen, alle Tagesfilter, Zahlen gleich wie Entwurf D); `file://` in Edge ohne Fenster; 8 Sonderfälle in einer Testkopie im temporären Ordner; Icons und Manifest. **Nicht geprüft:** echte Handys, Safari, Installation als App (nach Schritt 6).
+- Lokal: Vorschau-Server `live` (Port 8766) und `livetest` (Port 8767, zeigt in den temporären Testordner) in `.claude/launch.json` ergänzt (nicht im Repo).
+- Sicherungen lokal: `_backup/2026-12-08_vor_live/`.
 
 ### 08.12.: Auslosungsprogramm
 
