@@ -303,7 +303,9 @@
     // Ohne Bild weder Trennbild noch leere Bildkacheln
     img.addEventListener("error", function () {
       rahmen.remove();
+      var liste = kacheln.length ? kacheln[0].li.parentNode : null;
       kacheln.forEach(function (k) { k.li.remove(); });
+      if (liste) anzahlMerken(liste);
       bereich.eintraege.forEach(function (x) { delete x.bildkachel; });
     });
     img.src = bereich.bild.datei;
@@ -383,6 +385,12 @@
     b.inhalt.hidden = !offen;
   }
 
+  /* Zahl der sichtbaren Kacheln (samt Bildkacheln) fuer stil.css: weniger als eine Reihe steht mittig. */
+  function anzahlMerken(ul) {
+    var n = Array.prototype.filter.call(ul.children, function (li) { return !li.hidden; }).length;
+    ul.setAttribute("data-anzahl", n);
+  }
+
   function mitAuszug(we, id, text) { return text + ((we.auszug || []).indexOf(id) >= 0 ? " · Auszug" : ""); }
 
   function leerText(b, tag) {
@@ -422,7 +430,7 @@
       var id = b.rubriken[0];
       b.untertitel.textContent = mitAuszug(b.we, id, RUBRIKEN[id].name + " (" + passende.length + ")");
     }
-    if (b.id === "tipps") b.ul.setAttribute("data-anzahl", sichtbare); // steuert die Reihen (stil.css)
+    if (!b.liste) anzahlMerken(b.ul);
     b.leer.hidden = sichtbare > 0;
     b.leer.textContent = sichtbare ? "" : leerText(b, tag);
     return sichtbare;

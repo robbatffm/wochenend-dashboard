@@ -4,6 +4,8 @@ Stand: 08.12.2026 · Grundlage: Layout-Konzept des Projektinhabers (Word, nur lo
 
 Diese Datei ergänzt `BRIEFING.md` Abschnitt 9. Wo sie abweicht, gilt diese Datei. Das Briefing bleibt unverändert.
 
+**Das Layout ist abgeschlossen (Projektinhaber, 08.12.2026): Entwurf D** in `entwuerfe/d-farbwelten/`. Offen sind nur noch die Punkte in Abschnitt 15, die sich erst mit der Live-Version klären.
+
 ## 1. Zweck und Arbeitsregeln
 
 Diese Datei ist der Auftrag für eine eigene Sitzung, die **Layout-Entwürfe** baut. Eine Live-Version entsteht erst, wenn der Projektinhaber eine Variante gewählt hat.
@@ -64,7 +66,8 @@ Von oben nach unten. Die Seite hat **fünf Bereiche**, jeder in einer eigenen **
 - **Unterfilter** je Bereich (nur Musik und Bühne): eine Zeile mit „Alle“ und den Unterbereichen, gestaltet wie der Tagesfilter. Hinter jedem die **Anzahl in Klammern**; die Zahlen richten sich nach dem aktiven Tagesfilter.
 - Titel und Unterfilter-Zeile sind **auch im zugeklappten Zustand sichtbar**.
 - Klick auf den **Bereichstitel** klappt auf und wieder zu (Zeichen + / −). Zusätzlich ein **Dreieck-Knopf** links neben „Alle“ bzw. dem Untertitel (bei den Tipps unter dem Titel): Spitze unten = aufklappen, Spitze oben = zuklappen (Entwurf D, 04.12.2026).
-- **Knopf „nach oben“** (Projektinhaber, 06.12.2026): unten rechts fest, erscheint, sobald der Anfang von Musik (Titel mit Filtern) oben aus dem Fenster ist, und verschwindet beim Zurückscrollen. Aussehen wie die Aufklapp-Knöpfe, darin zwei Winkel nach oben. Klick: sanft ganz nach oben (bei „Bewegung reduzieren“ sofort). **Farben:** über einem Farbbereich dessen Farben (Hintergrund und Schrift), ein Bild gehört zum Bereich danach. **Über einem feststehenden Schwarz-Weiß-Bild ohne Füllung**, Rahmen und Winkel weiß oder schwarz: nach der mittleren Leuchtdichte unter dem Knopf (samt 10 px Rand), gerechnet aus dem Helligkeitsraster der Bilderliste (`BILDER.md` Abschnitt 7); Weiß unter Y = 0,179, sonst Schwarz (#050505). Bei gemischt hellen und dunklen Stellen kann das nicht überall genügen.
+- **Knopf „nach oben“** (Projektinhaber, 06.12.2026): unten rechts fest, erscheint, sobald der Anfang von Musik (Titel mit Filtern) oben aus dem Fenster ist, und verschwindet beim Zurückscrollen. Aussehen wie die Aufklapp-Knöpfe, darin zwei Winkel nach oben. Klick: sanft ganz nach oben (bei „Bewegung reduzieren“ sofort). **Farben:** über einem Farbbereich dessen Farben (Hintergrund und Schrift), ein Bild gehört zum Bereich danach. **Über einem feststehenden Schwarz-Weiß-Bild ohne Füllung**, Rahmen und Winkel weiß oder schwarz: nach der mittleren Leuchtdichte unter dem Knopf (samt 10 px Rand), gerechnet aus dem Helligkeitsraster der Bilderliste (`BILDER.md` Abschnitt 7); Weiß unter Y = 0,179, sonst Schwarz (#050505). Bei gemischt hellen und dunklen Stellen kann das nicht überall genügen; ein zusätzlicher Rand in Gegenfarbe wurde verglichen und **nicht** übernommen (08.12.).
+- **Text in Knöpfen** (Filter, „Zum Termin“) steht 2 px tiefer als mittig gerechnet, weil Adventor sonst leicht hoch sitzt (08.12.).
 - Klick auf einen **Unterfilter** im zugeklappten Zustand klappt den Bereich auf und filtert.
 - Beim Aufklappen ist „Alle“ aktiv. Beim Zuklappen springt der Unterfilter auf „Alle“ zurück.
 - Bei Sonstige Veranstaltungen und Ausstellungen steht nur der Untertitel mit Anzahl in Klammern, ohne Filterfunktion.
@@ -89,6 +92,8 @@ Nicht anzeigen: „draußen“ (Entscheidung 04.12.; das Feld `draussen` bleibt 
 - **Alle Kacheln gleich groß**, **ohne Fugen** (stoßen direkt aneinander, wie Vorlage 2).
 - **Handy (bis ca. 600 px): eine Spalte**, Textkacheln so hoch wie ihr Inhalt, Bildkacheln etwa quadratisch.
 - **Tablet: 2 Spalten**, **PC: 3–4 Spalten**, Kacheln **hochkant** (etwa 5 : 8). Langer Inhalt darf die Kachel nicht sprengen: Kachelhöhe so wählen, dass der übliche Inhalt passt; notfalls wächst die ganze Reihe gleichmäßig mit (Raster mit gleich hohen Reihen).
+- **Tablet (ca. 600–900 px), seit 08.12.:** Kacheln weniger hochkant (etwa 5 : 6 statt 5 : 8), damit nicht so viel Luft bleibt.
+- **Weniger Kacheln als eine Reihe (seit 08.12.),** z. B. nach dem Filtern oder bei nur einer Veranstaltung: Sie stehen **mittig**, in gleicher Breite. Ab einer vollen Reihe bleibt alles linksbündig.
 - **Reihenfolge chronologisch** (Tag und Uhrzeit), von links nach rechts und von oben nach unten. Laufendes ohne Uhrzeit wie bisher einsortieren.
 - Kachelfarben siehe Abschnitt 10.
 - **Tipps (seit 05.12.):** Kacheln so breit wie in den anderen Bereichen, die Reihe steht **mittig** (auch wenn der Tagesfilter nur 1–2 Tipps übrig lässt). 4 Tipps: breiter PC eine Reihe, schmaler PC und Tablet 2 × 2. 3 Tipps: ab ca. 900 px eine Reihe, am Tablet 2 + 1 mittig. Handy untereinander. Stehen in den Daten mehr als 4, zeigt die Seite 4 und lässt zuerst eine doppelt vertretene Rubrik am am stärksten besetzten Tag weg.
@@ -109,7 +114,7 @@ Nicht anzeigen: „draußen“ (Entscheidung 04.12.; das Feld `draussen` bleibt 
 - Vor den Bereichen 2–5 je ein Bild über die ganze Breite, das stehen bleibt, während man darüber scrollt (wie Vorlage 1).
 - **Schwarz-weiß** per CSS (`filter: grayscale(1)`), damit sich die Farbwelten klar trennen. Keine eigene Schwarz-Weiß-Datei.
 - **KI-Zeichen** am Rand des Bildes: kleiner Kreis mit den Buchstaben „AI“, unaufdringlich, aber auffindbar. Für Vorlesehilfen: „KI-generiertes Bild“.
-- Höhe: **Handy ca. 60 %** der Fensterhöhe, PC ca. 70–100 % (ausprobieren). Die Bilder sind sehr breit (Original 3168 × 1344, etwa 2,4 : 1); auf dem Handy ist nur ein Ausschnitt sichtbar. Er richtet sich nach einem **Mittelpunkt je Bild** (`object-position` bzw. `background-position`).
+- Höhe: **Handy und Tablet ca. 60 %** der Fensterhöhe, **ab ca. 900 px Breite 80 %** (entschieden am 08.12.). Die Bilder sind sehr breit (Original 3168 × 1344, etwa 2,4 : 1); auf dem Handy ist nur ein Ausschnitt sichtbar. Er richtet sich nach einem **Mittelpunkt je Bild** (`object-position` bzw. `background-position`).
 - Technik: `background-attachment: fixed` funktioniert auf iPhones nicht. Einen Weg wählen, der dort auch geht (z. B. Behälter mit `clip-path: inset(0)` und darin ein Element mit `position: fixed`, oder `position: sticky`). Bei „Bewegung reduzieren“ (`prefers-reduced-motion`) steht das Bild einfach im Fluss.
 - Das Bild ist dasselbe, aus dem die Bildkacheln des folgenden Bereichs ihre Ausschnitte nehmen.
 - Gestaltung kann nach dem ersten Eindruck noch geändert werden (Projektinhaber, 04.12.).
@@ -261,7 +266,7 @@ Danach `STATUS.md` aktualisieren und einen lokalen Commit vorschlagen.
 
 ## 15. Offen
 
-- Höhe der feststehenden Bilder am PC; ob die Technik auf echten Handys überzeugt.
+- Ob die feststehenden Bilder auf echten Handys überzeugen (erst nach dem Online-Gehen prüfbar).
 - Anzeige mehrerer Wochenenden (`vorschau_wochenenden` 3) – das Layout zeigt bisher eines.
 - Ob die Recherche das Feld `draussen` weiter füllt.
 - Wo die gewählte Palettendatei (`COLOR_PALETTES_WADA_EXTENDED.md`, Abschnitt 10) technisch eingestellt wird (z. B. `steuerung.json`), Format von `daten/gestaltung.js` und der Checklisten.

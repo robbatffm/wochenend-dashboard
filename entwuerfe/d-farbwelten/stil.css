@@ -40,7 +40,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 .knoepfe { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
 .tagesfilter .knoepfe { padding-top: .5rem; padding-bottom: .5rem; }
 .tagesfilter button { flex: 1; max-width: 8rem; }
-.knoepfe button { min-height: 2.75rem; padding: .4rem .9rem; border: 2px solid var(--schrift); background: transparent; color: var(--schrift); font: inherit; font-size: .9rem; font-weight: 700; cursor: pointer; }
+.knoepfe button { min-height: 2.75rem; padding: calc(.4rem + 2px) .9rem calc(.4rem - 2px); border: 2px solid var(--schrift); background: transparent; color: var(--schrift); font: inherit; font-size: .9rem; font-weight: 700; cursor: pointer; }
 .knoepfe button[aria-pressed="true"] { background: var(--schrift); color: var(--flaeche); }
 .bereich-kopf .knoepfe { align-items: center; margin-top: 1rem; }
 /* Dreieck: Spitze unten = aufklappen, Spitze oben = zuklappen */
@@ -72,7 +72,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 .ort { font-size: .9rem; font-weight: 700; }
 .text { font-size: .9rem; max-width: 28rem; }
 .meta { display: flex; flex-direction: column; align-items: center; gap: .25rem; max-width: 100%; }
-.mehr { display: inline-flex; align-items: center; min-height: 2.75rem; padding: .4rem 1.25rem; border: 2px solid currentColor; color: inherit; font-size: .9rem; font-weight: 700; text-decoration: none; }
+.mehr { display: inline-flex; align-items: center; min-height: 2.75rem; padding: calc(.4rem + 2px) 1.25rem calc(.4rem - 2px); border: 2px solid currentColor; color: inherit; font-size: .9rem; font-weight: 700; text-decoration: none; }
 a.mehr:hover { background: var(--schrift); color: var(--flaeche); }
 .quellen { font-size: .75rem; }
 .quellen a { display: inline-block; padding: .35rem 0; color: inherit; }
@@ -82,7 +82,7 @@ a.mehr:hover { background: var(--schrift); color: var(--flaeche); }
 
 @media (min-width: 600px) {
   .mitte { padding-left: 1rem; padding-right: 1rem; }
-  .raster { --spalten: 2; grid-auto-rows: minmax(calc(100cqw / var(--spalten) * 1.6), auto); }
+  .raster { --spalten: 2; --format: 1.6; grid-auto-rows: minmax(calc(100cqw / var(--spalten) * var(--format)), auto); }
   .bildkachel { aspect-ratio: auto; }
 }
 @media (min-width: 900px) { .raster { --spalten: 3; } }
@@ -93,11 +93,25 @@ a.mehr:hover { background: var(--schrift); color: var(--flaeche); }
 .raster.tipps { --reihe: 1; display: flex; flex-wrap: wrap; justify-content: center; width: calc(100% * var(--reihe) / var(--spalten)); margin: 0 auto; }
 .raster.tipps > .kachel { flex: 0 0 calc(100% / var(--reihe)); }
 @media (min-width: 600px) {
-  .raster.tipps > .kachel { min-height: calc(100cqw / var(--spalten) * 1.6); }
+  .raster.tipps > .kachel { min-height: calc(100cqw / var(--spalten) * var(--format)); }
   .raster.tipps[data-anzahl="2"], .raster.tipps[data-anzahl="3"], .raster.tipps[data-anzahl="4"] { --reihe: 2; }
 }
 @media (min-width: 900px) { .raster.tipps[data-anzahl="3"] { --reihe: 3; } }
 @media (min-width: 1150px) { .raster.tipps[data-anzahl="4"] { --reihe: 4; } }
+
+/* Tablet (2 Spalten): Kacheln weniger hochkant, damit nicht so viel Luft bleibt */
+@media (min-width: 600px) and (max-width: 899.98px) { .raster { --format: 1.2; } }
+
+/* Weniger Kacheln als eine Reihe: mittig, in gleicher Breite. Ab voller Reihe linksbuendig. */
+@media (min-width: 600px) {
+  .raster:not(.tipps)[data-anzahl="1"] { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: calc(100% / var(--spalten)); justify-content: center; }
+}
+@media (min-width: 900px) {
+  .raster:not(.tipps)[data-anzahl="2"] { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: calc(100% / var(--spalten)); justify-content: center; }
+}
+@media (min-width: 1150px) {
+  .raster:not(.tipps)[data-anzahl="3"] { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: calc(100% / var(--spalten)); justify-content: center; }
+}
 
 /* Ausstellungen als Liste */
 .zeile { display: grid; gap: .5rem 1.5rem; padding: 1.25rem; }

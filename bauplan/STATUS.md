@@ -2,471 +2,91 @@
 
 Stand: 08.12.2026
 
-## Zuletzt am 08.12.: Icon „ffm / WE“
-
-- Vier Farbvarianten nach Vorgabe des Projektinhabers gezeigt. **Gewählt: Variante 3** (`#FF408C` Hintergrund, `#111314` Schrift): edler als Variante 4 (Neongelb/Blau, „zu sportlich“ für Kultur); 1 und 2 gefielen auch, hatten aber zu wenig Kontrast.
-- Erzeugt mit `entwuerfe/d-farbwelten/icons_erzeugen.py` nach `icons/` (6 Bilddateien und `manifest.webmanifest`), in Entwurf D eingebunden. Einzelheiten in `LAYOUT.md` Abschnitt 11.
-- **Von Claude festgelegt, nicht ausdrücklich bestätigt:** Name unter dem Icon „ffm WE“; Web-App öffnet ohne Browserleisten (`display: standalone`); im Browser-Reiter ist der Schriftblock größer (82 statt 70 % der Breite) und die Ecken leicht rund; Android-Zuschnittfassung mit 52 %; keine Farbe der Statusleiste festgelegt (die Seitenfarben wechseln wöchentlich).
-- Geprüft im Vorschau-Browser: alle Icon-Dateien und das Manifest werden geladen; Kreis-Zuschnitt auf einem Kontrollbild nachgestellt. **Nicht geprüft:** echtes Handy und Installation als App; das geht erst, wenn die Seite online ist (GitHub Pages, Schritt 6). Beim Doppelklick (`file://`) kann der Browser das Manifest nicht laden; das Reiter-Icon ist davon unabhängig (so nicht eigens geprüft).
-- Offline funktioniert die Seite dadurch nicht (kein Service Worker).
-- Sicherungen lokal: `_backup/2026-12-08_vor_icons/`.
-
-## 08.12.: Farbpalette entschieden
-
-- **Entscheidung des Projektinhabers: Für das Layout des Dashboards gilt `bauplan/COLOR_PALETTES_WADA_EXTENDED.md`** (40 Farbwelten mit je 6 Farben; Signalfarbe 6 = Bereichshintergrund, Farben 1–5 = Kacheln). Damit sind Schrift (Adventor, 04.12.) und Palette entschieden.
-- Eingetragen in `LAYOUT.md` (Abschnitte 10, 12, 14, 15), in dieser Datei und in der Entwurfs-Übersicht `entwuerfe/index.html`. Die beiden anderen Palettendateien bleiben im Repo und in Entwurf D zum Vergleich umschaltbar; `wada` war dort schon Standard, am Programm wurde nichts geändert. `steuerung.json` unverändert: wo die Wahl technisch eingestellt wird, ist noch offen.
-- Sicherungen lokal: `_backup/2026-12-08_vor_palettenwahl/`.
-
-## 06.12.: Ausschnitte mit angeschnittenen Köpfen – alle 209 Bilder durchgesehen
-
-- Probe (Abschnitt darunter) vom Projektinhaber freigegeben: „passen alle so“. Ein angeschnittenes Gesicht ist in Ordnung, solange ein Teil davon zu sehen ist (z. B. der singende Mund); störend ist ein Schnitt am Hals.
-- Danach alle übrigen 199 Bilder auf 100 Arbeitsblättern durchgesehen (Sichtprüfung durch Claude, kein Programm zur Gesichtserkennung). **Ergebnis zusammen mit der Probe: 527 Bildstellen in 172 Bildern verschoben** (Musik 53, Bühne 47, Feste 23, Ausstellung 49 Bilder; bei Ausstellungen auch Köpfe von Statuen). Meist einige Prozentpunkte nach oben. 35 Verschiebungen über 12 Punkte wurden ein zweites Mal angesehen, 8 davon nachgebessert.
-- Kein Fall blieb so unsicher, dass er dem Projektinhaber vorgelegt werden musste; deshalb keine Entscheidungsseite. Bewusst anders als nur „ein wenig verschoben“: Buehne_Comedy-Kabarett_04 Ausschnitt 1 zeigt jetzt den lachenden Zuschauer statt des Comedian-Oberkörpers (dessen Gesicht zeigt schon Ausschnitt 4).
-- Eingetragen in `Bilder-webp/bilderliste.json`: nur `stellen` geändert und bei den 172 Bildern `von_hand: true` (ein späterer Lauf überschreibt sie nicht). Mittelpunkt und Helligkeit unverändert. Die übrigen 37 Bilder sind ebenfalls geprüft, aber unverändert und weiter `von_hand: false`.
-- Geprüft: Umwandlungsprogramm danach erneut aufgerufen, 209 übersprungen, Liste bytegleich; Prüfseite neu erzeugt (zeigt die neuen Werte); `entwuerfe/d-farbwelten/bilder.js` mit `bilder_erzeugen.py` neu erzeugt und gegen die Liste abgeglichen (0 Abweichungen); Entwurf D lädt im Vorschau-Browser ohne Fehler. Nicht im Entwurf jede Bildkachel angesehen.
-- Grenzen: Sichtprüfung auf verkleinerten Arbeitsblättern; bei kleinen Köpfen in Menschenmengen (Stadtfeste) wurde nicht jeder Rand-Anschnitt korrigiert. Die Hilfsprogramme für die Arbeitsblätter lagen nur im temporären Ordner.
-- Sicherungen lokal: `_backup/2026-12-06_vor_ausschnitt_korrektur/` (Bilderliste, `bilder.js`, `.gitignore`, `BILDER.md`, STATUS-Stände).
-
-## 06.12.: Ausschnitte mit angeschnittenen Köpfen – Probe an 10 Bildern
-
-- Auftrag des Projektinhabers: Bildstellen, bei denen ein Kopf oder Gesicht gerade so abgeschnitten ist, ein wenig verschieben; nur Körperteile im Ausschnitt sind in Ordnung. Einmalig von Claude per Sichtprüfung, **kein Gesichtserkennungsprogramm** (es kommen voraussichtlich keine weiteren Bilder hinzu). Unsichere Fälle entscheidet der Projektinhaber über eine eigene Seite.
-- Vorgehen: Arbeitsblätter je Bild (Hilfsprogramm nur lokal) zeigen jeden Ausschnitt in der größten (Handy, 2-fach, quadratisch) und kleinsten Fassung (2,8-fach, hochkant), dazu die Prüfseiten-Fassung. Ziel: der Kopf liegt auch in der kleinsten Fassung im Bild.
-- **Probe an den 10 gemeldeten Bildern: 35 Ausschnitte verschoben** (die 14 gemeldeten und 21 weitere), meist 3–12 Prozentpunkte nach oben. Vergleichsseite alt/neu: `werkzeuge/probe_ausschnitte.html` (nicht im Repo; `.gitignore` ergänzt, auch für die spätere Entscheidungsseite). **Die Bilderliste ist noch unverändert.**
-- Nicht verschoben (Einschätzung Claude): Köpfe, die nur in der breiten Handy-Fassung am Rand angeschnitten sind (z. B. Musik_Oper_08 Ausschnitt 2, Musik_Oper_13 Ausschnitt 8); bei dicht stehenden Personen bleibt ein Nachbar am Rand oft halb im Bild.
-- Sicherungen lokal: `_backup/2026-12-06_vor_ausschnitt_korrektur/`.
-
-## Zuletzt am 06.12.: Linienfarbe des Knopfes „nach oben“ über Bildern (Variante B)
-
-- Auftrag des Projektinhabers: Der Knopf gefiel mit wechselnden Bereichsfarben; **über den Schwarz-Weiß-Bildern ohne Füllfeld**, Linien weiß oder schwarz je nach Helligkeit des Bildes. Gewählt: **B**, die Helligkeit beim Umwandeln messen und in die Bilderliste schreiben.
-- `werkzeuge/bilder_umwandeln.py` erweitert: neues Feld `helligkeit` je Bild (Raster 48 × 20, Leuchtdichte, 36 Stufen), `helligkeit_version` 1 in `einstellungen`; Aufbau in `BILDER.md` Abschnitt 7. Lauf über alle **209 Bilder**: 0 Fehler, 98 s; Gegenprobe (zweiter Aufruf) übersprang alle 209. Es wurde nichts umgewandelt: Prüfsummen aller 209 WebP-Dateien vor und nach dem Lauf gleich, alle bisherigen Felder (Mittelpunkt, Bildstellen usw.) unverändert. Eine Stichprobe von 6 Feldern stimmt mit den echten Bildpunkten überein (Abweichung höchstens 0,013). `bilderliste.json` wuchs von 120 auf 345 kB.
-- Der Hilfsteil „Werte von Hand“ im Programm (liest `bilder.js`) wurde tolerant gemacht, weil `bilder.js` seit 05.12. aus der Liste erzeugt wird und diese Werte nicht mehr enthält; die Prüfseite zeigt sie daher nicht mehr.
-- Entwurf D: `bilder_erzeugen.py` schreibt die Helligkeit in `bilder.js` (jetzt 263 kB); der Knopf ist über Bildern **ohne Füllung** und wählt Weiß oder Schwarz nach der **mittleren Leuchtdichte unter dem Knopf** (gewichtet nach Überdeckung, mit 10 px Rand). Der erste Ansatz (hellstes/dunkelstes Feld) war bei gemischten Stellen zu streng und wurde ersetzt.
-- **Geprüft** in einem echten Edge-Lauf ohne Fenster gegen die echten Bildpunkte (60 Fälle: 4 Fenstergrößen von 375 bis 1920 px, 5 Wochen, Bühne, Feste, Ausstellungen; Musik entfällt, dort ist der Knopf noch nicht sichtbar): nie eine Füllung; mittlerer Kontrast der gewählten Farbe in allen 60 Fällen mindestens 3:1, in 58 mindestens 4,5:1; in 43 der 60 Fälle erreichen mindestens 90 % der Bildpunkte unter dem Knopf 3:1, in 8 Fällen aber unter 70 % und in einem unter 50 % (gemischt helle und dunkle Stellen, meist Feste und Ausstellungen); in 3 Fällen wäre die andere Farbe um mehr als 10 Prozentpunkte besser gewesen. **Eine feine Gegenfarbe als Rand (Schatten) würde diese Fälle entschärfen; nicht eingebaut, nur vorgeschlagen.**
-- Rechnerisch (Bilderliste, alle 209 Bilder, 5 Fenstergrößen): Die Wahl schwankt je Größe und Bild (am PC überwiegend Weiß, auf dem Handy öfter Schwarz).
-- Nicht geprüft: echtes Handy, Safari; Übergang halb über zwei Flächen (gewählt wird nach der Knopfmitte); die Prüfseite nach der Programmänderung.
-- Der Vorschau-Browser ist in dieser Sitzung verdeckt: dort laufen keine Animationsbilder, deshalb wurde mit Edge ohne Fenster geprüft. Testseite nur lokal in `_backup/2026-12-06_testseite_knopf.html`.
-- Sicherungen lokal: `_backup/2026-12-06_vor_helligkeit/`.
-
-## 06.12.: Knopf „nach oben“ in Entwurf D (Versuch mit wechselnden Farben)
-
-- Auftrag des Projektinhabers: Knopf unten rechts, der ganz nach oben bringt; Aussehen wie die Aufklapp-Knöpfe, darin zwei Winkel nach oben. **Variante A** gewählt: Er erscheint, sobald der Anfang von Musik (Titel mit Filtern) oben aus dem Fenster ist, und verschwindet beim Zurückscrollen wieder.
-- **Farbvariante 1, zum Ansehen:** Der Knopf trägt die Farben des Bereichs, über dem er schwebt (ein Bild gehört zum Bereich danach). Möglich bleibt Variante 2, feste Farben des Kopfbereichs; der Projektinhaber entscheidet nach dem Ansehen.
-- Klick: sanftes Hochscrollen (bei „Bewegung reduzieren“ sofort), Fokus auf die Zeitraum-Überschrift. Beschriftung „Nach oben“.
-- Geprüft im Vorschau-Browser: unsichtbar am Anfang und vor der Grenze, sichtbar danach; Farben je Bereich; Klick bringt auf Position 0; 1200 und 375 px ohne seitliches Scrollen. Nicht geprüft: echtes Handy, „Bewegung reduzieren“, Öffnen per `file://` nach diesem Umbau.
-- Noch nicht in `LAYOUT.md` übernommen, solange es ein Versuch ist.
-- Sicherungen lokal: `_backup/2026-12-06_vor_nach_oben/`.
-
-## Zuletzt am 05.12.: Entwurf D lost je Woche Farbwelten und Bilder
-
-- Auftrag des Projektinhabers: Bei Änderung der Wochenzahl sollen auch Bilder und Bildkacheln wechseln. Gewählt: **Variante B**, Auslosung wie im Betrieb (Abhakliste).
-- `woche=` ist jetzt eine **Wochennummer ab 1** (leer oder ungültig = 1), kein freier Startwert mehr. Dieselbe Zahl zeigt deshalb andere Farben als vorher; die Farbwelt-Nummern im Band bleiben gültig.
-- Abhakliste nachgestellt in `farben.js` (`abhakliste`), ohne gespeicherte Datei: 5 Farbwelten je Woche (Runde: `basis`/`wada` 8 Wochen, `wada108` 21 Wochen), je Ordner 1 Bild (Runde: Musik 56, Bühne 48, Feste 47, Ausstellung 58 Wochen). Nach dem Zurücksetzen kann etwas aus der Vorwoche wiederkommen.
-- Weihnachtsmarktbilder nur November bis Januar, nach dem Monat des gezeigten Testwochenendes (die Wochennummer verschiebt den Monat nicht).
-- Bilder kommen aus `Bilder-webp/`; Mittelpunkt und Bildstellen aus `bilderliste.json` (automatisch gemessen; die Werte von Hand für die 4 Beispielbilder gelten nicht mehr). `bilder.js` wird mit `bilder_erzeugen.py` erzeugt; nach Änderungen an der Liste neu aufrufen. Das gelbe Band nennt die gezogenen Bildnamen.
-- `webp_testkopien.py` und `test-webp/` werden nicht mehr gebraucht; nichts gelöscht.
-- Geprüft: Abhaklisten rechnerisch (keine Wiederholung innerhalb einer Runde), Wochen 1, 2, 3, 60 und ungültige Eingabe im Vorschau-Browser, Weihnachtsfilter mit nachgestelltem Juni-Datum (1 Fall), 375 px, defektes Bild; Wochen 2 und 5 per `file://` in Edge. Nicht jedes der 209 Bilder im Entwurf angesehen; die Qualität der automatischen Ausschnitte beurteilt der Projektinhaber.
-- **Offen:** auffällige Ausschnitte melden (Bildname aus dem Band), dann Eintrag in `bilderliste.json` mit `von_hand: true`. Das echte Auslosungsprogramm mit gespeicherten Checklisten und `daten/gestaltung.js` steht weiter aus.
-- Sicherungen lokal: `_backup/2026-12-05_vor_wochenauslosung/`.
-- Nachtrag auf Wunsch des Projektinhabers: oberste Zeile im Kopf heißt jetzt „Am Wochenende in Frankfurt“ (zuerst mit Auslassungspunkten, die der Projektinhaber wieder streichen ließ) (`LAYOUT.md` Abschnitt 3; der Titel im Browser-Reiter ist unverändert). Sicherung: `_backup/2026-12-05_vor_kopfzeile/`.
-
-## 05.12.: höchstens 4 Tipps
-
-- **Entscheidung des Projektinhabers:** 3–4 Tipps statt 3–5, weil bei 5 am PC eine einzelne Kachel auf eine neue Zeile rutschte. Geändert: `RECHERCHE.md` (Abschnitte 9 und 10), `DATENFORMAT.md`, `LAYOUT.md` (Abschnitte 3 und 6). `BRIEFING.md` bleibt unverändert und nennt noch 3–5.
-- Entwurf D: Tipps-Kacheln so breit wie in den anderen Bereichen, Reihe mittig. 4 Tipps: ab ca. 1150 px eine Reihe, darunter bis 600 px 2 × 2; 3 Tipps: ab ca. 900 px eine Reihe, am Tablet 2 + 1 mittig; Handy untereinander. Auch bei aktivem Tagesfilter mittig.
-- Die Testdaten haben weiter 5 Tipps (`daten/` nicht verändert). Der Entwurf zeigt 4. **Auswahlregel von Claude, nicht ausdrücklich bestätigt:** Es fällt eine doppelt vertretene Rubrik am am stärksten besetzten Tag weg, bei Gleichstand der spätere Eintrag. 11.–13.12.: oben fehlt „Das Deutschlandherz“; 4.–6.12.: „Die 12 Cellisten“. Beide stehen weiter in ihrer Rubrik.
-- Geprüft im Vorschau-Browser: beide Testwochen bei 375, 768, 1000, 1200 und 1600 px mit allen Tagesfiltern; der Fall mit 3 Tipps nur nachgestellt (eine Kachel ausgeblendet). Nicht per `file://` und nicht auf einem echten Handy geprüft. Entwürfe A–C unverändert.
-- Beim Start dieses Schritts waren die Commits bis `5c49aeb` auf GitHub (`main` gleich `origin/main`); die „Offen: Commit“-Angabe im Abschnitt darunter ist damit erledigt.
-- Sicherungen lokal: `_backup/2026-12-05_vor_tipps/`.
-
-## 05.12.: Bildumwandlung abgeschlossen – alle 209 Bilder in `Bilder-webp/`
-
-- **Voller Lauf** nach Durchsicht der Test-Prüfseite und Freigabe des Projektinhabers: 194 umgewandelt, 15 übersprungen (Testlauf), **0 Fehler**, 293 s. **Gesamtgröße 149,7 MB (156.929.626 Bytes)**, je Bild 249 bis 1.084 kB; alle 3168 × 1344. Die 2 JPG-Bilder (Buehne_Theater_16, Musik_Sonstige-Konzerte_04) ohne Auffälligkeiten.
-- Bildstellen: 208 Bilder mit 8, eines mit 7 (Musik_Oper_02: großes leeres Bühnenbild; 2 der 7 Ausschnitte zeigen überwiegend Wand). Keines unter 6. 10 Bilder mit `weihnachten: true`.
-- Gegenprobe: zweiter voller Aufruf überspringt alle 209 (2 s), Bilderliste bytegleich.
-- Prüfseite mit allen 209 Bildern erzeugt; Stichproben durch Claude (Oper_02, JPG-Bilder). Eine Durchsicht aller 209 durch den Projektinhaber steht frei; gewünschte Änderungen trägt Claude mit `von_hand: true` ein.
-- **Offen:** Commit (Vorschlag gemacht), Push nach Rückfrage (ca. 150 MB). Danach: Auslosungsprogramm und `daten/gestaltung.js`; Entwurf D auf `Bilder-webp/` umstellen (Vorschlag, nicht Teil dieser Aufgabe).
-
-## 05.12.: Bildumwandlung – Programm geschrieben, Testlauf mit 15 Bildern
-
-- Plan nach `BILDER.md` vom Projektinhaber freigegeben. Neues Programm **`werkzeuge/bilder_umwandeln.py`** (Umwandlung, Analyse, Bilderliste, Prüfseite); `.gitignore` um `werkzeuge/pruefseite_bilder.html` ergänzt.
-- **Testlauf `--test`** (4 Beispielbilder + je Ordner 1 weiteres = 15): keine Fehler, alle mit 8 Bildstellen, zusammen 10,6 MB (11.076.362 Bytes), 21 s. Die WebP-Datei von Musik_Klassische-Konzerte_01 ist bytegleich mit der gewählten Testkopie.
-- **Analyse angepasst:** Bei höchstens halber Überdeckung lagen Stellen oft dicht beieinander (zweimal Celli, zweimal Pianistin). Jetzt höchstens ein Viertel (Analyseversion 2). Der Neulauf rechnete nur die Stellen neu (2 s, keine neue Umwandlung).
-- **Abweichung von `BILDER.md`, mit dem Plan freigegeben:** Feld `analyse_version` statt eines eigenen Schalters (in `BILDER.md` Abschnitt 7 nachgetragen). Der Testlauf schreibt direkt nach `Bilder-webp/`; der volle Lauf überspringt diese 15.
-- Gegenprobe: zweiter Aufruf überspringt alle 15, Bilderliste bytegleich.
-- Prüfseite im Browser der App angesehen (Vorschau-Server, Port 8765, Adresse `/werkzeuge/pruefseite_bilder.html`): Ausschnitte zeigen Menschen, Instrumente, Buden, Vitrinen; einzelne Stellen auf hellen Projektionswänden (Buehne_Theater_01). Beurteilung durch Claude, Durchsicht des Projektinhabers steht aus.
-- Noch **nichts committet**. Sicherungen lokal: `_backup/2026-12-05_vor_bilder_umwandeln/`.
-- Test-Prüfseite vom Projektinhaber durchgesehen: „passt soweit“; voller Lauf freigegeben (Abschnitt darüber).
-
-## Zuletzt am 05.12.: Briefing für die Bildumwandlung geschrieben
-
-- Neue Datei **`bauplan/BILDER.md`**: Auftrag für eine eigene Sitzung. Ein Programm `werkzeuge/bilder_umwandeln.py` wandelt alle 209 Originale in WebP um (Originalgröße, Stufe 82, Verfahren 6, Farbprofil), analysiert jedes Bild (Mittelpunkt und 6–8 Bildstellen nach Detail und Kontrast) und schreibt `Bilder-webp/bilderliste.json`.
-- **Vom Projektinhaber bestätigt (05.12.):** Ordner `Bilder-webp/` mit derselben Struktur wie `Bilder-Original/`, kommt ins Repo; nur neue oder geänderte Bilder umwandeln; nichts automatisch löschen; vom Programm erzeugte Prüfseite (nicht im Repo), erst nach deren Durchsicht committen; die 4 Bilder mit Werten von Hand dienen als Vergleich.
-- Hinweis zur Größe: hochgerechnet ca. 150 MB im Repo. Ein späterer Lauf in der Cloud lädt das Repo zu Beginn herunter; das kostet Zeit, aber nach Kenntnisstand von Claude kein Kontingent, weil Claude die Bilder dabei nicht liest (in Schritt 7 zu prüfen).
-- Davor committet: offene Änderungen der Entwurfs-Sitzung zur WebP-Entscheidung (`c0f6548`).
-- Sicherungen lokal: `_backup/2026-12-05_vor_bilder_briefing/`.
-
-## 05.12.: Bildformat entschieden – WebP in Originalgröße, Stufe 82
-
-- **Entscheidung des Projektinhabers:** WebP in Originalgröße (3168 × 1344) mit Qualitätsstufe 82 „passt am besten“. Eingetragen in `LAYOUT.md` Abschnitt 13; ersetzt 2400 × 1018. Alle 209 Originale haben 3168 × 1344 (207 PNG, 2 JPG; nur Maße gelesen).
-- Auf Wunsch den Bildumschalter wieder entfernt (Knopf, Tasten B und 1–4, `ansicht=`, Größenzeile im Band). Palette und Woche bleiben.
-- Entwurf D zeigt jetzt die gewählte Fassung aus `test-webp/3168-q82/`; fehlt sie, das Original. `webp_testkopien.py` erzeugt nur noch diese Fassung. Nicht in Git.
-- Die übrigen Testkopien (`test-webp/` oberste Ebene = 2400, `3168-q90/`) liegen noch lokal, werden nicht mehr gebraucht und wurden nicht gelöscht.
-- Die zwei Abschnitte darunter beschreiben den Vergleich; der Umschalter darin besteht nicht mehr.
-- Geprüft im Vorschau-Browser: alle 4 Bilder und die Bildkacheln laden die WebP-Fassung; fehlt eine Kopie, erscheint das Original; fehlt beides, verschwinden Bild und Bildkacheln. Nach diesem Umbau nicht per `file://` geprüft.
-- Sicherungen lokal: `_backup/2026-12-05_vor_webp_entscheidung/`.
-
-## Zuletzt am 05.12.: WebP-Vergleich um Originalgröße erweitert
-
-- Sichtprüfung des Projektinhabers: WebP 2400 ist etwas unschärfer als das Original. Auftrag: zusätzlich die 4 Bilder in Originalgröße 3168 × 1344 mit Stufe 82 und 90.
-- Vier Ansichten in Entwurf D, Schaltreihenfolge seit 05.12. auf Wunsch: Original (ohne Zusatz), `ansicht=webp90`, `webp82`, `webp2400`. Knopf im gelben Band und Taste B schalten reihum, Tasten 1–4 direkt (Tasten 1–4 nicht verlangt, Zusatz von Claude). Neue Kopien in `test-webp/3168-q82/` und `test-webp/3168-q90/` (nicht in Git).
-- Gemessen, 4 Bilder zusammen: Original 32.067.294 Bytes; 2400/82: 1.531.250; 3168/82: 2.809.448; 3168/90: 4.408.988. Hochgerechnet auf 209 Bilder (grob, aus nur 4): etwa 80, 150 und 230 MB.
-- Geprüft: Vorschau-Browser (alle Ansichten laden die richtige Datei und Pixelgröße, gleicher Ausschnitt, Formular behält die Ansicht, 375 px) und per `file://` in Edge ohne Fenster. Schärfe nicht von Claude beurteilt.
-- Sicherungen lokal: `_backup/2026-12-05_vor_webp_varianten/`.
-- **Offen:** Wahl der Variante. Weicht sie von 2400 × 1018 ab, `LAYOUT.md` Abschnitt 13 ändern.
-
-## 05.12.: WebP-Vergleich in Entwurf D
-
-- Auftrag des Projektinhabers: Kopien der 4 Beispielbilder in WebP 2400 × 1018 als zweite Ansicht, umschaltbar im gelben Band, zur Sichtprüfung **vor** einer allgemeinen Umwandlung.
-- `entwuerfe/d-farbwelten/webp_testkopien.py` erzeugt die Kopien in `test-webp/` (Pillow, Qualität 82, Verfahren 6, LANCZOS); Originale nur gelesen. `test-webp/` steht in `.gitignore`, die Kopien sind **nicht committet** (weicht auf Wunsch von „keine Kopie“ in `LAYOUT.md` Abschnitt 14 ab). Auf einem anderen Rechner erst das Programm ausführen.
-- Gemessen: Originale zusammen 32.067.294 Bytes, Kopien 1.531.250 Bytes. Je Bild: Musik 346.972, Bühne 373.900, Feste 582.594, Ausstellung 227.784 Bytes.
-- Umschalten per Knopf im gelben Band oder Taste B, ohne Neuladen (Scrollstelle und aufgeklappte Bereiche bleiben); `ansicht=webp` in der Adresszeile. Das Band zeigt die tatsächlich geladene Pixelgröße. Taste B war nicht verlangt (Zusatz von Claude).
-- Geprüft: Vorschau-Browser (Wechsel, gleicher Ausschnitt, Formular behält die Ansicht, 375 px ohne seitliches Scrollen) und per `file://` in Edge ohne Fenster. Die Bildschärfe beurteilt der Projektinhaber.
-- Sicherungen lokal: `_backup/2026-12-05_vor_webp_ansicht/`.
-- **Offen:** Sichtprüfung; danach Qualität, Größe und ob eine Handy-Version nötig ist; dann das eigentliche Umwandlungsprogramm.
-
-## 04.12.: Dreieck-Knopf zum Auf- und Zuklappen (zum Ausprobieren)
-
-- Anlass (Projektinhaber): Beim zugeklappten Bereich ist nicht klar, dass man auf Filter oder Plus tippen soll; das Plus kann wie Schmuck wirken.
-- Eingebaut in Entwurf D: Knopf mit Dreieck links neben „Alle“; Spitze unten = aufklappen, Spitze oben = zuklappen. Verhält sich wie der Titel (Unterfilter springt beim Zuklappen auf „Alle“). Das Plus/Minus am Titel bleibt.
-- **Von Claude ergänzt, nicht ausdrücklich bestätigt:** derselbe Knopf auch bei den Bereichen ohne Filter (links neben dem Untertitel) und bei den Tipps (unter dem Titel).
-- Noch nicht in `LAYOUT.md` übernommen, solange es ein Versuch ist.
-- Geprüft im Vorschau-Browser: alle fünf Bereiche, Klick und Eingabetaste, 375 und 1200 px.
-- Sicherungen lokal: `_backup/2026-12-04_vor_dreieckknopf/`.
-
-## 04.12.: Auswahlfeld im gelben Band von Entwurf D
-
-- Auftrag des Projektinhabers: drei Knöpfe für die Palettendatei (`basis`, `wada`, `wada108`), Zahlenfeld „Woche“ und Knopf „Anzeigen“. Nur Testhilfe, nicht für die Live-Version.
-- Die Wahl steht danach in der Adresszeile; `daten`, `zustand`, `schrift` bleiben erhalten, `welten` wird entfernt. Leeres Feld = Startwert aus der Wochenend-Kennung. Das gelbe Band nutzt jetzt ebenfalls die gewählte Schrift.
-- Geprüft: Bedienung per Klick im Vorschau-Browser; per `file://` in Edge ohne Fenster (Formular ausgelöst); 375 px ohne seitliches Scrollen.
-- Sicherungen lokal: `_backup/2026-12-04_vor_testauswahl/`.
-
-## 04.12.: drei Schrift-Kandidaten in Entwurf D
-
-- **Entscheidung des Projektinhabers (04.12.): Schrift ist TeX Gyre Adventor.** Im Entwurf ist sie Standard; die anderen Kandidaten bleiben dort vorerst umschaltbar. Die Palettendatei ist noch offen. (Entschieden am 08.12.: WADA Extended.)
-
-- Mit Zustimmung: 31 Seitenabrufe zu Lizenzen, Schnitten und Größen (Helfer `web-fetch`; GUST, CTAN und Spiegelserver, GitHub), danach Download von 7 Dateien (zusammen 582.584 Bytes; Größen wie angekündigt).
-- Abgelegt in `entwuerfe/d-farbwelten/schrift/` mit Lizenzdateien und `HERKUNFT.md`; Schriftdateien unverändert. TeX Gyre Adventor 2.609 (GUST Font License, nur Normal und Fett aus dem Paket), Jost (OFL 1.1, variable Datei von Google Fonts), Outfit (OFL 1.1; Projekt seit 02/2025 archiviert). Die Lizenzdateien wurden gelesen; kein geschützter Schriftname (Reserved Font Name) bei den OFL-Schriften.
-- Umschalter `schrift=adventor` (Standard), `jost`, `outfit`, `geraet` (installierte Century Gothic, nur zum Vergleich); Regeln in `schriften.css`.
-- **Geprüft:** alle 110 verschiedenen Zeichen aus beiden Testdateien und die Sonderzeichen in Normal und Fett vorhanden (alle drei, Vorschau-Browser); 375, 768, 1200 px ohne seitliches Scrollen und ohne übergelaufene Texte; per `file://` in Edge ohne Fenster sichtbar verschiedene Schriften.
-- **Beobachtungen (Sichtung durch Claude):** Adventor kommt Century Gothic am nächsten; bei kleiner Schrift unter Windows etwas ungleiche Buchstabenabstände, Knopftext sitzt leicht hoch. Jost wirkt kräftiger. Outfit läuft am schmalsten. Dateigrößen: Adventor 355 kB (2 Dateien), Jost 135 kB, Outfit 57 kB.
-- **Noch offen:** Wahl der Palettendatei (erledigt am 08.12.: WADA Extended); Feinschliff bei Adventor (Knopftext sitzt leicht hoch).
-- Sicherungen lokal: `_backup/2026-12-04_vor_schriften/`.
-
-## 04.12.: Entwurf D „Farbwelten“ gebaut (ohne Schriftauswahl)
-
-- Plan freigegeben vom Projektinhaber; Schritte 1–4 umgesetzt in `entwuerfe/d-farbwelten/`. Link und Erklärung der Testschalter in `entwuerfe/index.html`.
-- Dateien: `index.html`, `stil.css`, `app.js` (Anzeige, Filter), `farben.js` (Zufall, Auslosung, Kontrast), `bilder.js` (4 Beispielbilder mit Mittelpunkt und je 8 Bildstellen, von Hand), `paletten.js` (erzeugt mit `paletten_erzeugen.py` aus den drei Palettendateien).
-- Testschalter: `palette=basis|wada|wada108` (Standard `wada`), `woche=`, `welten=`, `daten=11|04`, `zustand=`, dazu `bilder=kaputt`. `schrift=` fehlt noch.
-- Schrift vorläufig: die auf dem Rechner installierte Century Gothic (nicht mitgeliefert), sonst Ersatz des Geräts.
-- **Mit dem Plan freigegeben (in `LAYOUT.md` nicht geregelt):** Jeder Bereich mit Bildkacheln hat mindestens eine, sobald es eine Veranstaltung gibt. Sonst eine je 4 Veranstaltungen, zufällig im Viererblock.
-- **Von Claude festgelegt, nicht ausdrücklich bestätigt:** neutrale Schrift `#050505` / `#FFFFFF` (weichere Töne verfehlen bei mittelhellen Flächen 4,5 : 1); große Schrift (Überschriften, Datum, Titel) darf farbig bleiben ab 3 : 1; Titel in Großbuchstaben wie Vorlage 2; Seitenende in den Farben des letzten Bereichs; auch „Tipps“ lässt sich zuklappen; Testband oben nennt Palette, Startwert und Farbwelten.
-- **Geprüft** (Vorschau-Browser): Breiten 375, 768, 1200 px ohne seitliches Scrollen; Raster 1 / 2 / 4 Spalten; für das Wochenende 11.–13.12. Zahlen und Trefferzahlen für alle Tages- und Unterfilter gegen die Daten (keine Abweichung); keine zwei Bildkacheln nacheinander; keine gleichen Nachbarfarben bei „Alle“; Zuklappen setzt den Unterfilter zurück; Zustände per Adresszeile; defektes Bild entfernt Trennbild und Bildkacheln; Kontrast aller Flächen aller drei Paletten rechnerisch mindestens AA. Per `file://` in Edge ohne Fenster: Inhalte und Bildkacheln werden erzeugt (Aussehen dort nicht angesehen).
-- **Neutrale Ausnahme bei normaler Schrift** (rechnerisch, alle Farben als Fläche): `basis` 161 von 240, `wada` 103 von 240, `wada108` 266 von 432. Die Konsole listet die in der Auslosung verwendeten Fälle.
-- **Nicht geprüft:** echtes Handy, iPhone/Safari (feststehende Bilder), andere Breiten dazwischen von Hand, Vorlesehilfe, vollständige Tastaturbedienung (nur Tagesfilter), „Bewegung reduzieren“.
-- **Beobachtungen zum Entscheiden:** „Sonstige Veranstaltungen“ mit nur einem Eintrag steht am PC links mit viel freier Fläche; bei `wada108` (3 Kachelfarben) liegen am PC öfter gleiche Farben übereinander; bei 2 Spalten haben die Kacheln viel Luft; einzelne Ausschnitte zeigen wenig (Bühnenbild).
-- Sicherungen lokal: `_backup/STATUS_vor_entwurf_d.md`, `_backup/entwuerfe_index_vor_entwurf_d.html`.
-
-## 04.12.: Layoutkonzept besprochen, Layout-Briefing geschrieben
-
-- Grundlage: Layout-Konzept des Projektinhabers (Word, v01, gespeichert 04.12. 12:09, bleibt lokal). Alle Entscheidungen dazu stehen in **`bauplan/LAYOUT.md`**; sie ergänzt Briefing Abschnitt 9 und geht bei Abweichungen vor.
-- Wix-Vorlagen 1875 und 2334 („Info“) im Browser der App angesehen (PC- und Handy-Ansicht, Cookies abgelehnt); Beschreibung in `LAYOUT.md` Abschnitt 2.
-- **Kernpunkte (alle vom Projektinhaber bestätigt):** fünf Bereiche (Kopf mit Tipps, Musik, Bühne, Sonstige Veranstaltungen, Gerade laufen) mit je eigener, wöchentlich ausgeloster Farbwelt; Signalfarbe als Bereichshintergrund; davor je ein feststehendes Schwarz-Weiß-Bild mit KI-Zeichen; Veranstaltungen als gleich große Kacheln ohne Fugen (Handy 1 Spalte, sonst hochkant); ca. 20 % Bildkacheln mit Ausschnitten in Originalfarbe, jeweils an die Veranstaltung davor gebunden; Unterfilter nur bei Musik und Bühne; Ausstellungen als Liste; Rubrik als kleine Zeile; Quelle bei jeder Veranstaltung; kein „draußen“.
-- **Weitere Entscheidungen:** Schriftfarbe automatisch nach Kontrast, notfalls fast Schwarz/Weiß; Layout-Entscheidungen gehen den Anweisungen der Palettendateien vor; freie, Century-Gothic-ähnliche Schrift im Repo (2–3 Kandidaten zum Vergleich); Bilder als WebP 2400 × 1018 in einer Größe; Bildstellen werden einmal beim Umwandeln gemessen und in einer Bilderliste gespeichert; Weihnachtsmarktbilder nur November bis Januar; Auslosung durch ein kleines Programm, Ergebnis in `daten/gestaltung.js`.
-- **Palettendateien freigegeben:** Alle drei (`COLOR_PALETTES.md`, `COLOR_PALETTES_WADA_EXTENDED.md`, `COLOR_PALETTES_WADA_ORIGINAL_108.md`) kommen ins Repo (Entscheidung des Projektinhabers). Eintrag in `.git/info/exclude` auskommentiert (Sicherung `_backup/exclude_vor_paletten_freigabe`).
-- Sicherung der vorherigen STATUS-Datei: `_backup/STATUS_vor_layoutbriefing.md`.
-
-## 04.12.: Word-Dateien bleiben lokal
-
-- **Entscheidung des Projektinhabers:** Word-Dateien kommen nicht ins Repo. Das gilt auch für das Layout-Konzept.
-- Eingetragen in `.gitignore` (`*.doc`, `*.docx`, dazu Sperr- und Zwischendateien `~$*`, `~WRL*.tmp`). Am 04.12. war keine solche Datei im Repo oder in dessen Geschichte.
-- Folge: Word-Dateien sind nicht über GitHub gesichert.
-
-## 04.12.: Bilder – WebP entschieden, Umwandlungsprogramm vorgemerkt
-
-- **Entscheidung des Projektinhabers:** Für das Web wird das Format **WebP** verwendet.
-- **Aufgabe (noch nicht begonnen):** ein kleines Programm schreiben, das die Ordner mit den Originalbildern in `Bilder-Original/` spiegelt und die Bilder dabei in WebP umwandelt.
-- **Genaue Formate und Größen werden besprochen, wenn das Layout geklärt ist.** Erst danach den ganzen Bestand umwandeln. (Seit 04.12.: 2400 × 1018 in einer Größe, Bilderliste mit Bildstellen; siehe `LAYOUT.md` Abschnitt 13.)
-- **Entscheidung des Projektinhabers:** zuerst ein fester Bildervorrat; später soll ein wöchentlicher Lauf über den MCP-Konnektor von Magnific neue Bilder liefern. Der Konnektor ist vorher auszuprobieren.
-- Technik (lokal geprüft am 04.12.): Python 3.14.3 mit Pillow 12.1.1 und WebP-Unterstützung vorhanden; Cloud ungeprüft.
-- **Noch nicht beschlossen (aus der Besprechung):** Zielordner `Bilder-webp/` (kommt auf GitHub, erst nach Sichtprüfung committen); nur neue oder geänderte Bilder umwandeln; nichts automatisch löschen; Bilderliste miterzeugen, weil das Dashboard keine Ordner auslesen kann.
-- **Layout-Idee des Projektinhabers (am 04.12. besprochen, umgesetzt als feststehende Bilder und Bildkacheln in `LAYOUT.md`):** ein Header-Bild über die ganze Breite und an anderen Stellen Ausschnitte daraus. Einschätzung von Claude: machbar; Positionen besser in Prozent, je Bild eigene Ausschnittpunkte oder fester Bildaufbau; für starke Vergrößerungen eventuell die volle Originalbreite nötig.
-
-## Zuletzt am 04.12.: Nachlauf für das Wochenende 4.–6.12. (Frage nach einem Zeitfenster)
-
-- Auftrag des Projektinhabers: Recherche rund 20 Stunden nach dem Lauf vom 3.12. wiederholen und Unterschiede zeigen. Anlass: Überlegung, den Wochenlauf schon in der Nacht zum Mittwoch zu starten.
-- Neue Datei `daten/wochenende_2026-12-04_nachlauf.js` (71 Einträge mit `hr`-Nachtrag, 5 Tipps, Format geprüft, keine Quellenfehler). Der Stand vom 3.12. ist unverändert.
-- Anzahl (3.12. → 4.12.): Klassik 4 → 4, Oper 2 → 2, Sonstige Konzerte 1 → 3, Theater 10 → 9, Kabarett und Comedy 8 → 7, Bühne Sonstiges 4 → 4, Feste 1 → 1, Ausstellungen 41 → 41.
-- Unterschiede: neu am So 6.12. „Drei Haselnüsse für Aschenbrödel“ (15:00, 18:30) und „German Gents“ (15:00), beide Alte Oper. Jetzt ausverkauft: „Andere Leute“ (Fr), „Christian Ehring“ (Sa).
-- **Befund Alte Oper: kein 72-Stunden-Fenster, sondern eine Liste mit nur etwa den nächsten 10 Terminen.** An beiden Tagen genau 10; die 3 Termine vom Donnerstag fielen weg, 3 Sonntagstermine rückten nach. Frühere Messpunkte (letzter Tag der Liste): Fr 27.11. → 3.12.; Mo 30.11. → 5.12.; Do 3.12. → So 6.12. 12:00; Fr 4.12. → So 6.12. 18:30. Blättern und Filtern sperrt die robots.txt.
-- Folgerung für einen Lauf in der Nacht zum Mittwoch (**Einschätzung, nicht erprobt**): Die Alte-Oper-Liste würde das Wochenende vor allem im Advent wahrscheinlich nur teilweise oder gar nicht erreichen; damit fehlt auch der Abgleich für `proarte` und `museumsgesellschaft`. Die meisten anderen Quellen zeigen Monate oder Spielzeiten. Komödie-Detailseite: am 3.12. Termine bis 9.12., am 4.12. bis 10.12. (nur zwei Messpunkte). Ausverkauft-Stände ändern sich kurzfristig.
-- **Vorschlag von Claude, nicht beschlossen:** Hauptlauf Mittwoch, dazu am Freitag ein kurzes Update (Alte Oper und Ausverkauft-Stände).
-- **`hr` nachgeholt:** Zuerst ausgelassen, weil Programmversion 2.1.334 nicht freigegeben war. Nur-Lese-Prüfung der Programmdatei: `Claude-User` vorhanden (2 Fundstellen), `ClaudeBot` in keiner Schreibweise; keine Messung im Netz. Der Projektinhaber hat am 04.12. freigegeben; `RECHERCHE.md` (Tabelle) und `QUELLEN.md` (hr-Bedingung 1) ergänzt. Danach `robots.txt` und Monatsliste (`offset=79814`) abgerufen; „Winterträume“ unverändert.
-- Zur Kennung: Laut Programmcode lautet sie `Claude-User (claude-code/<Version>; +https://support.anthropic.com/)`; die Version setzt das Programm selbst. Die `robots.txt` des `hr` (Stand dort 19.05.2026) nennt nur Namen ohne Versionsnummern: `claudebot` ist gesperrt, `Claude-User` hat keinen eigenen Eintrag. Die Versionsliste ist eine eigene Vorsichtsregel des Projekts.
-- **Regel geändert (Entscheidung des Projektinhabers, 04.12.):** Statt der Versionsliste wird vor jedem `hr`-Lauf das Programm geprüft (`Claude-User` vorhanden, `claudebot` nicht); Version und Ergebnis kommen ins Protokoll (`RECHERCHE.md` Abschnitt 4, `QUELLEN.md` hr-Bedingung 1). Befehle am 04.12. ausgeführt: bestanden (2 / 0). Gegenprobe: Eine nicht vorhandene Datei ergibt ebenfalls 0, deshalb muss die erste Zahl mindestens 1 sein. Die Cloud bleibt für `hr` gesperrt, bis Schritt 7 sie prüft.
-- Zusammen 28 Seitenabrufe, 2 Suchen, keine Ablehnung, 1 Seite mit 404; 3 Detailseiten. `daten/feste_termine.json` unverändert.
-- Sicherungen der vorherigen Dateien lokal: `_backup/` mit Zusätzen `_vor_nachlauf_protokoll`, `_vor_hr_2.1.334` und `_vor_hr_regel`.
-
-## 03.12.: dritter Testlauf für das Wochenende 11.–13.12.
-
-- Auftrag des Projektinhabers: Ergebnisse für den 11.–13.12. zeigen, sonst recherchieren. Vorhanden war nur der Klassik-Test vom 29.11.; die Entwürfe zeigen unter diesem Datum die verschobenen Daten vom 27.–29.11.
-- Neue Datei `daten/wochenende_2026-12-11.js` (72 Einträge, 5 Tipps). Die anderen Datendateien sind unverändert.
-- Anzahl: Klassik 5, Oper 3, Sonstige Konzerte 5, Theater 10, Kabarett und Comedy 5, Bühne Sonstiges 2, Feste 1, Ausstellungen 41. Kein „Auszug“, keine Quellenfehler.
-- Nur 2 neue Seitenabrufe (Detailseiten), keine Suchen. Alles Übrige aus den am selben Tag für den 4.–6.12. gelesenen Seiten.
-- Gegenüber dem Klassik-Test: Klassik 4 → 5 (neu: Konzert in der Volksbühne), Oper 2 → 3 („Die Nacht vor Weihnachten“ jetzt mit Restkarten).
-- **Einschränkungen:** Lauf 8 Tage vor dem Wochenende; Alte-Oper-Liste nur bis 6.12.; Komödie nur als Laufzeit; Angaben nicht am Original geprüft.
-- Der terminierte Nachtest des Abgleichs mit der Alten Oper (ca. 9.–11.12.) steht weiter aus.
-
-## 03.12.: zweiter Testlauf für das Wochenende 4.–6.12.
-
-- Auftrag des Projektinhabers: Testdaten eines weiteren Wochenendes, zum Beispiel für Layoutentwürfe.
-- Neue Datei `daten/wochenende_2026-12-04.js` (gleiches Format, 71 Einträge, 5 Tipps). `daten/wochenende.js` (27.–29.11.) ist unverändert; Protokollzeile in `daten/protokoll.md`; `daten/feste_termine.json` unverändert.
-- Anzahl: Klassik 4, Oper 2, Sonstige Konzerte 1, Theater 10, Kabarett und Comedy 8, Bühne Sonstiges 4, Feste 1, Ausstellungen 41. Kein „Auszug“, keine Quellenfehler.
-- Verbrauch an Abrufen: 28 Seitenabrufe (über den Helfer `web-fetch`, Programmversion 2.1.330), 2 Suchen, keine Ablehnung, 1 Seite mit 404; 3 Detailseiten.
-- Erstmals in einem ganzen Lauf angewendet: Abgleich mit der Alten Oper (1 Zusammenführung), die neuen Klassikquellen, English Theatre, Museen als Ergänzung.
-- **Befunde (Regeln nicht geändert):**
-  - Die Alte-Oper-Liste reichte am Do 3.12. nur bis So 6.12., 12:00; das Wochenende galt als nicht abgedeckt. Spätere Sonntagstermine dort können fehlen.
-  - „Sonstige Konzerte“ nur 1 Eintrag; beide Jazzkeller-Termine waren ausverkauft.
-  - Die Liste von `neuestheater` nannte keine Gattung; zwei Einträge wurden nach Vorwissen als `kabarett` eingeordnet. Dafür gibt es keine ausdrückliche Regel.
-  - Komödie: „Kalter weißer Mann“ weggelassen (Laufzeit ohne Jahr, Detailseite 404).
-  - Die Ticketseite des English Theatre (ca. 45.500 Zeichen) kam laut Helfer vollständig.
-- Nicht geprüft: Angaben am Original (keine Stichproben); Darstellung in den Entwürfen. Die Entwürfe laden weiterhin nur `daten/wochenende.js`; für die neuen Daten wäre eine Umstellung in `entwuerfe/` nötig (`testdaten.js` verschiebt Daten um 14 Tage).
-- Sicherung der vorherigen Dateien lokal: `_backup/` mit Zusatz `_vor_testlauf_1204`.
-
-## 01.12.: Originalbilder umbenannt und von Git ausgeschlossen
-
-- 209 Bilder in `Bilder-Original/` (207 PNG, 2 JPG, ca. 1,6 GB) umbenannt nach Ordner_Unterordner_Nummer, z. B. `Buehne_Theater_01.png`; Nummern je Ordner ab 01. Geprüft: Anzahl, Namensschema, lückenlose Nummern, unveränderte Inhalte (Prüfsummen). Die Bilder wurden nicht angesehen.
-- Sicherung mit alten Namen und Zuordnungsliste `umbenennung.csv` nur lokal: `_backup/2026-12-01_172330_vor_bilder_umbenennen/`.
-- **Entscheidung des Projektinhabers:** `Bilder-Original/` bleibt lokal (in `.gitignore`). Für das Web werden später verkleinerte Kopien in einem eigenen Ordner erstellt, der auf GitHub kommt. Format seit 04.12.: WebP (oben); Ordnername und Bildgrößen sind noch offen.
-- Die Originale sind damit nicht über GitHub gesichert.
-
-## Zuletzt am 01.12.: English Theatre aufgenommen
-
-- Neue Quelle `englishtheatre` (`QUELLEN.md`, Regeln in `RECHERCHE.md` Abschnitte 3, 4 und 7). **Die Regel ist noch in keinem Lauf erprobt.**
-- Prüfung: 9 von höchstens 10 Abrufen, 1 von 2 Suchen, keine Ablehnung. Termine als Tabelle lesbar. Impressum verlangt Zustimmung für Texte, Textteile und Bildmaterial; Termindaten nennt es nicht.
-- **Entscheidung des Projektinhabers:** aufnehmen, nur Fakten, eigene Worte. **Keine Bilder** ohne vorherige Zustimmung des Theaters.
-- Testdaten: „Kinky Boots“ in `buehne_sonstiges` (Musical) nur als Laufzeit bis 21.03.2027. Einzelne Vorstellungen am 27.–29.11. sind nicht belegt (Terminliste begann am 1.12.). Damit 67 Einträge.
-- Die Layoutarbeit unten ist davon nicht berührt; die Zahlen zum Tagesfilter vom 30.11. gelten für den Stand mit 66 Einträgen.
-
-## 01.12.: Bildregeln von vier Häusern geprüft
-
-- Klarstellung des Projektinhabers zu den Bildern: einzelne Veranstalterbilder **beim jeweiligen Termin** im Inhaltsblock (nicht als Schmuck des Layouts), möglichst 1–2 Quellen je Block (Musik, Theater, Feste, Ausstellungen).
-- 16 von höchstens 18 Abrufen, keine Suchen. **Alte Oper und Volksbühne: nur mit Zustimmung** (Pressebilder nur für journalistische Berichterstattung). **Bürgerstiftung und Komödie: keine Regel gefunden** (das ist keine Erlaubnis). Einzelheiten in `QUELLEN.md`.
-- Bei keiner Quelle ist eine Erlaubnis zur Bildnutzung dokumentiert.
-- **Entscheidung:** keine Bilder der Veranstalter, keine Genehmigungs- oder Musteranfragen (zu aufwändig bei privater Nutzung). Angedacht sind selbst erstellte KI-Bilder; **das Konzept überlegt der Projektinhaber noch.**
-- **Entscheidung:** `alteoper` und `volksbuehne` bleiben trotz der Klausel „Downloads und Kopien nur privat, nicht kommerziell“ Terminquellen: nur Termine, keine Kopien der Seiten; Restrisiko in Kauf genommen (nicht rechtlich geprüft).
-- Einordnung zur Nutzung: Gedacht ist das Dashboard für den privaten Gebrauch in der Familie. Repo und spätere GitHub-Pages-Seite sind technisch trotzdem öffentlich abrufbar.
+Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offene Fragen), darunter alle Entscheidungen, danach der Verlauf (neueste Einträge zuerst). Der Verlauf beschreibt den Stand am jeweiligen Tag; wo er dem Überblick widerspricht, gilt der Überblick.
 
 ## Aktueller Stand
 
-- **Drei Dashboard-Entwürfe** liegen in `entwuerfe/` (Übersicht: `entwuerfe/index.html`); noch keine Variante gewählt. Lokal committet am 30.11.; Push-Stand zeigt `git status -sb`.
-- Git-Archiv mit Hauptzweig `main`; öffentliches GitHub-Repo `robbatffm/wochenend-dashboard` als `origin` verbunden. GitHub Pages ist noch nicht eingerichtet (Schritt 6).
-- Git-Autor nur für dieses Projekt gesetzt: Name `robbatffm`, E-Mail = GitHub-noreply-Adresse.
-- Vorhanden: `CLAUDE.md`, `steuerung.json`, `.gitignore` und in `bauplan/`: `BRIEFING.md`, `STATUS.md`, `PRUEFUNGEN.md`, `QUELLEN.md`, `FESTE.md`, `DATENFORMAT.md`, `KAES_PROGRAMM.md`, `RECHERCHE.md`, `LAYOUT.md` (seit 04.12.), `BILDER.md` (seit 05.12.) und die drei Palettendateien `COLOR_PALETTES*.md` (seit 04.12. im Repo).
-- Wo `PRUEFUNGEN.md`, `QUELLEN.md`, `RECHERCHE.md`, `DATENFORMAT.md` oder `FESTE.md` vom Briefing abweichen (Quellen, Regeln, Obergrenzen), gelten die neueren Dateien. Das Briefing bleibt unverändert.
-- Testrecherche für den 27.–29.11.2026 vorhanden: `daten/wochenende.js` (67 Einträge, 5 Tipps), `daten/protokoll.md`, `daten/feste_termine.json`.
-- Zweite Testrecherche für den 4.–6.12.2026: `daten/wochenende_2026-12-04.js` (71 Einträge, 5 Tipps); Nachlauf vom 4.12.: `daten/wochenende_2026-12-04_nachlauf.js` (71 Einträge).
-- Dritte Testrecherche für den 11.–13.12.2026: `daten/wochenende_2026-12-11.js` (72 Einträge, 5 Tipps).
-- Klassik-Test für den 11.–13.12.2026 liegt nur lokal (nicht im Repo): `_backup/test_klassik_2026-12-11.js` und `_backup/test_klassik_2026-12-11_protokoll.md`.
+**Das Layout ist beschlossen und abgeschlossen (Projektinhaber, 08.12.2026): Entwurf D „Farbwelten“.** Es gibt das Dashboard bisher nur als Entwurf mit Testdaten; es ist noch nicht online und nichts läuft von selbst.
+
+| Schritt (Briefing Abschnitt 12) | Stand |
+|---|---|
+| 1–4 Repo, Prüfungen, Bauplan-Dateien, Testrecherche | erledigt |
+| 5 Dashboard gestalten und auswählen | erledigt (08.12.) |
+| 6 GitHub Pages einrichten | offen |
+| 7 Geplante Aufgabe, `EINRICHTUNG.md` | offen |
+| 8 Testphase (3–4 Läufe) | offen |
+| 9 Entscheidung über Stufe 2 (3 Wochenenden) | offen |
+
+**Festgelegt für das Layout** (Einzelheiten in `LAYOUT.md`):
+
+- Schrift TeX Gyre Adventor; Farbpalette `COLOR_PALETTES_WADA_EXTENDED.md`; Icon „ffm / WE“ (Pink `#FF408C`, Schrift `#111314`).
+- Eigene KI-Bilder: 209 WebP-Dateien in `Bilder-webp/` (Originalgröße, Stufe 82) mit `bilderliste.json` (Mittelpunkt, Bildstellen, Helligkeitsraster).
+- 3–4 Tipps; Dreieck-Knöpfe zum Auf- und Zuklappen; Knopf „nach oben“; oberste Zeile „Am Wochenende in Frankfurt“.
+
+**Was vorhanden ist:**
+
+- Entwurf D in `entwuerfe/d-farbwelten/`, mit gelbem Testband (Palette, Woche) und nachgestellter wöchentlicher Auslosung. Übersicht: `entwuerfe/index.html`; die Entwürfe A–C sind überholt, aber noch vorhanden.
+- Programme: `werkzeuge/bilder_umwandeln.py`; im Entwurfsordner `paletten_erzeugen.py`, `bilder_erzeugen.py`, `icons_erzeugen.py`.
+- Bauplan: `BRIEFING.md`, `STATUS.md`, `LAYOUT.md`, `BILDER.md`, `RECHERCHE.md`, `QUELLEN.md`, `FESTE.md`, `DATENFORMAT.md`, `KAES_PROGRAMM.md`, `PRUEFUNGEN.md`, drei Palettendateien. Wo neuere Dateien vom Briefing abweichen, gelten die neueren; das Briefing bleibt unverändert.
+- Testdaten in `daten/` für die Wochenenden 27.–29.11., 4.–6.12. (mit Nachlauf) und 11.–13.12.2026. Ein Klassik-Test für den 11.–13.12. liegt nur lokal in `_backup/`.
+- Öffentliches Repo `robbatffm/wochenend-dashboard`; Git-Autor nur für dieses Projekt (`robbatffm`, noreply-Adresse). Push-Stand zeigt `git status -sb`.
+
+**Nicht vorhanden:** `index.html` im Hauptordner (Live-Version), Auslosungsprogramm mit gespeicherten Abhaklisten, `daten/gestaltung.js`, `EINRICHTUNG.md`, GitHub Pages, geplante Aufgabe.
 
 ## Letzter abgeschlossener Schritt
 
-**Schritt 5, erster Teil (30.11.): Bildtabelle und drei Entwürfe.**
-
-- Bildprüfung: 21 von höchstens 21 Abrufen, alle HTTP 200. Bildadressen je Eintrag: ja bei 6 Quellen, nein bei 8 (darunter `hr` und `oper`), nicht feststellbar bei 6. Tabelle in `QUELLEN.md`. Keine Quelle mit dokumentierter Erlaubnis zur Bildnutzung.
-- Nebenbefund: Die Alte-Oper-Liste reichte am Mo 30.11. laut Helfer bis 5.12.
-- Entwürfe geprüft: Tagesfilter Fr/Sa/So (51/48/50 Einträge, stimmt mit den Daten überein, nach Uhrzeit sortiert), Bilder erst beim Aufklappen, defektes Bild verschwindet, Zustände Auszug, Quellenausfall, Pause, leer, unvollständig, nicht aktuell. In Edge per `file://` und in 375 und 1200 px Breite ohne Fehler und ohne seitliches Scrollen; die geprüften Farbpaare erfüllen die Mindestkontraste.
-- Nicht geprüft: echtes Handy, andere Browser als Edge und Vorschau-Browser, Vorlesehilfe, Tastaturbedienung von Hand, echte fremde Bilder.
-- Zum Ansehen im Browser der App: Vorschau-Server `entwuerfe` aus `.claude/launch.json` (nur auf diesem Rechner erreichbar, über `.git/info/exclude` ausgeschlossen).
-
-## Früherer Schritt (29.11.)
-
-**Vier Museen als Ergänzung zu `museumsufer` aufgenommen** am 29.11. (nach der Prüfung, Ergebnis unten): `staedel`, `schirn`, `liebieghaus`, `historischesmuseum`. Nur die Regeln sind eingebaut; nichts davon ist erprobt, die Testdaten sind unverändert. Davor am selben Tag: Test des Klassik-Blocks. Push-Stand zeigt `git status -sb`.
+**08.12.2026: Layout abgeschlossen (Schritt 5).** Die letzten fünf Layoutpunkte nach Vergleichsbildern entschieden und umgesetzt (Verlauf, oberster Eintrag).
 
 ## Nächster Schritt
 
-**1. Schritt 5 abschließen: offene Beobachtungen zum Layout in Entwurf D entscheiden** (Abschnitt zu Entwurf D unten). Schrift (TeX Gyre Adventor) und Palettendatei (`COLOR_PALETTES_WADA_EXTENDED.md`, 08.12.) sind entschieden.
+**Zeitkritisch, unabhängig vom Rest – ca. 9.–11.12.2026: Nachtest Abgleich mit der Alten Oper** für das Wochenende 11.–13.12. Eigene Freigabe (geschätzt 2–4 Abrufe). Eine automatische Erinnerung gibt es nicht. Ob das Fenster früh bzw. spät genug ist, ist geschätzt, nicht belegt.
 
-- Das Layoutkonzept des Projektinhabers ersetzt die Wahl zwischen A, B und C (Tagesfilter: ja; Bilder: eigene KI-Bilder). Die frühere Empfehlung „Variante C, ohne Bilder“ ist damit erledigt.
-- Technik: Die Varianten nutzen dieselbe Anzeige-Logik (`entwuerfe/gemeinsam.js`, `basis.css`); das Aussehen steht je Variante in einer eigenen CSS-Datei. Die Symbole stecken in `gemeinsam.js` und sind nur in B sichtbar.
-- Eigene Aufgaben: Bildumwandlung nach `bauplan/BILDER.md` **erledigt am 05.12.** (`Bilder-webp/`, 209 Bilder); als Nächstes Auslosungsprogramm und `daten/gestaltung.js` (`LAYOUT.md` Abschnitt 12).
-- Ein als Datei übergebenes Konzept nicht committen, bevor geklärt ist, ob es lokal bleiben soll (für Word-Dateien seit 04.12. geklärt: lokal).
-- Nach der Wahl: die gewählte Gestaltung als `index.html` mit `css/` und `js/` übernehmen, ohne `testdaten.js` (Plan vorher vorstellen). Bei Ja zu eigenen Bildern: `DATENFORMAT.md` (und falls nötig `RECHERCHE.md`) ergänzen.
-- Push: Die Commits vom 30.11. wurden am 01.12. nach Zustimmung gepusht. Den Stand zeigt `git status -sb`.
+- Zu prüfen: Deckt die Alte-Oper-Liste das Wochenende ab (letzter Termin nach dem 13.12.)? Zusammenführen nach `RECHERCHE.md` Abschnitt 4; `proarte` mit Ortsbeleg; neue Ausverkauft-Kennzeichen; Vergleich mit der lokalen Testdatei.
+- Vor `hr`-Abrufen die Programmprüfung nach `RECHERCHE.md` Abschnitt 4.
 
-**2. Terminiert, ca. 9.–11.12.2026: Nachtest Abgleich mit der Alten Oper** für das Wochenende 11.–13.12. Eigene Freigabe (geschätzt 2–4 Abrufe). Eine automatische Erinnerung gibt es nicht.
+**Für das Projekt, vorgeschlagene Reihenfolge** (von Claude, noch nicht freigegeben; vor jedem Punkt Plan vorstellen):
 
-- Zu prüfen: Deckt die Alte-Oper-Liste das Wochenende ab (letzter Termin nach dem 13.12.)? Zusammenführen nach `RECHERCHE.md` Abschnitt 4; `proarte` mit Ortsbeleg; neue Ausverkauft-Kennzeichen. Vergleich mit der lokalen Testdatei.
-- Ob 9.–11.12. früh bzw. spät genug ist, ist geschätzt, nicht belegt.
-- Vor `hr`-Abrufen die Programmprüfung nach `RECHERCHE.md` Abschnitt 4 (seit 04.12.).
+1. **Auslosungsprogramm** mit gespeicherten Abhaklisten, schreibt `daten/gestaltung.js` (`LAYOUT.md` Abschnitt 12). Dabei festlegen, wo die Palettendatei eingestellt wird.
+2. **Live-Version** `index.html` mit `css/` und `js/` aus Entwurf D: ohne gelbes Band, Testschalter und die nicht gewählten Paletten und Schriften; liest `daten/wochenende.js` und `daten/gestaltung.js`; wählt das früheste nicht vergangene Wochenende (der Entwurf nimmt einfach das erste); „nicht aktuell“ nach Datum; `noindex`; Quellenlink bei jedem Eintrag; Icons und Manifest übernehmen, `start_url`/`scope` anpassen. Dabei `DATENFORMAT.md` (Bildfelder, `draussen`) nachziehen.
+3. **GitHub Pages** (Schritt 6), danach Test auf echten Handys.
+4. **Geplante Aufgabe** und `EINRICHTUNG.md` (Schritt 7). In der Cloud prüfen: Seitenabruf, Erreichbarkeit der Quellen, Kennung für `hr`, Programme (Python), Commit und Push, Kontingent.
+5. **Testphase** (Schritt 8), danach Entscheidung über Stufe 2 (Schritt 9).
 
-## Plan Schritt 5 (freigegeben am 30.11.2026)
+## Offene Fragen und bekannte Probleme
 
-- Drei Varianten in `entwuerfe/` mit gemeinsamer Datenlogik, orientiert an drei Wix-Vorlagen des Projektinhabers (nur Stil, keine Bilder, Grafiken oder Texte von dort): A „Programm“ (`.../view/html/1875`), B „Kacheln“ (`.../2334`), C „Nachtliste“ (`.../wh-1276`), jeweils unter `https://de.wix.com/website-template/view/html/`.
-- Für alle: Reihenfolge nach Briefing Abschnitt 9, Tipps offen, Rubriken zunächst zu, Handy zuerst (375 px), Tagesfilter zum Ausprobieren, höchstens 5 beschriftete Platzhalter statt fremder Bilder, `noindex`, Doppelklick, keine fremden Schriften oder Programme.
-- Testdaten: Stand 27.–29.11.; nur in der Anzeige um 14 Tage verschoben (alle Datumsfelder), durch ein Testskript in `entwuerfe/`, das nicht in die Live-Version kommt. `daten/` bleibt unverändert. Kennzeichnung „Testdaten, Daten verschoben“. Der Klassik-Stand 11.–13.12. wird nicht verwendet.
-- Zustände, die live vorkommen (Auszug, Quellenausfall, Pause, leere Rubrik), nur über einen Zusatz in der Adresszeile auslösen, kein sichtbarer Knopf.
-- `bauplan/COLOR_PALETTES.md` noch nicht verwenden; Farben nah an den Vorlagen. Diese Datei und das Layout-Word-Dokument bleiben lokal (ausgeschlossen über `.git/info/exclude`, gilt nur für diese Kopie). **Überholt am 04.12.:** Die Palettendateien kommen ins Repo; Word-Dateien bleiben lokal über `.gitignore`.
-- Danach gemeinsam wählen, dann Tagesfilter und Bilder entscheiden.
+**Vom Projektinhaber zu entscheiden:**
 
+- **Zeitpunkt des Wochenlaufs:** Briefing nennt die Nacht Do → Fr; überlegt wird die Nacht zum Mittwoch (Befund im Verlauf, 04.12.: Die Alte-Oper-Liste würde das Wochenende dann wahrscheinlich nicht vollständig erreichen).
+- **Darf der Wochenlauf ohne Rückfrage committen und pushen?** Ohne diese Ausnahme läuft er nicht unbeaufsichtigt (Schritt 7).
 
-## Prüfung Museumsufer-Ersatz (29.11.2026)
+**Layout und Technik:**
 
-Freigegeben: höchstens 22 Seitenabrufe und 3 Suchen, Schirn als Ausnahme von „Ausgeschlossen“. Verbraucht: 22 Abrufe, 2 Suchen, keine Ablehnung (403). Danach 1 weiterer freigegebener Abruf (deutsche Liste Historisches Museum), zusammen 23. Abrufe über den Helfer `web-fetch`, Programmversion 2.1.330. Einzelheiten je Haus in `QUELLEN.md`.
+- Nicht auf echten Handys geprüft (vor allem iPhone/Safari: feststehende Bilder, Knopf, Icon, Installation als App, Ladezeit). Geht sinnvoll erst nach Schritt 6.
+- Offen laut `LAYOUT.md` Abschnitt 15: Anzeige mehrerer Wochenenden; Feld `draussen`; Format von `daten/gestaltung.js` und der Abhaklisten; kleinere Handy-Fassung der Bilder.
+- `DATENFORMAT.md` nennt `bild_url`/`bild_quelle` noch als reserviert; mit den eigenen Bildern werden sie wohl nicht gebraucht. Veranstalterbilder sind ausgeschlossen (01.12.).
+- Die Originalbilder (`Bilder-Original/`) und Word-Dateien liegen nicht auf GitHub und müssen separat gesichert werden.
+- `werkzeuge/__pycache__/` ist nicht in `.gitignore` und erscheint als unversionierte Datei.
 
-| Punkt | Ergebnis |
-|---|---|
-| Lesbar | Städel, Schirn (über die Startseite), Liebieghaus, Historisches Museum (deutsche Liste nachgeprüft: lesbar, 15 Einträge; „Damals 1410“ fehlte darin) |
-| Nicht lesbar | MMK |
-| Ersatz | **Nein:** höchstens 7 von 37 Ausstellungen der Testdaten abgedeckt |
-| Abweichungen | zwei Enddaten anders als bei `museumsufer` |
-| Ablauf-Abweichung | Beim Historischen Museum wurde das Impressum ohne `www` gelesen, bevor die robots.txt dieser Variante geprüft war (nachgeholt: keine vorhanden) |
+**Recherche und Wochenlauf:**
 
-**Entscheidung des Projektinhabers (29.11.):** `museumsufer` wird genutzt, Restrisiko bewusst in Kauf genommen; nur Angaben zu Ausstellungen Dritter, keine eigenen Inhalte des Anbieters; Quellenlink an der jeweiligen Stelle. Begründung und Einschränkungen in `QUELLEN.md`. Eingebaut in `QUELLEN.md`, `RECHERCHE.md` (Abschnitt 8) und `DATENFORMAT.md`. In den Testdaten haben alle 37 Ausstellungen schon einen Quellenlink.
-
-**Weitere Entscheidungen (29.11.):**
-
-- Aus `museumsufer` werden nur die Ausstellungsdaten der Liste übernommen. Die kurze Inhaltsangabe schreibt Claude selbst; kein Text von dort.
-- Städel, Schirn, Liebieghaus und Historisches Museum ergänzen `museumsufer`. Im Wochenlauf damit 5 statt 1 Listenabruf in Block F.
-
-**Von Claude ergänzt, am 30.11.2026 alle vom Projektinhaber bestätigt** (`RECHERCHE.md` Abschnitte 7 und 8):
-
-- Auch Inhaltsstichworte aus der Liste von `museumsufer` dienen nicht als Grundlage der Kurzbeschreibung, und es wird kein Vorwissen verwendet. (Dass die Beschreibung ohne vorhandene Information leer bleiben kann, hat der Projektinhaber am 29.11. bestätigt: Der Titel ist oft aussagekräftig genug.)
-- Zusammenführen: gleiches Haus und Titel; Link zum Museum; bei Abweichung gilt das Haus; Fehlendes aus `museumsufer`.
-- Einträge, die nur bei `museumsufer` stehen, bleiben. Dauerausstellungen aus den Hauslisten werden nicht aufgenommen. Ohne Ortsangabe gilt der Hausname als Standard-Ort.
-
-**Offen zu den Testdaten:** Die 37 Kurzbeschreibungen vom 27.11. stammen aus dem Lauf vor dieser Regel und sind nicht daraufhin geprüft.
-
-## Ergebnis Klassik-Test (29.11.2026)
-
-13 von höchstens 17 Seitenabrufen, keine Suchen, keine Ablehnung; 4 Detailseiten. Abrufe über den Helfer `web-fetch`. Programmversion laut Umgebung der Sitzung 2.1.330. (`claude --version` im Terminal nennt 2.1.138: eine andere Installation, mit der die Sitzung nicht läuft.)
-
-| Punkt | Ergebnis |
-|---|---|
-| Klassik | **4:** Preisträgerkonzert (`drhochs`, Fr 17:00), Mahler 2 (`hr`, Fr 20:00), 4. Sinfoniekonzert (So 11:00) und Weihnachts-Chorkonzert (So 19:30), beide Alte Oper. Samstag: keiner |
-| Oper | 2: Le roi Arthus (Sa), Un ballo in maschera (So) |
-| Alte Oper | Liste (10 Termine) nur bis 3.12., Wochenende nicht abgedeckt; **Abgleich nicht prüfbar** |
-| Prüfsteine | 1–3 und 5 erfüllt; 4 (Gregory Porter fehlt) erfüllt, aber wenig aussagekräftig; 6 erfüllt, soweit ohne Abgleich prüfbar; 7: vier Treffer |
-| `hr` | robots.txt unverändert günstig; ein Abruf mit `offset=79814` genügte. Dezember: 8 Konzerte gezählt (am 27.11. 9 notiert, Ursache unklar); jeder Tages-Link hat einen Eintrag |
-| Stichproben | Der Projektinhaber hat die Seiten zum 4. Sinfoniekonzert und zum Preisträgerkonzert gesichtet: Angaben stimmen überein. Übrige Einträge nicht am Original geprüft |
-
-**Beschlossen am 29.11. (alle fünf Vorschläge, eingebaut in `RECHERCHE.md`):**
-
-1. `drhochs`: Preisträgerkonzerte von Wettbewerben für klassische Instrumente → `klassik`, sofern die Seite keine andere Gattung nennt (bewusste Annahme).
-2. Sinfoniekonzerte: Uhrzeit nach der Alten Oper zuerst aus dem `oper`-Spielplan, erst dann Detailseite.
-3. Familienkonzerte als Kinderangebot weglassen und protokollieren. Das ersetzt bei Auslegung 1 (unten) den Teil, nach dem ein Familienkonzert mit Ortsbeleg möglich wäre.
-4. Streams weglassen und protokollieren.
-5. `hr`: als Titel nur den Konzerttitel, ohne Reihenzeile.
-
-## hr-Prüfung (27.11.2026, 8 Abrufe, alle freigegeben und verbraucht)
-
-| Weg | Ergebnis |
-|---|---|
-| Saison-Übersicht | vollständig lesbar, **keine Konzertliste** |
-| `indexsitemap.nc.xml` → `sitemap.nc.xml` | 642.539 Zeichen, ca. 40.000 wörtlich. Einträge nur mit Adresse und `lastmod`, kein Datumsfeld für Konzerte. Bei den 5 geprüften Detailseiten entsprach `lastmod` dem ersten Konzerttermin (Beobachtung, nicht dokumentiert) |
-| RSS / iCal | auf keiner gelesenen Seite ein Link gefunden; Angaben im Seitenkopf zeigt der Abruf nicht, daher nicht ausgeschlossen |
-| Detailseiten (5 geprüft) | **Konzertdaten vollständig im wörtlichen Teil**: Datum mit Jahr, Uhrzeit, Spielstätte mit Adresse, Programm; gleicher Aufbau. Der zusammengefasste Rest war nachweislich unzuverlässig |
-| Wochenende 27.–29.11. | in Frankfurt: Fr 27.11. 20:00 „Coriolan“, hr-Sendesaal; So 29.11. Wiesbaden (zählt nicht). Vollständigkeit durch den offset-Test belegt (soweit die Monatsseite alles führt) |
-
-### offset-Test (27.11.2026, 3 von höchstens 5 Abrufen)
-
-Der Web-Abruf hat die Eingabe `offset` (Zeichenposition zum Weiterlesen, im Programmcode 2.1.330 belegt). Die frühere Annahme, ein Versatz sei nicht vorgesehen, war falsch.
-
-| Abruf | Ergebnis |
-|---|---|
-| November, `offset=39907` | wörtlich 39.907–79.814: nur Navigation; Rest zusammengefasst |
-| November, `offset=79814` | wörtlich bis Seitenende (ca. 47.900 Zeichen), **14 Konzerte** mit Datum, Uhrzeit, Ort, Link; passt 1:1 zu den 14 Tages-Links der Seite |
-| Dezember, `offset=79814` | wörtlich bis Seitenende, **9 Konzerte** |
-
-- Prüfstein bestanden: Coriolan, Fr 27.11., 20:00, hr-Sendesaal (in Testdaten, auch als Tipp).
-- Jahr steht nicht in den Einträgen (ergibt sich aus der Monatsadresse); ein Eintrag je Termin; Vergangenes bleibt stehen; nach Datum sortiert; auch Konzerte außerhalb Frankfurts; Verschobenes als „Konzert Verschoben!“.
-- Genaue Anfangsposition der Liste und damit der Spielraum **nicht gemessen**. Warum hier mehr als ca. 40.000 Zeichen ungekürzt kamen, ist unklar. Nur an einem Tag getestet; Cloud ungeprüft.
-
-### hr-Regel
-
-**Beschlossen und eingebaut** am 27.11.2026 (`RECHERCHE.md` Abschnitt 4, `QUELLEN.md`). Nachlese-Rückfälle und Cloud ungetestet.
-
-## Klassik Stufe 1 – Sichtung (27.11.2026, 5 Suchen, 15 Abrufe, verbraucht)
-
-robots.txt: bei allen vier für die genutzten Seiten keine Sperre; keine Klausel für Claude-Kennungen, kein Inhaltssignal. Rechtsseiten **nicht** geöffnet.
-
-| Kandidat | Liste | Lücken | Klassik in Frankfurt, Fr–So: 4.–6. / 11.–13. / 18.–20.12. |
-|---|---|---|---|
-| PRO ARTE (`proarte-frankfurt.de/konzerte/`) | 1 Seite, 18 Konzerte, vollständig; 11 davon Fr–So | in der Liste kein Jahr und kein Ort, auch auf der geprüften Detailseite kein Ort; nicht ganz sortiert; zeigt „Ausverkauft“ | 1 (5.12., 12 Cellisten) / 0 (12.12. Jazz, ausverkauft) / 0 |
-| Dr. Hoch's (`dr-hochs.de/en/veranstaltungen/JJJJMM`) | Monatsseiten, vollständig | in der Liste kein Ort; Detailseite nur Saalname, keine Adresse, „öffentlich“ nicht genannt; viele Studierenden-Veranstaltungen, Gattung oft unklar | 0 sicher (4.12. unklar, 5.12. Wettbewerb) / 1 (11.12. Preisträgerkonzert) / 0–2 (Klassenabend, ein unklarer Abend) |
-| Frankfurter Bachkonzerte (Startseite) | 1 Seite, 11 Konzerte mit Jahr, Uhrzeit, Spielstätte, Link | Saison: nur 3 von 11 an Fr–So (April/Mai) | 0 / 0 / 0 |
-| Ensemble Modern (`ensemble-modern.com/en/calendar/JJJJ-MM`) | Monatsseiten, vollständig, mit Ort und Stadt | an den Wochenenden meist auswärts | 0 (6.12. nur Probenbesuch) / 0 / 0 |
-
-„Frankfurter Konzertdirektion“: Die Fußzeile von PRO ARTE nennt „Pro Arte / Frankfurter Konzertdirektion / GmbH & Co. KG“ (Sitz Oestrich-Winkel); eine zweite Firma war nicht zu sehen. Endgültig klärt das das Impressum.
-
-**Vergleich vorhandene Quellen** (bereits gelesene Seiten): `hr` je 1 (4.12., 11.12., 20.12.); `museumsgesellschaft` 0 / 2 (13.12., dazu ein Familienkonzert) / 0; `buergerstiftung` 0 / 0 / 0 (nur Listenansicht). `alteoper` und `oper` für diese Wochenenden **nicht** geprüft.
-
-**Offen / Befunde:**
-
-- Ob die PRO-ARTE-Konzerte ohnehin über `alteoper` kommen, ist ungeprüft (deren Liste reichte am 27.11. nur bis 3.12.). Dann wäre der Zusatznutzen klein.
-- Lücke in den Regeln: Die Liste der `museumsgesellschaft` nennt weder Uhrzeit noch Ort. `ort` ist Pflichtfeld, Detailseiten sind nur bei fehlendem Namen oder Link erlaubt.
-- (Stand nach Stufe 1; Entscheidungen und Stufe 2 siehe nächster Abschnitt.)
-
-## Klassik Stufe 2 und Regeln (27.11.2026, 8 Abrufe, verbraucht)
-
-- Rechtsseiten: `proarte` und `bachkonzerte` mit der Klausel „Downloads und Kopien der Seite nur privat, nicht kommerziell“; `drhochs` (englisches Imprint) ohne Nutzungsklausel. Nirgends etwas zu automatischem Abruf oder KI. Ungelesen: deutsches Impressum und „Ordnungen und Richtlinien“ von Dr. Hoch's. Einzelheiten in `QUELLEN.md`.
-- Dr. Hoch's: **kein Standard-Ort** möglich (Konzert in der Kirche St. Bernhard belegt).
-- „Casals Forum“: auch auf der Detailseite ohne Stadt.
-
-**Entscheidungen des Projektinhabers:**
-
-- Alte Oper als Drehscheibe: Anbieter mit ihrem Programm abgleichen, Angaben gegenseitig ergänzen, beide Quellen nennen.
-- `museumsgesellschaft`: große Orchesterkonzerte Standard-Ort „Alte Oper“; Uhrzeit zuerst aus dem Abgleich, sonst Detailseite; Kammermusik: Ort belegen.
-- `proarte`: Stufe 2, Ort über den Abgleich.
-- `drhochs`: aufnehmen, auch Studierenden-Konzerte; Rubrik nach Gattung.
-- `bachkonzerte`: aufnehmen, ein Abruf je Lauf. Ensemble Modern zurückgestellt.
-- Detailseiten: höchstens 8 je Lauf (vorher 5).
-
-**Auslegungen, am 27.11.2026 alle bestätigt:**
-
-1. Standard-Ort nur für **Sinfoniekonzerte**; z. B. Weihnachts-Chorkonzert und Familienkonzert brauchen einen Beleg.
-2. Zeigt die Alte-Oper-Liste einen Tag nicht, entfallen `proarte`-Konzerte ohne Ortsbeleg (mit Protokoll); `museumsgesellschaft` und `bachkonzerte` können die Lücke schließen.
-3. „Casals Forum“ weglassen.
-4. `proarte` und `bachkonzerte` bleiben trotz der Klausel aufgenommen. Begründung des Projektinhabers: Die Klausel betrifft Kopien der Seite, übernommen werden nur Fakten in eigenen Worten. (Nicht rechtlich geprüft.)
-5. Von den 8 Detailseiten sind 2 für die Komödie reserviert.
-
-**Für die Testphase (Schritt 8):** Deckt die Alte-Oper-Liste beim Freitagslauf (in der Cloud: Nacht Do auf Fr) das ganze Wochenende ab? Wird jeweils protokolliert.
-
-## Ergebnis Schritt 4 (27.11.2026)
-
-| Punkt | Ergebnis |
-|---|---|
-| Abrufweg | kein direktes Web-Abruf-Werkzeug in der Sitzung; Abrufe über den Helfer `web-fetch` (Kennung `Claude-User`, im Programmcode belegt) |
-| robots.txt | genutzte Adressen für `Claude-User` nirgends gesperrt; `museumsufer` sperrt `ClaudeBot`, `anthropic-ai`, `Claude-Web` |
-| Lesbarkeit | ca. 40.000 Zeichen wörtlich; `hr` im Testlauf nicht nutzbar; später mit `offset` gelöst (siehe „offset-Test“) |
-| Abrufe | 33 Seitenabrufe und 4 Suchen insgesamt (Vorprüfungen 14, Testlauf 17, hr-Nachtest 2); 1 Ablehnung: `frankfurt.de` (403) |
-| Stichproben von Hand | Zeiten von Le roi Arthus, Komödie und Schmiere, Varieté-Reihe und Enddatum einer Ausstellung bestätigt. Übrige Angaben nicht am Original geprüft |
-| Erster Testlauf | 48 Einträge; nach den neuen Regeln 65 (ohne erneute Recherche) |
-
-**Kontingent:** gemessen. Messwerte stehen nur lokal in `_backup/verbrauch.md` (nicht im Repo).
-
-## Stand Schritt 3
-
-| Aufgabe | Ergebnis |
-|---|---|
-| Käs `/aktuelles/` | Text, vollständig; nur „Verschiebungen“; keine Absagen oder Zusatztermine, kein Stand-Datum |
-| `QUELLEN.md` | 16 Quellen mit Prüfstand |
-| `FESTE.md` | 16 Feste; alle Zeiträume „ungeprüft“; visitfrankfurt gestrichen |
-| `DATENFORMAT.md` | Format-Version 1; erfundenes Beispiel ist gültiges JSON |
-| `KAES_PROGRAMM.md` | 199 Zeilen, abgedeckt bis 31.08.2027; Gegenprobe zu Daten und Uhrzeiten bestanden |
-| `RECHERCHE.md` | vollständig, **noch nicht erprobt** |
-| Gesamtprüfung | Quellen- und Rubrik-Kennungen stimmen überein; keine fehlenden Dateien; keine sensiblen Treffer |
-
-Die temporären Käs-PDFs und der daraus ausgelesene Text wurden am 27.11.2026 in den Papierkorb verschoben.
+- Museumsufer: Ob „sonstige Inhalte“ im Impressum auch die Ausstellungsangaben erfasst, ist rechtlich nicht geprüft. Restrisiko am 29.11. bewusst in Kauf genommen.
+- Museumsufer: Zwei Enddaten weichen von den Angaben der Häuser ab (`QUELLEN.md`); welche stimmen, ist offen. Die Testdaten sind unverändert.
+- Das Dashboard muss den Quellenlink bei `museumsufer`-Einträgen sichtbar anzeigen (`DATENFORMAT.md`); in den Entwürfen erfüllt.
+- Die Käs: Hefte zeigen keine späteren Absagen oder Zusatztermine; `/aktuelles/` nannte am 27.11. nur Verschiebungen. Einzel-Links nicht bekannt. Impressum schränkt die Übernahme eigener Texte und Bilder ein. Einige Termine `unklar` oder „nur Übersicht“.
+- `FESTE.md`: Zeiträume stammen aus Vorwissen. Gespeicherte Festtermine zeigen spätere Absagen nicht.
+- Feste: Die Suche liefert Titel, Adressen und eine gemeinsame Zusammenfassung; die Zuordnung zu einem Treffer gelingt oft nur über den Titel.
+- Klassik: am ersten Testwochenende (27.–29.11., ohne die neuen Anbieter) nur 1 Eintrag; im Klassik-Test für den 11.–13.12. 4 Einträge. Ein einzelnes Adventswochenende sagt wenig über andere Wochen.
+- `proarte`: Am 29.11. nannte die Liste bei einem Termin den Ort in der Programmzeile („in der Alten Oper“, beim ausverkauften Konzert am 12.12.). Die Regel (Ort nur über den Abgleich) ist unverändert; im Nachtest darauf achten.
+- `drhochs`: „Song meets Scene“ ließ sich erst auf der Detailseite als Kurs erkennen (kostet eine Detailseite).
+- `hr`: Regel mit `offset` eingebaut, Dauerhaftigkeit in der Testphase prüfen; an den Dezember-Wochenenden nur etwa ein Frankfurter Konzert. Bedingungen auf `hr.de` nicht geprüft.
+- `hr`-Programmprüfung (seit 04.12.): Nennt eine spätere Programmversion `claudebot` an irgendeiner Stelle, auch in einem bloßen Hilfetext, wird `hr` ausgelassen und muss von Hand angesehen werden.
+- Die geänderten Regeln wurden am 03.12. erstmals in einem ganzen Lauf von Hand angewendet; in der Cloud ist nichts erprobt.
+- Abrufe über den Helfer: Angaben gehen durch eine Zwischenstation; ob er in der Cloud verfügbar ist, ist offen.
+- „Sonstige Konzerte“ hat ohne PRINZ nur noch eine eigene Quelle.
+- Alte Oper: ohne Eventim keine Ergänzung; Abdeckung in Schritt 8 prüfen.
+- Vor Schritt 7 die Hinweise zur Messung in `_backup/verbrauch.md` lesen.
+- Das Repo ist öffentlich: Vor jedem Commit darauf achten, dass keine persönlichen Angaben oder Zugangsdaten enthalten sind. Die Pages-Voraussetzung wird in Schritt 6 überprüft.
+- GitHub-Kommandozeilenwerkzeug `gh` ist nicht installiert; bisher nicht nötig.
 
 ## Entscheidungen
 
@@ -493,7 +113,15 @@ Die temporären Käs-PDFs und der daraus ausgelesene Text wurden am 27.11.2026 i
 | 04.12.2026 | Layout nach dem Konzept des Projektinhabers; Einzelheiten in `bauplan/LAYOUT.md` | Jede Woche anderes Aussehen bei gleicher Struktur; Grundlage für die Entwurfs-Sitzung |
 | 04.12.2026 | Layout-Entscheidungen gehen den Anweisungen der Palettendateien vor; Schrift notfalls fast Schwarz/Weiß | Palettendateien sind allgemein gehalten; Lesbarkeit hat Vorrang |
 | 04.12.2026 | Palettendateien kommen ins Repo | Werden jetzt für das Layout gebraucht; Sonderstatus nicht mehr nötig |
+| 04.12.2026 | Schrift: TeX Gyre Adventor | Kommt der gewünschten Century Gothic am nächsten; frei lizenziert |
+| 05.12.2026 | Bilder als WebP in Originalgröße, Stufe 82; Ordner `Bilder-webp/` im Repo | Sichtvergleich: 2400 px war unschärfer |
+| 05.12.2026 | 3–4 Tipps statt 3–5 | Am PC soll keine einzelne Kachel umbrechen |
+| 05.12.2026 | Wochenauslosung mit Abhaklisten für Farbwelten und Bilder (im Entwurf nachgestellt) | Nichts wiederholt sich, bis alles an der Reihe war |
+| 06.12.2026 | Knopf „nach oben“ mit Bereichsfarben, über Bildern nur Linien in Weiß oder Schwarz | Gut sichtbar ohne Farbfeld auf den Bildern |
 | 08.12.2026 | Farbpalette des Dashboards: `COLOR_PALETTES_WADA_EXTENDED.md` | Wahl des Projektinhabers nach Ansehen der drei Dateien in Entwurf D |
+| 08.12.2026 | Icon „ffm / WE“, `#FF408C` mit `#111314` | Edler als Neongelb/Blau, ausreichender Kontrast |
+| 08.12.2026 | **Layout beschlossen: Entwurf D** | Projektinhaber nach Ausprobieren |
+| 08.12.2026 | Wenige Kacheln mittig; Tablet-Kacheln niedriger; Knopftext 2 px tiefer; kein Rand am Knopf „nach oben“; Bildhöhe am PC bleibt 80 % | Vergleichsbilder „jetzt / Vorschlag“, Empfehlungen übernommen |
 
 **Von Claude in Schritt 3 vorgeschlagen, am 27.11.2026 alle bestätigt** (Einzelheiten in `DATENFORMAT.md` und `RECHERCHE.md`):
 
@@ -540,36 +168,456 @@ Die temporären Käs-PDFs und der daraus ausgelesene Text wurden am 27.11.2026 i
 
 **Offen zu den Testdaten:** Die neuen Klassikquellen sind nicht in `daten/wochenende.js` (27.–29.11.) eingearbeitet.
 
-## Vorgemerkte Aufgaben
+## Verlauf (neueste zuerst)
+
+### 08.12.: Layout abgeschlossen – fünf letzte Punkte
+
+- Zu jedem Punkt ein Vergleichsbild; Projektinhaber: „Wie empfohlen“.
+- **Umgesetzt:** (1) weniger Kacheln als eine Reihe stehen mittig, in allen Kachelbereichen, auch nach dem Filtern; (2) zwischen ca. 600 und 900 px Kachelformat 1,2 statt 1,6; (3) Text in Filterknöpfen und „Zum Termin“ 2 px tiefer, Knopfgröße unverändert.
+- **Unverändert gelassen:** (4) kein Rand in Gegenfarbe am Knopf „nach oben“; (5) feststehende Bilder am PC bleiben bei 80 % der Fensterhöhe.
+- Geprüft im Vorschau-Browser bei 375, 600, 768, 1000, 1200 und 1600 px mit allen Tages- und Unterfiltern (je 39 Fälle): mittig bzw. linksbündig wie vorgesehen, gleiche Kachelbreite, kein Überlauf, kein seitliches Scrollen. Bei 600 px wachsen einzelne Kacheln wegen ihres Inhalts über 1,2 hinaus.
+- Nicht geprüft: echtes Gerät; die Bildausschnitte im neuen Tablet-Format wurden nicht eigens durchgesehen.
+- Sicherungen lokal: `_backup/2026-12-08_vor_layoutabschluss/`.
+
+### 08.12.: Icon „ffm / WE“
+
+- Vier Farbvarianten nach Vorgabe des Projektinhabers gezeigt. **Gewählt: Variante 3** (`#FF408C` Hintergrund, `#111314` Schrift): edler als Variante 4 (Neongelb/Blau, „zu sportlich“ für Kultur); 1 und 2 gefielen auch, hatten aber zu wenig Kontrast.
+- Erzeugt mit `entwuerfe/d-farbwelten/icons_erzeugen.py` nach `icons/` (6 Bilddateien und `manifest.webmanifest`), in Entwurf D eingebunden. Einzelheiten in `LAYOUT.md` Abschnitt 11.
+- **Von Claude festgelegt, nicht ausdrücklich bestätigt:** Name unter dem Icon „ffm WE“; Web-App öffnet ohne Browserleisten (`display: standalone`); im Browser-Reiter ist der Schriftblock größer (82 statt 70 % der Breite) und die Ecken leicht rund; Android-Zuschnittfassung mit 52 %; keine Farbe der Statusleiste festgelegt (die Seitenfarben wechseln wöchentlich).
+- Geprüft im Vorschau-Browser: alle Icon-Dateien und das Manifest werden geladen; Kreis-Zuschnitt auf einem Kontrollbild nachgestellt. **Nicht geprüft:** echtes Handy und Installation als App; das geht erst, wenn die Seite online ist (GitHub Pages, Schritt 6). Beim Doppelklick (`file://`) kann der Browser das Manifest nicht laden; das Reiter-Icon ist davon unabhängig (so nicht eigens geprüft).
+- Offline funktioniert die Seite dadurch nicht (kein Service Worker).
+- Sicherungen lokal: `_backup/2026-12-08_vor_icons/`.
+
+### 08.12.: Farbpalette entschieden
+
+- **Entscheidung des Projektinhabers: Für das Layout des Dashboards gilt `bauplan/COLOR_PALETTES_WADA_EXTENDED.md`** (40 Farbwelten mit je 6 Farben; Signalfarbe 6 = Bereichshintergrund, Farben 1–5 = Kacheln). Damit sind Schrift (Adventor, 04.12.) und Palette entschieden.
+- Eingetragen in `LAYOUT.md` (Abschnitte 10, 12, 14, 15), in dieser Datei und in der Entwurfs-Übersicht `entwuerfe/index.html`. Die beiden anderen Palettendateien bleiben im Repo und in Entwurf D zum Vergleich umschaltbar; `wada` war dort schon Standard, am Programm wurde nichts geändert. `steuerung.json` unverändert: wo die Wahl technisch eingestellt wird, ist noch offen.
+- Sicherungen lokal: `_backup/2026-12-08_vor_palettenwahl/`.
+
+### 06.12.: Ausschnitte mit angeschnittenen Köpfen – alle 209 Bilder durchgesehen
+
+- Probe (Abschnitt darunter) vom Projektinhaber freigegeben: „passen alle so“. Ein angeschnittenes Gesicht ist in Ordnung, solange ein Teil davon zu sehen ist (z. B. der singende Mund); störend ist ein Schnitt am Hals.
+- Danach alle übrigen 199 Bilder auf 100 Arbeitsblättern durchgesehen (Sichtprüfung durch Claude, kein Programm zur Gesichtserkennung). **Ergebnis zusammen mit der Probe: 527 Bildstellen in 172 Bildern verschoben** (Musik 53, Bühne 47, Feste 23, Ausstellung 49 Bilder; bei Ausstellungen auch Köpfe von Statuen). Meist einige Prozentpunkte nach oben. 35 Verschiebungen über 12 Punkte wurden ein zweites Mal angesehen, 8 davon nachgebessert.
+- Kein Fall blieb so unsicher, dass er dem Projektinhaber vorgelegt werden musste; deshalb keine Entscheidungsseite. Bewusst anders als nur „ein wenig verschoben“: Buehne_Comedy-Kabarett_04 Ausschnitt 1 zeigt jetzt den lachenden Zuschauer statt des Comedian-Oberkörpers (dessen Gesicht zeigt schon Ausschnitt 4).
+- Eingetragen in `Bilder-webp/bilderliste.json`: nur `stellen` geändert und bei den 172 Bildern `von_hand: true` (ein späterer Lauf überschreibt sie nicht). Mittelpunkt und Helligkeit unverändert. Die übrigen 37 Bilder sind ebenfalls geprüft, aber unverändert und weiter `von_hand: false`.
+- Geprüft: Umwandlungsprogramm danach erneut aufgerufen, 209 übersprungen, Liste bytegleich; Prüfseite neu erzeugt (zeigt die neuen Werte); `entwuerfe/d-farbwelten/bilder.js` mit `bilder_erzeugen.py` neu erzeugt und gegen die Liste abgeglichen (0 Abweichungen); Entwurf D lädt im Vorschau-Browser ohne Fehler. Nicht im Entwurf jede Bildkachel angesehen.
+- Grenzen: Sichtprüfung auf verkleinerten Arbeitsblättern; bei kleinen Köpfen in Menschenmengen (Stadtfeste) wurde nicht jeder Rand-Anschnitt korrigiert. Die Hilfsprogramme für die Arbeitsblätter lagen nur im temporären Ordner.
+- Sicherungen lokal: `_backup/2026-12-06_vor_ausschnitt_korrektur/` (Bilderliste, `bilder.js`, `.gitignore`, `BILDER.md`, STATUS-Stände).
+
+### 06.12.: Ausschnitte mit angeschnittenen Köpfen – Probe an 10 Bildern
+
+- Auftrag des Projektinhabers: Bildstellen, bei denen ein Kopf oder Gesicht gerade so abgeschnitten ist, ein wenig verschieben; nur Körperteile im Ausschnitt sind in Ordnung. Einmalig von Claude per Sichtprüfung, **kein Gesichtserkennungsprogramm** (es kommen voraussichtlich keine weiteren Bilder hinzu). Unsichere Fälle entscheidet der Projektinhaber über eine eigene Seite.
+- Vorgehen: Arbeitsblätter je Bild (Hilfsprogramm nur lokal) zeigen jeden Ausschnitt in der größten (Handy, 2-fach, quadratisch) und kleinsten Fassung (2,8-fach, hochkant), dazu die Prüfseiten-Fassung. Ziel: der Kopf liegt auch in der kleinsten Fassung im Bild.
+- **Probe an den 10 gemeldeten Bildern: 35 Ausschnitte verschoben** (die 14 gemeldeten und 21 weitere), meist 3–12 Prozentpunkte nach oben. Vergleichsseite alt/neu: `werkzeuge/probe_ausschnitte.html` (nicht im Repo; `.gitignore` ergänzt, auch für die spätere Entscheidungsseite). **Die Bilderliste ist noch unverändert.**
+- Nicht verschoben (Einschätzung Claude): Köpfe, die nur in der breiten Handy-Fassung am Rand angeschnitten sind (z. B. Musik_Oper_08 Ausschnitt 2, Musik_Oper_13 Ausschnitt 8); bei dicht stehenden Personen bleibt ein Nachbar am Rand oft halb im Bild.
+- Sicherungen lokal: `_backup/2026-12-06_vor_ausschnitt_korrektur/`.
+
+### 06.12.: Linienfarbe des Knopfes „nach oben“ über Bildern (Variante B)
+
+- Auftrag des Projektinhabers: Der Knopf gefiel mit wechselnden Bereichsfarben; **über den Schwarz-Weiß-Bildern ohne Füllfeld**, Linien weiß oder schwarz je nach Helligkeit des Bildes. Gewählt: **B**, die Helligkeit beim Umwandeln messen und in die Bilderliste schreiben.
+- `werkzeuge/bilder_umwandeln.py` erweitert: neues Feld `helligkeit` je Bild (Raster 48 × 20, Leuchtdichte, 36 Stufen), `helligkeit_version` 1 in `einstellungen`; Aufbau in `BILDER.md` Abschnitt 7. Lauf über alle **209 Bilder**: 0 Fehler, 98 s; Gegenprobe (zweiter Aufruf) übersprang alle 209. Es wurde nichts umgewandelt: Prüfsummen aller 209 WebP-Dateien vor und nach dem Lauf gleich, alle bisherigen Felder (Mittelpunkt, Bildstellen usw.) unverändert. Eine Stichprobe von 6 Feldern stimmt mit den echten Bildpunkten überein (Abweichung höchstens 0,013). `bilderliste.json` wuchs von 120 auf 345 kB.
+- Der Hilfsteil „Werte von Hand“ im Programm (liest `bilder.js`) wurde tolerant gemacht, weil `bilder.js` seit 05.12. aus der Liste erzeugt wird und diese Werte nicht mehr enthält; die Prüfseite zeigt sie daher nicht mehr.
+- Entwurf D: `bilder_erzeugen.py` schreibt die Helligkeit in `bilder.js` (jetzt 263 kB); der Knopf ist über Bildern **ohne Füllung** und wählt Weiß oder Schwarz nach der **mittleren Leuchtdichte unter dem Knopf** (gewichtet nach Überdeckung, mit 10 px Rand). Der erste Ansatz (hellstes/dunkelstes Feld) war bei gemischten Stellen zu streng und wurde ersetzt.
+- **Geprüft** in einem echten Edge-Lauf ohne Fenster gegen die echten Bildpunkte (60 Fälle: 4 Fenstergrößen von 375 bis 1920 px, 5 Wochen, Bühne, Feste, Ausstellungen; Musik entfällt, dort ist der Knopf noch nicht sichtbar): nie eine Füllung; mittlerer Kontrast der gewählten Farbe in allen 60 Fällen mindestens 3:1, in 58 mindestens 4,5:1; in 43 der 60 Fälle erreichen mindestens 90 % der Bildpunkte unter dem Knopf 3:1, in 8 Fällen aber unter 70 % und in einem unter 50 % (gemischt helle und dunkle Stellen, meist Feste und Ausstellungen); in 3 Fällen wäre die andere Farbe um mehr als 10 Prozentpunkte besser gewesen. **Eine feine Gegenfarbe als Rand (Schatten) würde diese Fälle entschärfen; nicht eingebaut, nur vorgeschlagen.**
+- Rechnerisch (Bilderliste, alle 209 Bilder, 5 Fenstergrößen): Die Wahl schwankt je Größe und Bild (am PC überwiegend Weiß, auf dem Handy öfter Schwarz).
+- Nicht geprüft: echtes Handy, Safari; Übergang halb über zwei Flächen (gewählt wird nach der Knopfmitte); die Prüfseite nach der Programmänderung.
+- Der Vorschau-Browser ist in dieser Sitzung verdeckt: dort laufen keine Animationsbilder, deshalb wurde mit Edge ohne Fenster geprüft. Testseite nur lokal in `_backup/2026-12-06_testseite_knopf.html`.
+- Sicherungen lokal: `_backup/2026-12-06_vor_helligkeit/`.
+
+### 06.12.: Knopf „nach oben“ in Entwurf D (Versuch mit wechselnden Farben)
+
+- Auftrag des Projektinhabers: Knopf unten rechts, der ganz nach oben bringt; Aussehen wie die Aufklapp-Knöpfe, darin zwei Winkel nach oben. **Variante A** gewählt: Er erscheint, sobald der Anfang von Musik (Titel mit Filtern) oben aus dem Fenster ist, und verschwindet beim Zurückscrollen wieder.
+- **Farbvariante 1, zum Ansehen:** Der Knopf trägt die Farben des Bereichs, über dem er schwebt (ein Bild gehört zum Bereich danach). Möglich bleibt Variante 2, feste Farben des Kopfbereichs; der Projektinhaber entscheidet nach dem Ansehen.
+- Klick: sanftes Hochscrollen (bei „Bewegung reduzieren“ sofort), Fokus auf die Zeitraum-Überschrift. Beschriftung „Nach oben“.
+- Geprüft im Vorschau-Browser: unsichtbar am Anfang und vor der Grenze, sichtbar danach; Farben je Bereich; Klick bringt auf Position 0; 1200 und 375 px ohne seitliches Scrollen. Nicht geprüft: echtes Handy, „Bewegung reduzieren“, Öffnen per `file://` nach diesem Umbau.
+- Noch nicht in `LAYOUT.md` übernommen, solange es ein Versuch ist.
+- Sicherungen lokal: `_backup/2026-12-06_vor_nach_oben/`.
+
+### 05.12.: Entwurf D lost je Woche Farbwelten und Bilder
+
+- Auftrag des Projektinhabers: Bei Änderung der Wochenzahl sollen auch Bilder und Bildkacheln wechseln. Gewählt: **Variante B**, Auslosung wie im Betrieb (Abhakliste).
+- `woche=` ist jetzt eine **Wochennummer ab 1** (leer oder ungültig = 1), kein freier Startwert mehr. Dieselbe Zahl zeigt deshalb andere Farben als vorher; die Farbwelt-Nummern im Band bleiben gültig.
+- Abhakliste nachgestellt in `farben.js` (`abhakliste`), ohne gespeicherte Datei: 5 Farbwelten je Woche (Runde: `basis`/`wada` 8 Wochen, `wada108` 21 Wochen), je Ordner 1 Bild (Runde: Musik 56, Bühne 48, Feste 47, Ausstellung 58 Wochen). Nach dem Zurücksetzen kann etwas aus der Vorwoche wiederkommen.
+- Weihnachtsmarktbilder nur November bis Januar, nach dem Monat des gezeigten Testwochenendes (die Wochennummer verschiebt den Monat nicht).
+- Bilder kommen aus `Bilder-webp/`; Mittelpunkt und Bildstellen aus `bilderliste.json` (automatisch gemessen; die Werte von Hand für die 4 Beispielbilder gelten nicht mehr). `bilder.js` wird mit `bilder_erzeugen.py` erzeugt; nach Änderungen an der Liste neu aufrufen. Das gelbe Band nennt die gezogenen Bildnamen.
+- `webp_testkopien.py` und `test-webp/` werden nicht mehr gebraucht; nichts gelöscht.
+- Geprüft: Abhaklisten rechnerisch (keine Wiederholung innerhalb einer Runde), Wochen 1, 2, 3, 60 und ungültige Eingabe im Vorschau-Browser, Weihnachtsfilter mit nachgestelltem Juni-Datum (1 Fall), 375 px, defektes Bild; Wochen 2 und 5 per `file://` in Edge. Nicht jedes der 209 Bilder im Entwurf angesehen; die Qualität der automatischen Ausschnitte beurteilt der Projektinhaber.
+- **Offen:** auffällige Ausschnitte melden (Bildname aus dem Band), dann Eintrag in `bilderliste.json` mit `von_hand: true`. Das echte Auslosungsprogramm mit gespeicherten Checklisten und `daten/gestaltung.js` steht weiter aus.
+- Sicherungen lokal: `_backup/2026-12-05_vor_wochenauslosung/`.
+- Nachtrag auf Wunsch des Projektinhabers: oberste Zeile im Kopf heißt jetzt „Am Wochenende in Frankfurt“ (zuerst mit Auslassungspunkten, die der Projektinhaber wieder streichen ließ) (`LAYOUT.md` Abschnitt 3; der Titel im Browser-Reiter ist unverändert). Sicherung: `_backup/2026-12-05_vor_kopfzeile/`.
+
+### 05.12.: höchstens 4 Tipps
+
+- **Entscheidung des Projektinhabers:** 3–4 Tipps statt 3–5, weil bei 5 am PC eine einzelne Kachel auf eine neue Zeile rutschte. Geändert: `RECHERCHE.md` (Abschnitte 9 und 10), `DATENFORMAT.md`, `LAYOUT.md` (Abschnitte 3 und 6). `BRIEFING.md` bleibt unverändert und nennt noch 3–5.
+- Entwurf D: Tipps-Kacheln so breit wie in den anderen Bereichen, Reihe mittig. 4 Tipps: ab ca. 1150 px eine Reihe, darunter bis 600 px 2 × 2; 3 Tipps: ab ca. 900 px eine Reihe, am Tablet 2 + 1 mittig; Handy untereinander. Auch bei aktivem Tagesfilter mittig.
+- Die Testdaten haben weiter 5 Tipps (`daten/` nicht verändert). Der Entwurf zeigt 4. **Auswahlregel von Claude, nicht ausdrücklich bestätigt:** Es fällt eine doppelt vertretene Rubrik am am stärksten besetzten Tag weg, bei Gleichstand der spätere Eintrag. 11.–13.12.: oben fehlt „Das Deutschlandherz“; 4.–6.12.: „Die 12 Cellisten“. Beide stehen weiter in ihrer Rubrik.
+- Geprüft im Vorschau-Browser: beide Testwochen bei 375, 768, 1000, 1200 und 1600 px mit allen Tagesfiltern; der Fall mit 3 Tipps nur nachgestellt (eine Kachel ausgeblendet). Nicht per `file://` und nicht auf einem echten Handy geprüft. Entwürfe A–C unverändert.
+- Beim Start dieses Schritts waren die Commits bis `5c49aeb` auf GitHub (`main` gleich `origin/main`); die „Offen: Commit“-Angabe im Abschnitt darunter ist damit erledigt.
+- Sicherungen lokal: `_backup/2026-12-05_vor_tipps/`.
+
+### 05.12.: Bildumwandlung abgeschlossen – alle 209 Bilder in `Bilder-webp/`
+
+- **Voller Lauf** nach Durchsicht der Test-Prüfseite und Freigabe des Projektinhabers: 194 umgewandelt, 15 übersprungen (Testlauf), **0 Fehler**, 293 s. **Gesamtgröße 149,7 MB (156.929.626 Bytes)**, je Bild 249 bis 1.084 kB; alle 3168 × 1344. Die 2 JPG-Bilder (Buehne_Theater_16, Musik_Sonstige-Konzerte_04) ohne Auffälligkeiten.
+- Bildstellen: 208 Bilder mit 8, eines mit 7 (Musik_Oper_02: großes leeres Bühnenbild; 2 der 7 Ausschnitte zeigen überwiegend Wand). Keines unter 6. 10 Bilder mit `weihnachten: true`.
+- Gegenprobe: zweiter voller Aufruf überspringt alle 209 (2 s), Bilderliste bytegleich.
+- Prüfseite mit allen 209 Bildern erzeugt; Stichproben durch Claude (Oper_02, JPG-Bilder). Eine Durchsicht aller 209 durch den Projektinhaber steht frei; gewünschte Änderungen trägt Claude mit `von_hand: true` ein.
+- **Offen:** Commit (Vorschlag gemacht), Push nach Rückfrage (ca. 150 MB). Danach: Auslosungsprogramm und `daten/gestaltung.js`; Entwurf D auf `Bilder-webp/` umstellen (Vorschlag, nicht Teil dieser Aufgabe).
+
+### 05.12.: Bildumwandlung – Programm geschrieben, Testlauf mit 15 Bildern
+
+- Plan nach `BILDER.md` vom Projektinhaber freigegeben. Neues Programm **`werkzeuge/bilder_umwandeln.py`** (Umwandlung, Analyse, Bilderliste, Prüfseite); `.gitignore` um `werkzeuge/pruefseite_bilder.html` ergänzt.
+- **Testlauf `--test`** (4 Beispielbilder + je Ordner 1 weiteres = 15): keine Fehler, alle mit 8 Bildstellen, zusammen 10,6 MB (11.076.362 Bytes), 21 s. Die WebP-Datei von Musik_Klassische-Konzerte_01 ist bytegleich mit der gewählten Testkopie.
+- **Analyse angepasst:** Bei höchstens halber Überdeckung lagen Stellen oft dicht beieinander (zweimal Celli, zweimal Pianistin). Jetzt höchstens ein Viertel (Analyseversion 2). Der Neulauf rechnete nur die Stellen neu (2 s, keine neue Umwandlung).
+- **Abweichung von `BILDER.md`, mit dem Plan freigegeben:** Feld `analyse_version` statt eines eigenen Schalters (in `BILDER.md` Abschnitt 7 nachgetragen). Der Testlauf schreibt direkt nach `Bilder-webp/`; der volle Lauf überspringt diese 15.
+- Gegenprobe: zweiter Aufruf überspringt alle 15, Bilderliste bytegleich.
+- Prüfseite im Browser der App angesehen (Vorschau-Server, Port 8765, Adresse `/werkzeuge/pruefseite_bilder.html`): Ausschnitte zeigen Menschen, Instrumente, Buden, Vitrinen; einzelne Stellen auf hellen Projektionswänden (Buehne_Theater_01). Beurteilung durch Claude, Durchsicht des Projektinhabers steht aus.
+- Noch **nichts committet**. Sicherungen lokal: `_backup/2026-12-05_vor_bilder_umwandeln/`.
+- Test-Prüfseite vom Projektinhaber durchgesehen: „passt soweit“; voller Lauf freigegeben (Abschnitt darüber).
+
+### 05.12.: Briefing für die Bildumwandlung geschrieben
+
+- Neue Datei **`bauplan/BILDER.md`**: Auftrag für eine eigene Sitzung. Ein Programm `werkzeuge/bilder_umwandeln.py` wandelt alle 209 Originale in WebP um (Originalgröße, Stufe 82, Verfahren 6, Farbprofil), analysiert jedes Bild (Mittelpunkt und 6–8 Bildstellen nach Detail und Kontrast) und schreibt `Bilder-webp/bilderliste.json`.
+- **Vom Projektinhaber bestätigt (05.12.):** Ordner `Bilder-webp/` mit derselben Struktur wie `Bilder-Original/`, kommt ins Repo; nur neue oder geänderte Bilder umwandeln; nichts automatisch löschen; vom Programm erzeugte Prüfseite (nicht im Repo), erst nach deren Durchsicht committen; die 4 Bilder mit Werten von Hand dienen als Vergleich.
+- Hinweis zur Größe: hochgerechnet ca. 150 MB im Repo. Ein späterer Lauf in der Cloud lädt das Repo zu Beginn herunter; das kostet Zeit, aber nach Kenntnisstand von Claude kein Kontingent, weil Claude die Bilder dabei nicht liest (in Schritt 7 zu prüfen).
+- Davor committet: offene Änderungen der Entwurfs-Sitzung zur WebP-Entscheidung (`c0f6548`).
+- Sicherungen lokal: `_backup/2026-12-05_vor_bilder_briefing/`.
+
+### 05.12.: Bildformat entschieden – WebP in Originalgröße, Stufe 82
+
+- **Entscheidung des Projektinhabers:** WebP in Originalgröße (3168 × 1344) mit Qualitätsstufe 82 „passt am besten“. Eingetragen in `LAYOUT.md` Abschnitt 13; ersetzt 2400 × 1018. Alle 209 Originale haben 3168 × 1344 (207 PNG, 2 JPG; nur Maße gelesen).
+- Auf Wunsch den Bildumschalter wieder entfernt (Knopf, Tasten B und 1–4, `ansicht=`, Größenzeile im Band). Palette und Woche bleiben.
+- Entwurf D zeigt jetzt die gewählte Fassung aus `test-webp/3168-q82/`; fehlt sie, das Original. `webp_testkopien.py` erzeugt nur noch diese Fassung. Nicht in Git.
+- Die übrigen Testkopien (`test-webp/` oberste Ebene = 2400, `3168-q90/`) liegen noch lokal, werden nicht mehr gebraucht und wurden nicht gelöscht.
+- Die zwei Abschnitte darunter beschreiben den Vergleich; der Umschalter darin besteht nicht mehr.
+- Geprüft im Vorschau-Browser: alle 4 Bilder und die Bildkacheln laden die WebP-Fassung; fehlt eine Kopie, erscheint das Original; fehlt beides, verschwinden Bild und Bildkacheln. Nach diesem Umbau nicht per `file://` geprüft.
+- Sicherungen lokal: `_backup/2026-12-05_vor_webp_entscheidung/`.
+
+### 05.12.: WebP-Vergleich um Originalgröße erweitert
+
+- Sichtprüfung des Projektinhabers: WebP 2400 ist etwas unschärfer als das Original. Auftrag: zusätzlich die 4 Bilder in Originalgröße 3168 × 1344 mit Stufe 82 und 90.
+- Vier Ansichten in Entwurf D, Schaltreihenfolge seit 05.12. auf Wunsch: Original (ohne Zusatz), `ansicht=webp90`, `webp82`, `webp2400`. Knopf im gelben Band und Taste B schalten reihum, Tasten 1–4 direkt (Tasten 1–4 nicht verlangt, Zusatz von Claude). Neue Kopien in `test-webp/3168-q82/` und `test-webp/3168-q90/` (nicht in Git).
+- Gemessen, 4 Bilder zusammen: Original 32.067.294 Bytes; 2400/82: 1.531.250; 3168/82: 2.809.448; 3168/90: 4.408.988. Hochgerechnet auf 209 Bilder (grob, aus nur 4): etwa 80, 150 und 230 MB.
+- Geprüft: Vorschau-Browser (alle Ansichten laden die richtige Datei und Pixelgröße, gleicher Ausschnitt, Formular behält die Ansicht, 375 px) und per `file://` in Edge ohne Fenster. Schärfe nicht von Claude beurteilt.
+- Sicherungen lokal: `_backup/2026-12-05_vor_webp_varianten/`.
+- **Offen:** Wahl der Variante. Weicht sie von 2400 × 1018 ab, `LAYOUT.md` Abschnitt 13 ändern.
+
+### 05.12.: WebP-Vergleich in Entwurf D
+
+- Auftrag des Projektinhabers: Kopien der 4 Beispielbilder in WebP 2400 × 1018 als zweite Ansicht, umschaltbar im gelben Band, zur Sichtprüfung **vor** einer allgemeinen Umwandlung.
+- `entwuerfe/d-farbwelten/webp_testkopien.py` erzeugt die Kopien in `test-webp/` (Pillow, Qualität 82, Verfahren 6, LANCZOS); Originale nur gelesen. `test-webp/` steht in `.gitignore`, die Kopien sind **nicht committet** (weicht auf Wunsch von „keine Kopie“ in `LAYOUT.md` Abschnitt 14 ab). Auf einem anderen Rechner erst das Programm ausführen.
+- Gemessen: Originale zusammen 32.067.294 Bytes, Kopien 1.531.250 Bytes. Je Bild: Musik 346.972, Bühne 373.900, Feste 582.594, Ausstellung 227.784 Bytes.
+- Umschalten per Knopf im gelben Band oder Taste B, ohne Neuladen (Scrollstelle und aufgeklappte Bereiche bleiben); `ansicht=webp` in der Adresszeile. Das Band zeigt die tatsächlich geladene Pixelgröße. Taste B war nicht verlangt (Zusatz von Claude).
+- Geprüft: Vorschau-Browser (Wechsel, gleicher Ausschnitt, Formular behält die Ansicht, 375 px ohne seitliches Scrollen) und per `file://` in Edge ohne Fenster. Die Bildschärfe beurteilt der Projektinhaber.
+- Sicherungen lokal: `_backup/2026-12-05_vor_webp_ansicht/`.
+- **Offen:** Sichtprüfung; danach Qualität, Größe und ob eine Handy-Version nötig ist; dann das eigentliche Umwandlungsprogramm.
+
+### 04.12.: Dreieck-Knopf zum Auf- und Zuklappen (zum Ausprobieren)
+
+- Anlass (Projektinhaber): Beim zugeklappten Bereich ist nicht klar, dass man auf Filter oder Plus tippen soll; das Plus kann wie Schmuck wirken.
+- Eingebaut in Entwurf D: Knopf mit Dreieck links neben „Alle“; Spitze unten = aufklappen, Spitze oben = zuklappen. Verhält sich wie der Titel (Unterfilter springt beim Zuklappen auf „Alle“). Das Plus/Minus am Titel bleibt.
+- **Von Claude ergänzt, nicht ausdrücklich bestätigt:** derselbe Knopf auch bei den Bereichen ohne Filter (links neben dem Untertitel) und bei den Tipps (unter dem Titel).
+- Noch nicht in `LAYOUT.md` übernommen, solange es ein Versuch ist.
+- Geprüft im Vorschau-Browser: alle fünf Bereiche, Klick und Eingabetaste, 375 und 1200 px.
+- Sicherungen lokal: `_backup/2026-12-04_vor_dreieckknopf/`.
+
+### 04.12.: Auswahlfeld im gelben Band von Entwurf D
+
+- Auftrag des Projektinhabers: drei Knöpfe für die Palettendatei (`basis`, `wada`, `wada108`), Zahlenfeld „Woche“ und Knopf „Anzeigen“. Nur Testhilfe, nicht für die Live-Version.
+- Die Wahl steht danach in der Adresszeile; `daten`, `zustand`, `schrift` bleiben erhalten, `welten` wird entfernt. Leeres Feld = Startwert aus der Wochenend-Kennung. Das gelbe Band nutzt jetzt ebenfalls die gewählte Schrift.
+- Geprüft: Bedienung per Klick im Vorschau-Browser; per `file://` in Edge ohne Fenster (Formular ausgelöst); 375 px ohne seitliches Scrollen.
+- Sicherungen lokal: `_backup/2026-12-04_vor_testauswahl/`.
+
+### 04.12.: drei Schrift-Kandidaten in Entwurf D
+
+- **Entscheidung des Projektinhabers (04.12.): Schrift ist TeX Gyre Adventor.** Im Entwurf ist sie Standard; die anderen Kandidaten bleiben dort vorerst umschaltbar. Die Palettendatei ist noch offen. (Entschieden am 08.12.: WADA Extended.)
+
+- Mit Zustimmung: 31 Seitenabrufe zu Lizenzen, Schnitten und Größen (Helfer `web-fetch`; GUST, CTAN und Spiegelserver, GitHub), danach Download von 7 Dateien (zusammen 582.584 Bytes; Größen wie angekündigt).
+- Abgelegt in `entwuerfe/d-farbwelten/schrift/` mit Lizenzdateien und `HERKUNFT.md`; Schriftdateien unverändert. TeX Gyre Adventor 2.609 (GUST Font License, nur Normal und Fett aus dem Paket), Jost (OFL 1.1, variable Datei von Google Fonts), Outfit (OFL 1.1; Projekt seit 02/2025 archiviert). Die Lizenzdateien wurden gelesen; kein geschützter Schriftname (Reserved Font Name) bei den OFL-Schriften.
+- Umschalter `schrift=adventor` (Standard), `jost`, `outfit`, `geraet` (installierte Century Gothic, nur zum Vergleich); Regeln in `schriften.css`.
+- **Geprüft:** alle 110 verschiedenen Zeichen aus beiden Testdateien und die Sonderzeichen in Normal und Fett vorhanden (alle drei, Vorschau-Browser); 375, 768, 1200 px ohne seitliches Scrollen und ohne übergelaufene Texte; per `file://` in Edge ohne Fenster sichtbar verschiedene Schriften.
+- **Beobachtungen (Sichtung durch Claude):** Adventor kommt Century Gothic am nächsten; bei kleiner Schrift unter Windows etwas ungleiche Buchstabenabstände, Knopftext sitzt leicht hoch. Jost wirkt kräftiger. Outfit läuft am schmalsten. Dateigrößen: Adventor 355 kB (2 Dateien), Jost 135 kB, Outfit 57 kB.
+- **Noch offen:** Wahl der Palettendatei (erledigt am 08.12.: WADA Extended); Feinschliff bei Adventor (Knopftext sitzt leicht hoch).
+- Sicherungen lokal: `_backup/2026-12-04_vor_schriften/`.
+
+### 04.12.: Entwurf D „Farbwelten“ gebaut (ohne Schriftauswahl)
+
+- Plan freigegeben vom Projektinhaber; Schritte 1–4 umgesetzt in `entwuerfe/d-farbwelten/`. Link und Erklärung der Testschalter in `entwuerfe/index.html`.
+- Dateien: `index.html`, `stil.css`, `app.js` (Anzeige, Filter), `farben.js` (Zufall, Auslosung, Kontrast), `bilder.js` (4 Beispielbilder mit Mittelpunkt und je 8 Bildstellen, von Hand), `paletten.js` (erzeugt mit `paletten_erzeugen.py` aus den drei Palettendateien).
+- Testschalter: `palette=basis|wada|wada108` (Standard `wada`), `woche=`, `welten=`, `daten=11|04`, `zustand=`, dazu `bilder=kaputt`. `schrift=` fehlt noch.
+- Schrift vorläufig: die auf dem Rechner installierte Century Gothic (nicht mitgeliefert), sonst Ersatz des Geräts.
+- **Mit dem Plan freigegeben (in `LAYOUT.md` nicht geregelt):** Jeder Bereich mit Bildkacheln hat mindestens eine, sobald es eine Veranstaltung gibt. Sonst eine je 4 Veranstaltungen, zufällig im Viererblock.
+- **Von Claude festgelegt, nicht ausdrücklich bestätigt:** neutrale Schrift `#050505` / `#FFFFFF` (weichere Töne verfehlen bei mittelhellen Flächen 4,5 : 1); große Schrift (Überschriften, Datum, Titel) darf farbig bleiben ab 3 : 1; Titel in Großbuchstaben wie Vorlage 2; Seitenende in den Farben des letzten Bereichs; auch „Tipps“ lässt sich zuklappen; Testband oben nennt Palette, Startwert und Farbwelten.
+- **Geprüft** (Vorschau-Browser): Breiten 375, 768, 1200 px ohne seitliches Scrollen; Raster 1 / 2 / 4 Spalten; für das Wochenende 11.–13.12. Zahlen und Trefferzahlen für alle Tages- und Unterfilter gegen die Daten (keine Abweichung); keine zwei Bildkacheln nacheinander; keine gleichen Nachbarfarben bei „Alle“; Zuklappen setzt den Unterfilter zurück; Zustände per Adresszeile; defektes Bild entfernt Trennbild und Bildkacheln; Kontrast aller Flächen aller drei Paletten rechnerisch mindestens AA. Per `file://` in Edge ohne Fenster: Inhalte und Bildkacheln werden erzeugt (Aussehen dort nicht angesehen).
+- **Neutrale Ausnahme bei normaler Schrift** (rechnerisch, alle Farben als Fläche): `basis` 161 von 240, `wada` 103 von 240, `wada108` 266 von 432. Die Konsole listet die in der Auslosung verwendeten Fälle.
+- **Nicht geprüft:** echtes Handy, iPhone/Safari (feststehende Bilder), andere Breiten dazwischen von Hand, Vorlesehilfe, vollständige Tastaturbedienung (nur Tagesfilter), „Bewegung reduzieren“.
+- **Beobachtungen zum Entscheiden:** „Sonstige Veranstaltungen“ mit nur einem Eintrag steht am PC links mit viel freier Fläche; bei `wada108` (3 Kachelfarben) liegen am PC öfter gleiche Farben übereinander; bei 2 Spalten haben die Kacheln viel Luft; einzelne Ausschnitte zeigen wenig (Bühnenbild).
+- Sicherungen lokal: `_backup/STATUS_vor_entwurf_d.md`, `_backup/entwuerfe_index_vor_entwurf_d.html`.
+
+### 04.12.: Layoutkonzept besprochen, Layout-Briefing geschrieben
+
+- Grundlage: Layout-Konzept des Projektinhabers (Word, v01, gespeichert 04.12. 12:09, bleibt lokal). Alle Entscheidungen dazu stehen in **`bauplan/LAYOUT.md`**; sie ergänzt Briefing Abschnitt 9 und geht bei Abweichungen vor.
+- Wix-Vorlagen 1875 und 2334 („Info“) im Browser der App angesehen (PC- und Handy-Ansicht, Cookies abgelehnt); Beschreibung in `LAYOUT.md` Abschnitt 2.
+- **Kernpunkte (alle vom Projektinhaber bestätigt):** fünf Bereiche (Kopf mit Tipps, Musik, Bühne, Sonstige Veranstaltungen, Gerade laufen) mit je eigener, wöchentlich ausgeloster Farbwelt; Signalfarbe als Bereichshintergrund; davor je ein feststehendes Schwarz-Weiß-Bild mit KI-Zeichen; Veranstaltungen als gleich große Kacheln ohne Fugen (Handy 1 Spalte, sonst hochkant); ca. 20 % Bildkacheln mit Ausschnitten in Originalfarbe, jeweils an die Veranstaltung davor gebunden; Unterfilter nur bei Musik und Bühne; Ausstellungen als Liste; Rubrik als kleine Zeile; Quelle bei jeder Veranstaltung; kein „draußen“.
+- **Weitere Entscheidungen:** Schriftfarbe automatisch nach Kontrast, notfalls fast Schwarz/Weiß; Layout-Entscheidungen gehen den Anweisungen der Palettendateien vor; freie, Century-Gothic-ähnliche Schrift im Repo (2–3 Kandidaten zum Vergleich); Bilder als WebP 2400 × 1018 in einer Größe; Bildstellen werden einmal beim Umwandeln gemessen und in einer Bilderliste gespeichert; Weihnachtsmarktbilder nur November bis Januar; Auslosung durch ein kleines Programm, Ergebnis in `daten/gestaltung.js`.
+- **Palettendateien freigegeben:** Alle drei (`COLOR_PALETTES.md`, `COLOR_PALETTES_WADA_EXTENDED.md`, `COLOR_PALETTES_WADA_ORIGINAL_108.md`) kommen ins Repo (Entscheidung des Projektinhabers). Eintrag in `.git/info/exclude` auskommentiert (Sicherung `_backup/exclude_vor_paletten_freigabe`).
+- Sicherung der vorherigen STATUS-Datei: `_backup/STATUS_vor_layoutbriefing.md`.
+
+### 04.12.: Word-Dateien bleiben lokal
+
+- **Entscheidung des Projektinhabers:** Word-Dateien kommen nicht ins Repo. Das gilt auch für das Layout-Konzept.
+- Eingetragen in `.gitignore` (`*.doc`, `*.docx`, dazu Sperr- und Zwischendateien `~$*`, `~WRL*.tmp`). Am 04.12. war keine solche Datei im Repo oder in dessen Geschichte.
+- Folge: Word-Dateien sind nicht über GitHub gesichert.
+
+### 04.12.: Bilder – WebP entschieden, Umwandlungsprogramm vorgemerkt
+
+- **Entscheidung des Projektinhabers:** Für das Web wird das Format **WebP** verwendet.
+- **Aufgabe (noch nicht begonnen):** ein kleines Programm schreiben, das die Ordner mit den Originalbildern in `Bilder-Original/` spiegelt und die Bilder dabei in WebP umwandelt.
+- **Genaue Formate und Größen werden besprochen, wenn das Layout geklärt ist.** Erst danach den ganzen Bestand umwandeln. (Seit 04.12.: 2400 × 1018 in einer Größe, Bilderliste mit Bildstellen; siehe `LAYOUT.md` Abschnitt 13.)
+- **Entscheidung des Projektinhabers:** zuerst ein fester Bildervorrat; später soll ein wöchentlicher Lauf über den MCP-Konnektor von Magnific neue Bilder liefern. Der Konnektor ist vorher auszuprobieren.
+- Technik (lokal geprüft am 04.12.): Python 3.14.3 mit Pillow 12.1.1 und WebP-Unterstützung vorhanden; Cloud ungeprüft.
+- **Noch nicht beschlossen (aus der Besprechung):** Zielordner `Bilder-webp/` (kommt auf GitHub, erst nach Sichtprüfung committen); nur neue oder geänderte Bilder umwandeln; nichts automatisch löschen; Bilderliste miterzeugen, weil das Dashboard keine Ordner auslesen kann.
+- **Layout-Idee des Projektinhabers (am 04.12. besprochen, umgesetzt als feststehende Bilder und Bildkacheln in `LAYOUT.md`):** ein Header-Bild über die ganze Breite und an anderen Stellen Ausschnitte daraus. Einschätzung von Claude: machbar; Positionen besser in Prozent, je Bild eigene Ausschnittpunkte oder fester Bildaufbau; für starke Vergrößerungen eventuell die volle Originalbreite nötig.
+
+### 04.12.: Nachlauf für das Wochenende 4.–6.12. (Frage nach einem Zeitfenster)
+
+- Auftrag des Projektinhabers: Recherche rund 20 Stunden nach dem Lauf vom 3.12. wiederholen und Unterschiede zeigen. Anlass: Überlegung, den Wochenlauf schon in der Nacht zum Mittwoch zu starten.
+- Neue Datei `daten/wochenende_2026-12-04_nachlauf.js` (71 Einträge mit `hr`-Nachtrag, 5 Tipps, Format geprüft, keine Quellenfehler). Der Stand vom 3.12. ist unverändert.
+- Anzahl (3.12. → 4.12.): Klassik 4 → 4, Oper 2 → 2, Sonstige Konzerte 1 → 3, Theater 10 → 9, Kabarett und Comedy 8 → 7, Bühne Sonstiges 4 → 4, Feste 1 → 1, Ausstellungen 41 → 41.
+- Unterschiede: neu am So 6.12. „Drei Haselnüsse für Aschenbrödel“ (15:00, 18:30) und „German Gents“ (15:00), beide Alte Oper. Jetzt ausverkauft: „Andere Leute“ (Fr), „Christian Ehring“ (Sa).
+- **Befund Alte Oper: kein 72-Stunden-Fenster, sondern eine Liste mit nur etwa den nächsten 10 Terminen.** An beiden Tagen genau 10; die 3 Termine vom Donnerstag fielen weg, 3 Sonntagstermine rückten nach. Frühere Messpunkte (letzter Tag der Liste): Fr 27.11. → 3.12.; Mo 30.11. → 5.12.; Do 3.12. → So 6.12. 12:00; Fr 4.12. → So 6.12. 18:30. Blättern und Filtern sperrt die robots.txt.
+- Folgerung für einen Lauf in der Nacht zum Mittwoch (**Einschätzung, nicht erprobt**): Die Alte-Oper-Liste würde das Wochenende vor allem im Advent wahrscheinlich nur teilweise oder gar nicht erreichen; damit fehlt auch der Abgleich für `proarte` und `museumsgesellschaft`. Die meisten anderen Quellen zeigen Monate oder Spielzeiten. Komödie-Detailseite: am 3.12. Termine bis 9.12., am 4.12. bis 10.12. (nur zwei Messpunkte). Ausverkauft-Stände ändern sich kurzfristig.
+- **Vorschlag von Claude, nicht beschlossen:** Hauptlauf Mittwoch, dazu am Freitag ein kurzes Update (Alte Oper und Ausverkauft-Stände).
+- **`hr` nachgeholt:** Zuerst ausgelassen, weil Programmversion 2.1.334 nicht freigegeben war. Nur-Lese-Prüfung der Programmdatei: `Claude-User` vorhanden (2 Fundstellen), `ClaudeBot` in keiner Schreibweise; keine Messung im Netz. Der Projektinhaber hat am 04.12. freigegeben; `RECHERCHE.md` (Tabelle) und `QUELLEN.md` (hr-Bedingung 1) ergänzt. Danach `robots.txt` und Monatsliste (`offset=79814`) abgerufen; „Winterträume“ unverändert.
+- Zur Kennung: Laut Programmcode lautet sie `Claude-User (claude-code/<Version>; +https://support.anthropic.com/)`; die Version setzt das Programm selbst. Die `robots.txt` des `hr` (Stand dort 19.05.2026) nennt nur Namen ohne Versionsnummern: `claudebot` ist gesperrt, `Claude-User` hat keinen eigenen Eintrag. Die Versionsliste ist eine eigene Vorsichtsregel des Projekts.
+- **Regel geändert (Entscheidung des Projektinhabers, 04.12.):** Statt der Versionsliste wird vor jedem `hr`-Lauf das Programm geprüft (`Claude-User` vorhanden, `claudebot` nicht); Version und Ergebnis kommen ins Protokoll (`RECHERCHE.md` Abschnitt 4, `QUELLEN.md` hr-Bedingung 1). Befehle am 04.12. ausgeführt: bestanden (2 / 0). Gegenprobe: Eine nicht vorhandene Datei ergibt ebenfalls 0, deshalb muss die erste Zahl mindestens 1 sein. Die Cloud bleibt für `hr` gesperrt, bis Schritt 7 sie prüft.
+- Zusammen 28 Seitenabrufe, 2 Suchen, keine Ablehnung, 1 Seite mit 404; 3 Detailseiten. `daten/feste_termine.json` unverändert.
+- Sicherungen der vorherigen Dateien lokal: `_backup/` mit Zusätzen `_vor_nachlauf_protokoll`, `_vor_hr_2.1.334` und `_vor_hr_regel`.
+
+### 03.12.: dritter Testlauf für das Wochenende 11.–13.12.
+
+- Auftrag des Projektinhabers: Ergebnisse für den 11.–13.12. zeigen, sonst recherchieren. Vorhanden war nur der Klassik-Test vom 29.11.; die Entwürfe zeigen unter diesem Datum die verschobenen Daten vom 27.–29.11.
+- Neue Datei `daten/wochenende_2026-12-11.js` (72 Einträge, 5 Tipps). Die anderen Datendateien sind unverändert.
+- Anzahl: Klassik 5, Oper 3, Sonstige Konzerte 5, Theater 10, Kabarett und Comedy 5, Bühne Sonstiges 2, Feste 1, Ausstellungen 41. Kein „Auszug“, keine Quellenfehler.
+- Nur 2 neue Seitenabrufe (Detailseiten), keine Suchen. Alles Übrige aus den am selben Tag für den 4.–6.12. gelesenen Seiten.
+- Gegenüber dem Klassik-Test: Klassik 4 → 5 (neu: Konzert in der Volksbühne), Oper 2 → 3 („Die Nacht vor Weihnachten“ jetzt mit Restkarten).
+- **Einschränkungen:** Lauf 8 Tage vor dem Wochenende; Alte-Oper-Liste nur bis 6.12.; Komödie nur als Laufzeit; Angaben nicht am Original geprüft.
+- Der terminierte Nachtest des Abgleichs mit der Alten Oper (ca. 9.–11.12.) steht weiter aus.
+
+### 03.12.: zweiter Testlauf für das Wochenende 4.–6.12.
+
+- Auftrag des Projektinhabers: Testdaten eines weiteren Wochenendes, zum Beispiel für Layoutentwürfe.
+- Neue Datei `daten/wochenende_2026-12-04.js` (gleiches Format, 71 Einträge, 5 Tipps). `daten/wochenende.js` (27.–29.11.) ist unverändert; Protokollzeile in `daten/protokoll.md`; `daten/feste_termine.json` unverändert.
+- Anzahl: Klassik 4, Oper 2, Sonstige Konzerte 1, Theater 10, Kabarett und Comedy 8, Bühne Sonstiges 4, Feste 1, Ausstellungen 41. Kein „Auszug“, keine Quellenfehler.
+- Verbrauch an Abrufen: 28 Seitenabrufe (über den Helfer `web-fetch`, Programmversion 2.1.330), 2 Suchen, keine Ablehnung, 1 Seite mit 404; 3 Detailseiten.
+- Erstmals in einem ganzen Lauf angewendet: Abgleich mit der Alten Oper (1 Zusammenführung), die neuen Klassikquellen, English Theatre, Museen als Ergänzung.
+- **Befunde (Regeln nicht geändert):**
+  - Die Alte-Oper-Liste reichte am Do 3.12. nur bis So 6.12., 12:00; das Wochenende galt als nicht abgedeckt. Spätere Sonntagstermine dort können fehlen.
+  - „Sonstige Konzerte“ nur 1 Eintrag; beide Jazzkeller-Termine waren ausverkauft.
+  - Die Liste von `neuestheater` nannte keine Gattung; zwei Einträge wurden nach Vorwissen als `kabarett` eingeordnet. Dafür gibt es keine ausdrückliche Regel.
+  - Komödie: „Kalter weißer Mann“ weggelassen (Laufzeit ohne Jahr, Detailseite 404).
+  - Die Ticketseite des English Theatre (ca. 45.500 Zeichen) kam laut Helfer vollständig.
+- Nicht geprüft: Angaben am Original (keine Stichproben); Darstellung in den Entwürfen. Die Entwürfe laden weiterhin nur `daten/wochenende.js`; für die neuen Daten wäre eine Umstellung in `entwuerfe/` nötig (`testdaten.js` verschiebt Daten um 14 Tage).
+- Sicherung der vorherigen Dateien lokal: `_backup/` mit Zusatz `_vor_testlauf_1204`.
+
+### 01.12.: Originalbilder umbenannt und von Git ausgeschlossen
+
+- 209 Bilder in `Bilder-Original/` (207 PNG, 2 JPG, ca. 1,6 GB) umbenannt nach Ordner_Unterordner_Nummer, z. B. `Buehne_Theater_01.png`; Nummern je Ordner ab 01. Geprüft: Anzahl, Namensschema, lückenlose Nummern, unveränderte Inhalte (Prüfsummen). Die Bilder wurden nicht angesehen.
+- Sicherung mit alten Namen und Zuordnungsliste `umbenennung.csv` nur lokal: `_backup/2026-12-01_172330_vor_bilder_umbenennen/`.
+- **Entscheidung des Projektinhabers:** `Bilder-Original/` bleibt lokal (in `.gitignore`). Für das Web werden später verkleinerte Kopien in einem eigenen Ordner erstellt, der auf GitHub kommt. Format seit 04.12.: WebP (oben); Ordnername und Bildgrößen sind noch offen.
+- Die Originale sind damit nicht über GitHub gesichert.
+
+### 01.12.: English Theatre aufgenommen
+
+- Neue Quelle `englishtheatre` (`QUELLEN.md`, Regeln in `RECHERCHE.md` Abschnitte 3, 4 und 7). **Die Regel ist noch in keinem Lauf erprobt.**
+- Prüfung: 9 von höchstens 10 Abrufen, 1 von 2 Suchen, keine Ablehnung. Termine als Tabelle lesbar. Impressum verlangt Zustimmung für Texte, Textteile und Bildmaterial; Termindaten nennt es nicht.
+- **Entscheidung des Projektinhabers:** aufnehmen, nur Fakten, eigene Worte. **Keine Bilder** ohne vorherige Zustimmung des Theaters.
+- Testdaten: „Kinky Boots“ in `buehne_sonstiges` (Musical) nur als Laufzeit bis 21.03.2027. Einzelne Vorstellungen am 27.–29.11. sind nicht belegt (Terminliste begann am 1.12.). Damit 67 Einträge.
+- Die Layoutarbeit unten ist davon nicht berührt; die Zahlen zum Tagesfilter vom 30.11. gelten für den Stand mit 66 Einträgen.
+
+### 01.12.: Bildregeln von vier Häusern geprüft
+
+- Klarstellung des Projektinhabers zu den Bildern: einzelne Veranstalterbilder **beim jeweiligen Termin** im Inhaltsblock (nicht als Schmuck des Layouts), möglichst 1–2 Quellen je Block (Musik, Theater, Feste, Ausstellungen).
+- 16 von höchstens 18 Abrufen, keine Suchen. **Alte Oper und Volksbühne: nur mit Zustimmung** (Pressebilder nur für journalistische Berichterstattung). **Bürgerstiftung und Komödie: keine Regel gefunden** (das ist keine Erlaubnis). Einzelheiten in `QUELLEN.md`.
+- Bei keiner Quelle ist eine Erlaubnis zur Bildnutzung dokumentiert.
+- **Entscheidung:** keine Bilder der Veranstalter, keine Genehmigungs- oder Musteranfragen (zu aufwändig bei privater Nutzung). Angedacht sind selbst erstellte KI-Bilder; **das Konzept überlegt der Projektinhaber noch.**
+- **Entscheidung:** `alteoper` und `volksbuehne` bleiben trotz der Klausel „Downloads und Kopien nur privat, nicht kommerziell“ Terminquellen: nur Termine, keine Kopien der Seiten; Restrisiko in Kauf genommen (nicht rechtlich geprüft).
+- Einordnung zur Nutzung: Gedacht ist das Dashboard für den privaten Gebrauch in der Familie. Repo und spätere GitHub-Pages-Seite sind technisch trotzdem öffentlich abrufbar.
+
+### 30.11.: Schritt 5, erster Teil – Bildtabelle und drei Entwürfe
+
+**Schritt 5, erster Teil (30.11.): Bildtabelle und drei Entwürfe.**
+
+- Bildprüfung: 21 von höchstens 21 Abrufen, alle HTTP 200. Bildadressen je Eintrag: ja bei 6 Quellen, nein bei 8 (darunter `hr` und `oper`), nicht feststellbar bei 6. Tabelle in `QUELLEN.md`. Keine Quelle mit dokumentierter Erlaubnis zur Bildnutzung.
+- Nebenbefund: Die Alte-Oper-Liste reichte am Mo 30.11. laut Helfer bis 5.12.
+- Entwürfe geprüft: Tagesfilter Fr/Sa/So (51/48/50 Einträge, stimmt mit den Daten überein, nach Uhrzeit sortiert), Bilder erst beim Aufklappen, defektes Bild verschwindet, Zustände Auszug, Quellenausfall, Pause, leer, unvollständig, nicht aktuell. In Edge per `file://` und in 375 und 1200 px Breite ohne Fehler und ohne seitliches Scrollen; die geprüften Farbpaare erfüllen die Mindestkontraste.
+- Nicht geprüft: echtes Handy, andere Browser als Edge und Vorschau-Browser, Vorlesehilfe, Tastaturbedienung von Hand, echte fremde Bilder.
+- Zum Ansehen im Browser der App: Vorschau-Server `entwuerfe` aus `.claude/launch.json` (nur auf diesem Rechner erreichbar, über `.git/info/exclude` ausgeschlossen).
+
+### Früherer Schritt (29.11.)
+
+**Vier Museen als Ergänzung zu `museumsufer` aufgenommen** am 29.11. (nach der Prüfung, Ergebnis unten): `staedel`, `schirn`, `liebieghaus`, `historischesmuseum`. Nur die Regeln sind eingebaut; nichts davon ist erprobt, die Testdaten sind unverändert. Davor am selben Tag: Test des Klassik-Blocks. Push-Stand zeigt `git status -sb`.
+
+### Plan Schritt 5 (freigegeben am 30.11.2026)
+
+- Drei Varianten in `entwuerfe/` mit gemeinsamer Datenlogik, orientiert an drei Wix-Vorlagen des Projektinhabers (nur Stil, keine Bilder, Grafiken oder Texte von dort): A „Programm“ (`.../view/html/1875`), B „Kacheln“ (`.../2334`), C „Nachtliste“ (`.../wh-1276`), jeweils unter `https://de.wix.com/website-template/view/html/`.
+- Für alle: Reihenfolge nach Briefing Abschnitt 9, Tipps offen, Rubriken zunächst zu, Handy zuerst (375 px), Tagesfilter zum Ausprobieren, höchstens 5 beschriftete Platzhalter statt fremder Bilder, `noindex`, Doppelklick, keine fremden Schriften oder Programme.
+- Testdaten: Stand 27.–29.11.; nur in der Anzeige um 14 Tage verschoben (alle Datumsfelder), durch ein Testskript in `entwuerfe/`, das nicht in die Live-Version kommt. `daten/` bleibt unverändert. Kennzeichnung „Testdaten, Daten verschoben“. Der Klassik-Stand 11.–13.12. wird nicht verwendet.
+- Zustände, die live vorkommen (Auszug, Quellenausfall, Pause, leere Rubrik), nur über einen Zusatz in der Adresszeile auslösen, kein sichtbarer Knopf.
+- `bauplan/COLOR_PALETTES.md` noch nicht verwenden; Farben nah an den Vorlagen. Diese Datei und das Layout-Word-Dokument bleiben lokal (ausgeschlossen über `.git/info/exclude`, gilt nur für diese Kopie). **Überholt am 04.12.:** Die Palettendateien kommen ins Repo; Word-Dateien bleiben lokal über `.gitignore`.
+- Danach gemeinsam wählen, dann Tagesfilter und Bilder entscheiden.
+
+### Prüfung Museumsufer-Ersatz (29.11.2026)
+
+Freigegeben: höchstens 22 Seitenabrufe und 3 Suchen, Schirn als Ausnahme von „Ausgeschlossen“. Verbraucht: 22 Abrufe, 2 Suchen, keine Ablehnung (403). Danach 1 weiterer freigegebener Abruf (deutsche Liste Historisches Museum), zusammen 23. Abrufe über den Helfer `web-fetch`, Programmversion 2.1.330. Einzelheiten je Haus in `QUELLEN.md`.
+
+| Punkt | Ergebnis |
+|---|---|
+| Lesbar | Städel, Schirn (über die Startseite), Liebieghaus, Historisches Museum (deutsche Liste nachgeprüft: lesbar, 15 Einträge; „Damals 1410“ fehlte darin) |
+| Nicht lesbar | MMK |
+| Ersatz | **Nein:** höchstens 7 von 37 Ausstellungen der Testdaten abgedeckt |
+| Abweichungen | zwei Enddaten anders als bei `museumsufer` |
+| Ablauf-Abweichung | Beim Historischen Museum wurde das Impressum ohne `www` gelesen, bevor die robots.txt dieser Variante geprüft war (nachgeholt: keine vorhanden) |
+
+**Entscheidung des Projektinhabers (29.11.):** `museumsufer` wird genutzt, Restrisiko bewusst in Kauf genommen; nur Angaben zu Ausstellungen Dritter, keine eigenen Inhalte des Anbieters; Quellenlink an der jeweiligen Stelle. Begründung und Einschränkungen in `QUELLEN.md`. Eingebaut in `QUELLEN.md`, `RECHERCHE.md` (Abschnitt 8) und `DATENFORMAT.md`. In den Testdaten haben alle 37 Ausstellungen schon einen Quellenlink.
+
+**Weitere Entscheidungen (29.11.):**
+
+- Aus `museumsufer` werden nur die Ausstellungsdaten der Liste übernommen. Die kurze Inhaltsangabe schreibt Claude selbst; kein Text von dort.
+- Städel, Schirn, Liebieghaus und Historisches Museum ergänzen `museumsufer`. Im Wochenlauf damit 5 statt 1 Listenabruf in Block F.
+
+**Von Claude ergänzt, am 30.11.2026 alle vom Projektinhaber bestätigt** (`RECHERCHE.md` Abschnitte 7 und 8):
+
+- Auch Inhaltsstichworte aus der Liste von `museumsufer` dienen nicht als Grundlage der Kurzbeschreibung, und es wird kein Vorwissen verwendet. (Dass die Beschreibung ohne vorhandene Information leer bleiben kann, hat der Projektinhaber am 29.11. bestätigt: Der Titel ist oft aussagekräftig genug.)
+- Zusammenführen: gleiches Haus und Titel; Link zum Museum; bei Abweichung gilt das Haus; Fehlendes aus `museumsufer`.
+- Einträge, die nur bei `museumsufer` stehen, bleiben. Dauerausstellungen aus den Hauslisten werden nicht aufgenommen. Ohne Ortsangabe gilt der Hausname als Standard-Ort.
+
+**Offen zu den Testdaten:** Die 37 Kurzbeschreibungen vom 27.11. stammen aus dem Lauf vor dieser Regel und sind nicht daraufhin geprüft.
+
+### Ergebnis Klassik-Test (29.11.2026)
+
+13 von höchstens 17 Seitenabrufen, keine Suchen, keine Ablehnung; 4 Detailseiten. Abrufe über den Helfer `web-fetch`. Programmversion laut Umgebung der Sitzung 2.1.330. (`claude --version` im Terminal nennt 2.1.138: eine andere Installation, mit der die Sitzung nicht läuft.)
+
+| Punkt | Ergebnis |
+|---|---|
+| Klassik | **4:** Preisträgerkonzert (`drhochs`, Fr 17:00), Mahler 2 (`hr`, Fr 20:00), 4. Sinfoniekonzert (So 11:00) und Weihnachts-Chorkonzert (So 19:30), beide Alte Oper. Samstag: keiner |
+| Oper | 2: Le roi Arthus (Sa), Un ballo in maschera (So) |
+| Alte Oper | Liste (10 Termine) nur bis 3.12., Wochenende nicht abgedeckt; **Abgleich nicht prüfbar** |
+| Prüfsteine | 1–3 und 5 erfüllt; 4 (Gregory Porter fehlt) erfüllt, aber wenig aussagekräftig; 6 erfüllt, soweit ohne Abgleich prüfbar; 7: vier Treffer |
+| `hr` | robots.txt unverändert günstig; ein Abruf mit `offset=79814` genügte. Dezember: 8 Konzerte gezählt (am 27.11. 9 notiert, Ursache unklar); jeder Tages-Link hat einen Eintrag |
+| Stichproben | Der Projektinhaber hat die Seiten zum 4. Sinfoniekonzert und zum Preisträgerkonzert gesichtet: Angaben stimmen überein. Übrige Einträge nicht am Original geprüft |
+
+**Beschlossen am 29.11. (alle fünf Vorschläge, eingebaut in `RECHERCHE.md`):**
+
+1. `drhochs`: Preisträgerkonzerte von Wettbewerben für klassische Instrumente → `klassik`, sofern die Seite keine andere Gattung nennt (bewusste Annahme).
+2. Sinfoniekonzerte: Uhrzeit nach der Alten Oper zuerst aus dem `oper`-Spielplan, erst dann Detailseite.
+3. Familienkonzerte als Kinderangebot weglassen und protokollieren. Das ersetzt bei Auslegung 1 (unten) den Teil, nach dem ein Familienkonzert mit Ortsbeleg möglich wäre.
+4. Streams weglassen und protokollieren.
+5. `hr`: als Titel nur den Konzerttitel, ohne Reihenzeile.
+
+### hr-Prüfung (27.11.2026, 8 Abrufe, alle freigegeben und verbraucht)
+
+| Weg | Ergebnis |
+|---|---|
+| Saison-Übersicht | vollständig lesbar, **keine Konzertliste** |
+| `indexsitemap.nc.xml` → `sitemap.nc.xml` | 642.539 Zeichen, ca. 40.000 wörtlich. Einträge nur mit Adresse und `lastmod`, kein Datumsfeld für Konzerte. Bei den 5 geprüften Detailseiten entsprach `lastmod` dem ersten Konzerttermin (Beobachtung, nicht dokumentiert) |
+| RSS / iCal | auf keiner gelesenen Seite ein Link gefunden; Angaben im Seitenkopf zeigt der Abruf nicht, daher nicht ausgeschlossen |
+| Detailseiten (5 geprüft) | **Konzertdaten vollständig im wörtlichen Teil**: Datum mit Jahr, Uhrzeit, Spielstätte mit Adresse, Programm; gleicher Aufbau. Der zusammengefasste Rest war nachweislich unzuverlässig |
+| Wochenende 27.–29.11. | in Frankfurt: Fr 27.11. 20:00 „Coriolan“, hr-Sendesaal; So 29.11. Wiesbaden (zählt nicht). Vollständigkeit durch den offset-Test belegt (soweit die Monatsseite alles führt) |
+
+#### offset-Test (27.11.2026, 3 von höchstens 5 Abrufen)
+
+Der Web-Abruf hat die Eingabe `offset` (Zeichenposition zum Weiterlesen, im Programmcode 2.1.330 belegt). Die frühere Annahme, ein Versatz sei nicht vorgesehen, war falsch.
+
+| Abruf | Ergebnis |
+|---|---|
+| November, `offset=39907` | wörtlich 39.907–79.814: nur Navigation; Rest zusammengefasst |
+| November, `offset=79814` | wörtlich bis Seitenende (ca. 47.900 Zeichen), **14 Konzerte** mit Datum, Uhrzeit, Ort, Link; passt 1:1 zu den 14 Tages-Links der Seite |
+| Dezember, `offset=79814` | wörtlich bis Seitenende, **9 Konzerte** |
+
+- Prüfstein bestanden: Coriolan, Fr 27.11., 20:00, hr-Sendesaal (in Testdaten, auch als Tipp).
+- Jahr steht nicht in den Einträgen (ergibt sich aus der Monatsadresse); ein Eintrag je Termin; Vergangenes bleibt stehen; nach Datum sortiert; auch Konzerte außerhalb Frankfurts; Verschobenes als „Konzert Verschoben!“.
+- Genaue Anfangsposition der Liste und damit der Spielraum **nicht gemessen**. Warum hier mehr als ca. 40.000 Zeichen ungekürzt kamen, ist unklar. Nur an einem Tag getestet; Cloud ungeprüft.
+
+#### hr-Regel
+
+**Beschlossen und eingebaut** am 27.11.2026 (`RECHERCHE.md` Abschnitt 4, `QUELLEN.md`). Nachlese-Rückfälle und Cloud ungetestet.
+
+### Klassik Stufe 1 – Sichtung (27.11.2026, 5 Suchen, 15 Abrufe, verbraucht)
+
+robots.txt: bei allen vier für die genutzten Seiten keine Sperre; keine Klausel für Claude-Kennungen, kein Inhaltssignal. Rechtsseiten **nicht** geöffnet.
+
+| Kandidat | Liste | Lücken | Klassik in Frankfurt, Fr–So: 4.–6. / 11.–13. / 18.–20.12. |
+|---|---|---|---|
+| PRO ARTE (`proarte-frankfurt.de/konzerte/`) | 1 Seite, 18 Konzerte, vollständig; 11 davon Fr–So | in der Liste kein Jahr und kein Ort, auch auf der geprüften Detailseite kein Ort; nicht ganz sortiert; zeigt „Ausverkauft“ | 1 (5.12., 12 Cellisten) / 0 (12.12. Jazz, ausverkauft) / 0 |
+| Dr. Hoch's (`dr-hochs.de/en/veranstaltungen/JJJJMM`) | Monatsseiten, vollständig | in der Liste kein Ort; Detailseite nur Saalname, keine Adresse, „öffentlich“ nicht genannt; viele Studierenden-Veranstaltungen, Gattung oft unklar | 0 sicher (4.12. unklar, 5.12. Wettbewerb) / 1 (11.12. Preisträgerkonzert) / 0–2 (Klassenabend, ein unklarer Abend) |
+| Frankfurter Bachkonzerte (Startseite) | 1 Seite, 11 Konzerte mit Jahr, Uhrzeit, Spielstätte, Link | Saison: nur 3 von 11 an Fr–So (April/Mai) | 0 / 0 / 0 |
+| Ensemble Modern (`ensemble-modern.com/en/calendar/JJJJ-MM`) | Monatsseiten, vollständig, mit Ort und Stadt | an den Wochenenden meist auswärts | 0 (6.12. nur Probenbesuch) / 0 / 0 |
+
+„Frankfurter Konzertdirektion“: Die Fußzeile von PRO ARTE nennt „Pro Arte / Frankfurter Konzertdirektion / GmbH & Co. KG“ (Sitz Oestrich-Winkel); eine zweite Firma war nicht zu sehen. Endgültig klärt das das Impressum.
+
+**Vergleich vorhandene Quellen** (bereits gelesene Seiten): `hr` je 1 (4.12., 11.12., 20.12.); `museumsgesellschaft` 0 / 2 (13.12., dazu ein Familienkonzert) / 0; `buergerstiftung` 0 / 0 / 0 (nur Listenansicht). `alteoper` und `oper` für diese Wochenenden **nicht** geprüft.
+
+**Offen / Befunde:**
+
+- Ob die PRO-ARTE-Konzerte ohnehin über `alteoper` kommen, ist ungeprüft (deren Liste reichte am 27.11. nur bis 3.12.). Dann wäre der Zusatznutzen klein.
+- Lücke in den Regeln: Die Liste der `museumsgesellschaft` nennt weder Uhrzeit noch Ort. `ort` ist Pflichtfeld, Detailseiten sind nur bei fehlendem Namen oder Link erlaubt.
+- (Stand nach Stufe 1; Entscheidungen und Stufe 2 siehe nächster Abschnitt.)
+
+### Klassik Stufe 2 und Regeln (27.11.2026, 8 Abrufe, verbraucht)
+
+- Rechtsseiten: `proarte` und `bachkonzerte` mit der Klausel „Downloads und Kopien der Seite nur privat, nicht kommerziell“; `drhochs` (englisches Imprint) ohne Nutzungsklausel. Nirgends etwas zu automatischem Abruf oder KI. Ungelesen: deutsches Impressum und „Ordnungen und Richtlinien“ von Dr. Hoch's. Einzelheiten in `QUELLEN.md`.
+- Dr. Hoch's: **kein Standard-Ort** möglich (Konzert in der Kirche St. Bernhard belegt).
+- „Casals Forum“: auch auf der Detailseite ohne Stadt.
+
+**Entscheidungen des Projektinhabers:**
+
+- Alte Oper als Drehscheibe: Anbieter mit ihrem Programm abgleichen, Angaben gegenseitig ergänzen, beide Quellen nennen.
+- `museumsgesellschaft`: große Orchesterkonzerte Standard-Ort „Alte Oper“; Uhrzeit zuerst aus dem Abgleich, sonst Detailseite; Kammermusik: Ort belegen.
+- `proarte`: Stufe 2, Ort über den Abgleich.
+- `drhochs`: aufnehmen, auch Studierenden-Konzerte; Rubrik nach Gattung.
+- `bachkonzerte`: aufnehmen, ein Abruf je Lauf. Ensemble Modern zurückgestellt.
+- Detailseiten: höchstens 8 je Lauf (vorher 5).
+
+**Auslegungen, am 27.11.2026 alle bestätigt:**
+
+1. Standard-Ort nur für **Sinfoniekonzerte**; z. B. Weihnachts-Chorkonzert und Familienkonzert brauchen einen Beleg.
+2. Zeigt die Alte-Oper-Liste einen Tag nicht, entfallen `proarte`-Konzerte ohne Ortsbeleg (mit Protokoll); `museumsgesellschaft` und `bachkonzerte` können die Lücke schließen.
+3. „Casals Forum“ weglassen.
+4. `proarte` und `bachkonzerte` bleiben trotz der Klausel aufgenommen. Begründung des Projektinhabers: Die Klausel betrifft Kopien der Seite, übernommen werden nur Fakten in eigenen Worten. (Nicht rechtlich geprüft.)
+5. Von den 8 Detailseiten sind 2 für die Komödie reserviert.
+
+**Für die Testphase (Schritt 8):** Deckt die Alte-Oper-Liste beim Freitagslauf (in der Cloud: Nacht Do auf Fr) das ganze Wochenende ab? Wird jeweils protokolliert.
+
+### Ergebnis Schritt 4 (27.11.2026)
+
+| Punkt | Ergebnis |
+|---|---|
+| Abrufweg | kein direktes Web-Abruf-Werkzeug in der Sitzung; Abrufe über den Helfer `web-fetch` (Kennung `Claude-User`, im Programmcode belegt) |
+| robots.txt | genutzte Adressen für `Claude-User` nirgends gesperrt; `museumsufer` sperrt `ClaudeBot`, `anthropic-ai`, `Claude-Web` |
+| Lesbarkeit | ca. 40.000 Zeichen wörtlich; `hr` im Testlauf nicht nutzbar; später mit `offset` gelöst (siehe „offset-Test“) |
+| Abrufe | 33 Seitenabrufe und 4 Suchen insgesamt (Vorprüfungen 14, Testlauf 17, hr-Nachtest 2); 1 Ablehnung: `frankfurt.de` (403) |
+| Stichproben von Hand | Zeiten von Le roi Arthus, Komödie und Schmiere, Varieté-Reihe und Enddatum einer Ausstellung bestätigt. Übrige Angaben nicht am Original geprüft |
+| Erster Testlauf | 48 Einträge; nach den neuen Regeln 65 (ohne erneute Recherche) |
+
+**Kontingent:** gemessen. Messwerte stehen nur lokal in `_backup/verbrauch.md` (nicht im Repo).
+
+### Stand Schritt 3
+
+| Aufgabe | Ergebnis |
+|---|---|
+| Käs `/aktuelles/` | Text, vollständig; nur „Verschiebungen“; keine Absagen oder Zusatztermine, kein Stand-Datum |
+| `QUELLEN.md` | 16 Quellen mit Prüfstand |
+| `FESTE.md` | 16 Feste; alle Zeiträume „ungeprüft“; visitfrankfurt gestrichen |
+| `DATENFORMAT.md` | Format-Version 1; erfundenes Beispiel ist gültiges JSON |
+| `KAES_PROGRAMM.md` | 199 Zeilen, abgedeckt bis 31.08.2027; Gegenprobe zu Daten und Uhrzeiten bestanden |
+| `RECHERCHE.md` | vollständig, **noch nicht erprobt** |
+| Gesamtprüfung | Quellen- und Rubrik-Kennungen stimmen überein; keine fehlenden Dateien; keine sensiblen Treffer |
+
+Die temporären Käs-PDFs und der daraus ausgelesene Text wurden am 27.11.2026 in den Papierkorb verschoben.
+
+### Vorgemerkte Aufgaben
 
 Webabrufe vorher freigeben lassen. Einzelheiten in `QUELLEN.md` („Vorgemerkte Kandidaten“); die geprüften Kandidaten stehen bisher nur hier.
 
 1. Klassikquellen: erledigt; Block A am 29.11. getestet. Der Nachtest des Abgleichs steht aus (siehe „Nächster Schritt“).
 2. Städel, Schirn, Liebieghaus, MMK, Historisches Museum direkt prüfen: erledigt am 29.11.; vier Häuser als Ergänzung aufgenommen, MMK zurückgestellt.
-
-## Offene Fragen und bekannte Probleme
-
-- Museumsufer: Ob „sonstige Inhalte“ im Impressum auch die Ausstellungsangaben erfasst, ist rechtlich nicht geprüft. Restrisiko am 29.11. bewusst in Kauf genommen.
-- Museumsufer: Zwei Enddaten weichen von den Angaben der Häuser ab (`QUELLEN.md`); welche stimmen, ist offen. Die Testdaten sind unverändert.
-- Schritt 5: Das Dashboard muss den Quellenlink bei `museumsufer`-Einträgen sichtbar anzeigen (`DATENFORMAT.md`). In den Entwürfen erfüllt (37 von 37).
-- Die Käs: Hefte zeigen keine späteren Absagen oder Zusatztermine; `/aktuelles/` nannte am 27.11. nur Verschiebungen. Einzel-Links nicht bekannt. Impressum schränkt die Übernahme eigener Texte und Bilder ein. Einige Termine `unklar` oder „nur Übersicht“.
-- `FESTE.md`: Zeiträume stammen aus Vorwissen. Gespeicherte Festtermine zeigen spätere Absagen nicht.
-- Feste: Die Suche liefert Titel, Adressen und eine gemeinsame Zusammenfassung; die Zuordnung zu einem Treffer gelingt oft nur über den Titel.
-- Klassik: am ersten Testwochenende (27.–29.11., ohne die neuen Anbieter) nur 1 Eintrag; im Klassik-Test für den 11.–13.12. 4 Einträge. Ein einzelnes Adventswochenende sagt wenig über andere Wochen.
-- `proarte`: Am 29.11. nannte die Liste bei einem Termin den Ort in der Programmzeile („in der Alten Oper“, beim ausverkauften Konzert am 12.12.). Die Regel (Ort nur über den Abgleich) ist unverändert; im Nachtest darauf achten.
-- `drhochs`: „Song meets Scene“ ließ sich erst auf der Detailseite als Kurs erkennen (kostet eine Detailseite).
-- `hr`: Regel mit `offset` eingebaut, Dauerhaftigkeit in der Testphase prüfen; `hr` liefert an den Dezember-Wochenenden nach der Monatsliste nur etwa ein Frankfurter Konzert.
-- Die geänderten Regeln wurden am 03.12. erstmals in einem ganzen Lauf von Hand angewendet (Befunde oben); in der Cloud ist nichts erprobt.
-- Abrufe über den Helfer: Angaben gehen durch eine Zwischenstation; ob er in der Cloud verfügbar ist, ist offen.
-- Vor Schritt 7 die Hinweise zur Messung in `_backup/verbrauch.md` lesen.
-- „Sonstige Konzerte“ hat ohne PRINZ nur noch eine eigene Quelle.
-- Alte Oper: ohne Eventim keine Ergänzung; Abdeckung in Schritt 8 prüfen.
-- Bilder (Briefing Abschnitt 9): Veranstalterbilder ausgeschlossen (01.12.; Prüfungen in `QUELLEN.md`). Konzept für eigene KI-Bilder seit 04.12. in `LAYOUT.md`. In den Entwürfen A–C nur Platzhalter.
-- Layout: offene Punkte in `LAYOUT.md` Abschnitt 15 (u. a. Format von `daten/gestaltung.js` und wo die Palettendatei eingestellt wird; Schrift und Palette sind entschieden). `DATENFORMAT.md` nennt `bild_url`/`bild_quelle` noch als reserviert; mit den eigenen Bildern werden sie wohl nicht gebraucht – bei der Live-Umsetzung klären. In den Programmlisten standen Bildnachweise je Bild nur bei `buergerstiftung`.
-- hr: Bedingungen auf `hr.de` nicht geprüft.
-- Cloud-Lauf (Schritt 7): User-Agent und Erreichbarkeit der Quellen erneut prüfen.
-- Wöchentlicher Lauf: Ausnahme von der Push-Rückfrage muss in Schritt 7 festgelegt werden.
-- Zeitpunkt des Wochenlaufs: Das Briefing nennt die Nacht Do → Fr; überlegt wird die Nacht zum Mittwoch (Befund vom 04.12. oben). Noch nicht entschieden.
-- `hr`-Programmprüfung (seit 04.12.): Nennt eine spätere Programmversion `claudebot` an irgendeiner Stelle, auch in einem bloßen Hilfetext, wird `hr` ausgelassen und muss von Hand angesehen werden.
-- Das Repo ist öffentlich: Vor jedem Commit darauf achten, dass keine persönlichen Angaben oder Zugangsdaten enthalten sind. Die Pages-Voraussetzung wird in Schritt 6 überprüft.
-- GitHub-Kommandozeilenwerkzeug `gh` ist nicht installiert; bisher nicht nötig.
