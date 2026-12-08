@@ -1,8 +1,14 @@
 # STATUS – Wochenend-Dashboard Frankfurt
 
-Stand: 06.12.2026
+Stand: 08.12.2026
 
-## Zuletzt am 06.12.: Ausschnitte mit angeschnittenen Köpfen – alle 209 Bilder durchgesehen
+## Zuletzt am 08.12.: Farbpalette entschieden
+
+- **Entscheidung des Projektinhabers: Für das Layout des Dashboards gilt `bauplan/COLOR_PALETTES_WADA_EXTENDED.md`** (40 Farbwelten mit je 6 Farben; Signalfarbe 6 = Bereichshintergrund, Farben 1–5 = Kacheln). Damit sind Schrift (Adventor, 04.12.) und Palette entschieden.
+- Eingetragen in `LAYOUT.md` (Abschnitte 10, 12, 14, 15), in dieser Datei und in der Entwurfs-Übersicht `entwuerfe/index.html`. Die beiden anderen Palettendateien bleiben im Repo und in Entwurf D zum Vergleich umschaltbar; `wada` war dort schon Standard, am Programm wurde nichts geändert. `steuerung.json` unverändert: wo die Wahl technisch eingestellt wird, ist noch offen.
+- Sicherungen lokal: `_backup/2026-12-08_vor_palettenwahl/`.
+
+## 06.12.: Ausschnitte mit angeschnittenen Köpfen – alle 209 Bilder durchgesehen
 
 - Probe (Abschnitt darunter) vom Projektinhaber freigegeben: „passen alle so“. Ein angeschnittenes Gesicht ist in Ordnung, solange ein Teil davon zu sehen ist (z. B. der singende Mund); störend ist ein Schnitt am Hals.
 - Danach alle übrigen 199 Bilder auf 100 Arbeitsblättern durchgesehen (Sichtprüfung durch Claude, kein Programm zur Gesichtserkennung). **Ergebnis zusammen mit der Probe: 527 Bildstellen in 172 Bildern verschoben** (Musik 53, Bühne 47, Feste 23, Ausstellung 49 Bilder; bei Ausstellungen auch Köpfe von Statuen). Meist einige Prozentpunkte nach oben. 35 Verschiebungen über 12 Punkte wurden ein zweites Mal angesehen, 8 davon nachgebessert.
@@ -137,14 +143,14 @@ Stand: 06.12.2026
 
 ## 04.12.: drei Schrift-Kandidaten in Entwurf D
 
-- **Entscheidung des Projektinhabers (04.12.): Schrift ist TeX Gyre Adventor.** Im Entwurf ist sie Standard; die anderen Kandidaten bleiben dort vorerst umschaltbar. Die Palettendatei ist noch offen.
+- **Entscheidung des Projektinhabers (04.12.): Schrift ist TeX Gyre Adventor.** Im Entwurf ist sie Standard; die anderen Kandidaten bleiben dort vorerst umschaltbar. Die Palettendatei ist noch offen. (Entschieden am 08.12.: WADA Extended.)
 
 - Mit Zustimmung: 31 Seitenabrufe zu Lizenzen, Schnitten und Größen (Helfer `web-fetch`; GUST, CTAN und Spiegelserver, GitHub), danach Download von 7 Dateien (zusammen 582.584 Bytes; Größen wie angekündigt).
 - Abgelegt in `entwuerfe/d-farbwelten/schrift/` mit Lizenzdateien und `HERKUNFT.md`; Schriftdateien unverändert. TeX Gyre Adventor 2.609 (GUST Font License, nur Normal und Fett aus dem Paket), Jost (OFL 1.1, variable Datei von Google Fonts), Outfit (OFL 1.1; Projekt seit 02/2025 archiviert). Die Lizenzdateien wurden gelesen; kein geschützter Schriftname (Reserved Font Name) bei den OFL-Schriften.
 - Umschalter `schrift=adventor` (Standard), `jost`, `outfit`, `geraet` (installierte Century Gothic, nur zum Vergleich); Regeln in `schriften.css`.
 - **Geprüft:** alle 110 verschiedenen Zeichen aus beiden Testdateien und die Sonderzeichen in Normal und Fett vorhanden (alle drei, Vorschau-Browser); 375, 768, 1200 px ohne seitliches Scrollen und ohne übergelaufene Texte; per `file://` in Edge ohne Fenster sichtbar verschiedene Schriften.
 - **Beobachtungen (Sichtung durch Claude):** Adventor kommt Century Gothic am nächsten; bei kleiner Schrift unter Windows etwas ungleiche Buchstabenabstände, Knopftext sitzt leicht hoch. Jost wirkt kräftiger. Outfit läuft am schmalsten. Dateigrößen: Adventor 355 kB (2 Dateien), Jost 135 kB, Outfit 57 kB.
-- **Noch offen:** Wahl der Palettendatei; Feinschliff bei Adventor (Knopftext sitzt leicht hoch).
+- **Noch offen:** Wahl der Palettendatei (erledigt am 08.12.: WADA Extended); Feinschliff bei Adventor (Knopftext sitzt leicht hoch).
 - Sicherungen lokal: `_backup/2026-12-04_vor_schriften/`.
 
 ## 04.12.: Entwurf D „Farbwelten“ gebaut (ohne Schriftauswahl)
@@ -279,7 +285,7 @@ Stand: 06.12.2026
 
 ## Nächster Schritt
 
-**1. Schritt 5 fortsetzen: Entwurf D ansehen (Projektinhaber) und die Palettendatei wählen** (`palette=basis`, `wada`, `wada108`; Schrift ist entschieden: Adventor). Dabei auch die Beobachtungen zum Layout (Abschnitt zu Entwurf D oben) entscheiden.
+**1. Schritt 5 abschließen: offene Beobachtungen zum Layout in Entwurf D entscheiden** (Abschnitt zu Entwurf D unten). Schrift (TeX Gyre Adventor) und Palettendatei (`COLOR_PALETTES_WADA_EXTENDED.md`, 08.12.) sind entschieden.
 
 - Das Layoutkonzept des Projektinhabers ersetzt die Wahl zwischen A, B und C (Tagesfilter: ja; Bilder: eigene KI-Bilder). Die frühere Empfehlung „Variante C, ohne Bilder“ ist damit erledigt.
 - Technik: Die Varianten nutzen dieselbe Anzeige-Logik (`entwuerfe/gemeinsam.js`, `basis.css`); das Aussehen steht je Variante in einer eigenen CSS-Datei. Die Symbole stecken in `gemeinsam.js` und sind nur in B sichtbar.
@@ -478,6 +484,7 @@ Die temporären Käs-PDFs und der daraus ausgelesene Text wurden am 27.11.2026 i
 | 04.12.2026 | Layout nach dem Konzept des Projektinhabers; Einzelheiten in `bauplan/LAYOUT.md` | Jede Woche anderes Aussehen bei gleicher Struktur; Grundlage für die Entwurfs-Sitzung |
 | 04.12.2026 | Layout-Entscheidungen gehen den Anweisungen der Palettendateien vor; Schrift notfalls fast Schwarz/Weiß | Palettendateien sind allgemein gehalten; Lesbarkeit hat Vorrang |
 | 04.12.2026 | Palettendateien kommen ins Repo | Werden jetzt für das Layout gebraucht; Sonderstatus nicht mehr nötig |
+| 08.12.2026 | Farbpalette des Dashboards: `COLOR_PALETTES_WADA_EXTENDED.md` | Wahl des Projektinhabers nach Ansehen der drei Dateien in Entwurf D |
 
 **Von Claude in Schritt 3 vorgeschlagen, am 27.11.2026 alle bestätigt** (Einzelheiten in `DATENFORMAT.md` und `RECHERCHE.md`):
 
@@ -549,7 +556,7 @@ Webabrufe vorher freigeben lassen. Einzelheiten in `QUELLEN.md` („Vorgemerkte 
 - „Sonstige Konzerte“ hat ohne PRINZ nur noch eine eigene Quelle.
 - Alte Oper: ohne Eventim keine Ergänzung; Abdeckung in Schritt 8 prüfen.
 - Bilder (Briefing Abschnitt 9): Veranstalterbilder ausgeschlossen (01.12.; Prüfungen in `QUELLEN.md`). Konzept für eigene KI-Bilder seit 04.12. in `LAYOUT.md`. In den Entwürfen A–C nur Platzhalter.
-- Layout: offene Punkte in `LAYOUT.md` Abschnitt 15 (u. a. Palette, Schrift, Format von `daten/gestaltung.js`). `DATENFORMAT.md` nennt `bild_url`/`bild_quelle` noch als reserviert; mit den eigenen Bildern werden sie wohl nicht gebraucht – bei der Live-Umsetzung klären. In den Programmlisten standen Bildnachweise je Bild nur bei `buergerstiftung`.
+- Layout: offene Punkte in `LAYOUT.md` Abschnitt 15 (u. a. Format von `daten/gestaltung.js` und wo die Palettendatei eingestellt wird; Schrift und Palette sind entschieden). `DATENFORMAT.md` nennt `bild_url`/`bild_quelle` noch als reserviert; mit den eigenen Bildern werden sie wohl nicht gebraucht – bei der Live-Umsetzung klären. In den Programmlisten standen Bildnachweise je Bild nur bei `buergerstiftung`.
 - hr: Bedingungen auf `hr.de` nicht geprüft.
 - Cloud-Lauf (Schritt 7): User-Agent und Erreichbarkeit der Quellen erneut prüfen.
 - Wöchentlicher Lauf: Ausnahme von der Push-Rückfrage muss in Schritt 7 festgelegt werden.

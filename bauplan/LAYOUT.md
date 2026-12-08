@@ -1,6 +1,6 @@
 # LAYOUT – Gestaltung des Wochenend-Dashboards
 
-Stand: 05.12.2026 · Grundlage: Layout-Konzept des Projektinhabers (Word, nur lokal) und Besprechung am 04.12.2026.
+Stand: 08.12.2026 · Grundlage: Layout-Konzept des Projektinhabers (Word, nur lokal) und Besprechung am 04.12.2026.
 
 Diese Datei ergänzt `BRIEFING.md` Abschnitt 9. Wo sie abweicht, gilt diese Datei. Das Briefing bleibt unverändert.
 
@@ -124,12 +124,14 @@ Nicht anzeigen: „draußen“ (Entscheidung 04.12.; das Feld `draussen` bleibt 
 
 **Grundsatz:** Die Seitenstruktur bleibt jede Woche gleich, die **Farben wechseln wöchentlich**. Jeder der 5 Bereiche bekommt eine eigene Farbwelt aus der gewählten Palettendatei.
 
-**Palettendateien** (in `bauplan/`; welche verwendet wird, ist noch offen und wird beim Entwerfen entschieden):
+**Gewählt am 08.12.2026: `COLOR_PALETTES_WADA_EXTENDED.md`** (Entscheidung des Projektinhabers nach Ansehen in Entwurf D). Für das Dashboard gelten damit 40 Farbwelten mit je 6 Farben und die „Rollen bei 6 Farben“ unten. Die beiden anderen Dateien bleiben im Repo, werden aber nicht verwendet.
+
+**Palettendateien** (in `bauplan/`; zum Vergleich in Entwurf D):
 
 | Datei | Farbwelten | Farben je Welt |
 |---|---|---|
 | `COLOR_PALETTES.md` | 40 | 6 (1–5 Grundfarben, 6 Signalfarbe) |
-| `COLOR_PALETTES_WADA_EXTENDED.md` | 40 | 6 (1–4 Basis, 5 Ergänzung, 6 Signal) |
+| **`COLOR_PALETTES_WADA_EXTENDED.md` (gewählt)** | 40 | 6 (1–4 Basis, 5 Ergänzung, 6 Signal) |
 | `COLOR_PALETTES_WADA_ORIGINAL_108.md` | 108 | 4 |
 
 **Vorrang:** Die Arbeitsanweisungen in den Palettendateien sind allgemein. **Die Entscheidungen in dieser Datei gehen vor** (Projektinhaber, 04.12.). Die HEX-Werte werden unverändert übernommen.
@@ -173,7 +175,7 @@ Damit das Dashboard jede Woche anders aussieht, lost ein **kleines Programm** im
 
 **Farbwelten:**
 
-1. Checkliste aller Farbwelten der gewählten Palettendatei, mit Vermerk „verwendet“.
+1. Checkliste aller Farbwelten der gewählten Palettendatei (`COLOR_PALETTES_WADA_EXTENDED.md`, `WADA-01` bis `WADA-40`), mit Vermerk „verwendet“.
 2. Jede Woche 5 noch nicht verwendete Farbwelten zufällig ziehen und zufällig den 5 Bereichen zuordnen.
 3. Diese 5 als verwendet markieren.
 4. Sind alle verwendet (bei 40 Welten nach 8 Wochen), Checkliste zurücksetzen. Reichen die übrigen nicht für 5, wird zurückgesetzt und neu gezogen.
@@ -227,7 +229,7 @@ window.WOCHEND_GESTALTUNG = {
 
 **Testschalter in der Adresszeile** (Namen dürfen abweichen, dann in der Übersicht erklären):
 
-- `palette=` Palettendatei (alle drei)
+- `palette=` Palettendatei (alle drei; Standard ist die gewählte, `wada` = `COLOR_PALETTES_WADA_EXTENDED.md`)
 - `woche=` Wochennummer ab 1 für eine simulierte Auslosung mit Abhakliste wie in Abschnitt 12 (andere Woche → andere Farbwelten, Bilder, Kachelfarben, Bildkachel-Plätze; seit 05.12.)
 - `welten=` feste Farbwelten für die 5 Bereiche in der Reihenfolge Tipps, Musik, Bühne, Sonstige, Ausstellungen
 - `schrift=` Schrift-Kandidat
@@ -253,10 +255,9 @@ Danach `STATUS.md` aktualisieren und einen lokalen Commit vorschlagen.
 
 ## 15. Offen
 
-- Welche Palettendatei verwendet wird (beim Entwerfen entscheiden).
 - Höhe der feststehenden Bilder am PC; ob die Technik auf echten Handys überzeugt.
 - Anzeige mehrerer Wochenenden (`vorschau_wochenenden` 3) – das Layout zeigt bisher eines.
 - Ob die Recherche das Feld `draussen` weiter füllt.
-- Wo die gewählte Palettendatei eingestellt wird (z. B. `steuerung.json`), Format von `daten/gestaltung.js` und der Checklisten.
+- Wo die gewählte Palettendatei (`COLOR_PALETTES_WADA_EXTENDED.md`, Abschnitt 10) technisch eingestellt wird (z. B. `steuerung.json`), Format von `daten/gestaltung.js` und der Checklisten.
 - Ob eine kleinere Handy-Fassung der WebP-Bilder nötig ist (Größen der 4 Beispielbilder: Abschnitt 13).
 - Ob der Wochenlauf in der Cloud einen Browser für die Sichtprüfung hat (Schritt 7).
