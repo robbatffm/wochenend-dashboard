@@ -2,7 +2,16 @@
 
 Stand: 08.12.2026
 
-## Zuletzt am 08.12.: Farbpalette entschieden
+## Zuletzt am 08.12.: Icon „ffm / WE“
+
+- Vier Farbvarianten nach Vorgabe des Projektinhabers gezeigt. **Gewählt: Variante 3** (`#FF408C` Hintergrund, `#111314` Schrift): edler als Variante 4 (Neongelb/Blau, „zu sportlich“ für Kultur); 1 und 2 gefielen auch, hatten aber zu wenig Kontrast.
+- Erzeugt mit `entwuerfe/d-farbwelten/icons_erzeugen.py` nach `icons/` (6 Bilddateien und `manifest.webmanifest`), in Entwurf D eingebunden. Einzelheiten in `LAYOUT.md` Abschnitt 11.
+- **Von Claude festgelegt, nicht ausdrücklich bestätigt:** Name unter dem Icon „ffm WE“; Web-App öffnet ohne Browserleisten (`display: standalone`); im Browser-Reiter ist der Schriftblock größer (82 statt 70 % der Breite) und die Ecken leicht rund; Android-Zuschnittfassung mit 52 %; keine Farbe der Statusleiste festgelegt (die Seitenfarben wechseln wöchentlich).
+- Geprüft im Vorschau-Browser: alle Icon-Dateien und das Manifest werden geladen; Kreis-Zuschnitt auf einem Kontrollbild nachgestellt. **Nicht geprüft:** echtes Handy und Installation als App; das geht erst, wenn die Seite online ist (GitHub Pages, Schritt 6). Beim Doppelklick (`file://`) kann der Browser das Manifest nicht laden; das Reiter-Icon ist davon unabhängig (so nicht eigens geprüft).
+- Offline funktioniert die Seite dadurch nicht (kein Service Worker).
+- Sicherungen lokal: `_backup/2026-12-08_vor_icons/`.
+
+## 08.12.: Farbpalette entschieden
 
 - **Entscheidung des Projektinhabers: Für das Layout des Dashboards gilt `bauplan/COLOR_PALETTES_WADA_EXTENDED.md`** (40 Farbwelten mit je 6 Farben; Signalfarbe 6 = Bereichshintergrund, Farben 1–5 = Kacheln). Damit sind Schrift (Adventor, 04.12.) und Palette entschieden.
 - Eingetragen in `LAYOUT.md` (Abschnitte 10, 12, 14, 15), in dieser Datei und in der Entwurfs-Übersicht `entwuerfe/index.html`. Die beiden anderen Palettendateien bleiben im Repo und in Entwurf D zum Vergleich umschaltbar; `wada` war dort schon Standard, am Programm wurde nichts geändert. `steuerung.json` unverändert: wo die Wahl technisch eingestellt wird, ist noch offen.

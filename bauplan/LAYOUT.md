@@ -169,6 +169,12 @@ Nicht anzeigen: „draußen“ (Entscheidung 04.12.; das Feld `draussen` bleibt 
 - Download erst nach Rückfrage (Abschnitt 1).
 - **Gewählt am 04.12.2026: TeX Gyre Adventor** (Normal und Fett). Dateien, Herkunft und Lizenz: `entwuerfe/d-farbwelten/schrift/`.
 
+### Icon (Projektinhaber, 08.12.2026)
+
+- Schriftzug zweizeilig, oben „ffm“ klein, darunter „WE“ groß, beide Zeilen gleich breit (Block), TeX Gyre Adventor Bold.
+- Farben fest: Hintergrund `#FF408C`, Schrift `#111314` (Variante 3 von vier; gewählt, weil edler als Neongelb/Blau und mit ausreichendem Kontrast, 5,6 : 1). Das Icon wechselt nicht mit den wöchentlichen Farbwelten.
+- Dateien in `entwuerfe/d-farbwelten/icons/`, erzeugt mit `icons_erzeugen.py`: Favicon (`.ico` 16/32/48, PNG 32), Apple-Touch-Icon 180, Web-App 192 und 512, dazu 512 für den Zuschnitt auf Android; `manifest.webmanifest` (öffnet ohne Browserleisten). Beim Übernehmen in die Live-Version mitnehmen und `start_url`/`scope` anpassen.
+
 ## 12. Wöchentliche Auslosung (für später – in den Entwürfen nur nachgestellt)
 
 Damit das Dashboard jede Woche anders aussieht, lost ein **kleines Programm** im Wochenlauf aus (nicht Claude „per Zufall“). Es schreibt das Ergebnis in `daten/gestaltung.js`.
