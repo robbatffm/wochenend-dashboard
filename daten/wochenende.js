@@ -155,6 +155,30 @@ window.WOCHENEND_DATEN = {
       "bild_quelle": null
     },
     {
+      "id": "2026-12-11-alteoper-vesselin-stanev",
+      "wochenende": "2026-12-11",
+      "rubrik": "klassik",
+      "titel": "Vesselin Stanev, Klavier",
+      "termine": [
+        {
+          "datum": "2026-12-11",
+          "uhrzeit": "19:30"
+        }
+      ],
+      "ort": "Alte Oper, Mozart Saal",
+      "link": "https://www.alteoper.de/de/programm/vesselin-stanev-klavier/19180",
+      "beschreibung": "Klavierabend mit Vesselin Stanev.",
+      "quellen": [
+        {
+          "id": "alteoper",
+          "name": "Alte Oper",
+          "link": "https://www.alteoper.de/de/programm/"
+        }
+      ],
+      "draussen": false,
+      "tipp": false
+    },
+    {
       "id": "2026-12-11-oper-nacht-vor-weihnachten",
       "wochenende": "2026-12-11",
       "rubrik": "oper",
@@ -365,6 +389,30 @@ window.WOCHENEND_DATEN = {
       "tipp": false,
       "bild_url": null,
       "bild_quelle": null
+    },
+    {
+      "id": "2026-12-11-alteoper-mediterrane-brueckenschlaege",
+      "wochenende": "2026-12-11",
+      "rubrik": "konzerte",
+      "titel": "Mediterrane Brückenschläge",
+      "termine": [
+        {
+          "datum": "2026-12-12",
+          "uhrzeit": "20:00"
+        }
+      ],
+      "ort": "Alte Oper, Mozart Saal",
+      "link": "https://www.alteoper.de/de/programm/mediterrane-bruckenschlage/18861",
+      "beschreibung": "Konzert aus der Sparte „Musiken der Welt“.",
+      "quellen": [
+        {
+          "id": "alteoper",
+          "name": "Alte Oper",
+          "link": "https://www.alteoper.de/de/programm/"
+        }
+      ],
+      "draussen": false,
+      "tipp": false
     },
     {
       "id": "2026-12-11-mousonturm-bed-bodies",

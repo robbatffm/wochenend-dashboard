@@ -40,7 +40,7 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 
 ## Nächster Schritt
 
-**Zeitkritisch, unabhängig vom Rest – ca. 9.–11.12.2026: Nachtest Abgleich mit der Alten Oper** für das Wochenende 11.–13.12. Eigene Freigabe (geschätzt 2–4 Abrufe). Eine automatische Erinnerung gibt es nicht. Ob das Fenster früh bzw. spät genug ist, ist geschätzt, nicht belegt.
+**Zeitkritisch – Fr 11.12.2026 morgens: Nachtest Alte Oper, Messpunkt 2** (Messpunkt 1 am Mi 9.12. erledigt, Verlauf). Geplant 2 Abrufe: Alte-Oper-Programmseite und `proarte`-Liste, eigene Freigabe. Danach Entscheidung über den Startzeitpunkt des Wochenlaufs und weiter mit Schritt 7.
 
 - Zu prüfen: Deckt die Alte-Oper-Liste das Wochenende ab (letzter Termin nach dem 13.12.)? Zusammenführen nach `RECHERCHE.md` Abschnitt 4; `proarte` mit Ortsbeleg; neue Ausverkauft-Kennzeichen; Vergleich mit der lokalen Testdatei.
 - Vor `hr`-Abrufen die Programmprüfung nach `RECHERCHE.md` Abschnitt 4.
@@ -175,6 +175,16 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 **Offen zu den Testdaten:** Die neuen Klassikquellen sind nicht in `daten/wochenende.js` (27.–29.11.) eingearbeitet.
 
 ## Verlauf (neueste zuerst)
+
+### 09.12.: Nachtest Alte Oper, Messpunkt 1 (Mittwoch)
+
+- Mit Freigabe 1 Abruf der Programmseite über den Helfer `web-fetch`: HTTP 200, rund 8.150 Zeichen, laut Helfer vollständig wörtlich, kein „mehr laden“. Keine Aufforderungen an KI auf der Seite.
+- **10 Termine, Mi 9.12. 20:00 bis So 13.12. 16:00. Wochenende 11.–13.12. nach der Regel nicht abgedeckt** (letzter Termin nicht nach dem Sonntag). Ein Lauf in der Nacht zum Mittwoch hätte den Sonntag ab etwa 16 Uhr nicht gesehen, z. B. das Weihnachts-Chorkonzert (So 19:30).
+- **Abgleich mit den Daten vom 3.12.:** Mahler 2 (hr, Fr 11.12. 20:00) stimmt überein; Saal laut Alter Oper: Großer Saal. Das 4. Sinfoniekonzert (So 13.12. 11:00) heißt bei der Alten Oper „Tanzende Märchen“, Frankfurter Opern- und Museumsorchester, Großer Saal: zuordenbar über Datum, Uhrzeit und Orchester (`RECHERCHE.md` Abschnitt 4, Hauptmitwirkende), nicht über den Titel. Weihnachts-Chorkonzert nicht prüfbar (außerhalb der Liste).
+- **Neu gegenüber den Daten vom 3.12.** (damals reichte die Liste nur bis 6.12.): Vesselin Stanev, Klavier (Fr 11.12. 19:30, Mozart Saal; wäre `klassik`); „Mediterrane Brückenschläge“ (Sa 12.12. 20:00, Mozart Saal, Musiken der Welt; wäre `konzerte`). Gregory Porter & Band (Sa 12.12. 20:00) **ausverkauft**, wäre weggelassen; vermutlich das ausverkaufte `proarte`-Jazzkonzert vom 12.12. (am Freitag prüfen). Familienweihnachtskonzert (So 16:00) wäre als Familienkonzert weggelassen. Ein Veranstalter steht nicht als eigenes Feld auf der Seite.
+- Messpunkt in `QUELLEN.md` (Zeile `alteoper`) ergänzt.
+- **Auf Wunsch des Projektinhabers nachgetragen** in `daten/wochenende.js` (nicht in `wochenende_2026-12-11.js`): die beiden neuen Konzerte mit Quelle „Alte Oper“, Ort „Alte Oper, Mozart Saal“, Beschreibung in eigenen Worten nur aus den abgerufenen Angaben. `stand` unverändert (3.12.); Zeile in `daten/protokoll.md`. Lokal geprüft: Musik jetzt 15 Einträge (Klassik 6, Konzerte 6), beide richtig einsortiert. Mahler 2 und das 4. Sinfoniekonzert nicht zusammengeführt (nicht beauftragt).
+- Sicherungen lokal: `_backup/2026-12-09_vor_nachtest1/`, `_backup/2026-12-09_vor_nachtrag_alteoper/`.
 
 ### 08.12.: GitHub Pages (Schritt 6)
 
