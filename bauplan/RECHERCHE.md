@@ -1,10 +1,19 @@
 # RECHERCHE – Anweisung für den wöchentlichen Lauf
 
-Stand: 08.12.2026 (Auslosung der Gestaltung neu in Abschnitten 0, 3, 8 und 10, noch in keinem Lauf erprobt) · 04.12.2026 (`hr`: Programmprüfung statt Versionsliste, Befehle am 04.12. einmal ausgeführt, noch in keinem ganzen Lauf) · 01.12. Regel für `englishtheatre` neu · Einmal von Hand erprobt (Schritt 4, lokal, Abrufe über den Helfer `web-fetch`), danach angepasst. Am 29.11. wurde nur Block A getestet (Wochenende 11.–13.12.), danach erneut angepasst. Die `hr`-Regel mit `offset` wurde an zwei Tagen getestet; das Nachlesen ist ungetestet. Der **Abgleich mit der Alten Oper ist noch nicht erprobt**, die Regeln für `proarte` damit nur teilweise. Die **Ergänzung durch vier Museen** (Abschnitt 7) ist neu und nicht erprobt. Die geänderten Regeln sind noch nicht in einem ganzen Lauf erprobt.
+Stand: 11.12.2026 (zwei Laufarten: Hauptlauf und Ergänzungslauf, Abschnitt 11; Git-Regel 0.7; noch in keinem Lauf erprobt) · 08.12.2026 (Auslosung der Gestaltung neu in Abschnitten 0, 3, 8 und 10, noch in keinem Lauf erprobt) · 04.12.2026 (`hr`: Programmprüfung statt Versionsliste, Befehle am 04.12. einmal ausgeführt, noch in keinem ganzen Lauf) · 01.12. Regel für `englishtheatre` neu · Einmal von Hand erprobt (Schritt 4, lokal, Abrufe über den Helfer `web-fetch`), danach angepasst. Am 29.11. wurde nur Block A getestet (Wochenende 11.–13.12.), danach erneut angepasst. Die `hr`-Regel mit `offset` wurde an zwei Tagen getestet; das Nachlesen ist ungetestet. Der **Abgleich mit der Alten Oper ist noch nicht erprobt**, die Regeln für `proarte` damit nur teilweise. Die **Ergänzung durch vier Museen** (Abschnitt 7) ist neu und nicht erprobt. Die geänderten Regeln sind noch nicht in einem ganzen Lauf erprobt.
 
 **Auftrag:** Zeige, was am kommenden Wochenende (Freitag bis Sonntag) in **Frankfurt am Main** los ist, aus festen Quellen. Vollständigkeit für ganz Frankfurt ist nicht das Ziel.
 
 Lies vor dem Start: diese Datei, `steuerung.json`, `bauplan/QUELLEN.md`, `bauplan/DATENFORMAT.md`, `bauplan/FESTE.md`, `bauplan/KAES_PROGRAMM.md`.
+
+**Zwei Laufarten** (Entscheidung des Projektinhabers, 11.12.2026). Welche gilt, sagt der Auftrag, der den Lauf gestartet hat:
+
+| Lauf | Zeit (Europe/Berlin) | Inhalt |
+|---|---|---|
+| **Hauptlauf** | Nacht Di → Mi, ca. 02:30 | vollständige Recherche nach den Abschnitten 0–10; ab Mittwoch steht das kommende Wochenende im Dashboard |
+| **Ergänzungslauf** | Nacht Do → Fr, ca. 02:30 | nur Alte Oper (bei Bedarf `proarte`) nach Abschnitt 11; ergänzt die vorhandenen Einträge, baut nichts neu |
+
+Grund: Mittwochs zeigen fast alle Quellen das Wochenende schon vollständig; nur die Alte-Oper-Liste (etwa die nächsten 10 Termine) reicht dann meist nicht bis Sonntagabend (Nachtest 9. und 11.12.2026, `STATUS.md`). Nennt der Auftrag keine Laufart, gilt der Hauptlauf.
 
 ## 0. Grenzen (gelten immer)
 
@@ -14,7 +23,7 @@ Lies vor dem Start: diese Datei, `steuerung.json`, `bauplan/QUELLEN.md`, `baupla
 4. Nur mit dem **Web-Abruf-Werkzeug** abrufen, nicht mit `curl` oder eigenen Skripten. Keine Dateien herunterladen (auch keine PDFs oder Bilder). Nichts anmelden, keine Formulare absenden.
 5. **Ändern darfst du nur `daten/wochenende.js`, `daten/protokoll.md` und `daten/feste_termine.json`.** Dazu schreibt das Auslosungsprogramm (Abschnitt 3) `daten/gestaltung.js` und `daten/auslosung.json`; diese beiden nie von Hand ändern. Alles andere (Bauplan, Steuerdatei, Dashboard-Code) bleibt unverändert; Probleme und Vorschläge ins Protokoll.
 6. Das Repo ist öffentlich: keine persönlichen Angaben, Zugangsdaten oder lokalen Pfade in Dateien.
-7. **Git:** Committen und pushen nur, wenn der Auftrag, der diesen Lauf gestartet hat, es ausdrücklich erlaubt (Regelung folgt in Schritt 7). In einer Sitzung mit dem Projektinhaber: Push nach Rückfrage. Nie `--force`, kein Rebase; wird ein Push abgelehnt, abbrechen und melden.
+7. **Git:** In den beiden **geplanten nächtlichen Läufen** (Haupt- und Ergänzungslauf) sind Commit und Push **ohne Rückfrage erlaubt** (Projektinhaber, 11.12.2026), aber nur für Änderungen in `daten/` (vorher mit `git status` prüfen). In einer Sitzung mit dem Projektinhaber: Push nach Rückfrage. Nie `--force`, kein Rebase, kein Ändern bestehender Commits; wird ein Push abgelehnt, abbrechen und im Protokoll melden.
 
 ## 1. Start und Pause
 
@@ -230,3 +239,22 @@ Gibt es weniger als 3 geeignete Einträge, weniger Tipps setzen.
 2. `vollstaendig: true`, `offene_rubriken: []`, `stand` setzen. Wurde nicht alles geschafft, bleibt `vollstaendig: false`.
 3. Zeile in `daten/protokoll.md` anhängen (Format in `DATENFORMAT.md`): Treffer je Rubrik, Quellenfehler, Hinweise (unbestätigte Feste, unsichere Fälle, Käs-Listenende, Alte-Oper-Abdeckung, Zahl der Detailseiten, Ergebnis der Auslosung).
 4. Vor einem Commit mit `git status` prüfen, dass nur Dateien in `daten/` geändert sind. Commit und Push nach Regel 0.7.
+
+## 11. Ergänzungslauf (Nacht Do → Fr)
+
+Zweck: Die Lücke der Alten Oper am Wochenende schließen und dort neu Ausverkauftes entfernen. **Alles andere bleibt, wie es der Hauptlauf geschrieben hat.** Die Abschnitte 0, 4 (Abgleich mit der Alten Oper, „Ausverkauft“), 7 und 8 gelten auch hier.
+
+1. **Start:** Abschnitt 1 (Steuerdatei, Pause) wie im Hauptlauf. Bei Pause beenden.
+2. **Wochenende** nach Abschnitt 2 (am Freitag: dieses Wochenende).
+3. **Rückfall auf den Hauptlauf:** Enthält `daten/wochenende.js` dieses Wochenende nicht, oder ist es `vollstaendig: false` bzw. `offene_rubriken` nicht leer, dann statt des Ergänzungslaufs einen **vollständigen Hauptlauf** machen (Abschnitte 1–10; bei `vollstaendig: false` von heute oder gestern gilt die Ausnahme aus Abschnitt 2: nur die offenen Rubriken). Im Protokoll: „Ergänzungslauf als Hauptlauf“ mit Grund.
+4. **Abrufe:**
+   - `alteoper`: **ein Abruf** der Programmseite. Erfassen wie in Abschnitt 4 („Abgleich mit der Alten Oper“), dazu den letzten Termin der Liste.
+   - `proarte`: **höchstens ein Abruf** der Liste, **nur wenn** die Alte Oper am Wochenende ein Konzert zeigt, das noch nicht in den Daten steht und das zu `proarte` gehören könnte (Abschnitt 4, Abgleich) oder dessen Rubrik oder Titel sich ohne die `proarte`-Angaben nicht sicher bestimmen lässt.
+   - Sonst **nichts**: keine anderen Quellen, keine Detailseiten, keine Suchen, kein `hr` (also auch keine `hr`-Prüfung).
+5. **Erlaubte Änderungen** an `daten/wochenende.js`, nur für dieses Wochenende:
+   - a) **Neue Termine der Alten Oper** am Wochenende, die noch nicht in den Daten stehen: nach dem Abgleich (Abschnitt 4) mit den vorhandenen Einträgen zusammenführen oder als neuen Eintrag aufnehmen (Abschnitte 7 und 8; Kinder- und Familienangebote, Ausverkauftes weglassen). Obergrenzen einhalten; wäre sie überschritten, nicht aufnehmen und die Rubrik in `auszug` eintragen. Kurzbeschreibung nur aus den Angaben der Liste (bei `proarte` aus deren Liste).
+   - b) **Vorhandene Einträge** mit Terminen in der Alten Oper: fehlende Uhrzeit oder fehlenden Saal aus der Liste ergänzen und die Quelle „Alte Oper“ hinzufügen. Titel, Link und Beschreibung nicht ändern.
+   - c) **Ausverkauft oder abgesagt:** Kennzeichnet die Alte-Oper-Liste einen Termin eines vorhandenen Eintrags so, diesen Termin entfernen; sind alle Termine betroffen, den Eintrag entfernen. War er ein Tipp, darf ein Ersatz nach Abschnitt 9 aus den vorhandenen Einträgen gewählt werden, damit es 3–4 Tipps bleiben.
+   - Sonst nichts ändern: keine anderen Einträge, Tipps, Hinweise oder Quellenfehler des Hauptlaufs.
+6. **Auslosung:** `python werkzeuge/auslosung.py` aufrufen wie in Abschnitt 3. Für ein schon gelostes Wochenende schreibt es nur dasselbe Ergebnis erneut; fehlt die Gestaltung (z. B. nach einem Ausfall am Mittwoch), wird sie jetzt gelost.
+7. **Abschluss:** `stand` (oben und beim Wochenende) auf den Zeitpunkt dieses Laufs setzen; dann zeigt das Dashboard „Stand vom Fr …“. Prüfen nach Abschnitt 10 Punkt 1. Protokollzeile mit „(Ergänzungslauf)“ in der ersten Spalte: in den Rubrikspalten die Zahl der **neu aufgenommenen** Einträge; unter „Hinweise“ Zusammengeführtes, Entferntes (ausverkauft/abgesagt), Alte-Oper-Abdeckung („Liste bis JJJJ-MM-TT, Wochenende abgedeckt: ja/nein“), ob `proarte` abgerufen wurde und warum. Ändert sich an den Einträgen nichts, trotzdem `stand` setzen und die Zeile schreiben. Commit und Push nach Regel 0.7.

@@ -33,4 +33,6 @@ Aktueller Stand · letzter abgeschlossener Schritt · nächster Schritt (konkret
 
 Die Anweisung dafür steht in `bauplan/RECHERCHE.md`. Änderungen an Quellen, Rubriken und Regeln nur in den Bauplan-Dateien, nicht im Auftragstext der geplanten Aufgabe.
 
-Der Lauf soll später unbeaufsichtigt committen und pushen. Diese Ausnahme von den Rückfrage-Regeln ist **noch nicht erteilt**; sie wird in Schritt 7 ausdrücklich festgelegt.
+Es gibt zwei geplante nächtliche Läufe: den **Hauptlauf** (Nacht Di → Mi, 02:30) und den **Ergänzungslauf** (Nacht Do → Fr, 02:30), beide in `bauplan/RECHERCHE.md`.
+
+**Ausnahme von den Rückfrage-Regeln, erteilt vom Projektinhaber am 11.12.2026:** Diese beiden geplanten Läufe dürfen ohne Rückfrage committen und pushen, nur Änderungen in `daten/`. In Sitzungen mit dem Projektinhaber gilt weiter: `git push` erst nach Rückfrage.

@@ -53,8 +53,8 @@ Von oben nach unten. Die Seite hat **fünf Bereiche**, jeder in einer eigenen **
 
 **Kopfbereich (Bereich 1):**
 
-- Kleine Zeile „Am Wochenende in Frankfurt“ (Wortlaut seit 05.12.2026), darunter groß der Zeitraum („Fr 11. – So 13. Dezember 2026“), darunter „Stand vom …“ – Aufbau wie Entwurf A.
-- Darunter auffällig die wichtigen Hinweise: Pause, „Recherche unvollständig“, „nicht aktuell“, Hinweise aus `hinweise` (z. B. Käs-Liste endet).
+- Kleine Zeile „Am Wochenende in Frankfurt“ (Wortlaut seit 05.12.2026), darunter groß der Zeitraum („Fr 11. – So 13. Dezember 2026“), darunter „Stand vom …“ – Aufbau wie Entwurf A. **Seit 11.12.2026 mit Wochentag:** „Stand vom Mi 16.12.2026, 02:41 Uhr“ (Hauptlauf Mittwoch, Ergänzungslauf Freitag; `DATENFORMAT.md`, Anzeigeregeln).
+- Darunter auffällig die wichtigen Hinweise: Pause, „Recherche unvollständig“, „nicht aktuell“, Hinweise aus `hinweise` (z. B. Käs-Liste endet). **„Nicht aktuell“ seit 11.12.2026:** „Nicht aktuell – nächste Aktualisierung geplant für Mi 16.12.“ (Regel in `DATENFORMAT.md`).
 - Darunter der **Tagesfilter** „Alle / Fr / Sa / So“. Er bleibt beim Scrollen **oben am Fensterrand stehen** (in den Farben von Bereich 1).
 - Darunter die Tipps als Kacheln: **3 bis 4, nie mehr** (Entscheidung des Projektinhabers vom 05.12.2026; ersetzt „3–5“ im Briefing). So steht am PC nie eine einzelne Kachel auf einer neuen Zeile. Anordnung siehe Abschnitt 6.
 
@@ -284,7 +284,7 @@ Gebaut nach dem am 08.12. freigegebenen Plan, als **Kopie von Entwurf D** im Hau
 **Unterschiede zum Entwurf:**
 
 - Kein gelbes Band, keine Schalter in der Adresszeile, keine Kontrollausgabe in der Konsole, keine Schriftkandidaten außer Adventor.
-- **Wochenende:** das früheste, dessen Sonntag nach dem Datum des Geräts noch nicht vorbei ist; sind alle vorbei, das letzte mit „Nicht aktuell: Dieses Wochenende ist vorbei.“
+- **Wochenende:** das früheste, dessen Sonntag nach dem Datum des Geräts noch nicht vorbei ist; sind alle vorbei, das letzte mit „Nicht aktuell – nächste Aktualisierung geplant für Mi 16.12.“ (nächster Mittwoch oder Freitag nach heute; seit 11.12.2026, vorher „Nicht aktuell: Dieses Wochenende ist vorbei.“). „Stand vom“ mit Wochentag (Abschnitt 3).
 - **Farbwelten und Bilder** aus `daten/gestaltung.js` (Abschnitt 12). **Startwert** für Kachelfarben, Plätze der Bildkacheln und Ausschnitte ist die Wochenend-Kennung.
 - **Fehlt `gestaltung.js` oder ist sie unvollständig:** feste Ersatzfarben WADA-01 bis -05, keine Bilder (Entscheidung 08.12.). Gehört sie zu einem anderen Wochenende, wird sie trotzdem verwendet.
 - **Fehlt `wochenende.js`:** Hinweis „Zurzeit sind keine Daten vorhanden.“, kein Tagesfilter.

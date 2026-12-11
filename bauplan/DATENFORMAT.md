@@ -1,6 +1,6 @@
 # DATENFORMAT – Aufbau der Ergebnisdaten
 
-Stand: 08.12.2026 (Bildfelder entfallen; neue Dateien `daten/gestaltung.js` und `daten/auslosung.json`; Feld `palette` in `steuerung.json`) · 05.12.2026 (höchstens 4 Tipps) · Format-Version 1
+Stand: 08.12.2026 (Bildfelder entfallen; neue Dateien `daten/gestaltung.js` und `daten/auslosung.json`; Feld `palette` in `steuerung.json`) · 05.12.2026 (höchstens 4 Tipps) · Format-Version 1 · 11.12.2026: `stand` gilt auch für den Ergänzungslauf; Anzeige „Stand vom …“ und „nicht aktuell“ neu
 
 ## Datei `daten/wochenende.js`
 
@@ -17,7 +17,7 @@ Zeichenkodierung UTF-8. Datum immer `JJJJ-MM-TT`, Uhrzeit `HH:MM` (24 Stunden), 
 | Feld | Typ | Bedeutung |
 |---|---|---|
 | `version` | Zahl | `1` |
-| `stand` | Text | Zeitpunkt des letzten **Recherche**-Laufs, z. B. `2026-12-04T02:41:00+01:00` („Stand vom …“); `null` nur, solange es noch keinen gab |
+| `stand` | Text | Zeitpunkt des letzten **Laufs** (Hauptlauf oder Ergänzungslauf, `RECHERCHE.md`), z. B. `2026-12-16T02:41:00+01:00` („Stand vom …“); `null` nur, solange es noch keinen gab |
 | `pause` | Objekt | `{ "aktiv": false, "bis": null }`; `aktiv: true` zeigt den Pausenhinweis. `bis` = Datum oder `null` |
 | `hinweise` | Liste | allgemeine Hinweise `{ "art": "...", "text": "..." }`; bisher nur Art `kaes_liste_endet` |
 | `wochenenden` | Liste | 1 Eintrag in Stufe 1, 3 in Stufe 2 |
@@ -29,7 +29,7 @@ Zeichenkodierung UTF-8. Datum immer `JJJJ-MM-TT`, Uhrzeit `HH:MM` (24 Stunden), 
 |---|---|---|
 | `id` | Datum | **Wochenend-Kennung = Datum des Freitags** |
 | `von`, `bis` | Datum | Freitag und Sonntag |
-| `stand` | Text | wann dieses Wochenende zuletzt recherchiert wurde |
+| `stand` | Text | wann dieses Wochenende zuletzt recherchiert oder ergänzt wurde |
 | `vollstaendig` | wahr/falsch | `false`, solange der Lauf noch schreibt oder abgebrochen ist |
 | `auszug` | Liste | Rubrik-Kennungen, bei denen es mehr Treffer als die Obergrenze gab |
 | `quellen_fehler` | Liste | `{ "id", "name", "grund" }`; `grund`: `nicht_erreichbar`, `unvollstaendig` (nur teilweise lesbar) oder `ausgelassen` (Bedingung nicht erfüllt) |
@@ -81,7 +81,8 @@ Bei `ausstellungen` gibt es keine Obergrenze und nie „Auszug“. Sie sind nach
 
 ## Anzeigeregeln, die das Dashboard selbst ableitet
 
-- Liegt `bis` eines Wochenendes vor dem heutigen Datum: als „nicht aktuell“ kennzeichnen.
+- **„Stand vom …“** mit Wochentag: „Stand vom Mi 16.12.2026, 02:41 Uhr“ aus `stand`. Nach dem Hauptlauf steht dort der Mittwoch, nach dem Ergänzungslauf der Freitag (Projektinhaber, 11.12.2026).
+- **Nicht aktuell:** Liegt `bis` des gezeigten Wochenendes vor dem heutigen Datum (also montags und dienstags nach einem Wochenende), steht im Kopf: „Nicht aktuell – nächste Aktualisierung geplant für Mi 16.12.“ (Projektinhaber, 11.12.2026). Genannt wird der **nächste Mittwoch oder Freitag nach dem heutigen Tag**; montags und dienstags ist das der Mittwoch. Ist die Seite mittwochs oder donnerstags noch nicht aktuell (Hauptlauf ausgefallen), nennt sie den Freitag, weil der Ergänzungslauf dann einen vollständigen Lauf macht (Ergänzung von Claude, nicht ausdrücklich bestätigt).
 - Bei `vorschau_wochenenden` 1 nur das früheste nicht vergangene Wochenende zeigen. Dafür genügt es, dass der Lauf nur die gewünschten Wochenenden schreibt. Die Live-Version (08.12.2026) zeigt immer das früheste Wochenende, dessen Sonntag noch nicht vorbei ist (Datum des Geräts); sind alle vorbei, das letzte mit dem Hinweis „nicht aktuell“.
 - `vollstaendig: false` oder `offene_rubriken` nicht leer: Hinweis „Recherche unvollständig“.
 
@@ -167,7 +168,7 @@ Eine Tabellenzeile je Lauf, neue Zeilen unten anhängen:
 | Lauf (Datum, Uhrzeit) | Ergebnis | Wochenende(n) | klassik | oper | konzerte | theater | kabarett | buehne_sonstiges | feste | ausstellungen | Quellenfehler | Hinweise |
 ```
 
-`Ergebnis`: `ok`, `unvollstaendig` oder `pausiert`. Unter „Hinweise“ stehen z. B. „Termin nicht bestätigt: …“ oder „Käs-Liste endet am …“.
+`Ergebnis`: `ok`, `unvollstaendig` oder `pausiert`. Beim Ergänzungslauf steht in der ersten Spalte zusätzlich „(Ergänzungslauf)“, und die Rubrikspalten zählen nur neu aufgenommene Einträge (`RECHERCHE.md` Abschnitt 11). Unter „Hinweise“ stehen z. B. „Termin nicht bestätigt: …“ oder „Käs-Liste endet am …“.
 
 ## Feld `palette` in `steuerung.json`
 

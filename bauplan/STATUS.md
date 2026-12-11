@@ -1,12 +1,12 @@
 # STATUS – Wochenend-Dashboard Frankfurt
 
-Stand: 08.12.2026
+Stand: 11.12.2026
 
 Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offene Fragen), darunter alle Entscheidungen, danach der Verlauf (neueste Einträge zuerst). Der Verlauf beschreibt den Stand am jeweiligen Tag; wo er dem Überblick widerspricht, gilt der Überblick.
 
 ## Aktueller Stand
 
-**Das Dashboard ist online (08.12.2026): https://robbatffm.github.io/wochenend-dashboard/** – Live-Version nach Entwurf D „Farbwelten“, auf dem iPhone geprüft. Sie zeigt die Testrecherche für den 11.–13.12. (Stand 3.12.) mit der ersten echten Auslosung; ab Mo 14.12. „nicht aktuell“, bis neue Daten kommen. Noch läuft nichts von selbst.
+**Das Dashboard ist online (08.12.2026): https://robbatffm.github.io/wochenend-dashboard/** – Live-Version nach Entwurf D „Farbwelten“, auf dem iPhone geprüft. Sie zeigt die Testrecherche für den 11.–13.12. (Stand 3.12., am 9.12. um zwei Alte-Oper-Konzerte ergänzt) mit der ersten echten Auslosung; ab Mo 14.12. „nicht aktuell“, bis neue Daten kommen. Noch läuft nichts von selbst. **Beschlossen (11.12.):** zwei nächtliche Läufe, Hauptlauf Di → Mi und Ergänzungslauf Do → Fr, je 02:30, mit Commit und Push ohne Rückfrage.
 
 | Schritt (Briefing Abschnitt 12) | Stand |
 |---|---|
@@ -36,29 +36,32 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 
 ## Letzter abgeschlossener Schritt
 
-**08.12.2026: GitHub Pages (Schritt 6)** eingerichtet, online und auf dem iPhone geprüft (Verlauf, oberster Eintrag). Davor am selben Tag: Live-Version, Auslosungsprogramm, Layout abgeschlossen (Schritt 5).
+**11.12.2026: Zwei Laufarten beschlossen und im Bauplan festgehalten** (Verlauf, oberster Eintrag). Davor am selben Tag: Nachtest Alte Oper abgeschlossen (Messpunkte 9.12. und 11.12.). Davor: GitHub Pages (Schritt 6, 08.12.), Live-Version, Auslosungsprogramm, Layout (Schritt 5).
 
 ## Nächster Schritt
 
-**Zeitkritisch – Fr 11.12.2026 morgens: Nachtest Alte Oper, Messpunkt 2** (Messpunkt 1 am Mi 9.12. erledigt, Verlauf). Geplant 2 Abrufe: Alte-Oper-Programmseite und `proarte`-Liste, eigene Freigabe. Danach Entscheidung über den Startzeitpunkt des Wochenlaufs und weiter mit Schritt 7.
+1. ~~Anzeige im Dashboard umstellen~~ erledigt 11.12.
+2. **Schritt 7 (Empfehlung von Claude: in einer neuen Sitzung): die beiden geplanten Aufgaben einrichten** (Hauptlauf Di → Mi 02:30, Ergänzungslauf Do → Fr 02:30; Auftragstexte in `EINRICHTUNG.md` Abschnitt 4). In der Cloud prüfen: Seitenabruf, Quellen, Kennung für `hr`, Python, Push, Kontingent. Erster planmäßiger Hauptlauf: Nacht 15. → 16.12.
 
-- Zu prüfen: Deckt die Alte-Oper-Liste das Wochenende ab (letzter Termin nach dem 13.12.)? Zusammenführen nach `RECHERCHE.md` Abschnitt 4; `proarte` mit Ortsbeleg; neue Ausverkauft-Kennzeichen; Vergleich mit der lokalen Testdatei.
-- Vor `hr`-Abrufen die Programmprüfung nach `RECHERCHE.md` Abschnitt 4.
+Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 
 **Für das Projekt, vorgeschlagene Reihenfolge** (von Claude, noch nicht freigegeben; vor jedem Punkt Plan vorstellen):
 
 1. ~~Auslosungsprogramm~~ erledigt 08.12.
 2. ~~Live-Version~~ erledigt 08.12. Ursprünglicher Plan: mit `css/` und `js/` aus Entwurf D: ohne gelbes Band, Testschalter und die nicht gewählten Paletten und Schriften; liest `daten/wochenende.js` und `daten/gestaltung.js`; wählt das früheste nicht vergangene Wochenende (der Entwurf nimmt einfach das erste); „nicht aktuell“ nach Datum; `noindex`; Quellenlink bei jedem Eintrag; Icons und Manifest übernehmen, `start_url`/`scope` prüfen; Startwert = Wochenend-Kennung; fehlt `gestaltung.js`, feste Ersatzfarben ohne Bilder. Entwurf D bleibt unverändert. Prüfung mit Kopien der Daten in einem Testordner. Vor Schritt 6 (beschlossen 08.12.): `wochenende_2026-12-11.js` als `daten/wochenende.js` übernehmen und die Auslosung dafür einmal aufrufen.
 3. ~~GitHub Pages~~ erledigt 08.12.
-4. **Geplante Aufgabe (als Nächstes)** und `EINRICHTUNG.md` (Schritt 7). In der Cloud prüfen: Seitenabruf, Erreichbarkeit der Quellen, Kennung für `hr`, Programme (Python), Commit und Push, Kontingent.
+4. **Geplante Aufgaben (als Nächstes, zwei Läufe seit 11.12.)** und `EINRICHTUNG.md` (Schritt 7). In der Cloud prüfen: Seitenabruf, Erreichbarkeit der Quellen, Kennung für `hr`, Programme (Python), Commit und Push, Kontingent.
 5. **Testphase** (Schritt 8), danach Entscheidung über Stufe 2 (Schritt 9).
 
 ## Offene Fragen und bekannte Probleme
 
-**Vom Projektinhaber zu entscheiden:**
+**Vom Projektinhaber zu entscheiden:** zurzeit nichts. (Startzeitpunkt und Commit/Push ohne Rückfrage am 11.12. entschieden, Tabelle Entscheidungen.)
 
-- **Zeitpunkt des Wochenlaufs:** Briefing nennt die Nacht Do → Fr; überlegt wird die Nacht zum Mittwoch (Befund im Verlauf, 04.12.: Die Alte-Oper-Liste würde das Wochenende dann wahrscheinlich nicht vollständig erreichen).
-- **Darf der Wochenlauf ohne Rückfrage committen und pushen?** Ohne diese Ausnahme läuft er nicht unbeaufsichtigt (Schritt 7).
+**Zu den zwei Läufen:**
+
+- Der Ergänzungslauf prüft Ausverkauftes nur bei der Alten Oper; bei allen anderen Quellen bleibt der Stand vom Mittwoch.
+- Auch freitags kann die Alte-Oper-Liste an vollen Wochenenden vor Sonntagabend enden (4.12.: bis So 18:30); das steht dann im Protokoll.
+- Beide Läufe sind noch in keinem Durchgang erprobt (Schritt 7 und 8).
 
 **Layout und Technik:**
 
@@ -124,6 +127,9 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 | 08.12.2026 | Palettendatei wird in `steuerung.json` eingestellt (Feld `palette`) | Eine Stelle, auch auf GitHub änderbar |
 | 08.12.2026 | `bild_url`/`bild_quelle` entfallen; `draussen` bleibt in den Daten, wird nicht angezeigt | Keine Veranstalterbilder; `draussen` kostet nichts und bleibt für später |
 | 08.12.2026 | Bereich Feste: vom ersten November- bis zum letzten Januarwochenende nur Weihnachtsmarktbilder, sonst nie | Wunsch des Projektinhabers; vorher wurden sie im Advent nur selten gezogen |
+| 11.12.2026 | **Zwei Läufe:** Hauptlauf Nacht Di → Mi 02:30 (voll), Ergänzungslauf Nacht Do → Fr 02:30 (nur Alte Oper, `proarte` nur bei Bedarf, kein Jazzkeller; ergänzt, baut nichts neu) | Ab Mittwoch das Wochenende planen; der Freitag schließt die Lücke der Alte-Oper-Liste (Nachtest) |
+| 11.12.2026 | Anzeige: „Stand vom Mi …“ bzw. „Stand vom Fr …“; montags und dienstags „Nicht aktuell – nächste Aktualisierung geplant für Mi …“ | Klarer, wann die Daten kommen |
+| 11.12.2026 | **Commit und Push ohne Rückfrage für die beiden geplanten Läufe**, nur `daten/`; in Sitzungen weiter nach Rückfrage | Sonst laufen sie nicht unbeaufsichtigt; eingetragen in `CLAUDE.md`, `RECHERCHE.md` 0.7, `EINRICHTUNG.md` |
 | 08.12.2026 | GitHub Pages aus `main`, Hauptordner; `.nojekyll` im Repo; Pages vom Projektinhaber selbst eingeschaltet | Dateien unverändert ausliefern; Kontoeinstellung bleibt beim Projektinhaber |
 | 08.12.2026 | Live-Version: Ersatzfarben WADA-01 bis -05 ohne Bilder, wenn `gestaltung.js` fehlt; Datentausch und erste Auslosung schon mit der Live-Version | Seite bleibt bedienbar; Live-Seite gleich mit dem richtigen Wochenende prüfbar |
 | 08.12.2026 | Vor Schritt 6 die Daten vom 11.–13.12. als `daten/wochenende.js` übernehmen | Die Seite soll beim Handytest echte, nicht schon vergangene Daten zeigen |
@@ -175,6 +181,25 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 **Offen zu den Testdaten:** Die neuen Klassikquellen sind nicht in `daten/wochenende.js` (27.–29.11.) eingearbeitet.
 
 ## Verlauf (neueste zuerst)
+
+### 11.12.: Zwei Laufarten beschlossen
+
+- Vorschlag aus einer anderen Sitzung, von Claude eingeschätzt (Mehrheit der Quellen ist mittwochs vollständig, Lücke nur bei der Alten Oper, Ergänzungslauf kostet 1–2 Abrufe) und vom Projektinhaber beschlossen (Tabelle Entscheidungen).
+- **Eingetragen:** `RECHERCHE.md` (Laufarten am Anfang, Regel 0.7, neuer Abschnitt 11 „Ergänzungslauf“ mit Rückfall auf den Hauptlauf, wenn das Wochenende fehlt oder unvollständig ist); `DATENFORMAT.md` (`stand` gilt für beide Läufe, Anzeigeregeln „Stand vom …“ und „nicht aktuell“, Protokoll); `LAYOUT.md` (Abschnitte 3 und 16); `EINRICHTUNG.md` (Abschnitt 4: Zeiten, Auftragstexte, Erlaubnis); `QUELLEN.md` (`alteoper`); `CLAUDE.md` (Ausnahme für Commit und Push).
+- **Von Claude ergänzt, nicht ausdrücklich bestätigt:** Ist die Seite mittwochs oder donnerstags noch nicht aktuell, nennt „nicht aktuell“ den Freitag; im Ergänzungslauf dürfen bei vorhandenen Alte-Oper-Einträgen fehlende Uhrzeit oder Saal ergänzt werden; fällt ein Tipp wegen „ausverkauft“ weg, darf ein Ersatz gewählt werden; der Ergänzungslauf ruft auch die Auslosung auf (für den Fall, dass der Hauptlauf ausfiel).
+- **Anzeige umgesetzt** (`js/app.js`, auf Wunsch des Projektinhabers): „Stand vom Do 03.12.2026, 15:30 Uhr“ mit Wochentag; bei vergangenem Wochenende „Nicht aktuell – nächste Aktualisierung geplant für Mi 16.12.“ (nächster Mittwoch oder Freitag nach heute). Geprüft: Regel für Sa 13.12. bis Mo 21.12. und über den Jahreswechsel (Node); im Vorschau-Browser mit Testkopien (Wochenende vorbei, zwei Wochenenden, Hinweise), 375 px ohne seitliches Scrollen; ein doppelter Punkt am Satzende gefunden und behoben. Sicherung: `_backup/2026-12-11_vor_anzeige/`.
+- Frage des Projektinhabers, ob Schritt 7 in einer neuen Sitzung beginnen soll: **Empfehlung von Claude: ja** (diese Sitzung ist sehr lang; alles Nötige steht im Bauplan). Briefing für die neue Sitzung im Chat übergeben.
+- Sicherungen lokal: `_backup/2026-12-11_vor_zwei_laeufe/`.
+
+### 11.12.: Nachtest Alte Oper, Messpunkt 2 (Freitag)
+
+- Auftrag des Projektinhabers am 11.12.; 2 Abrufe über den Helfer `web-fetch` (Alte-Oper-Programmseite, `proarte`-Liste), beide HTTP 200, laut Helfer vollständig wörtlich, keine Aufforderungen an KI.
+- **Alte Oper: 10 Termine, Fr 11.12. 19:30 bis Mi 16.12. 10:30. Wochenende abgedeckt: ja.** Am Mittwoch (9.12.) endete die Liste noch So 16:00.
+- **Abgleich mit `daten/wochenende.js` – alles stimmig, nichts geändert:** Vesselin Stanev (Fr 19:30) und Mediterrane Brückenschläge (Sa 20:00) weiter ohne Ausverkauft; Mahler 2 (Fr 20:00, Großer Saal); 4. Sinfoniekonzert = „Tanzende Märchen“ (So 11:00, Frankfurter Opern- und Museumsorchester, Großer Saal; Wiederholung Mo 14.12. 19:30, außerhalb des Wochenendes); Weihnachts-Chorkonzert = „Weihnachtschorkonzert“ (So 19:30, Händel, Messias, Großer Saal). Familienweihnachtskonzert (So 16:00) bleibt als Familienkonzert weg. Neu ausverkauft: nur „Die Schneekönigin – Schulkonzert“ (Mi 16.12., außerhalb).
+- **`proarte`:** 16 Konzerte, ohne Jahr, unsortiert (30.11. am Ende). Am Wochenende nur Gregory Porter & Band (Sa 12.12. 20:00), **ausverkauft** und laut Programmzeile „in der Alten Oper“; deckt sich mit dem ausverkauften Termin der Alten Oper, bleibt weggelassen. Sonst nennt nur ein Link-Name einen Ort. Die Regel „Ort nur über den Abgleich“ bleibt unverändert.
+- **Folgerung (Einschätzung von Claude):** Ein Lauf in der Nacht zum Freitag erreicht das Wochenende deutlich besser als einer in der Nacht zum Mittwoch, aber nicht immer ganz (4.12.: bis So 18:30). Mittwochs würde die Alte Oper den Sonntag in der Adventszeit regelmäßig nicht erreichen. Empfehlung: Nacht Do → Fr.
+- Messpunkt in `QUELLEN.md` ergänzt. `daten/` und Live-Seite unverändert.
+- Sicherungen lokal: `_backup/2026-12-11_vor_nachtest2/`.
 
 ### 09.12.: Nachtest Alte Oper, Messpunkt 1 (Mittwoch)
 

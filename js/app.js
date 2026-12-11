@@ -174,6 +174,15 @@
     return d.getFullYear() + "-" + zwei(d.getMonth() + 1) + "-" + zwei(d.getDate());
   }
 
+  /* Nächster planmäßiger Lauf nach dem Tag "tag" (JJJJ-MM-TT): Mittwoch (Hauptlauf) oder Freitag
+     (Ergänzungslauf), jeweils ca. 02:30 (bauplan/RECHERCHE.md). Montags und dienstags also der Mittwoch. */
+  function naechsteAktualisierung(tag) {
+    for (var n = 1; n <= 7; n++) {
+      var d = plusTage(tag, n), w = datum(d).getUTCDay();
+      if (w === 3 || w === 5) return d;
+    }
+  }
+
   /* Das früheste Wochenende, dessen Sonntag noch nicht vorbei ist; sind alle vorbei, das letzte. */
   function wochenendeWaehlen(wochenenden) {
     var sortiert = wochenenden.slice().sort(function (a, b) { return a.id.localeCompare(b.id); });
@@ -549,12 +558,12 @@
     /* Kopf (Bereich 1) */
     document.getElementById("zeitraum").textContent = titelZeitraum(we);
     document.getElementById("stand").textContent = daten.stand
-      ? "Stand vom " + lang(daten.stand) + ", " + daten.stand.slice(11, 16) + " Uhr" : "Noch kein Recherche-Lauf";
+      ? "Stand vom " + wt(daten.stand) + " " + lang(daten.stand) + ", " + daten.stand.slice(11, 16) + " Uhr" : "Noch kein Recherche-Lauf";
 
     if (daten.pause && daten.pause.aktiv) {
       meldung("Der wöchentliche Lauf ist pausiert" + (daten.pause.bis ? " bis " + lang(daten.pause.bis) : "") + ". Die Einträge können veraltet sein.", true);
     }
-    if (wahl.vorbei) meldung("Nicht aktuell: Dieses Wochenende ist vorbei.", true);
+    if (wahl.vorbei) meldung("Nicht aktuell – nächste Aktualisierung geplant für " + tagUndDatum(naechsteAktualisierung(heute())), true); // Datum endet schon mit Punkt
     if (we.vollstaendig === false || (we.offene_rubriken || []).length) meldung("Recherche unvollständig.", true);
     (daten.hinweise || []).forEach(function (h) { meldung(h.text, true); });
 
