@@ -1,6 +1,6 @@
 # RECHERCHE – Anweisung für den wöchentlichen Lauf
 
-Stand: 12.12.2026 (strukturiert gelieferte Listen erlaubt, nach Gegenprobe; Cloud-Proben: Wochenende im Auftrag, wörtlich anfordern, freigegebene Domains, hr-Prüfung mit `-w` und in der Cloud erlaubt; noch in keinem ganzen Lauf erprobt) · 11.12.2026 (zwei Laufarten: Hauptlauf und Ergänzungslauf, Abschnitt 11; Git-Regel 0.7; noch in keinem Lauf erprobt) · 08.12.2026 (Auslosung der Gestaltung neu in Abschnitten 0, 3, 8 und 10, noch in keinem Lauf erprobt) · 04.12.2026 (`hr`: Programmprüfung statt Versionsliste, Befehle am 04.12. einmal ausgeführt, noch in keinem ganzen Lauf) · 01.12. Regel für `englishtheatre` neu · Einmal von Hand erprobt (Schritt 4, lokal, Abrufe über den Helfer `web-fetch`), danach angepasst. Am 29.11. wurde nur Block A getestet (Wochenende 11.–13.12.), danach erneut angepasst. Die `hr`-Regel mit `offset` wurde an zwei Tagen getestet; das Nachlesen ist ungetestet. Der **Abgleich mit der Alten Oper ist noch nicht erprobt**, die Regeln für `proarte` damit nur teilweise. Die **Ergänzung durch vier Museen** (Abschnitt 7) ist neu und nicht erprobt. Die geänderten Regeln sind noch nicht in einem ganzen Lauf erprobt.
+Stand: 12.12.2026 (Wiederholung nach Ausfall und bei HTTP 429; strukturiert gelieferte Listen erlaubt, nach Gegenprobe; Cloud-Proben: Wochenende im Auftrag, wörtlich anfordern, freigegebene Domains, hr-Prüfung mit `-w` und in der Cloud erlaubt; noch in keinem ganzen Lauf erprobt) · 11.12.2026 (zwei Laufarten: Hauptlauf und Ergänzungslauf, Abschnitt 11; Git-Regel 0.7; noch in keinem Lauf erprobt) · 08.12.2026 (Auslosung der Gestaltung neu in Abschnitten 0, 3, 8 und 10, noch in keinem Lauf erprobt) · 04.12.2026 (`hr`: Programmprüfung statt Versionsliste, Befehle am 04.12. einmal ausgeführt, noch in keinem ganzen Lauf) · 01.12. Regel für `englishtheatre` neu · Einmal von Hand erprobt (Schritt 4, lokal, Abrufe über den Helfer `web-fetch`), danach angepasst. Am 29.11. wurde nur Block A getestet (Wochenende 11.–13.12.), danach erneut angepasst. Die `hr`-Regel mit `offset` wurde an zwei Tagen getestet; das Nachlesen ist ungetestet. Der **Abgleich mit der Alten Oper ist noch nicht erprobt**, die Regeln für `proarte` damit nur teilweise. Die **Ergänzung durch vier Museen** (Abschnitt 7) ist neu und nicht erprobt. Die geänderten Regeln sind noch nicht in einem ganzen Lauf erprobt.
 
 **Auftrag:** Zeige, was am kommenden Wochenende (Freitag bis Sonntag) in **Frankfurt am Main** los ist, aus festen Quellen. Vollständigkeit für ganz Frankfurt ist nicht das Ziel.
 
@@ -59,7 +59,7 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 - **Gleich danach die Gestaltung auslosen** (Farbwelten und Bilder der Woche, `LAYOUT.md` Abschnitt 12): mit dem Bash-Werkzeug im Projektordner `python werkzeuge/auslosung.py` aufrufen, ohne Schalter. Das Programm nimmt das Wochenende aus `daten/wochenende.js`, lost je Wochenende nur einmal und ruft nichts im Netz ab. Die ausgegebenen Zeilen (Farbwelten, Bilder, Meldungen) ins Protokoll. **Schlägt es fehl** (Rückgabewert nicht 0, Fehlermeldung, kein Python): weitermachen, Meldung ins Protokoll; das Dashboard zeigt dann die bisherige Gestaltung. Das Programm nicht ändern, nicht erneut mit anderen Schaltern versuchen, die beiden Dateien nicht von Hand schreiben. Bei Pause (Abschnitt 1) nicht aufrufen.
 - In Block A erst alle Listen lesen, dann mit der Alten Oper abgleichen (Abschnitt 4), erst danach Detailseiten abrufen.
 - **Nach jedem Block speichern.** Treffer, die in eine andere Rubrik gehören (z. B. Konzert beim Neuen Theater, Liederabend der Oper), sofort dort einordnen, auch wenn diese Rubrik schon als fertig gilt oder noch nicht an der Reihe war.
-- **Jede Seite höchstens einmal je Lauf** abrufen und dabei alles Nötige erfassen. Einzige Ausnahme: Nachlesen bei `hr` (unten).
+- **Jede Seite höchstens einmal je Lauf** abrufen und dabei alles Nötige erfassen. Ausnahmen: Nachlesen bei `hr` und Wiederholung nach einem Ausfall (Abschnitt 4).
 - Zwischenstände nur dann committen oder pushen, wenn Regel 0.7 es erlaubt.
 
 ## 4. Abrufen
@@ -78,7 +78,14 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
   - d) sonst nur, wenn Name oder Link fehlen (bei `englishtheatre` auch, wenn die Gattung eines noch nicht bekannten Stücks fehlt).
   - Reicht die Zahl nicht: Reihenfolge b, c, d; dabei Orchester- und Kammermusik zuerst. Nicht Belegtes nach den Regeln weglassen und im Protokoll nennen. Die Zahl der Detailseiten ins Protokoll.
 - **Links** nur übernehmen, wie sie auf der abgerufenen Seite stehen (relative Links vervollständigen). Nie raten; sonst die Programmseite der Quelle verlinken.
-- **Ausfall:** Bei Zeitüberschreitung oder Serverfehler (5xx) höchstens ein zweiter Versuch. Danach weitermachen und in `quellen_fehler` eintragen (`nicht_erreichbar`). Liefert eine erreichbare Seite überraschend gar keine lesbaren Termine: `unvollstaendig`.
+- **Ausfall und Wiederholung** (Entscheidung 12.12.2026): Bei Zeitüberschreitung, Serverfehler (5xx) oder **HTTP 429** („zu viele Anfragen“) die Quelle **zurückstellen** und mit den übrigen Quellen weitermachen.
+  - **Zweiter Versuch** nach Block F (vor den Tipps), frühestens 2 Minuten nach dem ersten.
+  - **Dritter und letzter Versuch** am Ende des Laufs, vor dem Abschluss (Abschnitt 10). Liegen weniger als 2 Minuten seit dem zweiten Versuch, vorher mit dem Bash-Werkzeug warten (`sleep 120`).
+  - Im Ergänzungslauf (Abschnitt 11): zweiter und dritter Versuch jeweils nach `sleep 120`.
+  - Erst danach Quellenfehler `nicht_erreichbar`, mit allen drei Fehlermeldungen im Protokoll. Gelingt ein späterer Versuch, die Einträge wie gewohnt einordnen, auch in Rubriken, die schon als fertig gelten.
+  - Nennt der Server eine Wartezeit (Hinweis „Retry-After“) von mehr als 10 Minuten: nicht weiter versuchen. Sperren (403, CAPTCHA, Anmeldepflicht, robots.txt) bleiben Sperren (Regel 0.3), ohne weiteren Versuch.
+  - Grund: Am 12.12.2026 antwortete die Volksbühne zweimal mit HTTP 429; die Seite öffnete sich zu der Zeit auch im Browser oft nur sehr langsam.
+- Liefert eine erreichbare Seite überraschend gar keine lesbaren Termine: `unvollstaendig`.
 
 ### hr – zusätzliche Prüfung
 

@@ -135,6 +135,7 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 | 12.12.2026 | `RECHERCHE.md`: Nennt der Auftrag ein Wochenende, gilt dieses | Testläufe am Wochenende für das folgende Wochenende |
 | 12.12.2026 | hr-Prüfung zählt `claudebot` nur als ganzes Wort (`-w`); hr in der Cloud erlaubt, wenn die Prüfungen bestehen | Zufallstreffer ab 2.1.345 („Claude“ + „bot_protected…“); Cloud-Kennung in der Probe geprüft |
 | 12.12.2026 | Listen beim Abruf Eintrag für Eintrag wörtlich anfordern | Probe: Faktenfrage ergab Zusammenfassung |
+| 12.12.2026 | Bei Zeitüberschreitung, 5xx und HTTP 429: Quelle zurückstellen, bis zu drei Versuche mit mindestens 2 Minuten Abstand, erst dann `nicht_erreichbar` | Volksbühne zweimal 429 im zweiten Testlauf; Projektinhaber sieht die Seite auch im Browser oft langsam |
 | 12.12.2026 | **Strukturiert gelieferte Listen sind verwendbar** (je Eintrag einzeln, Titel genau, Vollständigkeit mit Zahl, erstem und letztem Eintrag bestätigt); gilt auch für `hr` | Cloud-Werkzeug zitiert höchstens 125 Zeichen; Gegenprobe Oper, Schauspiel, hr deckungsgleich |
 | 11.12.2026 | **Commit und Push ohne Rückfrage für die beiden geplanten Läufe**, nur `daten/`; in Sitzungen weiter nach Rückfrage | Sonst laufen sie nicht unbeaufsichtigt; eingetragen in `CLAUDE.md`, `RECHERCHE.md` 0.7, `EINRICHTUNG.md` |
 | 08.12.2026 | GitHub Pages aus `main`, Hauptordner; `.nojekyll` im Repo; Pages vom Projektinhaber selbst eingeschaltet | Dateien unverändert ausliefern; Kontoeinstellung bleibt beim Projektinhaber |
@@ -188,6 +189,15 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 **Offen zu den Testdaten:** Die neuen Klassikquellen sind nicht in `daten/wochenende.js` (27.–29.11.) eingearbeitet.
 
 ## Verlauf (neueste zuerst)
+
+### 12.12.: Schritt 7 – zweiter Hauptlauf in der Cloud (neue Regel)
+
+- Start 15:07, Dauer 164 s, 27 Seitenabrufe (3 Detailseiten), 0 Suchen, Commit `6781d60`. Verbrauch 27 % → 31 % des 5-Stunden-Fensters.
+- **Neue Regel angewendet:** alle Listen strukturiert geliefert und je Quelle protokolliert; keine Liste wörtlich. `buergerstiftung` meldete selbst „nicht vollständig erfasst“, die Liste ist aber nach Datum sortiert und reicht über das Wochenende hinaus: verwendet.
+- **hr aufgenommen:** Prüfung bestanden, ein Abruf mit `offset=79814`, alle Bedingungen erfüllt; „Kosmos Bach 2.0“ (So 20.12. 18:00) jetzt in den Daten.
+- **Volksbühne ausgefallen:** zweimal HTTP 429 („zu viele Anfragen“), rund 25 Sekunden auseinander; Quellenfehler `nicht_erreichbar`, ihre Einträge (Urfaust, Weihnachtskonzert) fehlen. Beobachtung des Projektinhabers: Die Seite öffnet sich auch im Browser zurzeit oft sehr langsam.
+- **Regel geändert** (Projektinhaber: „so eintragen“): `RECHERCHE.md` Abschnitt 4 „Ausfall und Wiederholung“, Abschnitt 3 Ausnahme ergänzt. **Von Claude ergänzt, nicht ausdrücklich bestätigt:** Ablauf im Ergänzungslauf (jeweils `sleep 120`). Sicherungen lokal: `_backup/2026-12-12_vor_wiederholungsregel/`.
+- Unterschied zum ersten Lauf: diesmal keine Suchen nach Rosa Weihnacht und Finnischem Weihnachtsbasar (im ersten Lauf 2 Suchen, beide unbestätigt). In der Testphase beobachten.
 
 ### 12.12.: Gegenprobe lokal (Oper, Schauspiel, hr)
 
