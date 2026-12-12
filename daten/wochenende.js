@@ -1,6 +1,6 @@
 window.WOCHENEND_DATEN = {
   "version": 1,
-  "stand": "2026-12-12T15:37:00+01:00",
+  "stand": "2026-12-12T18:00:00+01:00",
   "pause": {
     "aktiv": false,
     "bis": null
@@ -11,16 +11,10 @@ window.WOCHENEND_DATEN = {
       "id": "2026-12-18",
       "von": "2026-12-18",
       "bis": "2026-12-20",
-      "stand": "2026-12-12T15:37:00+01:00",
+      "stand": "2026-12-12T18:00:00+01:00",
       "vollstaendig": true,
       "auszug": [],
-      "quellen_fehler": [
-        {
-          "id": "volksbuehne",
-          "name": "Volksbühne im Großen Hirschgraben",
-          "grund": "nicht_erreichbar"
-        }
-      ],
+      "quellen_fehler": [],
       "offene_rubriken": []
     }
   ],
@@ -1472,6 +1466,34 @@ window.WOCHENEND_DATEN = {
           "id": "museumsufer",
           "name": "Museumsufer Frankfurt",
           "link": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/"
+        }
+      ],
+      "draussen": false,
+      "tipp": false
+    },
+    {
+      "id": "2026-12-18-volksbuehne-goethes-urfaust",
+      "wochenende": "2026-12-18",
+      "rubrik": "theater",
+      "titel": "Zauberdufft und Wonnegraus - Goethes Urfaust",
+      "termine": [
+        {
+          "datum": "2026-12-18",
+          "uhrzeit": "19:30"
+        },
+        {
+          "datum": "2026-12-19",
+          "uhrzeit": "19:30"
+        }
+      ],
+      "ort": "Volksbühne im Großen Hirschgraben",
+      "link": "https://volksbuehne.net/programm/goethe-urfaust",
+      "beschreibung": "Inszenierung von Goethes Urfaust in der Volksbühne.",
+      "quellen": [
+        {
+          "id": "volksbuehne",
+          "name": "Volksbühne im Großen Hirschgraben",
+          "link": "https://www.volksbuehne.net/termine/"
         }
       ],
       "draussen": false,
