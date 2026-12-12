@@ -6,20 +6,29 @@
     "WADA-11",
     "WADA-09",
     "WADA-28",
-    "WADA-06"
+    "WADA-06",
+    "WADA-03",
+    "WADA-23",
+    "WADA-29",
+    "WADA-31",
+    "WADA-19"
   ],
   "bilder_verwendet": {
     "musik": [
-      "Musik/Oper/Musik_Oper_13.webp"
+      "Musik/Oper/Musik_Oper_13.webp",
+      "Musik/Oper/Musik_Oper_09.webp"
     ],
     "buehne": [
-      "Buehne/Theater/Buehne_Theater_15.webp"
+      "Buehne/Theater/Buehne_Theater_15.webp",
+      "Buehne/Sonstige-Buehne/Buehne_Sonstige-Buehne_01.webp"
     ],
     "feste": [
-      "Feste/Weihnachtsmaerkte/Feste_Weihnachtsmaerkte_02.webp"
+      "Feste/Weihnachtsmaerkte/Feste_Weihnachtsmaerkte_02.webp",
+      "Feste/Weihnachtsmaerkte/Feste_Weihnachtsmaerkte_07.webp"
     ],
     "ausstellungen": [
-      "Ausstellung/Ausstellung_54.webp"
+      "Ausstellung/Ausstellung_54.webp",
+      "Ausstellung/Ausstellung_10.webp"
     ]
   },
   "verlauf": [
@@ -46,6 +55,31 @@
         "buehne": "Buehne/Theater/Buehne_Theater_15.webp",
         "feste": "Feste/Weihnachtsmaerkte/Feste_Weihnachtsmaerkte_02.webp",
         "ausstellungen": "Ausstellung/Ausstellung_54.webp"
+      }
+    },
+    {
+      "wochenende": "2026-12-18",
+      "gelost_am": "2026-12-12T12:46:03+00:00",
+      "palette": "COLOR_PALETTES_WADA_EXTENDED.md",
+      "welten": {
+        "tipps": "WADA-03",
+        "musik": "WADA-23",
+        "buehne": "WADA-29",
+        "feste": "WADA-31",
+        "ausstellungen": "WADA-19"
+      },
+      "hintergrund": {
+        "tipps": "#D5FF00",
+        "musik": "#00FFC6",
+        "buehne": "#D900FF",
+        "feste": "#FF007F",
+        "ausstellungen": "#EFFF00"
+      },
+      "bilder": {
+        "musik": "Musik/Oper/Musik_Oper_09.webp",
+        "buehne": "Buehne/Sonstige-Buehne/Buehne_Sonstige-Buehne_01.webp",
+        "feste": "Feste/Weihnachtsmaerkte/Feste_Weihnachtsmaerkte_07.webp",
+        "ausstellungen": "Ausstellung/Ausstellung_10.webp"
       }
     }
   ]

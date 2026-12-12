@@ -2,295 +2,295 @@
    Aufbau: bauplan/DATENFORMAT.md, Abschnitt "Datei daten/gestaltung.js". */
 window.WOCHEND_GESTALTUNG = {
   "version": 1,
-  "wochenende": "2026-12-11",
-  "gelost_am": "2026-12-08T14:16:53+01:00",
+  "wochenende": "2026-12-18",
+  "gelost_am": "2026-12-12T12:46:03+00:00",
   "palette_datei": "COLOR_PALETTES_WADA_EXTENDED.md",
   "bereiche": {
     "tipps": {
-      "welt": "WADA-21",
-      "name": "Karmesin und Nebel",
+      "welt": "WADA-03",
+      "name": "Erde und Mineralien",
       "farben": [
-        "#A72144",
-        "#FFEFAE",
-        "#78CDD0",
-        "#A1A39A",
-        "#374A50",
-        "#FF005D"
+        "#BB7125",
+        "#EBD3A2",
+        "#6B7140",
+        "#34454C",
+        "#A5AB92",
+        "#D5FF00"
       ],
-      "hintergrund": "#FF005D",
+      "hintergrund": "#D5FF00",
       "kacheln": [
-        "#A72144",
-        "#FFEFAE",
-        "#78CDD0",
-        "#A1A39A",
-        "#374A50"
+        "#BB7125",
+        "#EBD3A2",
+        "#6B7140",
+        "#34454C",
+        "#A5AB92"
       ]
     },
     "musik": {
-      "welt": "WADA-11",
-      "name": "Lackkunst und Gold",
+      "welt": "WADA-23",
+      "name": "Keramik und Patina",
       "farben": [
-        "#A72144",
-        "#FFF200",
-        "#1A7444",
+        "#AE5224",
+        "#EEB480",
+        "#B5DECC",
         "#34454C",
-        "#E7D7B5",
-        "#FF0055"
+        "#C8B6A3",
+        "#00FFC6"
       ],
-      "hintergrund": "#FF0055",
+      "hintergrund": "#00FFC6",
       "kacheln": [
-        "#A72144",
-        "#FFF200",
-        "#1A7444",
+        "#AE5224",
+        "#EEB480",
+        "#B5DECC",
         "#34454C",
-        "#E7D7B5"
+        "#C8B6A3"
       ],
       "bild": {
-        "datei": "Bilder-webp/Musik/Oper/Musik_Oper_13.webp",
-        "name": "Musik_Oper_13",
+        "datei": "Bilder-webp/Musik/Oper/Musik_Oper_09.webp",
+        "name": "Musik_Oper_09",
         "mitte": [
-          50,
-          55
+          46,
+          50
         ],
         "stellen": [
           [
-            80,
-            62
+            39,
+            64
           ],
           [
-            20,
-            63
+            17,
+            65
           ],
           [
-            59,
-            62
-          ],
-          [
-            31,
-            57
-          ],
-          [
-            55,
-            28
-          ],
-          [
-            44,
-            28
-          ],
-          [
-            41,
+            28,
             66
           ],
           [
-            52,
-            59
+            50,
+            68
+          ],
+          [
+            8,
+            52
+          ],
+          [
+            61,
+            61
+          ],
+          [
+            41,
+            40
+          ],
+          [
+            72,
+            58
           ]
         ],
         "helligkeit": {
           "spalten": 48,
           "zeilen": 20,
-          "werte": "jirutrjfa1111111112222222222231111111118fhniijjjnjpuusnfea31211112iffffggffffh211111119eglmjjkkkqlnvusqgfdb99aabbblccccdiijgclbbbbbaaadfhrkkkklkqtotvttgfecccddeefkkjjjoqssokkeeeedddddfjrjkllkkltvvtrtkfeddddefffkjffgqjstijkffeedddcefkpkmlllllnuvvttngekjgehighlkgilpmnsijlfffeegjhejnmlmmmmmlmpvwuspgekdjelmhknmgkqkmrsoklgffeejejeonlommmmmmmmswurqfekdhefnplmmqplhhhmsmlgffeehdjdmmksommnmmmnovvrqgdjchdefggprpkihhhhmsogfeedhcjdkokvrmnnnnnnmrvroicjagcddirrkgggghhhfrvmeddcgbibfqlvunmnnnonmqtpkibi8fbabkgjgfddeddbmsuskc99f8ibblnsutnnnnoomqkidebj7e7a89aoqga79ffetopieeecfaljciljpsssnooopkgh8enh7e8g9c8poja63lnoqlqnmoc9epsp8a8agovsnooorgjh4gqh8e9aac8qrj878llonkomjna7fnrpbc98envvonoqrhhe5foh4d58bb8npmgggmmpkinjgj86eknkdb77fmuvrnpsrife9goh9fblruuknsvvvvwwijovusnbfgmj8959fluvsnsrpjkjjlomkopqrrrilqsrrrrskjkrqpprplppnlkijnstrknoppqrrtuvuvvvvwqhjrxxxxxxvrqvxwwvwvwutrqpppqqooqrsssttuvwvvvwwvlegqxxxxxxtrutxwwvvvwvutsssssrpmnppqrrrstuttttssolouvvvvusspssstutttutsrrqqppon"
+          "werte": "8dbc8adefdeddehggc98fb7553edfbabghc4277abedggecc9cac8bdgjjjiheghfhf99f7555eehfgghig79deghjiihfdb9dac8aestqqstqlgghhcbfa863eeiheaejfgjihiggec88549bacbdhptsrsttqjhjhdbgb974ffhg669ifhhged95554522dcaddeglqsttoolhgfefchab84gfie779hdd985438223922dfedefgfoqrstlgehhhfckfb95gfie549id638622b655a37bdeefgiipqrrrogdiihiekgb85hfhd438he74bba9b67675b97dhghjjmqqnljgejkijfjgda5gfhed4cgda8aebccccbbdd8cdcghjhllnnomhgjkjjekgeb5ggjggfejfhgggjghgefdef46eeghiinmknnkjhjjijekgeb6hhlkiifjghfefgedcbaa9845efhhjllnkkkhgknljminiea7iikgebfiaa98655533342267fhdmmkkohkojhimmonlohea7ijlb34dia5283228223722aafg9hnkjjhjlhhhhgskooihf9jikc37fiba6992896357539aefagpkkooemqrppqqoomfggcnljheffhac99b77866767779fmigljnpnhlrrqpppomlhhebacfifhfdefggeddccba98787cfbeeeddc98f67e68f7fad56d8d6b7aa6bcc9cabca9ba88dd67a754cd8aaaed9ffbgcl78a9c997a8b8886796655895ace28b95c7d9ef8bjj79il978a8764485797a89968967543ad927a68c896f766a85589648aa756b76995449854555225b84549645645656423786554563898747947222454222647"
         }
       }
     },
     "buehne": {
-      "welt": "WADA-09",
-      "name": "Historische Materialwelt",
+      "welt": "WADA-29",
+      "name": "Violette Abendglut",
       "farben": [
-        "#793327",
-        "#C2AE93",
-        "#D6B43E",
-        "#547076",
-        "#303F42",
-        "#FFCA00"
+        "#BB7125",
+        "#802626",
+        "#A36AA5",
+        "#111314",
+        "#D6B6CE",
+        "#D900FF"
       ],
-      "hintergrund": "#FFCA00",
+      "hintergrund": "#D900FF",
       "kacheln": [
-        "#793327",
-        "#C2AE93",
-        "#D6B43E",
-        "#547076",
-        "#303F42"
+        "#BB7125",
+        "#802626",
+        "#A36AA5",
+        "#111314",
+        "#D6B6CE"
       ],
       "bild": {
-        "datei": "Bilder-webp/Buehne/Theater/Buehne_Theater_15.webp",
-        "name": "Buehne_Theater_15",
+        "datei": "Bilder-webp/Buehne/Sonstige-Buehne/Buehne_Sonstige-Buehne_01.webp",
+        "name": "Buehne_Sonstige-Buehne_01",
         "mitte": [
-          52,
-          45
+          48,
+          54
         ],
         "stellen": [
           [
-            68,
-            40
+            51,
+            68
           ],
           [
-            54,
-            45
-          ],
-          [
-            42,
-            45
-          ],
-          [
-            78,
-            45
-          ],
-          [
-            35,
-            27
-          ],
-          [
-            23,
-            42
-          ],
-          [
-            32,
-            52
+            40,
+            70
           ],
           [
             62,
-            62
+            69
+          ],
+          [
+            29,
+            69
+          ],
+          [
+            45,
+            48
+          ],
+          [
+            73,
+            70
+          ],
+          [
+            58,
+            48
+          ],
+          [
+            34,
+            48
           ]
         ],
         "helligkeit": {
           "spalten": 48,
           "zeilen": 20,
-          "werte": "2222223333333b38499f333bbb47443586a73653333222222222223345544335243i433jb45jd33ci34a2233633222222222234b87854433433433333333322335236544874322225322336ed7d66564787878333333339989a97744ab5332224464235febd87995dhkc8a3b6b93b8iccegfb4358ca323435376335didaa9aa5agmdacingigdkkfemibkd646dcc634735377346kmheba989jjnq76lolqpnnnqkjtdc5965hcj7378578873657hf8ca949ofglhbqlmssvmmnhmubd4a99lfb8589779773866fh5ba85bijklg8nqkmstldjookaa588bnha66587693335579ab8a95bgcgcahmecgmtsecciimh5987c74376987a33365888979839fdgd8kohddkvvecdkhhc7bcbc8535576333336558898egaaeaec9lnhdejuvecchfec9bbc9744545833373648798a78588cebcgmidd9qug9bfebdda775334533333455748bb5879966lpab5giff3nqf93ceb976ab74945723324566248b69bd534cgc63dkih6chjhecch948b65285453232335323799bcc34538334bfe924fhgea39a89d92384443222335322554685335345466aa6338898433235c724544232223343234632222223334334453234353323458423333222222232223545422223223225333234333222463322332222222222222433322223223232333232223222332222322222"
+          "werte": "222222235cf5de78egkclo67pkeeiea5ee56d63222222232222222334dh98ea8fcghpl89opgedi9ced6ba53222222232322222334bfdaegfiffgehbeqqifhndied8fd632222222345222233349cdbnrnnhifnqkimrmjimjlieafc7322222225852233333479bbjnjjgjhlidinloiglnlnnbb95322222236893233333466abhjkkhhhlokhjlklglnoliaa85322232239983233333456acknookiiippmmigfllmkgccb94332232237833233333478cfoprrnllimkmkmdfknmkggcb8543223223423323333469begnnrrnmolkmijmdfmkijhdba854322332342342334557abfinnqnnnnjjjnkhgeofghhdba85443343235234233568aefjloopmlmnimjmhihjphgffga976544343245234888bgdmnmnnnnolmlnholmjjiklmqgdga97ab33344634237gbacecfhjnjmimkkjkekecohmikkpjoh998c733333c33335333557bdfn9ickmkkhfij9mqkieijjlra87a94223324333533345addelhl8ddecmfjg9mopkdbafklh75633222334223533457bdegghihieifjggefcjjiifhiebge975643333422445789a4cgfkkbligpjghbflhghgkkkfijgcgda76833344255347373689ee5fj6gja9e7hgagg6jh5bdd89b8644343575352252342368335437633546343637454767364537353854234233362345234444234632333633432364426547222932"
         }
       }
     },
     "feste": {
-      "welt": "WADA-28",
-      "name": "Mineralische Stille",
+      "welt": "WADA-31",
+      "name": "Smaragd und Magenta",
       "farben": [
-        "#B59392",
-        "#BB7125",
-        "#253122",
-        "#BCE4E5",
-        "#D6C8AE",
-        "#FF9900"
+        "#B71F57",
+        "#96D1AA",
+        "#099197",
+        "#112F2C",
+        "#E3D4BC",
+        "#FF007F"
       ],
-      "hintergrund": "#FF9900",
+      "hintergrund": "#FF007F",
       "kacheln": [
-        "#B59392",
-        "#BB7125",
-        "#253122",
-        "#BCE4E5",
-        "#D6C8AE"
+        "#B71F57",
+        "#96D1AA",
+        "#099197",
+        "#112F2C",
+        "#E3D4BC"
       ],
       "bild": {
-        "datei": "Bilder-webp/Feste/Weihnachtsmaerkte/Feste_Weihnachtsmaerkte_02.webp",
-        "name": "Feste_Weihnachtsmaerkte_02",
+        "datei": "Bilder-webp/Feste/Weihnachtsmaerkte/Feste_Weihnachtsmaerkte_07.webp",
+        "name": "Feste_Weihnachtsmaerkte_07",
         "mitte": [
-          53,
-          43
+          50,
+          46
         ],
         "stellen": [
           [
-            61,
-            25
-          ],
-          [
-            52,
-            46
-          ],
-          [
-            84,
-            46
-          ],
-          [
-            72,
-            23
-          ],
-          [
-            10,
+            74,
             40
           ],
           [
-            92,
-            65
+            62,
+            40
           ],
           [
-            41,
-            49
-          ],
-          [
-            21,
-            44
-          ]
-        ],
-        "helligkeit": {
-          "spalten": 48,
-          "zeilen": 20,
-          "werte": "5356ddefffdeikjjkkfieb3447kbfhmspife8j733358a8ab5556deeeeacfgdijiiiihd4499kffgnmlkhbgi73338db99d4566bacddaaedfhijhhjhd69deklkmolnnijkhca459f98bd4486c6665978acgfgjhjjfefffippqqqqrqomigf76agb99c8776cgggbafeffiihmhkllmnjkjjqsrlnsrnjigie9chb9biih99iefecehgjknjijinkkfnnnijjkqlnrsnlmcjgkgljjij7ge8bgje87gklmlkopljkfiegebhhinpnmljlpjhhg668jeedcd99f9beedqoqssqoqmedhlbrkommnle9a9fnpa94333387333aeddhhclqprqkfdgpqfhpcdnqonicbacadpnkp9ca9676ddikijimooqoomda878cgkeiimpljeeb688cdglqqegface7hmlllohnibdgkmpppoonpnttmtphegda969abcjorfhjkkkmekppgd4b977cbesmtuuoqmtreoecbab986a959gfllljheeg38c9448676b79cotqonipirndh6dda998ac94fhkniokmlkh43643534b879abbhchkiifoj7a995659754458alpirnggad436844336aa845774599679657c634554546644eqjqndcga336e434379ba333e644335d444i5a355545ab746jdlagki9336d745389983334333336a337ja944454489aa754649bb4334a7464688a3838bbc637533ch9958433459cde443545533349645458ab4b3adgkb3da3acgb977534439bgg333343533346544456783549cgk978779be9764535339cii83334443"
-        }
-      }
-    },
-    "ausstellungen": {
-      "welt": "WADA-06",
-      "name": "Koralle und Seide",
-      "farben": [
-        "#F8B6BA",
-        "#A84222",
-        "#F5ECC2",
-        "#FDC57E",
-        "#794E48",
-        "#FF6500"
-      ],
-      "hintergrund": "#FF6500",
-      "kacheln": [
-        "#F8B6BA",
-        "#A84222",
-        "#F5ECC2",
-        "#FDC57E",
-        "#794E48"
-      ],
-      "bild": {
-        "datei": "Bilder-webp/Ausstellung/Ausstellung_54.webp",
-        "name": "Ausstellung_54",
-        "mitte": [
-          52,
-          61
-        ],
-        "stellen": [
-          [
-            60,
-            66
+            33,
+            40
           ],
           [
             37,
             64
           ],
           [
-            49,
+            69,
             64
           ],
           [
-            90,
-            56
+            11,
+            46
           ],
           [
-            70,
-            64
+            84,
+            31
           ],
           [
-            25,
-            62
-          ],
-          [
-            81,
-            64
-          ],
-          [
-            8,
-            67
+            22,
+            48
           ]
         ],
         "helligkeit": {
           "spalten": 48,
           "zeilen": 20,
-          "werte": "eedcb929c8533444655667788987665594443369bbbceeeegfedc93aca974344a5756677b877b777a433359bccceffgfhhgeca3acbba853446e55667a8776444443599aceddehihgkkifda3adcdda8633449aaabcbaaa8633358a9bfgfefjlkimnlgea3adcfgca867a9cdddefeddca22246aaadijhfhmnmjopniea3bddikec9899addefghgfeda22247caaelnjgjopolqqojfb3bdemqjha99bcddfhjkjigeb22247gbagprmhlqrpmrrqlgc6cefpumneabfieeinpppmjgc32259mcbisrnimqqompnpnhb3begmqmqhcfnrhhmrtttrmhejgk6aodbhifkkjknlkobqohc3beimkmnjgjpqmjpsruqpojiuqt7coecijhlkloollniqoic3bdhmoomifgjdtjlrpqohljeqli6cmebihimlopmnllfnohb39adghgdfa9llph6ighd9bika6eb9bbbddfljnnomlhdcfdabf58abccnj6aepd4b8gg48afbanenbibbfibbinqiegfff77mih6cgdejdadeno6bajj4cnpl6cdldie8ig767ome6a3fcaiuph9dg34dhacfplc5ghjakgrl8b9hdba6ihc85hml8f3534dssjccd95hi48etmd59he5hiki6c67c834fcifdkjpdm33bacstgbaa747cflfuumbdfe6ajed5855ad34ecfecnefek3379dprg8a7338bffaolebefjxmkjrg658a733feddblb7bh334abdec9a933alrpnvurngfiujcioh99bc533deddbg9bdg635b9ddbcag49gwxtrstxqlgflldjhc8899733eaaaad996"
+          "werte": "fa9fddjiebgitwwwwwwwwxxuvwwwwwvvuuttlinuuuustttthb9hedddeadghuvwswwwwxxwvvqwtwwvustqphgtsvuqorqtlc9fddgfcbchfrwoepwwwwxuuvjkkpnqrmoopnmmmnppiihrfc8gfcggcbdhfiidejwwwwwwumhhkikrkiimorlmnojhhfff3bebcbfhcbeghbabcdkwwwwwrmiifkookifinlpm6iqkjiig33eicbeghikppfcfghfsvvvvnhmfjisfjhjmlonf6glqkhhh978bcbfhjopfcmfhfgekuvtqefilfqoghilnlom4bgghh866a45676babic88hqogpdlpvgifhiloujolfknonf99acaa855bflkkcnorsrqolli9knlqqgigfgmlqnhmdjihb89deefeaacaemmndmnkklkddqqmjljjmhkdfkmlmiindsskjiejhidabaa9fnqk9hmifjlicmjichdefegeehffhchlftpiciehgigka9c8dhkf8hnn5bghahk76a66ffk77bb76678aoqn4ccfffif89988dlb6jjg34cc7bc5444498d4464344456jpj334ffaeia8486555586535774fd453479b645575a4685fhf333898cf898755555975457649f7a58e9ae87996d6ca68ef533665666557555549754477bhjbc9chbdfbaedahciggf95434765576457434345455789cioeedejffhbcffchejfflkd3578645663363334558989bcckpgecdhgfideghdhekhfllh65555556534634446abcdcefflpgcbcghfjefhhdiejiiknia8a8434553444577acegfeghimogdddghdkeeghciekjjknja9aba743424"
+        }
+      }
+    },
+    "ausstellungen": {
+      "welt": "WADA-19",
+      "name": "Zitrone und Indigo",
+      "farben": [
+        "#F8ED43",
+        "#099197",
+        "#005B8D",
+        "#A1A39A",
+        "#E3E8D8",
+        "#EFFF00"
+      ],
+      "hintergrund": "#EFFF00",
+      "kacheln": [
+        "#F8ED43",
+        "#099197",
+        "#005B8D",
+        "#A1A39A",
+        "#E3E8D8"
+      ],
+      "bild": {
+        "datei": "Bilder-webp/Ausstellung/Ausstellung_10.webp",
+        "name": "Ausstellung_10",
+        "mitte": [
+          51,
+          54
+        ],
+        "stellen": [
+          [
+            54,
+            68
+          ],
+          [
+            79,
+            62
+          ],
+          [
+            67,
+            62
+          ],
+          [
+            44,
+            70
+          ],
+          [
+            91,
+            62
+          ],
+          [
+            30,
+            64
+          ],
+          [
+            20,
+            73
+          ],
+          [
+            73,
+            36
+          ]
+        ],
+        "helligkeit": {
+          "spalten": 48,
+          "zeilen": 20,
+          "werte": "iigahnqof9ggmmjgejpxxyyyyyyxxpjegjlkgf9ippldbiijije7cjookbfiplhggdkrtuuuuuutskdgghmohdelonh98hjilke9jjhlmgfmpghkhdejlmnnnmmliedhjhgqlcjmjileaikmmmicmpoijjfpmcjlecdeghhffhhgedcelicoodmmlopielmmmmjdmqqmdccmndnfdeeehlihhilgdeedglemkdlmoppielmlmmjdmqqmeggmlhocfehlhmjmljmhlieedj84333333333333mmjempqk4hirofjehgffgnihgingeffgdenuuuutttttrqp3mmjemkah4hjrqkoedddefkffffjfedddelrxyyyxwvwxvvv3mmjdmkaj5hjkiehccacdemd77dmedabcdknrqvuwplqqnvv3mmidmjbj6hifwwwvsrggememmemflvvvtporsqtumlospuu3cbbaed7d8ghfvuttmpoofmerremtnlkvtpopqqrsnmpkmtu3jgedkidl9jifrppqgighfiekjdinmtqrqlmlqmmpmbmkkst3gfddjhll9fedjlnme9im65hef8daieoqmkgloommd7khirs3fegfhfkk8dgcfjklg5dj34kllkg7hlnkgiiljgflkknkkor3dbccfchjbebacfdc648gcfddddmf844abgknmmjjkinmgjq378bbcdefbbd9accf53bjhlgfggmjhhhfdkkllnebbdkhekr357bbacffdfjfihilg9liomlmliklmmpmffmrrrrqqppolik8cefdcekkiopbabgopcrimlmpmdmelkrqja633333333359fdkmmmopoqoncinnpqphq8444444444lsrnb733333333358bf33333333468koooooorfmqqqqqqmomtrpe63333333334456"
         }
       }
     }
