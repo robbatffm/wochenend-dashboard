@@ -1,19 +1,19 @@
 # STATUS – Wochenend-Dashboard Frankfurt
 
-Stand: 11.12.2026
+Stand: 12.12.2026
 
 Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offene Fragen), darunter alle Entscheidungen, danach der Verlauf (neueste Einträge zuerst). Der Verlauf beschreibt den Stand am jeweiligen Tag; wo er dem Überblick widerspricht, gilt der Überblick.
 
 ## Aktueller Stand
 
-**Das Dashboard ist online (08.12.2026): https://robbatffm.github.io/wochenend-dashboard/** – Live-Version nach Entwurf D „Farbwelten“, auf dem iPhone geprüft. Sie zeigt die Testrecherche für den 11.–13.12. (Stand 3.12., am 9.12. um zwei Alte-Oper-Konzerte ergänzt) mit der ersten echten Auslosung; ab Mo 14.12. „nicht aktuell“, bis neue Daten kommen. Noch läuft nichts von selbst. **Beschlossen (11.12.):** zwei nächtliche Läufe, Hauptlauf Di → Mi und Ergänzungslauf Do → Fr, je 02:30, mit Commit und Push ohne Rückfrage.
+**Das Dashboard ist online (08.12.2026): https://robbatffm.github.io/wochenend-dashboard/** – Live-Version nach Entwurf D „Farbwelten“, auf dem iPhone geprüft. Sie zeigt die Testrecherche für den 11.–13.12. (Stand 3.12., am 9.12. um zwei Alte-Oper-Konzerte ergänzt) mit der ersten echten Auslosung; ab Mo 14.12. „nicht aktuell“, bis neue Daten kommen. Noch läuft nichts von selbst. **Schritt 7 läuft (12.12.):** GitHub mit der Cloud verbunden, eigene Cloud-Umgebung mit freigegebenen Quellen-Domains, zwei Proben in der Cloud bestanden (Python, Auslosung, Seitenabruf, Push auf `main`); voller Testlauf als Nächstes. **Beschlossen (11.12.):** zwei nächtliche Läufe, Hauptlauf Di → Mi und Ergänzungslauf Do → Fr, je 02:30, mit Commit und Push ohne Rückfrage.
 
 | Schritt (Briefing Abschnitt 12) | Stand |
 |---|---|
 | 1–4 Repo, Prüfungen, Bauplan-Dateien, Testrecherche | erledigt |
 | 5 Dashboard gestalten und auswählen | erledigt (08.12.) |
 | 6 GitHub Pages einrichten | erledigt (08.12.) |
-| 7 Geplante Aufgabe, `EINRICHTUNG.md` | offen |
+| 7 Geplante Aufgabe, `EINRICHTUNG.md` | in Arbeit (12.12.: Proben bestanden) |
 | 8 Testphase (3–4 Läufe) | offen |
 | 9 Entscheidung über Stufe 2 (3 Wochenenden) | offen |
 
@@ -32,16 +32,16 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 - Daten: `daten/wochenende.js` = Testrecherche 11.–13.12. (seit 08.12., Kopie von `wochenende_2026-12-11.js`); `daten/gestaltung.js` und `daten/auslosung.json` aus der ersten Auslosung. Weitere Testdaten: `wochenende_2026-11-27.js` (bis 08.12. die Datei `wochenende.js`), `wochenende_2026-12-04.js` (mit Nachlauf). Ein Klassik-Test für den 11.–13.12. liegt nur lokal in `_backup/`.
 - Öffentliches Repo `robbatffm/wochenend-dashboard`; Git-Autor nur für dieses Projekt (`robbatffm`, noreply-Adresse). Push-Stand zeigt `git status -sb`.
 
-**Nicht vorhanden:** geplante Aufgabe. `EINRICHTUNG.md` (seit 08.12.) beschreibt Repo und GitHub Pages; der Abschnitt zur geplanten Aufgabe folgt in Schritt 7.
+**Nicht vorhanden:** die beiden planmäßigen Aufgaben (werden erst nach dem vollen Testlauf angelegt). Vorhanden bei Claude: die Test-Aufgabe „Wochenend-Dashboard – Probe“ (einmalig, ohne Zeitplan) und die Cloud-Umgebung „Wochenend-Dashboard“; Einzelheiten in `EINRICHTUNG.md` Abschnitt 4 folgen am Ende von Schritt 7.
 
 ## Letzter abgeschlossener Schritt
 
-**11.12.2026: Zwei Laufarten beschlossen und im Bauplan festgehalten** (Verlauf, oberster Eintrag). Davor am selben Tag: Nachtest Alte Oper abgeschlossen (Messpunkte 9.12. und 11.12.). Davor: GitHub Pages (Schritt 6, 08.12.), Live-Version, Auslosungsprogramm, Layout (Schritt 5).
+**12.12.2026: Schritt 7, Teil 1 – GitHub-Verbindung, Cloud-Umgebung, zwei Proben, drei Regeländerungen** (Verlauf, oberster Eintrag). Davor (11.12.): zwei Laufarten beschlossen; Nachtest Alte Oper abgeschlossen (Messpunkte 9.12. und 11.12.). Davor: GitHub Pages (Schritt 6, 08.12.), Live-Version, Auslosungsprogramm, Layout (Schritt 5).
 
 ## Nächster Schritt
 
 1. ~~Anzeige im Dashboard umstellen~~ erledigt 11.12.
-2. **Schritt 7 (Empfehlung von Claude: in einer neuen Sitzung): die beiden geplanten Aufgaben einrichten** (Hauptlauf Di → Mi 02:30, Ergänzungslauf Do → Fr 02:30; Auftragstexte in `EINRICHTUNG.md` Abschnitt 4). In der Cloud prüfen: Seitenabruf, Quellen, Kennung für `hr`, Python, Push, Kontingent. Erster planmäßiger Hauptlauf: Nacht 15. → 16.12.
+2. **Schritt 7, weiter:** voller Hauptlauf von Hand in der Cloud für das Wochenende 2026-12-18 (über die Probe-Aufgabe), auswerten (Ergebnis, Fehler, Kontingent), bei Bedarf wiederholen; optional Ergänzungslauf von Hand; dann die beiden Zeitpläne anlegen (`CRON_TZ=Europe/Berlin 30 2 * * 3` und `... * * 5`); `EINRICHTUNG.md` Abschnitt 4 vervollständigen. Erster planmäßiger Hauptlauf: Nacht 15. → 16.12.
 
 Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 
@@ -61,13 +61,13 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 
 - Der Ergänzungslauf prüft Ausverkauftes nur bei der Alten Oper; bei allen anderen Quellen bleibt der Stand vom Mittwoch.
 - Auch freitags kann die Alte-Oper-Liste an vollen Wochenenden vor Sonntagabend enden (4.12.: bis So 18:30); das steht dann im Protokoll.
-- Beide Läufe sind noch in keinem Durchgang erprobt (Schritt 7 und 8).
+- Beide Läufe sind noch in keinem Durchgang erprobt (Schritt 7 und 8); in der Cloud bisher nur zwei kleine Proben (12.12.).
 
 **Layout und Technik:**
 
 - Auf dem iPhone geprüft (08.12., alles in Ordnung); **Android nicht geprüft**, schwaches Netz nicht geprüft.
 - Offen laut `LAYOUT.md` Abschnitt 15: Anzeige mehrerer Wochenenden.
-- Auslosung: Python in der Cloud ungeprüft (Schritt 7). Mit 10 Weihnachtsmarktbildern wiederholen sich in jeder Weihnachtszeit (rund 13 Wochenenden) etwa 3 Bilder im Bereich Feste.
+- Auslosung: in der Cloud geprüft (12.12., Python 3.13, Rückgabewert 0). Mit 10 Weihnachtsmarktbildern wiederholen sich in jeder Weihnachtszeit (rund 13 Wochenenden) etwa 3 Bilder im Bereich Feste.
 - Die Originalbilder (`Bilder-Original/`) und Word-Dateien liegen nicht auf GitHub und müssen separat gesichert werden.
 
 **Recherche und Wochenlauf:**
@@ -82,9 +82,10 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 - `proarte`: Am 29.11. nannte die Liste bei einem Termin den Ort in der Programmzeile („in der Alten Oper“, beim ausverkauften Konzert am 12.12.). Die Regel (Ort nur über den Abgleich) ist unverändert; im Nachtest darauf achten.
 - `drhochs`: „Song meets Scene“ ließ sich erst auf der Detailseite als Kurs erkennen (kostet eine Detailseite).
 - `hr`: Regel mit `offset` eingebaut, Dauerhaftigkeit in der Testphase prüfen; an den Dezember-Wochenenden nur etwa ein Frankfurter Konzert. Bedingungen auf `hr.de` nicht geprüft.
-- `hr`-Programmprüfung (seit 04.12.): Nennt eine spätere Programmversion `claudebot` an irgendeiner Stelle, auch in einem bloßen Hilfetext, wird `hr` ausgelassen und muss von Hand angesehen werden.
-- Die geänderten Regeln wurden am 03.12. erstmals in einem ganzen Lauf von Hand angewendet; in der Cloud ist nichts erprobt.
-- Abrufe über den Helfer: Angaben gehen durch eine Zwischenstation; ob er in der Cloud verfügbar ist, ist offen.
+- `hr`-Programmprüfung (seit 04.12., seit 12.12. mit `-w`): Nennt eine spätere Programmversion `claudebot` als eigenes Wort, auch in einem bloßen Hilfetext, wird `hr` ausgelassen und muss von Hand angesehen werden. Ab 2.1.345 gab es einen Zufallstreffer ohne `-w` (Verlauf 12.12.). In der Cloud ist die neue Prüfung noch nicht gelaufen.
+- Die geänderten Regeln wurden am 03.12. erstmals in einem ganzen Lauf von Hand angewendet; in der Cloud bisher nur Proben (12.12.).
+- Abrufe: In der Cloud gibt es den direkten Abruf (`WebFetch`). Bei einer reinen Faktenfrage lieferte er eine Zusammenfassung (Probe 12.12.); ob er auf ausdrückliche Anfrage wörtlich liefert, zeigt der volle Testlauf. Nur freigegebene Domains erreichbar: neue Quellen auch in der Cloud-Umgebung freigeben.
+- Cloud-Commits haben als Autor „Claude“ (noreply-Adresse von Anthropic) statt `robbatffm` und enthalten einen Link zur Cloud-Sitzung (nur für den Kontoinhaber zu öffnen). Keine persönlichen Angaben.
 - „Sonstige Konzerte“ hat ohne PRINZ nur noch eine eigene Quelle.
 - Alte Oper: ohne Eventim keine Ergänzung; Abdeckung in Schritt 8 prüfen.
 - Vor Schritt 7 die Hinweise zur Messung in `_backup/verbrauch.md` lesen.
@@ -129,6 +130,11 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 | 08.12.2026 | Bereich Feste: vom ersten November- bis zum letzten Januarwochenende nur Weihnachtsmarktbilder, sonst nie | Wunsch des Projektinhabers; vorher wurden sie im Advent nur selten gezogen |
 | 11.12.2026 | **Zwei Läufe:** Hauptlauf Nacht Di → Mi 02:30 (voll), Ergänzungslauf Nacht Do → Fr 02:30 (nur Alte Oper, `proarte` nur bei Bedarf, kein Jazzkeller; ergänzt, baut nichts neu) | Ab Mittwoch das Wochenende planen; der Freitag schließt die Lücke der Alte-Oper-Liste (Nachtest) |
 | 11.12.2026 | Anzeige: „Stand vom Mi …“ bzw. „Stand vom Fr …“; montags und dienstags „Nicht aktuell – nächste Aktualisierung geplant für Mi …“ | Klarer, wann die Daten kommen |
+| 12.12.2026 | Cloud-Läufe: Modell Sonnet 5.5; keine Verbindungen zu anderen Diensten des Kontos | Briefing Abschnitt 10; nichts nötig, was über das Repo hinausgeht |
+| 12.12.2026 | Eigene Cloud-Umgebung „Wochenend-Dashboard“ mit Netzzugang „Eingeschränkt“: nur die Quellen-Domains (49 Einträge) und Paketmanager | Erzwingt „nur Quellen aus `QUELLEN.md`“ technisch; „Default“ bleibt unverändert |
+| 12.12.2026 | `RECHERCHE.md`: Nennt der Auftrag ein Wochenende, gilt dieses | Testläufe am Wochenende für das folgende Wochenende |
+| 12.12.2026 | hr-Prüfung zählt `claudebot` nur als ganzes Wort (`-w`); hr in der Cloud erlaubt, wenn die Prüfungen bestehen | Zufallstreffer ab 2.1.345 („Claude“ + „bot_protected…“); Cloud-Kennung in der Probe geprüft |
+| 12.12.2026 | Listen beim Abruf Eintrag für Eintrag wörtlich anfordern | Probe: Faktenfrage ergab Zusammenfassung |
 | 11.12.2026 | **Commit und Push ohne Rückfrage für die beiden geplanten Läufe**, nur `daten/`; in Sitzungen weiter nach Rückfrage | Sonst laufen sie nicht unbeaufsichtigt; eingetragen in `CLAUDE.md`, `RECHERCHE.md` 0.7, `EINRICHTUNG.md` |
 | 08.12.2026 | GitHub Pages aus `main`, Hauptordner; `.nojekyll` im Repo; Pages vom Projektinhaber selbst eingeschaltet | Dateien unverändert ausliefern; Kontoeinstellung bleibt beim Projektinhaber |
 | 08.12.2026 | Live-Version: Ersatzfarben WADA-01 bis -05 ohne Bilder, wenn `gestaltung.js` fehlt; Datentausch und erste Auslosung schon mit der Live-Version | Seite bleibt bedienbar; Live-Seite gleich mit dem richtigen Wochenende prüfbar |
@@ -181,6 +187,17 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 **Offen zu den Testdaten:** Die neuen Klassikquellen sind nicht in `daten/wochenende.js` (27.–29.11.) eingearbeitet.
 
 ## Verlauf (neueste zuerst)
+
+### 12.12.: Schritt 7, Teil 1 – GitHub-Verbindung, Cloud-Umgebung, Proben
+
+- **Einrichtung bei Claude geklärt** (Werkzeug für geplante Cloud-Aufgaben): Modell je Aufgabe wählbar; Zeit in Berliner Zeit angebbar (`CRON_TZ=Europe/Berlin`, Sommerzeit automatisch); erlaubte Werkzeuge je Aufgabe (Bash, Lesen, Schreiben, Bearbeiten, Dateisuche, `WebFetch`, `WebSearch`) laufen ohne Rückfrage; Verbindungen zu anderen Diensten ausdrücklich abgeschaltet. Entscheidungen: Sonnet 5.5, keine Verbindungen.
+- **GitHub mit der Cloud verbunden** (Projektinhaber, mit Anleitung): GitHub-Konto verbunden, Claude GitHub App nur für `wochenend-dashboard` installiert („Only select repositories“); Seite zeigt: Cloud-Sitzungen haben Zugriff.
+- **Probe 1** (Umgebung „Default“, 12:51, 49 s): Repo geladen; Python 3.13.18 (`python` und `python3`); Auslosung Rückgabewert 0; **Push auf `main` ohne Rückfrage** (`d653188`); keine Genehmigung verlangt. Beide Abrufe scheiterten (`ENOTFOUND`, Domain nicht freigegeben). hr-Prüfung: Version 2.1.346, Claude-User 1, claudebot 1, nicht bestanden. Zusatzprogramme des Kontos (Paket „small-business“) versuchten zu starten und wurden abgewiesen (403). Verbrauch: 7 % → 8 % des 5-Stunden-Fensters.
+- **hr-Prüfung lokal zum Vergleich** (nur lesend): Version 2.1.345, ebenfalls 1 / 1. Fundstelle: „…to Claude“ am Ende eines Hilfetexts direkt vor einem internen Namen „bot_protected…“; als ganzes Wort 0, „ClaudeBot/“ 0. Gesendete Kennung weiter `Claude-User (claude-code/2.1.345; …)`.
+- **Cloud-Umgebung „Wochenend-Dashboard“** (Projektinhaber, mit Anleitung): Netzzugang „Eingeschränkt“, 49 Domains (Quellen mit und ohne `www.`, dazu `robbatffm.github.io`; nicht `frankfurt.de`), Paketmanager erlaubt; keine Secrets, kein Setup-Skript, keine Variablen.
+- **Probe 2** (neue Umgebung, 13:26, 28 s): Alte Oper und eigene Seite erreichbar; Alte Oper 10 Termine bis Mi 16.12. 17:00, aber **zusammengefasst geliefert**; Push auf `main` (`8d08e2f`). `github.com` muss nicht freigegeben werden.
+- **Regeln geändert** (Projektinhaber: „alle drei“): `RECHERCHE.md` Abschnitt 2 (Wochenende im Auftrag), Abschnitt 4 (wörtlich anfordern; hr-Prüfung mit `-w`; Tabelle Cloud: ja, wenn bestanden); `QUELLEN.md` hr-Bedingung 1. **Von Claude ergänzt, nicht ausdrücklich bestätigt:** Hinweis in Abschnitt 4 zu gesperrten Domains (nicht erneut versuchen, `nicht_erreichbar`, bei Festen bleibt der Suchtreffer).
+- Sicherungen lokal: `_backup/2026-12-12_vor_cloud_regeln/`.
 
 ### 11.12.: Zwei Laufarten beschlossen
 

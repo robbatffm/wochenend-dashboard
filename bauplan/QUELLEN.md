@@ -41,7 +41,7 @@ robots.txt aller drei: für die genutzten Seiten keine Sperre, keine eigenen Reg
 
 ### hr-Bedingungen (verbindlich)
 
-1. Nur mit dem Web-Abruf-Werkzeug von Claude Code abrufen, und erst nachdem die Programmprüfung in `RECHERCHE.md` Abschnitt 4 bestanden ist (Kennung `Claude-User` vorhanden, `claudebot` nicht). Sonst **hr auslassen**. Nie mit `curl` oder anderen Programmen.
+1. Nur mit dem Web-Abruf-Werkzeug von Claude Code abrufen, und erst nachdem die Programmprüfung in `RECHERCHE.md` Abschnitt 4 bestanden ist (Kennung `Claude-User` vorhanden, `claudebot` nicht als ganzes Wort; seit 12.12.2026 mit `-w`). Sonst **hr auslassen**. Nie mit `curl` oder anderen Programmen.
 2. Jeder hr-Eintrag nennt die Quelle „hr-Sinfonieorchester“ mit Link.
 3. Nur Fakten, Kurzbeschreibung in eigenen Worten.
 4. Gesperrte Pfade nicht abrufen: `/noindex/`, `/suche/…`, Adressen mit `query=`, `sophoraSSI=true`, `at_campaign=hr3_kopf_hoch`.

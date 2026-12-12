@@ -1,6 +1,6 @@
 # RECHERCHE – Anweisung für den wöchentlichen Lauf
 
-Stand: 11.12.2026 (zwei Laufarten: Hauptlauf und Ergänzungslauf, Abschnitt 11; Git-Regel 0.7; noch in keinem Lauf erprobt) · 08.12.2026 (Auslosung der Gestaltung neu in Abschnitten 0, 3, 8 und 10, noch in keinem Lauf erprobt) · 04.12.2026 (`hr`: Programmprüfung statt Versionsliste, Befehle am 04.12. einmal ausgeführt, noch in keinem ganzen Lauf) · 01.12. Regel für `englishtheatre` neu · Einmal von Hand erprobt (Schritt 4, lokal, Abrufe über den Helfer `web-fetch`), danach angepasst. Am 29.11. wurde nur Block A getestet (Wochenende 11.–13.12.), danach erneut angepasst. Die `hr`-Regel mit `offset` wurde an zwei Tagen getestet; das Nachlesen ist ungetestet. Der **Abgleich mit der Alten Oper ist noch nicht erprobt**, die Regeln für `proarte` damit nur teilweise. Die **Ergänzung durch vier Museen** (Abschnitt 7) ist neu und nicht erprobt. Die geänderten Regeln sind noch nicht in einem ganzen Lauf erprobt.
+Stand: 12.12.2026 (Cloud-Proben: Wochenende im Auftrag, wörtlich anfordern, freigegebene Domains, hr-Prüfung mit `-w` und in der Cloud erlaubt; noch in keinem ganzen Lauf erprobt) · 11.12.2026 (zwei Laufarten: Hauptlauf und Ergänzungslauf, Abschnitt 11; Git-Regel 0.7; noch in keinem Lauf erprobt) · 08.12.2026 (Auslosung der Gestaltung neu in Abschnitten 0, 3, 8 und 10, noch in keinem Lauf erprobt) · 04.12.2026 (`hr`: Programmprüfung statt Versionsliste, Befehle am 04.12. einmal ausgeführt, noch in keinem ganzen Lauf) · 01.12. Regel für `englishtheatre` neu · Einmal von Hand erprobt (Schritt 4, lokal, Abrufe über den Helfer `web-fetch`), danach angepasst. Am 29.11. wurde nur Block A getestet (Wochenende 11.–13.12.), danach erneut angepasst. Die `hr`-Regel mit `offset` wurde an zwei Tagen getestet; das Nachlesen ist ungetestet. Der **Abgleich mit der Alten Oper ist noch nicht erprobt**, die Regeln für `proarte` damit nur teilweise. Die **Ergänzung durch vier Museen** (Abschnitt 7) ist neu und nicht erprobt. Die geänderten Regeln sind noch nicht in einem ganzen Lauf erprobt.
 
 **Auftrag:** Zeige, was am kommenden Wochenende (Freitag bis Sonntag) in **Frankfurt am Main** los ist, aus festen Quellen. Vollständigkeit für ganz Frankfurt ist nicht das Ziel.
 
@@ -36,6 +36,7 @@ Grund: Mittwochs zeigen fast alle Quellen das Wochenende schon vollständig; nur
 ## 2. Zeitraum
 
 - **Kommendes Wochenende:** ab dem nächsten Freitag, an einem Freitag ab heute. Läuft der Lauf an einem Samstag oder Sonntag, gilt das laufende Wochenende.
+- **Nennt der Auftrag ausdrücklich ein Wochenende (Datum des Freitags), gilt dieses** (Entscheidung 12.12.2026, für Testläufe von Hand). Die geplanten Aufträge nennen keins.
 - `vorschau_wochenenden`: `1` = nur dieses; `3` = dieses und die zwei folgenden. Anderer Wert: wie `1`, im Protokoll vermerken.
 - Jeder Lauf **ersetzt** die Einträge komplett. Geschrieben werden nur die gewünschten Wochenenden. Nach einer Pause oder beim Wechsel auf 3 wird alles Gewünschte neu recherchiert.
 - Ausnahme nach Abbruch: Enthält die Datei dasselbe Wochenende mit `vollstaendig: false` von heute, dessen fertige Rubriken behalten und nur `offene_rubriken` bearbeiten.
@@ -65,7 +66,9 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
 
 - Adressen und Besonderheiten aus `QUELLEN.md`. Reicht ein Wochenende in zwei Monate, beide Monatsseiten abrufen.
 - Beim Abruf ausdrücklich nur Fakten der Termine im Zeitraum anfragen: Titel, Datum, Uhrzeit, Ort, Link, Hinweise auf Absage, Verschiebung oder **ausverkauft**, Art der Veranstaltung, Mitwirkende und – falls in der Liste vorhanden – die **Inhaltsangabe in sachlichen Stichworten** (keine Sätze oder Werbesprüche wiedergeben lassen). Nichts ergänzen oder schätzen lassen. **Ausnahme `museumsufer`:** keine Inhaltsangabe anfragen (Abschnitt 8). Bei Ausstellungslisten alle Ausstellungen mit Laufzeit genau wie geschrieben anfragen.
-- Gibt es kein direktes Web-Abruf-Werkzeug, sondern nur den Helfer `web-fetch` (Testlauf 27.11.): möglichst mehrere Seiten eines Blocks in einem Auftrag bündeln und je Seite Länge, wörtlichen Anteil und ersten/letzten Termin melden lassen. Ob der Helfer in der Cloud nutzbar ist, ist ungeprüft (Schritt 7).
+- **Wörtlich anfordern:** Beim Abruf die Termin- bzw. Ausstellungsliste des Zeitraums **Eintrag für Eintrag wörtlich** anfordern (nur die genannten Felder, keine Zusammenfassung) und angeben lassen, ob sie vollständig wörtlich geliefert wurde, dazu ersten und letzten Eintrag der Liste. Grund: In der Cloud-Probe am 12.12.2026 lieferte das Abrufwerkzeug bei einer reinen Faktenfrage eine Zusammenfassung.
+- In der Cloud gibt es das direkte Web-Abruf-Werkzeug (`WebFetch`, Probe 12.12.2026). Gibt es kein direktes Werkzeug, sondern nur den Helfer `web-fetch` (Testlauf 27.11., lokal): möglichst mehrere Seiten eines Blocks in einem Auftrag bündeln und je Seite Länge, wörtlichen Anteil und ersten/letzten Termin melden lassen.
+- In der Cloud sind nur die Domains der Quellen freigegeben (Umgebung „Wochenend-Dashboard“, `EINRICHTUNG.md` Abschnitt 4). Scheitert ein Abruf mit „ENOTFOUND“ oder dem Hinweis auf nicht erlaubte Domains: nicht erneut versuchen, Quellenfehler `nicht_erreichbar`, im Protokoll „Domain nicht freigegeben: …“. Bei Festen bleibt dann der Suchtreffer als Beleg (Abschnitt 6).
 - **Gekürzte Seiten:** Nur wörtlich gelieferten Inhalt verwenden, **nie** zusammengefasste Teile. Ist die Liste zeitlich sortiert und reicht der wörtliche Teil über das Wochenende hinaus, gilt die Quelle als vollständig, sonst Quellenfehler `unvollstaendig`. Bei unsortierten Listen: `unvollstaendig`.
 - **Detailseiten** nur in diesen Fällen, zusammen **höchstens 8 je Lauf**:
   - a) Komödie, immer (Abschnitt 7). **2 Abrufe bleiben für sie reserviert**, bis sie erledigt ist.
@@ -83,15 +86,17 @@ Gilt vor **jedem** Lauf mit hr. Seit 04.12.2026 ersetzt die Programmprüfung die
 | Umgebung | hr möglich | Bedingung |
 |---|---|---|
 | Claude Code, Desktop, lokal (auch Helfer `web-fetch`, dessen einziges Werkzeug derselbe Web-Abruf ist) | ja, wenn die Prüfungen unten bestehen | keine Freigabe je Version nötig |
-| Geplante Cloud-Aufgabe | **nein** | noch nicht geprüft (Schritt 7), auch wenn die Programmprüfung dort bestehen würde |
+| Geplante Cloud-Aufgabe | ja, wenn die Prüfungen unten bestehen | Entscheidung 12.12.2026; erste Probe dort am 12.12. (noch mit der alten Prüfung) |
 
 1. **Programmprüfung** (nur lesend, mit dem Bash-Werkzeug; kein Webabruf). `CLAUDE_CODE_EXECPATH` zeigt auf das laufende Programm:
 
    ```
    "$CLAUDE_CODE_EXECPATH" --version
    grep -a -o 'Claude-User' "$CLAUDE_CODE_EXECPATH" | wc -l
-   grep -a -i -o 'claudebot' "$CLAUDE_CODE_EXECPATH" | wc -l
+   grep -a -i -o -w 'claudebot' "$CLAUDE_CODE_EXECPATH" | wc -l
    ```
+
+   `-w` zählt „claudebot“ nur als ganzes Wort (Entscheidung 12.12.2026). Grund: Ab Version 2.1.345 ergab die Suche ohne `-w` einen Treffer, der kein Name ist: Im Programm stoßen das Wort „Claude“ am Ende eines Hilfetexts und ein interner Name „bot_protected…“ direkt aneinander. Mit `-w` zählt nur „claudebot“ als eigenes Wort, z. B. als Kennung „ClaudeBot/“.
 
    **Bestanden nur,** wenn die Versionsnummer ausgegeben wird, die erste Zahl **mindestens 1** und die zweite **0** ist. Die 0 allein sagt nichts: Auch eine nicht lesbare Datei ergibt 0. In allen anderen Fällen (Variable leer, Datei nicht gefunden, Fehlermeldung, kein Bash-Werkzeug): hr **nicht abrufen**, Quellenfehler `ausgelassen`. Die Prüfung nicht lockern oder durch andere Wege ersetzen. Sie zeigt, was im Programm steht; im Netz gemessen ist die Kennung nicht.
 2. **Ins Protokoll**, bei jedem Lauf, auch wenn hr danach ausgelassen wird: „hr-Prüfung: Version X, Claude-User N, claudebot M, bestanden“ oder „nicht bestanden“ mit Grund.
