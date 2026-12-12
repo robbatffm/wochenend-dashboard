@@ -6,14 +6,14 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 
 ## Aktueller Stand
 
-**Das Dashboard ist online (08.12.2026): https://robbatffm.github.io/wochenend-dashboard/** – Live-Version nach Entwurf D „Farbwelten“, auf dem iPhone geprüft. Sie zeigt die Testrecherche für den 11.–13.12. (Stand 3.12., am 9.12. um zwei Alte-Oper-Konzerte ergänzt) mit der ersten echten Auslosung; ab Mo 14.12. „nicht aktuell“, bis neue Daten kommen. Noch läuft nichts von selbst. **Schritt 7 läuft (12.12.):** GitHub mit der Cloud verbunden, eigene Cloud-Umgebung mit freigegebenen Quellen-Domains, zwei Proben in der Cloud bestanden (Python, Auslosung, Seitenabruf, Push auf `main`); voller Testlauf als Nächstes. **Beschlossen (11.12.):** zwei nächtliche Läufe, Hauptlauf Di → Mi und Ergänzungslauf Do → Fr, je 02:30, mit Commit und Push ohne Rückfrage.
+**Das Dashboard ist online (08.12.2026): https://robbatffm.github.io/wochenend-dashboard/** – Live-Version nach Entwurf D „Farbwelten“, auf dem iPhone geprüft. Sie zeigt die Testrecherche für den 11.–13.12. (Stand 3.12., am 9.12. um zwei Alte-Oper-Konzerte ergänzt) mit der ersten echten Auslosung; ab Mo 14.12. „nicht aktuell“, bis neue Daten kommen. **Seit 12.12. laufen zwei geplante Cloud-Aufgaben** (Schritt 7 erledigt): Hauptlauf jeden Mittwoch 02:30, Ergänzungslauf jeden Freitag 02:30, mit Commit und Push ohne Rückfrage; erster planmäßiger Lauf Mi 16.12. Die Seite zeigt zurzeit die Testdaten für den 18.–20.12. (zweiter Testlauf vom 12.12., ohne Volksbühne). Einrichtung: `EINRICHTUNG.md` Abschnitt 4.
 
 | Schritt (Briefing Abschnitt 12) | Stand |
 |---|---|
 | 1–4 Repo, Prüfungen, Bauplan-Dateien, Testrecherche | erledigt |
 | 5 Dashboard gestalten und auswählen | erledigt (08.12.) |
 | 6 GitHub Pages einrichten | erledigt (08.12.) |
-| 7 Geplante Aufgabe, `EINRICHTUNG.md` | in Arbeit (12.12.: Proben bestanden) |
+| 7 Geplante Aufgabe, `EINRICHTUNG.md` | erledigt (12.12.) |
 | 8 Testphase (3–4 Läufe) | offen |
 | 9 Entscheidung über Stufe 2 (3 Wochenenden) | offen |
 
@@ -32,16 +32,17 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 - Daten: `daten/wochenende.js` = Testrecherche 11.–13.12. (seit 08.12., Kopie von `wochenende_2026-12-11.js`); `daten/gestaltung.js` und `daten/auslosung.json` aus der ersten Auslosung. Weitere Testdaten: `wochenende_2026-11-27.js` (bis 08.12. die Datei `wochenende.js`), `wochenende_2026-12-04.js` (mit Nachlauf). Ein Klassik-Test für den 11.–13.12. liegt nur lokal in `_backup/`.
 - Öffentliches Repo `robbatffm/wochenend-dashboard`; Git-Autor nur für dieses Projekt (`robbatffm`, noreply-Adresse). Push-Stand zeigt `git status -sb`.
 
-**Nicht vorhanden:** die beiden planmäßigen Aufgaben (werden erst nach dem vollen Testlauf angelegt). Vorhanden bei Claude: die Test-Aufgabe „Wochenend-Dashboard – Probe“ (einmalig, ohne Zeitplan) und die Cloud-Umgebung „Wochenend-Dashboard“; Einzelheiten in `EINRICHTUNG.md` Abschnitt 4 folgen am Ende von Schritt 7.
+**Bei Claude eingerichtet (12.12.):** Cloud-Umgebung „Wochenend-Dashboard“ (nur Quellen-Domains), Aufgaben „Hauptlauf“, „Ergaenzungslauf“ und „Probe“ (für Tests von Hand), GitHub-App für dieses Repo. Einzelheiten: `EINRICHTUNG.md` Abschnitt 4.
 
 ## Letzter abgeschlossener Schritt
 
-**12.12.2026: Schritt 7, Teil 1 – GitHub-Verbindung, Cloud-Umgebung, zwei Proben, drei Regeländerungen** (Verlauf, oberster Eintrag). Davor (11.12.): zwei Laufarten beschlossen; Nachtest Alte Oper abgeschlossen (Messpunkte 9.12. und 11.12.). Davor: GitHub Pages (Schritt 6, 08.12.), Live-Version, Auslosungsprogramm, Layout (Schritt 5).
+**12.12.2026: Schritt 7 abgeschlossen** – GitHub-Verbindung und Cloud-Umgebung, zwei Proben, zwei Hauptläufe und ein Ergänzungslauf von Hand, Gegenprobe, Regeländerungen, beide Zeitpläne angelegt (Verlauf 12.12.). Davor (11.12.): zwei Laufarten beschlossen; Nachtest Alte Oper abgeschlossen (Messpunkte 9.12. und 11.12.). Davor: GitHub Pages (Schritt 6, 08.12.), Live-Version, Auslosungsprogramm, Layout (Schritt 5).
 
 ## Nächster Schritt
 
 1. ~~Anzeige im Dashboard umstellen~~ erledigt 11.12.
-2. **Schritt 7, weiter:** voller Hauptlauf von Hand in der Cloud für das Wochenende 2026-12-18 (über die Probe-Aufgabe), auswerten (Ergebnis, Fehler, Kontingent), bei Bedarf wiederholen; optional Ergänzungslauf von Hand; dann die beiden Zeitpläne anlegen (`CRON_TZ=Europe/Berlin 30 2 * * 3` und `... * * 5`); `EINRICHTUNG.md` Abschnitt 4 vervollständigen. Erster planmäßiger Hauptlauf: Nacht 15. → 16.12.
+2. ~~Schritt 7~~ erledigt 12.12.
+3. **Schritt 8, Testphase (Empfehlung von Claude: in einer neuen Sitzung, ab Mi 16.12. vormittags):** die ersten planmäßigen Läufe auswerten – Hauptlauf Mi 16.12. und Ergänzungslauf Fr 18.12. (Protokoll der Cloud-Sitzung, `daten/protokoll.md`, Seite auf dem Handy, Kontingent). Bewerten nach Briefing Abschnitt 12 Punkt 8; besonders: lief er pünktlich und ohne Rückfrage, Quellenfehler (Volksbühne, Wiederholungsregel), strukturierte Listen, hr, Alte-Oper-Abgleich am Freitag, Suchen nach Festen. Danach weitere Läufe (3–4 insgesamt), dann Entscheidung über Stufe 2 (Schritt 9).
 
 Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 
@@ -50,8 +51,8 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 1. ~~Auslosungsprogramm~~ erledigt 08.12.
 2. ~~Live-Version~~ erledigt 08.12. Ursprünglicher Plan: mit `css/` und `js/` aus Entwurf D: ohne gelbes Band, Testschalter und die nicht gewählten Paletten und Schriften; liest `daten/wochenende.js` und `daten/gestaltung.js`; wählt das früheste nicht vergangene Wochenende (der Entwurf nimmt einfach das erste); „nicht aktuell“ nach Datum; `noindex`; Quellenlink bei jedem Eintrag; Icons und Manifest übernehmen, `start_url`/`scope` prüfen; Startwert = Wochenend-Kennung; fehlt `gestaltung.js`, feste Ersatzfarben ohne Bilder. Entwurf D bleibt unverändert. Prüfung mit Kopien der Daten in einem Testordner. Vor Schritt 6 (beschlossen 08.12.): `wochenende_2026-12-11.js` als `daten/wochenende.js` übernehmen und die Auslosung dafür einmal aufrufen.
 3. ~~GitHub Pages~~ erledigt 08.12.
-4. **Geplante Aufgaben (als Nächstes, zwei Läufe seit 11.12.)** und `EINRICHTUNG.md` (Schritt 7). In der Cloud prüfen: Seitenabruf, Erreichbarkeit der Quellen, Kennung für `hr`, Programme (Python), Commit und Push, Kontingent.
-5. **Testphase** (Schritt 8), danach Entscheidung über Stufe 2 (Schritt 9).
+4. ~~Geplante Aufgaben~~ erledigt 12.12.
+5. **Testphase** (Schritt 8, als Nächstes), danach Entscheidung über Stufe 2 (Schritt 9).
 
 ## Offene Fragen und bekannte Probleme
 
@@ -61,7 +62,8 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 
 - Der Ergänzungslauf prüft Ausverkauftes nur bei der Alten Oper; bei allen anderen Quellen bleibt der Stand vom Mittwoch.
 - Auch freitags kann die Alte-Oper-Liste an vollen Wochenenden vor Sonntagabend enden (4.12.: bis So 18:30); das steht dann im Protokoll.
-- Beide Läufe sind noch in keinem Durchgang erprobt (Schritt 7 und 8); in der Cloud bisher nur zwei kleine Proben (12.12.).
+- Beide Läufe am 12.12. von Hand in der Cloud erprobt (Hauptlauf zweimal, Ergänzungslauf einmal); planmäßig noch nie gelaufen. Abgleich neuer Alte-Oper-Termine im Ergänzungslauf weiter unerprobt; Wiederholungsregel und Nachholen im Ergänzungslauf unerprobt.
+- Volksbühne: im zweiten Testlauf zweimal HTTP 429; Seite öffnet sich auch im Browser oft langsam. Fällt sie öfter aus: kleinere Ansicht prüfen (Liste reicht bis Ende 2027; Prüfabrufe nur mit Freigabe).
 
 **Layout und Technik:**
 
@@ -189,6 +191,19 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 **Offen zu den Testdaten:** Die neuen Klassikquellen sind nicht in `daten/wochenende.js` (27.–29.11.) eingearbeitet.
 
 ## Verlauf (neueste zuerst)
+
+### 12.12.: Schritt 7 – Zeitpläne angelegt, Nachholen im Ergänzungslauf
+
+- **Regel ergänzt** (Projektinhaber, nach der Frage zur Volksbühne): Der Ergänzungslauf holt Quellen mit `nicht_erreichbar` einmal nach (mit Wiederholungsregel), nimmt ihre Einträge auf und entfernt den Quellenfehler (`RECHERCHE.md` Abschnitt 11, Punkte 4 und 5d, Protokoll in Punkt 7). Nicht bei `ausgelassen`/`unvollstaendig`; `hr` nur nach bestandener Prüfung. Die vom Projektinhaber genannte Adresse `volksbuehne.net/termine` ist dieselbe Seite wie die genutzte (`www.`), also kein Ersatz.
+- **Zeitpläne angelegt** (Projektinhaber: „beide anlegen“): „Wochenend-Dashboard – Hauptlauf“ (`CRON_TZ=Europe/Berlin 30 2 * * 3`, erster Lauf Mi 16.12.) und „Wochenend-Dashboard – Ergaenzungslauf“ (`… * * 5`, erster Lauf Fr 18.12.), beide Sonnet 5.5, Umgebung „Wochenend-Dashboard“, keine Verbindungen, Auftrag mit „Keine Push-Benachrichtigung senden“. Die Probe-Aufgabe bleibt für Tests von Hand (ohne Zeitplan).
+- `EINRICHTUNG.md` Abschnitt 4 vollständig (GitHub-Verbindung, Umgebung mit Domains, Aufgaben, Prüfergebnisse; keine Zugangsdaten).
+- Sicherungen lokal: `_backup/2026-12-12_vor_zeitplaenen/`.
+
+### 12.12.: Schritt 7 – Ergänzungslauf in der Cloud (Test)
+
+- Auftrag mit „Wochenende 2026-12-18“, Start 15:35, Dauer 52 s, Commit `dd0894b`. Verbrauch 34 % → 35 % des 5-Stunden-Fensters.
+- Richtige Laufart (kein Rückfall auf den Hauptlauf, weil das Wochenende vollständig in den Daten stand); 1 Abruf (Alte Oper, 10 Termine bis Mi 16.12. 17:00, Wochenende nicht abgedeckt); `proarte` richtig nicht abgerufen; Einträge unverändert, nur `stand` neu gesetzt und Protokollzeile; Auslosung „schon gelost“.
+- Aussagekraft begrenzt: Sechs Tage vor dem Wochenende kann die Alte-Oper-Liste nichts ergänzen. Der Abgleich mit neuen Terminen ist damit weiter unerprobt (erster echter Lauf Fr 18.12.).
 
 ### 12.12.: Schritt 7 – zweiter Hauptlauf in der Cloud (neue Regel)
 
