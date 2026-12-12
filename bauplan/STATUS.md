@@ -6,7 +6,7 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 
 ## Aktueller Stand
 
-**Das Dashboard ist online (08.12.2026): https://robbatffm.github.io/wochenend-dashboard/** – Live-Version nach Entwurf D „Farbwelten“, auf dem iPhone geprüft. Sie zeigt die Testrecherche für den 11.–13.12. (Stand 3.12., am 9.12. um zwei Alte-Oper-Konzerte ergänzt) mit der ersten echten Auslosung; ab Mo 14.12. „nicht aktuell“, bis neue Daten kommen. **Seit 12.12. laufen zwei geplante Cloud-Aufgaben** (Schritt 7 erledigt): Hauptlauf jeden Mittwoch 02:30, Ergänzungslauf jeden Freitag 02:30, mit Commit und Push ohne Rückfrage; erster planmäßiger Lauf Mi 16.12. Die Seite zeigt zurzeit die Testdaten für den 18.–20.12. (zweiter Testlauf vom 12.12., ohne Volksbühne). Einrichtung: `EINRICHTUNG.md` Abschnitt 4.
+**Das Dashboard ist online (08.12.2026): https://robbatffm.github.io/wochenend-dashboard/** – Live-Version nach Entwurf D „Farbwelten“, auf dem iPhone geprüft. Sie zeigt die Testrecherche für den 11.–13.12. (Stand 3.12., am 9.12. um zwei Alte-Oper-Konzerte ergänzt) mit der ersten echten Auslosung; ab Mo 14.12. „nicht aktuell“, bis neue Daten kommen. **Seit 12.12. laufen zwei geplante Cloud-Aufgaben** (Schritt 7 erledigt): Hauptlauf jeden Mittwoch 02:30, Ergänzungslauf jeden Freitag 02:30, mit Commit und Push ohne Rückfrage; erster planmäßiger Lauf Mi 16.12. Die Seite zeigt zurzeit die Testdaten für den 18.–20.12. (dritter Testlauf vom 12.12., 17:52). Einrichtung: `EINRICHTUNG.md` Abschnitt 4.
 
 | Schritt (Briefing Abschnitt 12) | Stand |
 |---|---|
@@ -191,6 +191,13 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 **Offen zu den Testdaten:** Die neuen Klassikquellen sind nicht in `daten/wochenende.js` (27.–29.11.) eingearbeitet.
 
 ## Verlauf (neueste zuerst)
+
+### 12.12.: Schritt 7 – dritter Hauptlauf in der Cloud (letzte Probe, alle neuen Regeln)
+
+- Auf Wunsch des Projektinhabers; Start 17:52, Ende ca. 18:00, Commit `6d52aba`. Verbrauch 7 % → 11 % (neues 5-Stunden-Fenster), also wieder rund 4 Prozentpunkte.
+- 26 Seitenabrufe, 2 Suchen; keine Fehler, keine Sperren, kein HTTP 429, keine Wiederholung nötig (Wiederholungsregel damit weiter unerprobt). Alle Listen strukturiert, keine unvollständig; hr aufgenommen.
+- **Volksbühne wieder erreichbar:** „Zauberdufft und Wonnegraus – Goethes Urfaust“ (Fr und Sa 19:30) aufgenommen; „Auf den Flügeln der Musik“ (So 17:00) diesmal als „Rubrik nicht erkennbar“ weggelassen.
+- **Für Schritt 8 beobachten (Unterschiede zwischen den drei Testläufen):** „Auf den Flügeln der Musik“ im ersten Lauf als `klassik` aufgenommen, im dritten weggelassen; Detailseiten erst 3 (`drhochs` 2, Komödie 1), jetzt 1; Fest-Suchen 2, 0, 2. Die Einordnung schwankt also von Lauf zu Lauf.
 
 ### 12.12.: Schritt 7 – Zeitpläne angelegt, Nachholen im Ergänzungslauf
 
