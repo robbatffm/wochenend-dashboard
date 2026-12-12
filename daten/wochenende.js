@@ -1,6 +1,6 @@
 window.WOCHENEND_DATEN = {
   "version": 1,
-  "stand": "2026-12-12T13:30:00+01:00",
+  "stand": "2026-12-12T15:30:00+01:00",
   "pause": {
     "aktiv": false,
     "bis": null
@@ -11,14 +11,14 @@ window.WOCHENEND_DATEN = {
       "id": "2026-12-18",
       "von": "2026-12-18",
       "bis": "2026-12-20",
-      "stand": "2026-12-12T13:30:00+01:00",
+      "stand": "2026-12-12T15:30:00+01:00",
       "vollstaendig": true,
       "auszug": [],
       "quellen_fehler": [
         {
-          "id": "hr",
-          "name": "hr-Sinfonieorchester",
-          "grund": "unvollstaendig"
+          "id": "volksbuehne",
+          "name": "Volksbühne im Großen Hirschgraben",
+          "grund": "nicht_erreichbar"
         }
       ],
       "offene_rubriken": []
@@ -74,52 +74,24 @@ window.WOCHENEND_DATEN = {
       "tipp": true
     },
     {
-      "id": "2026-12-18-volksbuehne-fluegel-der-musik",
+      "id": "2026-12-18-hr-kosmos-bach-2-0",
       "wochenende": "2026-12-18",
       "rubrik": "klassik",
-      "titel": "Auf den Flügeln der Musik - Weihnachten in der Volksbühne",
+      "titel": "Kosmos Bach 2.0",
       "termine": [
         {
           "datum": "2026-12-20",
-          "uhrzeit": "17:00"
+          "uhrzeit": "18:00"
         }
       ],
-      "ort": "Volksbühne im Großen Hirschgraben",
-      "link": "https://volksbuehne.net/programm/auf-den-fluegeln-der-musik",
-      "beschreibung": "Weihnachtliches Programm mit Michael Quast und Solistinnen und Solisten der Kronberg Academy, Violoncello und Klavier, u. a. Schumann, Bach, Casals.",
+      "ort": "hr-Sendesaal, Frankfurt am Main",
+      "link": "https://www.hr-sinfonieorchester.de/konzerte/konzerte-26-27/kosmos-bach-20,kammermusik-kosmos-bach-2-100.html",
+      "beschreibung": "Kammermusik mit Bach-Werken, darunter das 3. Brandenburgische Konzert und die 2. Orchestersuite h-Moll.",
       "quellen": [
         {
-          "id": "volksbuehne",
-          "name": "Volksbühne im Großen Hirschgraben",
-          "link": "https://www.volksbuehne.net/termine/"
-        }
-      ],
-      "draussen": false,
-      "tipp": false
-    },
-    {
-      "id": "2026-12-18-volksbuehne-urfaust",
-      "wochenende": "2026-12-18",
-      "rubrik": "theater",
-      "titel": "Zauberdufft und Wonnegraus - Goethes Urfaust",
-      "termine": [
-        {
-          "datum": "2026-12-18",
-          "uhrzeit": "19:30"
-        },
-        {
-          "datum": "2026-12-19",
-          "uhrzeit": "19:30"
-        }
-      ],
-      "ort": "Volksbühne im Großen Hirschgraben",
-      "link": "https://volksbuehne.net/programm/goethe-urfaust",
-      "beschreibung": "Goethes frühe Fassung des Faust-Stoffes in Frankfurter Mundart.",
-      "quellen": [
-        {
-          "id": "volksbuehne",
-          "name": "Volksbühne im Großen Hirschgraben",
-          "link": "https://www.volksbuehne.net/termine/"
+          "id": "hr",
+          "name": "hr-Sinfonieorchester",
+          "link": "https://www.hr-sinfonieorchester.de/konzerte/veranstaltungen-110~_month-2026-12.html"
         }
       ],
       "draussen": false,
