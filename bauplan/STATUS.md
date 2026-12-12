@@ -135,6 +135,7 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 | 12.12.2026 | `RECHERCHE.md`: Nennt der Auftrag ein Wochenende, gilt dieses | Testläufe am Wochenende für das folgende Wochenende |
 | 12.12.2026 | hr-Prüfung zählt `claudebot` nur als ganzes Wort (`-w`); hr in der Cloud erlaubt, wenn die Prüfungen bestehen | Zufallstreffer ab 2.1.345 („Claude“ + „bot_protected…“); Cloud-Kennung in der Probe geprüft |
 | 12.12.2026 | Listen beim Abruf Eintrag für Eintrag wörtlich anfordern | Probe: Faktenfrage ergab Zusammenfassung |
+| 12.12.2026 | **Strukturiert gelieferte Listen sind verwendbar** (je Eintrag einzeln, Titel genau, Vollständigkeit mit Zahl, erstem und letztem Eintrag bestätigt); gilt auch für `hr` | Cloud-Werkzeug zitiert höchstens 125 Zeichen; Gegenprobe Oper, Schauspiel, hr deckungsgleich |
 | 11.12.2026 | **Commit und Push ohne Rückfrage für die beiden geplanten Läufe**, nur `daten/`; in Sitzungen weiter nach Rückfrage | Sonst laufen sie nicht unbeaufsichtigt; eingetragen in `CLAUDE.md`, `RECHERCHE.md` 0.7, `EINRICHTUNG.md` |
 | 08.12.2026 | GitHub Pages aus `main`, Hauptordner; `.nojekyll` im Repo; Pages vom Projektinhaber selbst eingeschaltet | Dateien unverändert ausliefern; Kontoeinstellung bleibt beim Projektinhaber |
 | 08.12.2026 | Live-Version: Ersatzfarben WADA-01 bis -05 ohne Bilder, wenn `gestaltung.js` fehlt; Datentausch und erste Auslosung schon mit der Live-Version | Seite bleibt bedienbar; Live-Seite gleich mit dem richtigen Wochenende prüfbar |
@@ -187,6 +188,23 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 **Offen zu den Testdaten:** Die neuen Klassikquellen sind nicht in `daten/wochenende.js` (27.–29.11.) eingearbeitet.
 
 ## Verlauf (neueste zuerst)
+
+### 12.12.: Gegenprobe lokal (Oper, Schauspiel, hr)
+
+- Auftrag des Projektinhabers; 4 Abrufe über den Helfer `web-fetch` (lokal, Programmversion 2.1.345; hr-Prüfung vorher bestanden: Claude-User 1, claudebot 0 mit `-w`), alle HTTP 200, lokal **wörtlich** und ungekürzt geliefert (Oper 16.708 Zeichen, Schauspiel 46.262 Zeichen, hr ab `offset=79814` bis zum Seitenende). Keine Aufforderungen an KI.
+- **Vergleich mit dem Cloud-Lauf (strukturiert geliefert): deckungsgleich.**
+  - Oper: 7 Termine am Wochenende, in der Cloud ebenfalls 7. Aufgenommen in beiden: Kammermusik „Concert à deux“ (So 11:00, Holzfoyer), Un ballo in maschera (Sa 19:00), Hänsel und Gretel (So 15:30, Restkarten). Weggelassen in beiden: Die Nacht vor Weihnachten und Flavio (ausverkauft), Opera Next Level, Kinderbetreuung. Links gleich.
+  - Schauspiel: 5 aufgenommene Vorstellungen mit gleichem Datum, Uhrzeit, Spielstätte und Link; Führung und Die kleine Hexe (ausverkauft, Kinder) in beiden weggelassen.
+  - hr: Dezember 8 Konzerte, in der Cloud ebenfalls 8 gemeldet. „Kosmos Bach 2.0“ (So 20.12. 18:00, hr-Sendesaal) stand richtig in der Cloud-Fassung, fehlt nur wegen der strengen Regel. `robots.txt` unverändert (claudebot gesperrt, Ausnahme für RAG/Grounding mit Quellenangabe).
+- **Folgerung (Einschätzung von Claude):** Der Grund für „nicht wörtlich“ ist in der Cloud eine Zitatgrenze des Werkzeugs, nicht ein ungelesener Seitenteil wie am 27.11. lokal. Die strukturiert gelieferten Listen waren in dieser Stichprobe vollständig und richtig. Kleine Stichprobe (3 Quellen, ein Tag).
+
+### 12.12.: Schritt 7 – voller Hauptlauf in der Cloud (Test, Wochenende 18.–20.12.)
+
+- Über die Probe-Aufgabe, Start 13:45, Dauer 249 s (rund 4 Minuten), 28 Seitenabrufe (davon 3 Detailseiten), 2 Suchen, keine Sperren, keine Abruffehler, keine Rückfragen. Commit und Push auf `main`: `19d5367`. Die Seite zeigt seitdem den 18.–20.12.
+- **Verbrauch:** 15 % → 19 % des 5-Stunden-Fensters (rund 4 Prozentpunkte; lokal geschätzt waren 5–6).
+- **Ergebnis:** klassik 3, oper 2, konzerte 2, theater 7, kabarett 4, buehne_sonstiges 1, feste 1, ausstellungen 43; 4 Tipps; Auslosung Rückgabewert 0 (neu gelost für den 18.12.). Alte-Oper-Liste bis Mi 16.12., Wochenende nicht abgedeckt.
+- **hr-Prüfung in der Cloud bestanden** (2.1.346, Claude-User 1, claudebot 0 mit `-w`); `robots.txt` in Ordnung. Die Monatsseite kam aber nur sinngemäß, deshalb `hr: unvollstaendig` (fehlt: „Kosmos Bach 2.0“, So 20.12.).
+- **Hauptbefund:** Das Abrufwerkzeug in der Cloud gibt Listen wegen einer eigenen Zitatgrenze (125 Zeichen) meist **nicht wörtlich** wieder, auch auf ausdrückliche Anfrage. Wörtlich nach eigener Angabe nur `drhochs`, `gallus`, `schmiere`, `museumsufer`. **Der Lauf hat die übrigen Listen trotzdem verwendet**, entgegen `RECHERCHE.md` Abschnitt 4 („Gekürzte Seiten“), und die strenge Regel nur bei `hr` angewendet. Entscheidung über die Regel: siehe Gegenprobe und Entscheidungstabelle (strukturierte Listen erlaubt).
 
 ### 12.12.: Schritt 7, Teil 1 – GitHub-Verbindung, Cloud-Umgebung, Proben
 
