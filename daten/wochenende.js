@@ -1,6 +1,6 @@
 window.WOCHENEND_DATEN = {
   "version": 1,
-  "stand": "2026-12-12T15:30:00+01:00",
+  "stand": "2026-12-12T15:37:00+01:00",
   "pause": {
     "aktiv": false,
     "bis": null
@@ -11,7 +11,7 @@ window.WOCHENEND_DATEN = {
       "id": "2026-12-18",
       "von": "2026-12-18",
       "bis": "2026-12-20",
-      "stand": "2026-12-12T15:30:00+01:00",
+      "stand": "2026-12-12T15:37:00+01:00",
       "vollstaendig": true,
       "auszug": [],
       "quellen_fehler": [
