@@ -187,6 +187,7 @@ Bei den übrigen 5 vergleichbaren Ausstellungen stimmte das Enddatum.
 | Eventim | nicht verwenden (27.11.): nicht prüfbar |
 | visitfrankfurt (`visitfrankfurt.travel`) | gestrichen 27.11.: Impressum beschränkt Vervielfältigung und Veröffentlichung aller Website-Daten |
 | Reservix, auch `diekaes.reservix.de` | nicht nutzbar (27.11.): Abruf mit HTTP 403 abgelehnt |
+| Kulturportal der Stadt (`kultur-frankfurt.de`) | geprüft 15.12.2026 (14 Abrufe, keine Sperre): **kein Veranstaltungskalender**, nur redaktionelle Hinweise auf den Rubrikseiten und eine Premierenliste (Bühne, fast nur Häuser, die schon Quellen sind); sonst Verzeichnisse und Einführungstexte. Das Portal empfiehlt selbst den Kalender des Journal Frankfurt (ausgeschlossen, oben). robots.txt wie `frankfurt.de` (`Claude-User` nicht gesperrt, `ai-train=no`); Impressum (Kulturamt): Inhalte ohne Zustimmung nur zu rein privaten Zwecken. **Nicht als Quelle; nur zum Finden neuer Quellen** (Kandidaten unten). Rubrik-Adressen liegen unter `/portal/de/…`. |
 | Nicht nutzbar im Test 21.11. | Website der Käs als Programmquelle (nur Bilder; die Nutzung oben ist davon ausgenommen), Tigerpalast, Fritz Rémond, HfMDK, Dom-Konzertseite, frankfurt.de-Kalender (frankfurt.de lehnt automatische Abrufe ab; Festliste nur von Hand, oben), meinestadt.de, kindaling.de, mvp.de |
 
 ## Bilder: Prüfung der Listen (30.11.2026)
@@ -247,6 +248,7 @@ Kirchenmusik/Chor · Musical außerhalb des English Theatre · Stand-up-Reihen a
 Aufgabe vom 27.11.2026. Vor einer Aufnahme: Freigabe, robots.txt und Rechtsseiten prüfen, Lesbarkeit testen.
 
 - **Museen direkt** (Städel, Schirn, Liebieghaus, MMK, Historisches Museum): am 29.11. geprüft, Befund oben. Sie ersetzen `museumsufer` nicht. Die vier lesbaren Häuser sind als Ergänzung aufgenommen (oben unter „Gerade laufen“); das **MMK** bleibt zurückgestellt (nicht lesbar).
+- **Aus dem Kulturportal der Stadt (15.12.2026), noch ungeprüft:** Frankfurt LAB (Tanz, Performance), Landungsbrücken (freies Theater, Konzerte), Bahnhofsviertel Classics im Logenhaus (Klassikreihe), Physikalischer Verein (Konzerte), Theaterhaus (Kinder- und Jugendtheater, fiele nach den Regeln ohnehin weg). Gefunden über redaktionelle Hinweise auf `kultur-frankfurt.de`; eigene Terminseiten, robots.txt und Bedingungen nicht geprüft. Prüfung frühestens in der Testphase (Schritt 8), wenn sich zeigt, wo etwas fehlt.
 - **Zurückgestellt: Ensemble Modern** (`ensemble-modern.com`, Monatsseiten gut lesbar; an den geprüften Wochenenden 4.–20.12. kein Konzert in Frankfurt, nur ein Probenbesuch).
 
 ## Beobachtungen aus dem Testlauf

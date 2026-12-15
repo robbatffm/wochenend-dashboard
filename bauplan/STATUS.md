@@ -192,6 +192,13 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 
 ## Verlauf (neueste zuerst)
 
+### 15.12.: Kulturportal der Stadt (`kultur-frankfurt.de`) geprüft
+
+- Hinweis des Projektinhabers. Mit Freigabe 14 Abrufe über den Helfer (robots.txt, Startseite, Impressum; Rubriken Musik und Bühne mit Unterseiten; 4 davon 404, weil der Helfer die Rubrik-Adressen zuerst falsch zusammengesetzt hatte). Keine Sperre, kein 429.
+- **Ergebnis: kein Veranstaltungskalender.** Nur redaktionelle Hinweise und eine Premierenliste; das Portal verweist für Termine auf das Journal Frankfurt (ausgeschlossen). Bedingungen wie bei `museumsufer` („rein private Zwecke“).
+- **Entscheidung** (Projektinhaber: „eintragen“): nicht als Quelle; in `QUELLEN.md` unter „Ausgeschlossen“ mit Prüfstand; fünf gefundene Spielstätten/Reihen als ungeprüfte Kandidaten vorgemerkt (Frankfurt LAB, Landungsbrücken, Bahnhofsviertel Classics, Physikalischer Verein, Theaterhaus). Für die Läufe ändert sich nichts.
+- Sicherungen lokal: `_backup/2026-12-15_vor_kulturportal/`.
+
 ### 15.12.: Festliste der Stadt Frankfurt übernommen
 
 - Anlass: Frage des Projektinhabers, warum `frankfurt.de` ausgeschlossen ist (Ergebnis: technische Ablehnung mit 403 am 27.11., keine inhaltliche Sperre), und Hinweis auf die Seite „Frankfurter Feste“ mit Terminen 2027.
