@@ -78,7 +78,7 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 - Museumsufer: Zwei Enddaten weichen von den Angaben der Häuser ab (`QUELLEN.md`); welche stimmen, ist offen. Die Testdaten sind unverändert.
 - Das Dashboard muss den Quellenlink bei `museumsufer`-Einträgen sichtbar anzeigen (`DATENFORMAT.md`); in den Entwürfen erfüllt.
 - Die Käs: Hefte zeigen keine späteren Absagen oder Zusatztermine; `/aktuelles/` nannte am 27.11. nur Verschiebungen. Einzel-Links nicht bekannt. Impressum schränkt die Übernahme eigener Texte und Bilder ein. Einige Termine `unklar` oder „nur Übersicht“.
-- `FESTE.md`: Zeiträume stammen aus Vorwissen. Gespeicherte Festtermine zeigen spätere Absagen nicht.
+- `FESTE.md`: seit 15.12. Termine 2027 von der Festliste der Stadt (von Hand übernommen, jährlich im Dezember erneuern); übrige Zeiträume aus Vorwissen. Gespeicherte Festtermine zeigen spätere Absagen nicht.
 - Feste: Die Suche liefert Titel, Adressen und eine gemeinsame Zusammenfassung; die Zuordnung zu einem Treffer gelingt oft nur über den Titel.
 - Klassik: am ersten Testwochenende (27.–29.11., ohne die neuen Anbieter) nur 1 Eintrag; im Klassik-Test für den 11.–13.12. 4 Einträge. Ein einzelnes Adventswochenende sagt wenig über andere Wochen.
 - `proarte`: Am 29.11. nannte die Liste bei einem Termin den Ort in der Programmzeile („in der Alten Oper“, beim ausverkauften Konzert am 12.12.). Die Regel (Ort nur über den Abgleich) ist unverändert; im Nachtest darauf achten.
@@ -191,6 +191,15 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 **Offen zu den Testdaten:** Die neuen Klassikquellen sind nicht in `daten/wochenende.js` (27.–29.11.) eingearbeitet.
 
 ## Verlauf (neueste zuerst)
+
+### 15.12.: Festliste der Stadt Frankfurt übernommen
+
+- Anlass: Frage des Projektinhabers, warum `frankfurt.de` ausgeschlossen ist (Ergebnis: technische Ablehnung mit 403 am 27.11., keine inhaltliche Sperre), und Hinweis auf die Seite „Frankfurter Feste“ mit Terminen 2027.
+- Mit Freigabe 3 Abrufe über den Helfer: robots.txt gelesen (`Claude-User` nicht gesperrt; Trainings-Crawler gesperrt; Inhaltssignal wie bei `museumsufer`); Festseite, Impressum und Nutzungsbedingungen mit **403** abgelehnt (Cloudflare-Schutz). Nicht erneut versucht.
+- Nutzungsbedingungen vom Projektinhaber im Browser gelesen (privat erlaubt, sonst Genehmigung; nichts zu KI). **Entscheidung:** nur Fakten übernehmen; Seitentext vom Projektinhaber kopiert. Restrisiko wie bei `museumsufer` (Einzelheiten `QUELLEN.md`). Hinweis von Claude: PRINZ wurde am 27.11. bei ähnlicher Klausel gestrichen.
+- **Eingetragen** (Projektinhaber: „wie vorgeschlagen“): 19 Festtermine 2027 in `daten/feste_termine.json` (Beleg-Art `stadt`, Link zur Festseite der Stadt); `FESTE.md` neu gefasst (Grundlage Stadtliste, 8 neue Feste, Namen wie bei der Stadt, Suchfenster Grüne Soße April–Mai, Osthafen-Festival erst 2028, jährliche Pflege im Dezember); `QUELLEN.md` Prüfstand frankfurt.de. Nacht der Museen und Jazz zum Dritten unter `feste`. Keine Erinnerung im Lauf.
+- Die Stadt bestätigt den gespeicherten Weihnachtsmarkt-Zeitraum 23.11.–22.12.2026. Rosentage, Schweizer Straßenfest und Sachsenhäuser Brunnenfest standen nur mit Terminen 2026 auf der Seite: im Frühjahr nachtragen oder vom Lauf suchen lassen.
+- Sicherungen lokal: `_backup/2026-12-15_vor_festliste_stadt/`.
 
 ### 12.12.: Schritt 7 – dritter Hauptlauf in der Cloud (letzte Probe, alle neuen Regeln)
 

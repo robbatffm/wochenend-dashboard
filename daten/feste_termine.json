@@ -37,6 +37,272 @@
         "link": "https://preungesheim.net/events/event/schwedischer-weihnachtsmarkt-2026-2/"
       },
       "geprueft_am": "2026-11-27"
+    },
+    {
+      "fest": "Frühjahrs-Dippemess",
+      "jahr": 2027,
+      "von": "2027-03-19",
+      "bis": "2027-04-11",
+      "zeiten": [],
+      "ort": "Frankfurt am Main",
+      "beleg": {
+        "name": "Stadt Frankfurt am Main (frankfurt.de), von Hand übernommen",
+        "art": "stadt",
+        "link": "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/frankfurter-feste/fruehjahrs-dippemess"
+      },
+      "geprueft_am": "2026-12-15"
+    },
+    {
+      "fest": "Grüne Soße Festival",
+      "jahr": 2027,
+      "von": "2027-04-20",
+      "bis": "2027-05-01",
+      "zeiten": [],
+      "ort": "Frankfurt am Main",
+      "beleg": {
+        "name": "Stadt Frankfurt am Main (frankfurt.de), von Hand übernommen",
+        "art": "stadt",
+        "link": "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/frankfurter-feste/gruene-sosse-festival"
+      },
+      "geprueft_am": "2026-12-15"
+    },
+    {
+      "fest": "Nacht der Museen",
+      "jahr": 2027,
+      "von": "2027-04-24",
+      "bis": "2027-04-24",
+      "zeiten": [],
+      "ort": "Museen in Frankfurt und Offenbach",
+      "beleg": {
+        "name": "Stadt Frankfurt am Main (frankfurt.de), von Hand übernommen",
+        "art": "stadt",
+        "link": "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/frankfurter-feste/nacht-der-museen"
+      },
+      "geprueft_am": "2026-12-15"
+    },
+    {
+      "fest": "Freßgassfest",
+      "jahr": 2027,
+      "von": "2027-05-05",
+      "bis": "2027-05-14",
+      "zeiten": [],
+      "ort": "Frankfurt am Main",
+      "beleg": {
+        "name": "Stadt Frankfurt am Main (frankfurt.de), von Hand übernommen",
+        "art": "stadt",
+        "link": "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/frankfurter-feste/fressgassfest"
+      },
+      "geprueft_am": "2026-12-15"
+    },
+    {
+      "fest": "Europa-Fest",
+      "jahr": 2027,
+      "von": "2027-05-08",
+      "bis": "2027-05-08",
+      "zeiten": [],
+      "ort": "Frankfurt am Main",
+      "beleg": {
+        "name": "Stadt Frankfurt am Main (frankfurt.de), von Hand übernommen",
+        "art": "stadt",
+        "link": "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/frankfurter-feste/europa-fest"
+      },
+      "geprueft_am": "2026-12-15"
+    },
+    {
+      "fest": "Wäldchestag",
+      "jahr": 2027,
+      "von": "2027-05-14",
+      "bis": "2027-05-18",
+      "zeiten": [],
+      "ort": "Stadtwald",
+      "beleg": {
+        "name": "Stadt Frankfurt am Main (frankfurt.de), von Hand übernommen",
+        "art": "stadt",
+        "link": "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/frankfurter-feste/waeldchestag"
+      },
+      "geprueft_am": "2026-12-15"
+    },
+    {
+      "fest": "Berger Straßenfest",
+      "jahr": 2027,
+      "von": "2027-05-22",
+      "bis": "2027-05-22",
+      "zeiten": [],
+      "ort": "untere Berger Straße",
+      "beleg": {
+        "name": "Stadt Frankfurt am Main (frankfurt.de), von Hand übernommen",
+        "art": "stadt",
+        "link": "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/frankfurter-feste/bergerstrassenfest"
+      },
+      "geprueft_am": "2026-12-15"
+    },
+    {
+      "fest": "Opernplatzfest",
+      "jahr": 2027,
+      "von": "2027-06-06",
+      "bis": "2027-06-18",
+      "zeiten": [],
+      "ort": "Opernplatz vor der Alten Oper",
+      "beleg": {
+        "name": "Stadt Frankfurt am Main (frankfurt.de), von Hand übernommen",
+        "art": "stadt",
+        "link": "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/frankfurter-feste/opernplatzfest"
+      },
+      "geprueft_am": "2026-12-15"
+    },
+    {
+      "fest": "Höchster Schloßfest",
+      "jahr": 2027,
+      "von": "2027-07-02",
+      "bis": "2027-07-11",
+      "zeiten": [],
+      "ort": "Frankfurt am Main",
+      "beleg": {
+        "name": "Stadt Frankfurt am Main (frankfurt.de), von Hand übernommen",
+        "art": "stadt",
+        "link": "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/frankfurter-feste/hoechster-schlossfest"
+      },
+      "geprueft_am": "2026-12-15"
+    },
+    {
+      "fest": "Christopher Street Day",
+      "jahr": 2027,
+      "von": "2027-07-15",
+      "bis": "2027-07-18",
+      "zeiten": [],
+      "ort": "Frankfurt am Main",
+      "beleg": {
+        "name": "Stadt Frankfurt am Main (frankfurt.de), von Hand übernommen",
+        "art": "stadt",
+        "link": "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/frankfurter-feste/christopher-street-day"
+      },
+      "geprueft_am": "2026-12-15"
+    },
+    {
+      "fest": "Mainfest",
+      "jahr": 2027,
+      "von": "2027-07-30",
+      "bis": "2027-08-02",
+      "zeiten": [],
+      "ort": "Mainufer",
+      "beleg": {
+        "name": "Stadt Frankfurt am Main (frankfurt.de), von Hand übernommen",
+        "art": "stadt",
+        "link": "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/frankfurter-feste/mainfest"
+      },
+      "geprueft_am": "2026-12-15"
+    },
+    {
+      "fest": "Bernemer Kerb",
+      "jahr": 2027,
+      "von": "2027-08-06",
+      "bis": "2027-08-11",
+      "zeiten": [],
+      "ort": "Bornheim",
+      "beleg": {
+        "name": "Stadt Frankfurt am Main (frankfurt.de), von Hand übernommen",
+        "art": "stadt",
+        "link": "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/frankfurter-feste/bernemer-kerb"
+      },
+      "geprueft_am": "2026-12-15"
+    },
+    {
+      "fest": "Apfelweinfest",
+      "jahr": 2027,
+      "von": "2027-08-06",
+      "bis": "2027-08-15",
+      "zeiten": [],
+      "ort": "Roßmarkt",
+      "beleg": {
+        "name": "Stadt Frankfurt am Main (frankfurt.de), von Hand übernommen",
+        "art": "stadt",
+        "link": "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/frankfurter-feste/apfelweinfest"
+      },
+      "geprueft_am": "2026-12-15"
+    },
+    {
+      "fest": "Goetheturmfest",
+      "jahr": 2027,
+      "von": "2027-08-13",
+      "bis": "2027-08-15",
+      "zeiten": [],
+      "ort": "Frankfurt am Main",
+      "beleg": {
+        "name": "Stadt Frankfurt am Main (frankfurt.de), von Hand übernommen",
+        "art": "stadt",
+        "link": "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/frankfurter-feste/goetheturmfest"
+      },
+      "geprueft_am": "2026-12-15"
+    },
+    {
+      "fest": "Museumsuferfest",
+      "jahr": 2027,
+      "von": "2027-08-27",
+      "bis": "2027-08-29",
+      "zeiten": [],
+      "ort": "Mainufer, beide Seiten",
+      "beleg": {
+        "name": "Stadt Frankfurt am Main (frankfurt.de), von Hand übernommen",
+        "art": "stadt",
+        "link": "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/frankfurter-feste/museumsuferfest"
+      },
+      "geprueft_am": "2026-12-15"
+    },
+    {
+      "fest": "Rheingauer Weinmarkt",
+      "jahr": 2027,
+      "von": "2027-09-01",
+      "bis": "2027-09-10",
+      "zeiten": [],
+      "ort": "Freßgass'",
+      "beleg": {
+        "name": "Stadt Frankfurt am Main (frankfurt.de), von Hand übernommen",
+        "art": "stadt",
+        "link": "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/frankfurter-feste/rheingauer-weinmarkt"
+      },
+      "geprueft_am": "2026-12-15"
+    },
+    {
+      "fest": "Berger Markt mit Stadtschreiberfest",
+      "jahr": 2027,
+      "von": "2027-09-03",
+      "bis": "2027-09-07",
+      "zeiten": [],
+      "ort": "Frankfurt am Main",
+      "beleg": {
+        "name": "Stadt Frankfurt am Main (frankfurt.de), von Hand übernommen",
+        "art": "stadt",
+        "link": "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/frankfurter-feste/berger-markt-mit-stadtschreiberfest"
+      },
+      "geprueft_am": "2026-12-15"
+    },
+    {
+      "fest": "Herbst-Dippemess",
+      "jahr": 2027,
+      "von": "2027-09-10",
+      "bis": "2027-09-26",
+      "zeiten": [],
+      "ort": "Frankfurt am Main",
+      "beleg": {
+        "name": "Stadt Frankfurt am Main (frankfurt.de), von Hand übernommen",
+        "art": "stadt",
+        "link": "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/frankfurter-feste/herbst-dippemess"
+      },
+      "geprueft_am": "2026-12-15"
+    },
+    {
+      "fest": "Jazz zum Dritten",
+      "jahr": 2027,
+      "von": "2027-10-02",
+      "bis": "2027-10-03",
+      "zeiten": [],
+      "ort": "Frankfurt am Main",
+      "beleg": {
+        "name": "Stadt Frankfurt am Main (frankfurt.de), von Hand übernommen",
+        "art": "stadt",
+        "link": "https://frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/frankfurter-feste/jazz-zum-dritten-frankfurts-jazzfestival"
+      },
+      "geprueft_am": "2026-12-15"
     }
   ]
 }

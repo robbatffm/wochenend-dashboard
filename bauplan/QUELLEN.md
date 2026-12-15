@@ -170,7 +170,12 @@ Bei den übrigen 5 vergleichbaren Ausstellungen stimmte das Enddatum.
 
 ## Sonstige Veranstaltungen (Feste, Märkte, Kulinarik)
 
-- **Einziger Weg:** `FESTE.md`. Keine Ergänzungsquelle.
+- **Einziger Weg:** `FESTE.md` mit `daten/feste_termine.json`. Keine Ergänzungsquelle im Lauf.
+- **Festliste der Stadt Frankfurt** (`frankfurt.de/frankfurt-entdecken-und-erleben/stadtportrait/frankfurter-feste`), **nur einmal im Jahr von Hand** in einer Sitzung, **nie im Lauf** und nicht in der Cloud-Umgebung freigegeben. Prüfstand 15.12.2026:
+  - robots.txt (gelesen): `User-agent: *` mit `Allow: /`; gesperrt nur `ClaudeBot`, `anthropic-ai`, `Claude-Web`. Inhaltssignal `search=yes, ai-train=no, use=reference`, zu `ai-input` nichts; als Rechtevorbehalt nach Art. 4 der EU-Richtlinie 2019/790 bezeichnet (wie bei `museumsufer`).
+  - Festseite, Impressum und Nutzungsbedingungen: automatischer Abruf mit **HTTP 403** abgelehnt (laut Cookie-Hinweis der Seite Cloudflare-Schutz gegen automatische Programme). Kein zweiter Versuch, kein Umweg.
+  - Nutzungsbedingungen (vom Projektinhaber im Browser gelesen, sinngemäß): Texte und Bilder urheberrechtlich geschützt; Nutzung zu privaten Zwecken erlaubt, zu nicht privaten Zwecken nur mit Genehmigung; Haftungsausschluss; nichts zu Crawlern, Data-Mining oder KI.
+  - **Entscheidung des Projektinhabers (15.12.2026):** nutzen, nur Fakten (Name, Termin, Ort, Link), keine Texte oder Bilder. Seitentext vom Projektinhaber kopiert. Restrisiko wie bei `museumsufer`: Das Dashboard ist privat gedacht, aber öffentlich erreichbar und das Repo öffentlich; nicht rechtlich geprüft. (Zum Vergleich: PRINZ wurde am 27.11. bei ähnlicher Klausel gestrichen; dort war es nur eine Ergänzungsquelle.)
 
 ## Ausgeschlossen – nicht abrufen
 
@@ -182,7 +187,7 @@ Bei den übrigen 5 vergleichbaren Ausstellungen stimmte das Enddatum.
 | Eventim | nicht verwenden (27.11.): nicht prüfbar |
 | visitfrankfurt (`visitfrankfurt.travel`) | gestrichen 27.11.: Impressum beschränkt Vervielfältigung und Veröffentlichung aller Website-Daten |
 | Reservix, auch `diekaes.reservix.de` | nicht nutzbar (27.11.): Abruf mit HTTP 403 abgelehnt |
-| Nicht nutzbar im Test 21.11. | Website der Käs als Programmquelle (nur Bilder; die Nutzung oben ist davon ausgenommen), Tigerpalast, Fritz Rémond, HfMDK, Dom-Konzertseite, frankfurt.de-Kalender, meinestadt.de, kindaling.de, mvp.de |
+| Nicht nutzbar im Test 21.11. | Website der Käs als Programmquelle (nur Bilder; die Nutzung oben ist davon ausgenommen), Tigerpalast, Fritz Rémond, HfMDK, Dom-Konzertseite, frankfurt.de-Kalender (frankfurt.de lehnt automatische Abrufe ab; Festliste nur von Hand, oben), meinestadt.de, kindaling.de, mvp.de |
 
 ## Bilder: Prüfung der Listen (30.11.2026)
 
