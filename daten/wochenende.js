@@ -1,6 +1,6 @@
 window.WOCHENEND_DATEN = {
   "version": 1,
-  "stand": "2026-12-12T18:00:00+01:00",
+  "stand": "2026-12-16T02:40:00+01:00",
   "pause": {
     "aktiv": false,
     "bis": null
@@ -11,7 +11,7 @@ window.WOCHENEND_DATEN = {
       "id": "2026-12-18",
       "von": "2026-12-18",
       "bis": "2026-12-20",
-      "stand": "2026-12-12T18:00:00+01:00",
+      "stand": "2026-12-16T02:40:00+01:00",
       "vollstaendig": true,
       "auszug": [],
       "quellen_fehler": [],
@@ -32,7 +32,7 @@ window.WOCHENEND_DATEN = {
       ],
       "ort": "Oper Frankfurt, Holzfoyer",
       "link": "https://oper-frankfurt.de/de/spielplan/konzerte/kammermusik/?id_datum=4996",
-      "beschreibung": "Kammermusik-Matinee der Oper Frankfurt im Holzfoyer.",
+      "beschreibung": "Kammermusikkonzert der Oper Frankfurt im Holzfoyer.",
       "quellen": [
         {
           "id": "oper",
@@ -56,7 +56,7 @@ window.WOCHENEND_DATEN = {
       ],
       "ort": "Kirche St. Bernhard, Koselstraße 11–13",
       "link": "https://www.dr-hochs.de/de/content/da-pacem-domine",
-      "beschreibung": "Adventliche und weihnachtliche Musik der Renaissance und des Frühbarock mit Ensembles der Abteilung Alte Musik, u. a. Werke von Praetorius und Schein.",
+      "beschreibung": "Adventliche und weihnachtliche Musik der Renaissance und des Frühbarock mit Ensembles der Abteilung Alte Musik.",
       "quellen": [
         {
           "id": "drhochs",
@@ -65,7 +65,7 @@ window.WOCHENEND_DATEN = {
         }
       ],
       "draussen": false,
-      "tipp": true
+      "tipp": false
     },
     {
       "id": "2026-12-18-hr-kosmos-bach-2-0",
@@ -80,7 +80,7 @@ window.WOCHENEND_DATEN = {
       ],
       "ort": "hr-Sendesaal, Frankfurt am Main",
       "link": "https://www.hr-sinfonieorchester.de/konzerte/konzerte-26-27/kosmos-bach-20,kammermusik-kosmos-bach-2-100.html",
-      "beschreibung": "Kammermusik mit Bach-Werken, darunter das 3. Brandenburgische Konzert und die 2. Orchestersuite h-Moll.",
+      "beschreibung": "Kammermusik des hr-Sinfonieorchesters im hr-Sendesaal.",
       "quellen": [
         {
           "id": "hr",
@@ -89,7 +89,7 @@ window.WOCHENEND_DATEN = {
         }
       ],
       "draussen": false,
-      "tipp": false
+      "tipp": true
     },
     {
       "id": "2026-12-18-oper-un-ballo-in-maschera",
@@ -140,6 +140,30 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
+      "id": "2026-12-18-oper-die-nacht-vor-weihnachten",
+      "wochenende": "2026-12-18",
+      "rubrik": "oper",
+      "titel": "Die Nacht vor Weihnachten",
+      "termine": [
+        {
+          "datum": "2026-12-18",
+          "uhrzeit": "19:00"
+        }
+      ],
+      "ort": "Oper Frankfurt, Opernhaus",
+      "link": "https://oper-frankfurt.de/de/spielplan/die-nacht-vor-weihnachten_4/?id_datum=4855",
+      "beschreibung": "Oper von Nikolai Rimski-Korsakow.",
+      "quellen": [
+        {
+          "id": "oper",
+          "name": "Oper Frankfurt",
+          "link": "https://oper-frankfurt.de/de/spielplan/"
+        }
+      ],
+      "draussen": false,
+      "tipp": false
+    },
+    {
       "id": "2026-12-18-schauspiel-schwejk",
       "wochenende": "2026-12-18",
       "rubrik": "theater",
@@ -153,6 +177,30 @@ window.WOCHENEND_DATEN = {
       "ort": "Schauspiel Frankfurt, Schauspielhaus",
       "link": "https://www.schauspielfrankfurt.de/spielplan/kalender/2026-12/die-abenteuer-des-braven-soldaten-schwejk/3135/",
       "beschreibung": "Nach Hašek und Brecht sowie einer Recherche zur Schlacht um Bachmut; Regie Jan-Christoph Gockel.",
+      "quellen": [
+        {
+          "id": "schauspiel",
+          "name": "Schauspiel Frankfurt",
+          "link": "https://www.schauspielfrankfurt.de/spielplan/kalender/2026-12/"
+        }
+      ],
+      "draussen": false,
+      "tipp": false
+    },
+    {
+      "id": "2026-12-18-schauspiel-eines-langen-tages-reise",
+      "wochenende": "2026-12-18",
+      "rubrik": "theater",
+      "titel": "Eines langen Tages Reise in die Nacht",
+      "termine": [
+        {
+          "datum": "2026-12-19",
+          "uhrzeit": "19:30"
+        }
+      ],
+      "ort": "Schauspiel Frankfurt, Schauspielhaus",
+      "link": "https://www.schauspielfrankfurt.de/spielplan/kalender/2026-12/eines-langen-tages-reise-in-die-nacht/3316/",
+      "beschreibung": "Stück von Eugene O'Neill, Regie Max Lindemann.",
       "quellen": [
         {
           "id": "schauspiel",
@@ -188,78 +236,6 @@ window.WOCHENEND_DATEN = {
       "tipp": true
     },
     {
-      "id": "2026-12-18-schauspiel-eines-langen-tages-reise",
-      "wochenende": "2026-12-18",
-      "rubrik": "theater",
-      "titel": "Eines langen Tages Reise in die Nacht",
-      "termine": [
-        {
-          "datum": "2026-12-19",
-          "uhrzeit": "19:30"
-        }
-      ],
-      "ort": "Schauspiel Frankfurt, Schauspielhaus",
-      "link": "https://www.schauspielfrankfurt.de/spielplan/kalender/2026-12/eines-langen-tages-reise-in-die-nacht/3316/",
-      "beschreibung": "Stück von Eugene O'Neill, Regie Max Lindemann.",
-      "quellen": [
-        {
-          "id": "schauspiel",
-          "name": "Schauspiel Frankfurt",
-          "link": "https://www.schauspielfrankfurt.de/spielplan/kalender/2026-12/"
-        }
-      ],
-      "draussen": false,
-      "tipp": false
-    },
-    {
-      "id": "2026-12-18-schauspiel-ich-liebe-aepfel",
-      "wochenende": "2026-12-18",
-      "rubrik": "theater",
-      "titel": "Ich bin wie ihr, Ich liebe Äpfel",
-      "termine": [
-        {
-          "datum": "2026-12-19",
-          "uhrzeit": "20:00"
-        }
-      ],
-      "ort": "Schauspiel Frankfurt, Kammerspiele",
-      "link": "https://www.schauspielfrankfurt.de/spielplan/kalender/2026-12/ichbinwieihrichliebeaepfel/3307/",
-      "beschreibung": "Stück von Theresia Walser, Regie Ella Haid-Schmallenberg.",
-      "quellen": [
-        {
-          "id": "schauspiel",
-          "name": "Schauspiel Frankfurt",
-          "link": "https://www.schauspielfrankfurt.de/spielplan/kalender/2026-12/"
-        }
-      ],
-      "draussen": false,
-      "tipp": false
-    },
-    {
-      "id": "2026-12-18-schauspiel-katharina-blum",
-      "wochenende": "2026-12-18",
-      "rubrik": "theater",
-      "titel": "Die verlorene Ehre der Katharina Blum",
-      "termine": [
-        {
-          "datum": "2026-12-20",
-          "uhrzeit": "18:00"
-        }
-      ],
-      "ort": "Schauspiel Frankfurt, Kammerspiele",
-      "link": "https://www.schauspielfrankfurt.de/spielplan/kalender/2026-12/die-verlorene-ehre-der-katharina-blum/3312/",
-      "beschreibung": "Nach Heinrich Böll, Bühnenfassung von John von Düffel, Regie Sapir Heller.",
-      "quellen": [
-        {
-          "id": "schauspiel",
-          "name": "Schauspiel Frankfurt",
-          "link": "https://www.schauspielfrankfurt.de/spielplan/kalender/2026-12/"
-        }
-      ],
-      "draussen": false,
-      "tipp": false
-    },
-    {
       "id": "2026-12-18-komoedie-alle-unter-einer-tanne",
       "wochenende": "2026-12-18",
       "rubrik": "theater",
@@ -268,16 +244,52 @@ window.WOCHENEND_DATEN = {
         {
           "datum": "2026-12-18",
           "uhrzeit": "20:00"
+        },
+        {
+          "datum": "2026-12-19",
+          "uhrzeit": "20:00"
+        },
+        {
+          "datum": "2026-12-20",
+          "uhrzeit": "18:00"
         }
       ],
       "ort": "Die Komödie Frankfurt",
       "link": "https://diekomoedie.de/alle-unter-eine-tanne/",
-      "beschreibung": "Weihnachtskomödie von Lo Malinke: Ein getrenntes Paar verschweigt den Kindern die Trennung, neue Partner ziehen an Heiligabend ein.",
+      "beschreibung": "Komödie um ein Familienfest an Heiligabend: Trennung, Lebenslügen und neue Beziehungen.",
       "quellen": [
         {
           "id": "komoedie",
           "name": "Die Komödie",
           "link": "https://diekomoedie.de/"
+        }
+      ],
+      "draussen": false,
+      "tipp": false
+    },
+    {
+      "id": "2026-12-18-volksbuehne-goethes-urfaust",
+      "wochenende": "2026-12-18",
+      "rubrik": "theater",
+      "titel": "Zauberdufft und Wonnegraus - Goethes Urfaust",
+      "termine": [
+        {
+          "datum": "2026-12-18",
+          "uhrzeit": "19:30"
+        },
+        {
+          "datum": "2026-12-19",
+          "uhrzeit": "19:30"
+        }
+      ],
+      "ort": "Volksbühne im Großen Hirschgraben",
+      "link": "https://volksbuehne.net/programm/goethe-urfaust",
+      "beschreibung": "Frühe Fassung des Faust-Stoffs von Goethe, inszeniert im Frankfurter Dialekt.",
+      "quellen": [
+        {
+          "id": "volksbuehne",
+          "name": "Volksbühne im Großen Hirschgraben",
+          "link": "https://www.volksbuehne.net/termine/"
         }
       ],
       "draussen": false,
@@ -486,7 +498,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-kobby-adi",
+      "id": "2026-12-18-museumsufer-kobby-adi-my-skeleton",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Kobby Adi: My Skeleton",
@@ -508,7 +520,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-anna-hulacova",
+      "id": "2026-12-18-museumsufer-anna-hula-ov",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Anna Hulačová",
@@ -516,7 +528,7 @@ window.WOCHENEND_DATEN = {
         "von": "2026-10-01",
         "bis": "2027-01-10"
       },
-      "ort": "SCHIRN KUNSTHALLE FRANKFURT",
+      "ort": "Schirn Kunsthalle Frankfurt",
       "link": "https://www.schirn.de/ausstellung/anna-hulacova/",
       "beschreibung": "",
       "quellen": [
@@ -535,7 +547,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-amel-bashier",
+      "id": "2026-12-18-museumsufer-amel-bashier-essence-of-life",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "AMEL BASHIER. ESSENCE OF LIFE",
@@ -557,7 +569,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-maria-magdalena",
+      "id": "2026-12-18-museumsufer-maria-magdalena-sin-pray-love",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Maria Magdalena – Sin. Pray. Love.",
@@ -584,7 +596,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-more-is-now",
+      "id": "2026-12-18-museumsufer-more-is-now-neue-tschechische-architektu",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "MORE IS NOW. Neue tschechische Architektur",
@@ -606,7 +618,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-fritz-scholder",
+      "id": "2026-12-18-museumsufer-fritz-scholder",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "FRITZ SCHOLDER",
@@ -628,7 +640,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-tony-rizzi",
+      "id": "2026-12-18-museumsufer-tony-rizzi-work-hard-don-t-lie-and-try-n",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "TONY RIZZI: WORK HARD, DON'T LIE AND TRY NOT TO HURT ANYBODY",
@@ -650,7 +662,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-elmgreen-dragset",
+      "id": "2026-12-18-museumsufer-elmgreen-dragset-stillleben-mit-gemuese",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Elmgreen & Dragset. Stillleben mit Gemüse",
@@ -677,7 +689,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-katharina-greve",
+      "id": "2026-12-18-museumsufer-katharina-greve-qualitaetsideen-seit-197",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Katharina Greve. Qualitätsideen seit 1972",
@@ -699,7 +711,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-beyond-paper-plane",
+      "id": "2026-12-18-museumsufer-beyond-paper-plane-aussergewoehnliche-bi",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Beyond Paper Plane. Außergewöhnliche Bilderbuchkunst aus Tschechien",
@@ -721,7 +733,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-gendervarianten",
+      "id": "2026-12-18-museumsufer-gendervarianten-digital",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Gendervarianten digital",
@@ -743,7 +755,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-samizdat",
+      "id": "2026-12-18-museumsufer-samizdat-worte-der-freiheit-in-der-tsche",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Samizdat: Worte der Freiheit in der Tschechoslowakei 1939-1989",
@@ -765,7 +777,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-welt-im-geld",
+      "id": "2026-12-18-museumsufer-die-welt-im-geld",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Die Welt im Geld",
@@ -792,7 +804,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-kladina",
+      "id": "2026-12-18-museumsufer-die-bronzeschoenheit-aus-kladina-das-ael",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Die Bronzeschönheit aus Kladina – Das älteste Bieropfer in Mitteleuropa",
@@ -814,7 +826,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-too-hot",
+      "id": "2026-12-18-museumsufer-too-hot-heisse-staedte-neue-wege",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "TOO HOT! Heiße Städte, Neue Wege",
@@ -836,7 +848,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-to-see-the-beat",
+      "id": "2026-12-18-museumsufer-to-see-the-beat-to-hear-a-moment",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "To See the Beat. To Hear a Moment.",
@@ -858,7 +870,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-civic-city",
+      "id": "2026-12-18-museumsufer-civic-city-design-poetik-und-widerstand",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Civic City: Design, Poetik und Widerstand in Relation Planetarische Demokratie angesichts des globalen Imperialismus",
@@ -880,7 +892,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-seruya",
+      "id": "2026-12-18-museumsufer-the-seruya-archive-studies-of-the-wafura",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "The Seruya Archive. Studies of the Wafuranki",
@@ -902,7 +914,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-leonor-fini",
+      "id": "2026-12-18-museumsufer-leonor-fini",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Leonor Fini",
@@ -929,7 +941,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-adler-orden-wahlurne",
+      "id": "2026-12-18-museumsufer-adler-orden-wahlurne-redesigning-democra",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Adler, Orden, Wahlurne. Redesigning Democratic Representation",
@@ -951,7 +963,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-unheimliches",
+      "id": "2026-12-18-museumsufer-unheimliches-in-werken-der-heidelberger",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "UNHEIMLICHES IN WERKEN DER HEIDELBERGER SAMMLUNG PRINZHORN",
@@ -973,7 +985,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-ohne-gedoens",
+      "id": "2026-12-18-museumsufer-ohne-gedoens",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Ohne Gedöns",
@@ -995,7 +1007,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-surface",
+      "id": "2026-12-18-museumsufer-surface-ueber-haut",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "SurFace. Über Haut",
@@ -1022,7 +1034,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-hoechst-erzaehlt",
+      "id": "2026-12-18-museumsufer-hoechst-erzaehlt-ueber-das-museum-im-bol",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Höchst erzählt! Über das Museum im Bolongaropalast",
@@ -1049,7 +1061,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-propaganda",
+      "id": "2026-12-18-museumsufer-propaganda-flooding-the-zone-with-shit-i",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Propaganda – Flooding the Zone with Shit – It's About Money, Stupid!",
@@ -1071,7 +1083,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-how-to-design-a-revolution",
+      "id": "2026-12-18-museumsufer-how-to-design-a-revolution-the-chilean-r",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "How to Design a Revolution. The Chilean Road to Design",
@@ -1093,7 +1105,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-star-trek",
+      "id": "2026-12-18-museumsufer-60-jahre-star-trek-caricatura-salon-7",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "60 Jahre Star Trek. Caricatura Salon #7",
@@ -1115,7 +1127,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-best-high-rises",
+      "id": "2026-12-18-museumsufer-best-high-rises-2026-27-internationaler",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Best High-Rises 2026/27 – Internationaler Hochhaus Preis",
@@ -1137,7 +1149,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-mormont",
+      "id": "2026-12-18-museumsufer-heiliger-mormont-raetselhafte-fundstaett",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Heiliger Mormont – Rätselhafte Fundstätte der Kelten",
@@ -1159,7 +1171,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-verschlusssache",
+      "id": "2026-12-18-museumsufer-verschlusssache-mittelalterliche-schraen",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Verschlusssache. Mittelalterliche Schränke und ihre heiligen Kontexte",
@@ -1181,7 +1193,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-raumstation",
+      "id": "2026-12-18-museumsufer-raumstation",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Raumstation",
@@ -1203,7 +1215,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-gisele-freund",
+      "id": "2026-12-18-museumsufer-out-of-the-box-gis-le-freund",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Out of the Box. Gisèle Freund",
@@ -1225,7 +1237,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-deep-field",
+      "id": "2026-12-18-museumsufer-deep-field-die-vermessung-des-unvorstell",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "DEEP FIELD. Die Vermessung des Unvorstellbaren",
@@ -1247,7 +1259,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-mariam-magdala",
+      "id": "2026-12-18-museumsufer-mariam-magdala",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Mariam! Magdala!",
@@ -1269,7 +1281,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-gesichter-neue-aera",
+      "id": "2026-12-18-museumsufer-gesichter-einer-neuen-aera-erste-bauern",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Gesichter einer neuen Ära – Erste Bauern in Nordmazedonien vor 8000 Jahren",
@@ -1291,7 +1303,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-athena",
+      "id": "2026-12-18-museumsufer-buehne-frei-fuer-athena-das-parthenon-pu",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Bühne frei für Athena. Das Parthenon Puzzle",
@@ -1318,7 +1330,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-schatten",
+      "id": "2026-12-18-museumsufer-schatten",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "SCHATTEN",
@@ -1340,7 +1352,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-shibui",
+      "id": "2026-12-18-museumsufer-meet-asian-art-shibui-eine-aesthetik-jen",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "meet asian art: Shibui. Eine Ästhetik jenseits kultureller Grenzen",
@@ -1362,7 +1374,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-went-west",
+      "id": "2026-12-18-museumsufer-frankfurt-went-west-mickey-bohnacker-fot",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Frankfurt went West - Mickey Bohnacker: Fotografien 1945-1965",
@@ -1384,7 +1396,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-secret-service",
+      "id": "2026-12-18-museumsufer-secret-service-frauen-in-der-naturforsch",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Secret Service: Frauen in der Naturforschung",
@@ -1406,7 +1418,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-aufmachen",
+      "id": "2026-12-18-museumsufer-aufmachen-rethinking-high-rises",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Aufmachen! Rethinking High-Rises",
@@ -1428,7 +1440,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-familienbande",
+      "id": "2026-12-18-museumsufer-familienbande-how-to-family",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Familienbande. How to Family",
@@ -1450,7 +1462,7 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-ausstellung-mein-geld-ich",
+      "id": "2026-12-18-museumsufer-mein-geld-ich",
       "wochenende": "2026-12-18",
       "rubrik": "ausstellungen",
       "titel": "Mein Geld & Ich",
@@ -1466,34 +1478,6 @@ window.WOCHENEND_DATEN = {
           "id": "museumsufer",
           "name": "Museumsufer Frankfurt",
           "link": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/"
-        }
-      ],
-      "draussen": false,
-      "tipp": false
-    },
-    {
-      "id": "2026-12-18-volksbuehne-goethes-urfaust",
-      "wochenende": "2026-12-18",
-      "rubrik": "theater",
-      "titel": "Zauberdufft und Wonnegraus - Goethes Urfaust",
-      "termine": [
-        {
-          "datum": "2026-12-18",
-          "uhrzeit": "19:30"
-        },
-        {
-          "datum": "2026-12-19",
-          "uhrzeit": "19:30"
-        }
-      ],
-      "ort": "Volksbühne im Großen Hirschgraben",
-      "link": "https://volksbuehne.net/programm/goethe-urfaust",
-      "beschreibung": "Inszenierung von Goethes Urfaust in der Volksbühne.",
-      "quellen": [
-        {
-          "id": "volksbuehne",
-          "name": "Volksbühne im Großen Hirschgraben",
-          "link": "https://www.volksbuehne.net/termine/"
         }
       ],
       "draussen": false,
