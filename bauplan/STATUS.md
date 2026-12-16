@@ -147,6 +147,7 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 | 16.12.2026 | Volksbühne, Neues Theater, Stalburg, Gallus: Rubrik im Zweifel `buehne_sonstiges` statt weglassen (Lesung, Film, Kinder u. Ä. weiter weg); „Auf den Flügeln der Musik“ → `klassik` | Wichtige Quellen; jede Woche fielen Veranstaltungen nur wegen fehlender Gattung weg |
 | 16.12.2026 | Alte Oper ohne Anbieter: Einordnung in drei Stufen (Stichworte der Liste, Detailseite, Rückfall `buehne_sonstiges`); kein Vorwissen; Detailseiten auch im Ergänzungslauf (höchstens 3); Wochenend-Termine (Fr–So) von der Detailseite übernehmen, andere Tage nie | Gastspiele wie „Romeo & Julia“ ohne Gattung in der Liste; Detailseite im Test gut lesbar und mit allen Terminen; Dashboard zeigt nur Fr–So |
 | 16.12.2026 | Obergrenze `buehne_sonstiges` 10 statt 5 | Überlauf für Volksbühne und Alte Oper; bei zu vielen Einträgen wieder senken |
+| 16.12.2026 | Standup Republic gestrichen; Comedy Club Frankfurt vorläufig ausgeschlossen (neu prüfen nur mit schriftlicher Erlaubnis); keine Erinnerungszeile im Dashboard | Nutzungsrichtlinie von Standup Republic verbietet automatisches Auslesen; Club-Seite ohne Betreiber im Impressum, Daten vermutlich von Standup Republic (Umweg) |
 | 16.12.2026 | Geplante Läufe lesen `STATUS.md` nicht (`RECHERCHE.md`, `CLAUDE.md`) | Enthält überholte Entscheidungen; alles Nötige steht in den Laufdateien |
 | 16.12.2026 | „evtl. Restkarten an der Abendkasse“ bei als ausverkauft gekennzeichneten Terminen: weglassen wie bisher; erfolglose Fest-Suchen weiter jede Woche | Projektinhaber: passt so |
 
@@ -196,6 +197,14 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 **Offen zu den Testdaten:** Die neuen Klassikquellen sind nicht in `daten/wochenende.js` (27.–29.11.) eingearbeitet.
 
 ## Verlauf (neueste zuerst)
+
+### 16.12.: Comedy-Quellen geprüft (Standup Republic, Comedy Club Frankfurt)
+
+- Hinweis des Projektinhabers auf `comedyclubfrankfurt.de` und `standup-republic.de/cities/Frankfurt` (Stand-up fehlt bisher in den Quellen). Mit Freigabe 9 Abrufe über den Helfer `web-fetch` in drei Schritten; keine Sperre.
+- **Standup Republic:** robots.txt ohne KI-Sperre, Frankfurt-Liste gut lesbar (Titel, Datum, Uhrzeit, Link), aber ohne Spielstätte. **Nutzungsrichtlinie** (gilt für alle Nutzer) verbietet ausdrücklich automatisiertes Auslesen durch Bots oder Skripte. **Gestrichen** (Projektinhaber: „trage es so ein mit dem Verbot“).
+- **Comedy Club Frankfurt:** Startseite listet Termine ohne Uhrzeit (sehr lang); Show-Seiten nennen Uhrzeit und Ort (Weißfrauenstraße 2-8). robots.txt erlaubt `Claude-User`, sperrt ClaudeBot. Keine eigenen Nutzungsbedingungen, Impressum ohne Betreiber; gleiche Show-Nummern wie Standup Republic, Erstattungen dort. Einschätzung von Claude: vermutlich derselbe Betreiber, Abruf wäre ein Umweg um dessen Verbot; dazu 4–5 Show-Seiten je Woche. **Vorläufig ausgeschlossen** (Projektinhaber); neu prüfen nur mit schriftlicher Erlaubnis (Anfrage durch den Projektinhaber, z. B. beim Club).
+- Vom Projektinhaber genannt: Spielstätte der Reihen „Comedy Nation“ u. a. ist immer der Comedy Club Frankfurt. Eine feste Erinnerungszeile unter „Kabarett und Comedy“ ist nicht gewünscht.
+- Eingetragen in `QUELLEN.md` unter „Ausgeschlossen“. Für die Läufe ändert sich nichts.
 
 ### 16.12.: Schritt 8 – erster planmäßiger Hauptlauf ausgewertet, Regeln zur Einordnung
 
