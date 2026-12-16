@@ -35,4 +35,6 @@ Die Anweisung dafür steht in `bauplan/RECHERCHE.md`. Änderungen an Quellen, Ru
 
 Es gibt zwei geplante nächtliche Läufe: den **Hauptlauf** (Nacht Di → Mi, 02:30) und den **Ergänzungslauf** (Nacht Do → Fr, 02:30), beide in `bauplan/RECHERCHE.md`.
 
+Die geplanten Läufe lesen `bauplan/STATUS.md` **nicht** (Projektinhaber, 16.12.2026): Punkt 1 unter „Arbeitsweise“ gilt nur für Sitzungen mit dem Projektinhaber. Maßgeblich für die Läufe sind `RECHERCHE.md` und die dort genannten Dateien.
+
 **Ausnahme von den Rückfrage-Regeln, erteilt vom Projektinhaber am 11.12.2026:** Diese beiden geplanten Läufe dürfen ohne Rückfrage committen und pushen, nur Änderungen in `daten/`. In Sitzungen mit dem Projektinhaber gilt weiter: `git push` erst nach Rückfrage.

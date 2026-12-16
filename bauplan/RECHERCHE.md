@@ -1,10 +1,12 @@
 # RECHERCHE – Anweisung für den wöchentlichen Lauf
 
-Stand: 12.12.2026 (Ergänzungslauf holt ausgefallene Quellen nach; Wiederholung nach Ausfall und bei HTTP 429; strukturiert gelieferte Listen erlaubt, nach Gegenprobe; Cloud-Proben: Wochenende im Auftrag, wörtlich anfordern, freigegebene Domains, hr-Prüfung mit `-w` und in der Cloud erlaubt; noch in keinem ganzen Lauf erprobt) · 11.12.2026 (zwei Laufarten: Hauptlauf und Ergänzungslauf, Abschnitt 11; Git-Regel 0.7; noch in keinem Lauf erprobt) · 08.12.2026 (Auslosung der Gestaltung neu in Abschnitten 0, 3, 8 und 10, noch in keinem Lauf erprobt) · 04.12.2026 (`hr`: Programmprüfung statt Versionsliste, Befehle am 04.12. einmal ausgeführt, noch in keinem ganzen Lauf) · 01.12. Regel für `englishtheatre` neu · Einmal von Hand erprobt (Schritt 4, lokal, Abrufe über den Helfer `web-fetch`), danach angepasst. Am 29.11. wurde nur Block A getestet (Wochenende 11.–13.12.), danach erneut angepasst. Die `hr`-Regel mit `offset` wurde an zwei Tagen getestet; das Nachlesen ist ungetestet. Der **Abgleich mit der Alten Oper ist noch nicht erprobt**, die Regeln für `proarte` damit nur teilweise. Die **Ergänzung durch vier Museen** (Abschnitt 7) ist neu und nicht erprobt. Die geänderten Regeln sind noch nicht in einem ganzen Lauf erprobt.
+Stand: 16.12.2026 (im Zweifel `buehne_sonstiges` bei Volksbühne, Neuem Theater, Stalburg und Gallus; Alte Oper: Einordnung ohne Anbieter mit Detailseite, auch im Ergänzungslauf; `STATUS.md` nicht lesen; noch in keinem Lauf erprobt) · 12.12.2026 (Ergänzungslauf holt ausgefallene Quellen nach; Wiederholung nach Ausfall und bei HTTP 429; strukturiert gelieferte Listen erlaubt, nach Gegenprobe; Cloud-Proben: Wochenende im Auftrag, wörtlich anfordern, freigegebene Domains, hr-Prüfung mit `-w` und in der Cloud erlaubt; noch in keinem ganzen Lauf erprobt) · 11.12.2026 (zwei Laufarten: Hauptlauf und Ergänzungslauf, Abschnitt 11; Git-Regel 0.7; noch in keinem Lauf erprobt) · 08.12.2026 (Auslosung der Gestaltung neu in Abschnitten 0, 3, 8 und 10, noch in keinem Lauf erprobt) · 04.12.2026 (`hr`: Programmprüfung statt Versionsliste, Befehle am 04.12. einmal ausgeführt, noch in keinem ganzen Lauf) · 01.12. Regel für `englishtheatre` neu · Einmal von Hand erprobt (Schritt 4, lokal, Abrufe über den Helfer `web-fetch`), danach angepasst. Am 29.11. wurde nur Block A getestet (Wochenende 11.–13.12.), danach erneut angepasst. Die `hr`-Regel mit `offset` wurde an zwei Tagen getestet; das Nachlesen ist ungetestet. Der **Abgleich mit der Alten Oper ist noch nicht erprobt**, die Regeln für `proarte` damit nur teilweise. Die **Ergänzung durch vier Museen** (Abschnitt 7) ist neu und nicht erprobt. Die geänderten Regeln sind noch nicht in einem ganzen Lauf erprobt.
 
 **Auftrag:** Zeige, was am kommenden Wochenende (Freitag bis Sonntag) in **Frankfurt am Main** los ist, aus festen Quellen. Vollständigkeit für ganz Frankfurt ist nicht das Ziel.
 
 Lies vor dem Start: diese Datei, `steuerung.json`, `bauplan/QUELLEN.md`, `bauplan/DATENFORMAT.md`, `bauplan/FESTE.md`, `bauplan/KAES_PROGRAMM.md`.
+
+**`bauplan/STATUS.md` nicht lesen** (Entscheidung 16.12.2026): Sie ist das Arbeitsprotokoll der Sitzungen, nicht Teil dieser Anweisung, und enthält auch überholte Entscheidungen. Bei Widerspruch gilt diese Datei mit den oben genannten.
 
 **Zwei Laufarten** (Entscheidung des Projektinhabers, 11.12.2026). Welche gilt, sagt der Auftrag, der den Lauf gestartet hat:
 
@@ -75,8 +77,9 @@ Schwerpunkte zuerst, damit sie bei einem Abbruch durch das Sitzungslimit schon d
   - a) Komödie, immer (Abschnitt 7). **2 Abrufe bleiben für sie reserviert**, bis sie erledigt ist.
   - b) `museumsgesellschaft`, wenn nach dem Abgleich (bei Sinfoniekonzerten auch nach dem Blick in den `oper`-Spielplan) die Uhrzeit fehlt oder (außer bei Sinfoniekonzerten) der Ort.
   - c) `drhochs`, für Ort und Gattung jedes Wochenend-Konzerts, bei dem das nach dem Abgleich offen ist.
+  - e) `alteoper`, wenn die Rubrik eines Wochenend-Termins nach Stufe 1 der „Einordnung ohne Anbieter“ (unten) offen ist. Je Produktion eine Detailseite.
   - d) sonst nur, wenn Name oder Link fehlen (bei `englishtheatre` auch, wenn die Gattung eines noch nicht bekannten Stücks fehlt).
-  - Reicht die Zahl nicht: Reihenfolge b, c, d; dabei Orchester- und Kammermusik zuerst. Nicht Belegtes nach den Regeln weglassen und im Protokoll nennen. Die Zahl der Detailseiten ins Protokoll.
+  - Reicht die Zahl nicht: Reihenfolge b, c, e, d; dabei Orchester- und Kammermusik zuerst. Nicht Belegtes nach den Regeln weglassen und im Protokoll nennen. Die Zahl der Detailseiten ins Protokoll.
 - **Links** nur übernehmen, wie sie auf der abgerufenen Seite stehen (relative Links vervollständigen). Nie raten; sonst die Programmseite der Quelle verlinken.
 - **Ausfall und Wiederholung** (Entscheidung 12.12.2026): Bei Zeitüberschreitung, Serverfehler (5xx) oder **HTTP 429** („zu viele Anfragen“) die Quelle **zurückstellen** und mit den übrigen Quellen weitermachen.
   - **Zweiter Versuch** nach Block F (vor den Tipps), frühestens 2 Minuten nach dem ersten.
@@ -133,6 +136,20 @@ Die Alte Oper ist Spielstätte vieler Anbieter (`museumsgesellschaft`, `proarte`
 3. **Ergänzen:** Uhrzeit und Saal aus der Alten Oper, Programm und Mitwirkende vom Anbieter.
 4. Kennzeichnet eine der beiden Quellen den Termin als ausverkauft, weglassen.
 5. **Abdeckung prüfen** (die Alte Oper zeigt nur ca. 10 Termine): Das Wochenende gilt als abgedeckt, wenn der letzte Listentermin **nach** dem Sonntag liegt. Ins Protokoll: „Alte-Oper-Liste bis JJJJ-MM-TT, Wochenende abgedeckt: ja/nein“. Bei „nein“ schließen die Anbieterquellen die Lücke, soweit ihre Pflichtangaben nach den folgenden Regeln belegt sind.
+
+### Alte Oper: Einordnung ohne Anbieter
+
+Entscheidung 16.12.2026. Gilt für Wochenend-Termine der Alten Oper, die beim Abgleich keinem Anbieter (`museumsgesellschaft`, `proarte`, `bachkonzerte`, `hr` u. a.) zugeordnet werden. Grund: Viele Gastspiele (Musical-Shows, Tourneen) nennen in der Liste keine Gattung und fielen sonst weg (z. B. „Romeo & Julia – Liebe ist alles“ am 16.12.2026). Kein Vorwissen für die Rubrik verwenden.
+
+1. **Stufe 1, Stichworte der Liste** (Titel, Untertitel, Reihe, Veranstalter), in dieser Reihenfolge:
+   - Kinder, Familie, Schulkonzert, „musikalisches Märchen“, Altersangabe für Kinder → weglassen (Abschnitt 7).
+   - Musical, Show, Revue, Operette, Ballett, Tanz, Varieté, Zirkus → `buehne_sonstiges`. („Musical“ vor „Musik“ prüfen.)
+   - Orchester, Sinfonie, Philharmonie, Quartett, Kammermusik, Klavierabend, Liederabend → `klassik`.
+   - Konzert, Musik, Band, Tour, Jazz → `konzerte`.
+2. **Stufe 2, Detailseite** (Fall e oben): Link aus der Liste (`/de/programm/<name>/<nummer>`, ohne „?“). Beim Abruf nur erfragen: Gattung oder Art der Veranstaltung (auch wenn sie nur im Beschreibungstext steht), Veranstalter, Hinweise auf Kinder- oder Familienangebot, alle Termine am Wochenende mit Uhrzeit und Saal, Hinweise auf ausverkauft oder abgesagt. Dann wie Stufe 1 einordnen. Ticket- und Eventim-Links nicht öffnen. Aus dem Beschreibungstext nur Fakten (Gattung, Mitwirkende), keine Werbesätze, auch nicht umformuliert.
+3. **Stufe 3, Rückfall:** Rubrik weiter offen → `buehne_sonstiges`, Kurzbeschreibung nur aus Belegtem, sonst `""`. Im Protokoll nennen.
+- **Weitere Termine von der Detailseite:** Nennt sie Termine derselben Produktion **am Wochenende (Freitag bis Sonntag)**, die die Programmliste nicht mehr zeigt, diese übernehmen (Uhrzeit und Saal von der Detailseite). Termine außerhalb des Wochenendes nie. Als ausverkauft oder abgesagt Gekennzeichnetes weglassen. Grund: Die Programmliste endet nach etwa 10 Terminen oft vor dem Sonntag; am 16.12.2026 nannte die Detailseite von „Romeo & Julia“ alle Wochenend-Termine. Der Ergänzungslauf gleicht sie am Freitag mit der Liste ab (Abschnitt 11, 5c).
+- Ins Protokoll: Titel, Stufe der Einordnung, Rubrik, übernommene Termine von der Detailseite.
 
 ### Klassik: Regeln je Anbieter
 
@@ -196,6 +213,7 @@ Die Alte Oper ist Spielstätte vieler Anbieter (`museumsgesellschaft`, `proarte`
 | `ausstellungen` | Ausstellungen, die am Wochenende laufen |
 
 - Gemischte Programme (Neues Theater Höchst, Stalburg, Gallus) je Veranstaltung selbst zuordnen. Was in keine Rubrik passt (z. B. reine Lesung, Filmvorführung), weglassen.
+- **Im Zweifel `buehne_sonstiges`** (Entscheidung 16.12.2026) bei `volksbuehne`, `neuestheater`, `stalburg` und `gallus`: Ist die Rubrik einer Veranstaltung dort nicht erkennbar, **nicht weglassen**, sondern als `buehne_sonstiges` aufnehmen. Weiter weglassen, was nach „Aussortieren“ oben oder als erkennbar nicht passend (reine Lesung, Film, Stream, Ausstellung, Installation) ausscheidet. Kurzbeschreibung nur aus Belegtem, sonst `""`; keine Gattung erfinden. Im Protokoll nennen („im Zweifel Bühne: …“). Zuerst „Bekannte Stücke“ in `QUELLEN.md` ansehen. Grund: Diese Häuser sind wichtige Quellen; in den Testläufen fielen dort jede Woche Veranstaltungen nur wegen fehlender Gattungsangabe weg.
 - **Mousonturm:** Konzerte weglassen; Tag „Tanz“ → `buehne_sonstiges`.
 - **English Theatre** (`englishtheatre`): **ein Abruf** der Ticketseite (Tabelle mit Datum TT.MM.JJJJ, Uhrzeit, Stück). Die Regel „Wörtlich, strukturiert oder unvollständig“ (Abschnitt 4) beachten: Die Seite lag am 1.12. an der Grenze der wörtlichen Wiedergabe.
   - Je Stück ein Eintrag mit allen Wochenend-Terminen. `ort` = „The English Theatre Frankfurt“.
@@ -217,7 +235,7 @@ Die Alte Oper ist Spielstätte vieler Anbieter (`museumsgesellschaft`, `proarte`
   - **Jahr:** Daten ohne Jahr nicht verwenden. Zweistellige Jahre wie „28.02.27“ sind 2027; bei Schreibweisen mit Bindestrich (`27-01-31`, englische Seite) ist die Reihenfolge Jahr-Monat-Tag eine Annahme, deshalb nicht verwenden, wenn eine deutsche Angabe vorliegt.
   - **`historischesmuseum`:** deutsche Liste (am 29.11. einmal gelesen). Die Einträge unter „Vorschau“ sind kommend. Die Liste war nicht deckungsgleich mit der Startseite (`QUELLEN.md`): Fehlt dort etwas, gilt die Regel „Nur bei `museumsufer`“. Keine Ersatzadresse ausprobieren.
   - **Ausfall:** Fehlt eine Hausliste, gelten die Angaben aus `museumsufer` (Quellenfehler eintragen). Fehlt `museumsufer`, werden die Hauslisten trotzdem verwendet.
-- **Unklare Fälle** (Rubrik, Zielgruppe oder Datum nicht erkennbar): weglassen und im Protokoll vermerken.
+- **Unklare Fälle** (Rubrik, Zielgruppe oder Datum nicht erkennbar): weglassen und im Protokoll vermerken. Ausnahme bei unklarer Rubrik: die vier Häuser unter „Im Zweifel `buehne_sonstiges`“ oben.
 
 **Doppelte zusammenführen:** gleicher Ort, gleiches Datum und gleiche Uhrzeit mit erkennbar gleicher Veranstaltung → ein Eintrag, Link des **Veranstalters** bevorzugen, alle Quellen in `quellen` (hr-Quellenangabe bleibt immer erhalten). Im Zweifel getrennt lassen. Für Anbieter in der Alten Oper gilt zuerst der Abgleich aus Abschnitt 4.
 
@@ -264,9 +282,10 @@ Zweck: Die Lücke der Alten Oper am Wochenende schließen und dort neu Ausverkau
    - `alteoper`: **ein Abruf** der Programmseite. Erfassen wie in Abschnitt 4 („Abgleich mit der Alten Oper“), dazu den letzten Termin der Liste.
    - `proarte`: **höchstens ein Abruf** der Liste, **nur wenn** die Alte Oper am Wochenende ein Konzert zeigt, das noch nicht in den Daten steht und das zu `proarte` gehören könnte (Abschnitt 4, Abgleich) oder dessen Rubrik oder Titel sich ohne die `proarte`-Angaben nicht sicher bestimmen lässt.
    - **Ausgefallene Quellen nachholen** (Entscheidung 12.12.2026): Steht beim Wochenende eine Quelle mit `nicht_erreichbar` in `quellen_fehler`, diese Quelle einmal neu abrufen (Listenseite wie im Hauptlauf, mit der Wiederholungsregel aus Abschnitt 4). Nur bei `nicht_erreichbar`, nicht bei `ausgelassen` oder `unvollstaendig`; für `hr` nur, wenn die hr-Prüfungen aus Abschnitt 4 bestehen.
-   - Sonst **nichts**: keine anderen Quellen, keine Detailseiten, keine Suchen, kein `hr` (also auch keine `hr`-Prüfung, außer beim Nachholen von `hr`).
+   - `alteoper`-Detailseiten: **höchstens 3**, nur für die „Einordnung ohne Anbieter“ (Abschnitt 4, Stufe 2) neuer Wochenend-Termine. Weitere Wochenend-Termine von der Detailseite wie dort übernehmen.
+   - Sonst **nichts**: keine anderen Quellen, keine anderen Detailseiten, keine Suchen, kein `hr` (also auch keine `hr`-Prüfung, außer beim Nachholen von `hr`).
 5. **Erlaubte Änderungen** an `daten/wochenende.js`, nur für dieses Wochenende:
-   - a) **Neue Termine der Alten Oper** am Wochenende, die noch nicht in den Daten stehen: nach dem Abgleich (Abschnitt 4) mit den vorhandenen Einträgen zusammenführen oder als neuen Eintrag aufnehmen (Abschnitte 7 und 8; Kinder- und Familienangebote, Ausverkauftes weglassen). Obergrenzen einhalten; wäre sie überschritten, nicht aufnehmen und die Rubrik in `auszug` eintragen. Kurzbeschreibung nur aus den Angaben der Liste (bei `proarte` aus deren Liste).
+   - a) **Neue Termine der Alten Oper** am Wochenende, die noch nicht in den Daten stehen: nach dem Abgleich (Abschnitt 4) mit den vorhandenen Einträgen zusammenführen oder als neuen Eintrag aufnehmen (Abschnitte 7 und 8; Kinder- und Familienangebote, Ausverkauftes weglassen). Obergrenzen einhalten; wäre sie überschritten, nicht aufnehmen und die Rubrik in `auszug` eintragen. Kurzbeschreibung nur aus den Angaben der Liste (bei `proarte` aus deren Liste; bei einer Alte-Oper-Detailseite aus deren Fakten).
    - b) **Vorhandene Einträge** mit Terminen in der Alten Oper: fehlende Uhrzeit oder fehlenden Saal aus der Liste ergänzen und die Quelle „Alte Oper“ hinzufügen. Titel, Link und Beschreibung nicht ändern.
    - c) **Ausverkauft oder abgesagt:** Kennzeichnet die Alte-Oper-Liste einen Termin eines vorhandenen Eintrags so, diesen Termin entfernen; sind alle Termine betroffen, den Eintrag entfernen. War er ein Tipp, darf ein Ersatz nach Abschnitt 9 aus den vorhandenen Einträgen gewählt werden, damit es 3–4 Tipps bleiben.
    - d) **Nachgeholte Quelle:** Gelingt der Abruf, ihre Einträge am Wochenende nach den Abschnitten 7 und 8 aufnehmen (Obergrenzen einhalten, sonst Rubrik in `auszug`; Tipps nicht ändern) und ihren Quellenfehler entfernen. Gelingt er nicht, bleibt der Quellenfehler stehen.

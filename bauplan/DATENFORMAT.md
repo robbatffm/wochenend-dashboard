@@ -1,6 +1,6 @@
 # DATENFORMAT – Aufbau der Ergebnisdaten
 
-Stand: 08.12.2026 (Bildfelder entfallen; neue Dateien `daten/gestaltung.js` und `daten/auslosung.json`; Feld `palette` in `steuerung.json`) · 05.12.2026 (höchstens 4 Tipps) · Format-Version 1 · 11.12.2026: `stand` gilt auch für den Ergänzungslauf; Anzeige „Stand vom …“ und „nicht aktuell“ neu
+Stand: 16.12.2026 (Obergrenze `buehne_sonstiges` 10) · 08.12.2026 (Bildfelder entfallen; neue Dateien `daten/gestaltung.js` und `daten/auslosung.json`; Feld `palette` in `steuerung.json`) · 05.12.2026 (höchstens 4 Tipps) · Format-Version 1 · 11.12.2026: `stand` gilt auch für den Ergänzungslauf; Anzeige „Stand vom …“ und „nicht aktuell“ neu
 
 ## Datei `daten/wochenende.js`
 
@@ -73,7 +73,7 @@ Zeichenkodierung UTF-8. Datum immer `JJJJ-MM-TT`, Uhrzeit `HH:MM` (24 Stunden), 
 | `konzerte` | Sonstige Konzerte | Musik | 10 |
 | `theater` | Theater | Bühne | 20 |
 | `kabarett` | Kabarett und Comedy | Bühne | 15 |
-| `buehne_sonstiges` | Sonstiges | Bühne | 5 |
+| `buehne_sonstiges` | Sonstiges | Bühne | 10 (bis 16.12.2026: 5; erhöht, weil die Rubrik Unklares von Volksbühne, Neuem Theater, Stalburg, Gallus und Alter Oper aufnimmt; in der Testphase beobachten) |
 | `feste` | Feste, Märkte, Kulinarik | Sonstige Veranstaltungen | 10 |
 | `ausstellungen` | Ausstellungen | Gerade laufen | keine |
 

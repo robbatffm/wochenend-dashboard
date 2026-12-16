@@ -1,12 +1,12 @@
 # STATUS – Wochenend-Dashboard Frankfurt
 
-Stand: 12.12.2026
+Stand: 16.12.2026
 
 Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offene Fragen), darunter alle Entscheidungen, danach der Verlauf (neueste Einträge zuerst). Der Verlauf beschreibt den Stand am jeweiligen Tag; wo er dem Überblick widerspricht, gilt der Überblick.
 
 ## Aktueller Stand
 
-**Das Dashboard ist online (08.12.2026): https://robbatffm.github.io/wochenend-dashboard/** – Live-Version nach Entwurf D „Farbwelten“, auf dem iPhone geprüft. Sie zeigt die Testrecherche für den 11.–13.12. (Stand 3.12., am 9.12. um zwei Alte-Oper-Konzerte ergänzt) mit der ersten echten Auslosung; ab Mo 14.12. „nicht aktuell“, bis neue Daten kommen. **Seit 12.12. laufen zwei geplante Cloud-Aufgaben** (Schritt 7 erledigt): Hauptlauf jeden Mittwoch 02:30, Ergänzungslauf jeden Freitag 02:30, mit Commit und Push ohne Rückfrage; erster planmäßiger Lauf Mi 16.12. Die Seite zeigt zurzeit die Testdaten für den 18.–20.12. (dritter Testlauf vom 12.12., 17:52). Einrichtung: `EINRICHTUNG.md` Abschnitt 4.
+**Das Dashboard ist online (08.12.2026): https://robbatffm.github.io/wochenend-dashboard/** – Live-Version nach Entwurf D „Farbwelten“, auf dem iPhone geprüft. Sie zeigt die Testrecherche für den 11.–13.12. (Stand 3.12., am 9.12. um zwei Alte-Oper-Konzerte ergänzt) mit der ersten echten Auslosung; ab Mo 14.12. „nicht aktuell“, bis neue Daten kommen. **Seit 12.12. laufen zwei geplante Cloud-Aufgaben** (Schritt 7 erledigt): Hauptlauf jeden Mittwoch 02:30, Ergänzungslauf jeden Freitag 02:30, mit Commit und Push ohne Rückfrage; erster planmäßiger Hauptlauf am Mi 16.12. erfolgreich (02:31–02:36). Die Seite zeigt die Daten dieses Laufs für den 18.–20.12.; der Ergänzungslauf folgt Fr 18.12. Einrichtung: `EINRICHTUNG.md` Abschnitt 4.
 
 | Schritt (Briefing Abschnitt 12) | Stand |
 |---|---|
@@ -14,7 +14,7 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 | 5 Dashboard gestalten und auswählen | erledigt (08.12.) |
 | 6 GitHub Pages einrichten | erledigt (08.12.) |
 | 7 Geplante Aufgabe, `EINRICHTUNG.md` | erledigt (12.12.) |
-| 8 Testphase (3–4 Läufe) | offen |
+| 8 Testphase (3–4 Läufe) | läuft: Hauptlauf 16.12. ausgewertet |
 | 9 Entscheidung über Stufe 2 (3 Wochenenden) | offen |
 
 **Festgelegt für das Layout** (Einzelheiten in `LAYOUT.md`):
@@ -36,13 +36,13 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 
 ## Letzter abgeschlossener Schritt
 
-**12.12.2026: Schritt 7 abgeschlossen** – GitHub-Verbindung und Cloud-Umgebung, zwei Proben, zwei Hauptläufe und ein Ergänzungslauf von Hand, Gegenprobe, Regeländerungen, beide Zeitpläne angelegt (Verlauf 12.12.). Davor (11.12.): zwei Laufarten beschlossen; Nachtest Alte Oper abgeschlossen (Messpunkte 9.12. und 11.12.). Davor: GitHub Pages (Schritt 6, 08.12.), Live-Version, Auslosungsprogramm, Layout (Schritt 5).
+**16.12.2026: Hauptlauf vom 16.12. ausgewertet** (Schritt 8, erster planmäßiger Lauf); Regeln zur Einordnung ergänzt (Verlauf 16.12.). Davor **12.12.2026: Schritt 7 abgeschlossen** – GitHub-Verbindung und Cloud-Umgebung, zwei Proben, zwei Hauptläufe und ein Ergänzungslauf von Hand, Gegenprobe, Regeländerungen, beide Zeitpläne angelegt (Verlauf 12.12.). Davor (11.12.): zwei Laufarten beschlossen; Nachtest Alte Oper abgeschlossen (Messpunkte 9.12. und 11.12.). Davor: GitHub Pages (Schritt 6, 08.12.), Live-Version, Auslosungsprogramm, Layout (Schritt 5).
 
 ## Nächster Schritt
 
 1. ~~Anzeige im Dashboard umstellen~~ erledigt 11.12.
 2. ~~Schritt 7~~ erledigt 12.12.
-3. **Schritt 8, Testphase (Empfehlung von Claude: in einer neuen Sitzung, ab Mi 16.12. vormittags):** die ersten planmäßigen Läufe auswerten – Hauptlauf Mi 16.12. und Ergänzungslauf Fr 18.12. (Protokoll der Cloud-Sitzung, `daten/protokoll.md`, Seite auf dem Handy, Kontingent). Bewerten nach Briefing Abschnitt 12 Punkt 8; besonders: lief er pünktlich und ohne Rückfrage, Quellenfehler (Volksbühne, Wiederholungsregel), strukturierte Listen, hr, Alte-Oper-Abgleich am Freitag, Suchen nach Festen. Danach weitere Läufe (3–4 insgesamt), dann Entscheidung über Stufe 2 (Schritt 9).
+3. **Schritt 8, Testphase:** Hauptlauf Mi 16.12. ausgewertet (Verlauf 16.12.). **Als Nächstes: Ergänzungslauf Fr 18.12. auswerten** – erster echter Abgleich neuer Alte-Oper-Termine, erste Anwendung der neuen Einordnung mit Detailseiten (höchstens 3), „Stand vom Fr …“ auf der Seite. Danach Hauptlauf Mi 23.12. mit allen neuen Regeln (im Zweifel `buehne_sonstiges`, Alte-Oper-Detailseiten, `STATUS.md` nicht lesen). Ursprünglicher Auftrag: die ersten planmäßigen Läufe auswerten – Hauptlauf Mi 16.12. und Ergänzungslauf Fr 18.12. (Protokoll der Cloud-Sitzung, `daten/protokoll.md`, Seite auf dem Handy, Kontingent). Bewerten nach Briefing Abschnitt 12 Punkt 8; besonders: lief er pünktlich und ohne Rückfrage, Quellenfehler (Volksbühne, Wiederholungsregel), strukturierte Listen, hr, Alte-Oper-Abgleich am Freitag, Suchen nach Festen. Danach weitere Läufe (3–4 insgesamt), dann Entscheidung über Stufe 2 (Schritt 9).
 
 Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 
@@ -62,8 +62,8 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 
 - Der Ergänzungslauf prüft Ausverkauftes nur bei der Alten Oper; bei allen anderen Quellen bleibt der Stand vom Mittwoch.
 - Auch freitags kann die Alte-Oper-Liste an vollen Wochenenden vor Sonntagabend enden (4.12.: bis So 18:30); das steht dann im Protokoll.
-- Beide Läufe am 12.12. von Hand in der Cloud erprobt (Hauptlauf zweimal, Ergänzungslauf einmal); planmäßig noch nie gelaufen. Abgleich neuer Alte-Oper-Termine im Ergänzungslauf weiter unerprobt; Wiederholungsregel und Nachholen im Ergänzungslauf unerprobt.
-- Volksbühne: im zweiten Testlauf zweimal HTTP 429; Seite öffnet sich auch im Browser oft langsam. Fällt sie öfter aus: kleinere Ansicht prüfen (Liste reicht bis Ende 2027; Prüfabrufe nur mit Freigabe).
+- Hauptlauf am 16.12. erstmals planmäßig gelaufen (pünktlich, ohne Rückfrage); Ergänzungslauf planmäßig noch nie. Neue Regeln vom 16.12. (Einordnung, Alte-Oper-Detailseiten, `buehne_sonstiges` bis 10) noch in keinem Lauf erprobt; ob die Cloud die Gattung aus dem Beschreibungstext der Alte-Oper-Detailseite zuverlässig meldet und ob diese Seiten Ausverkauftes kennzeichnen, ist offen. Abgleich neuer Alte-Oper-Termine im Ergänzungslauf weiter unerprobt; Wiederholungsregel und Nachholen im Ergänzungslauf unerprobt.
+- Volksbühne: im zweiten Testlauf zweimal HTTP 429, danach zweimal (12.12. abends, 16.12.) ohne Fehler; Seite öffnet sich auch im Browser oft langsam. Fällt sie öfter aus: kleinere Ansicht prüfen (Liste reicht bis Ende 2027; Prüfabrufe nur mit Freigabe).
 
 **Layout und Technik:**
 
@@ -144,6 +144,11 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 | 08.12.2026 | Live-Version: Ersatzfarben WADA-01 bis -05 ohne Bilder, wenn `gestaltung.js` fehlt; Datentausch und erste Auslosung schon mit der Live-Version | Seite bleibt bedienbar; Live-Seite gleich mit dem richtigen Wochenende prüfbar |
 | 08.12.2026 | Vor Schritt 6 die Daten vom 11.–13.12. als `daten/wochenende.js` übernehmen | Die Seite soll beim Handytest echte, nicht schon vergangene Daten zeigen |
 | 08.12.2026 | Wenige Kacheln mittig; Tablet-Kacheln niedriger; Knopftext 2 px tiefer; kein Rand am Knopf „nach oben“; Bildhöhe am PC bleibt 80 % | Vergleichsbilder „jetzt / Vorschlag“, Empfehlungen übernommen |
+| 16.12.2026 | Volksbühne, Neues Theater, Stalburg, Gallus: Rubrik im Zweifel `buehne_sonstiges` statt weglassen (Lesung, Film, Kinder u. Ä. weiter weg); „Auf den Flügeln der Musik“ → `klassik` | Wichtige Quellen; jede Woche fielen Veranstaltungen nur wegen fehlender Gattung weg |
+| 16.12.2026 | Alte Oper ohne Anbieter: Einordnung in drei Stufen (Stichworte der Liste, Detailseite, Rückfall `buehne_sonstiges`); kein Vorwissen; Detailseiten auch im Ergänzungslauf (höchstens 3); Wochenend-Termine (Fr–So) von der Detailseite übernehmen, andere Tage nie | Gastspiele wie „Romeo & Julia“ ohne Gattung in der Liste; Detailseite im Test gut lesbar und mit allen Terminen; Dashboard zeigt nur Fr–So |
+| 16.12.2026 | Obergrenze `buehne_sonstiges` 10 statt 5 | Überlauf für Volksbühne und Alte Oper; bei zu vielen Einträgen wieder senken |
+| 16.12.2026 | Geplante Läufe lesen `STATUS.md` nicht (`RECHERCHE.md`, `CLAUDE.md`) | Enthält überholte Entscheidungen; alles Nötige steht in den Laufdateien |
+| 16.12.2026 | „evtl. Restkarten an der Abendkasse“ bei als ausverkauft gekennzeichneten Terminen: weglassen wie bisher; erfolglose Fest-Suchen weiter jede Woche | Projektinhaber: passt so |
 
 **Von Claude in Schritt 3 vorgeschlagen, am 27.11.2026 alle bestätigt** (Einzelheiten in `DATENFORMAT.md` und `RECHERCHE.md`):
 
@@ -191,6 +196,18 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 **Offen zu den Testdaten:** Die neuen Klassikquellen sind nicht in `daten/wochenende.js` (27.–29.11.) eingearbeitet.
 
 ## Verlauf (neueste zuerst)
+
+### 16.12.: Schritt 8 – erster planmäßiger Hauptlauf ausgewertet, Regeln zur Einordnung
+
+- **Lauf:** Start Mi 16.12. 02:31:55, Push 02:35:47 (`aaabd05`), 223 s, 44 Schritte, keine Rückfrage. 28 Seitenabrufe (3 Detailseiten: `drhochs` 2, Komödie 1), 2 Suchen; keine Sperren, kein HTTP 429, keine Wiederholung (Wiederholungsregel weiter unerprobt). Alle Listen strukturiert, keine wörtlich oder unvollständig, keine Quellenfehler.
+- **hr:** Prüfung bestanden (2.1.348, Claude-User 1, claudebot 0), `robots.txt` unverändert, 1 Abruf mit `offset=79814`, „Kosmos Bach 2.0“ aufgenommen. **Alte Oper:** Liste bis Fr 18.12. 19:30, Wochenende nicht abgedeckt (erwartet).
+- **Ergebnis:** klassik 3, oper 3, konzerte 2, theater 5, kabarett 4, buehne_sonstiges 1, feste 1, ausstellungen 43, 4 Tipps. Nachprüfung nach Abschnitt 10 lokal ohne Befund. Gegenüber Test 12.12.: „Die Nacht vor Weihnachten“ neu (Restkarten), zwei Schauspiel-Termine inzwischen ausverkauft, Komödie jetzt mit allen drei Tagen.
+- **Feste:** Weihnachtsmarkt und Schwedischer Markt aus `feste_termine.json`; gesucht nur Rosa Weihnacht und Finnischer Basar (ohne Beleg). 2 Suchen sind im Dezember regelgerecht; die 0 im zweiten Testlauf war der Ausreißer.
+- **Beobachtungen:** Der Lauf las `STATUS.md` (wegen `CLAUDE.md`, Punkt 1 „Arbeitsweise“); jetzt ausgeschlossen. Er setzte die Einträge aus der alten Datei desselben Wochenendes zusammen (nur möglich, weil der Test vom 12.12. dasselbe Wochenende hatte; im Normalbetrieb keine Vorlage). `stand` geschätzt (02:40), laut Projektinhaber unwichtig. 6 Limit-Statusmeldungen im Cloud-Protokoll ohne Bedeutung; Wochenwert laut Projektinhaber nicht deutlich gestiegen.
+- **Grenzfälle:** „Auf den Flügeln der Musik“ (Volksbühne) zum zweiten Mal weggelassen; „Romeo & Julia – Liebe ist alles“ (Alte Oper) mangels Gattung weggelassen; außerdem weggelassen: DansCirque, Robert Kreis, Les Brünettes, Das Mixtape. Daraus die Regeln unten.
+- **Test Alte-Oper-Detailseite** (Freigabe Projektinhaber, 1 Abruf über den Helfer, lokal): „Romeo & Julia“ HTTP 200, ca. 17.900 Zeichen, vollständig; Gattung nur im Beschreibungstext (Musical, Show); 22 Termine 16.12.–3.1. mit Uhrzeit und Saal, darunter Sa und So je 14:30 und 19:30.
+- **Regeln geändert** (Projektinhaber): `RECHERCHE.md` Abschnitte 4, 7, 11 und „Lies vor dem Start“; `QUELLEN.md` (Volksbühne, `drhochs` Song meets Scene aus diesem Verlauf übertragen, Alte Oper Detailseiten); `DATENFORMAT.md` Obergrenze; `CLAUDE.md` Abschnitt „Wöchentlicher Lauf“. Entscheidungstabelle 16.12. **Von Claude ergänzt, nicht ausdrücklich bestätigt:** Stichwortlisten der Stufe 1 im Einzelnen; Fall e in der Reihenfolge nach b und c.
+- Sicherungen lokal: `_backup/2026-12-16_vor_regeln_einordnung/`.
 
 ### 15.12.: Kulturportal der Stadt (`kultur-frankfurt.de`) geprüft
 
