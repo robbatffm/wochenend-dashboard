@@ -1,6 +1,6 @@
 window.WOCHENEND_DATEN = {
   "version": 1,
-  "stand": "2026-12-16T02:40:00+01:00",
+  "stand": "2026-12-18T02:35:00+01:00",
   "pause": {
     "aktiv": false,
     "bis": null
@@ -11,7 +11,7 @@ window.WOCHENEND_DATEN = {
       "id": "2026-12-18",
       "von": "2026-12-18",
       "bis": "2026-12-20",
-      "stand": "2026-12-16T02:40:00+01:00",
+      "stand": "2026-12-18T02:35:00+01:00",
       "vollstaendig": true,
       "auszug": [],
       "quellen_fehler": [],
@@ -1478,6 +1478,46 @@ window.WOCHENEND_DATEN = {
           "id": "museumsufer",
           "name": "Museumsufer Frankfurt",
           "link": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/"
+        }
+      ],
+      "draussen": false,
+      "tipp": false
+    },
+    {
+      "id": "2026-12-18-alteoper-romeo-julia",
+      "wochenende": "2026-12-18",
+      "rubrik": "buehne_sonstiges",
+      "titel": "Romeo & Julia – Liebe ist alles",
+      "termine": [
+        {
+          "datum": "2026-12-18",
+          "uhrzeit": "19:30"
+        },
+        {
+          "datum": "2026-12-19",
+          "uhrzeit": "14:30"
+        },
+        {
+          "datum": "2026-12-19",
+          "uhrzeit": "19:30"
+        },
+        {
+          "datum": "2026-12-20",
+          "uhrzeit": "14:30"
+        },
+        {
+          "datum": "2026-12-20",
+          "uhrzeit": "19:30"
+        }
+      ],
+      "ort": "Alte Oper Frankfurt, Großer Saal",
+      "link": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18786",
+      "beschreibung": "Musical nach Shakespeares Romeo und Julia mit Pop-Songs und Balladen; Gastspiel in Kooperation mit der Alten Oper.",
+      "quellen": [
+        {
+          "id": "alteoper",
+          "name": "Alte Oper",
+          "link": "https://www.alteoper.de/de/programm/"
         }
       ],
       "draussen": false,
