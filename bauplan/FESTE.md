@@ -1,6 +1,6 @@
 # FESTE – Jahresliste besonderer Frankfurter Feste und Märkte
 
-Stand: 15.12.2026 (Festliste der Stadt Frankfurt übernommen) · 27.11.2026
+Stand: 22.12.2026 (Weihnachtsmärkte: Suchfenster endet am 22.12.) · 15.12.2026 (Festliste der Stadt Frankfurt übernommen) · 27.11.2026
 
 ## Grundlage
 
@@ -39,15 +39,15 @@ Stand: 15.12.2026 (Festliste der Stadt Frankfurt übernommen) · 27.11.2026
 | Jazz zum Dritten | Anfang Oktober (2027: 02.–03.10.) | September–Oktober | hoch | S |
 | Osthafen-Festival | nicht jährlich; laut Stadt nächstes Mal 2028 | erst 2028 | – | S |
 | Frankfurter Weihnachtsmarkt | Ende November bis kurz vor Weihnachten (2026: 23.11.–22.12., auch von der Stadt bestätigt) | November–Dezember | hoch | B, S |
-| Rosa Weihnacht | während der Weihnachtsmarktzeit | November–Dezember | mittel | B |
-| Schwedischer Weihnachtsmarkt Preungesheim | Advent bzw. kurz davor, Tag unbekannt | November–Dezember | niedrig | B |
-| Finnischer Weihnachtsmarkt Dornbusch | Advent bzw. kurz davor, Tag unbekannt | November–Dezember | niedrig | B |
+| Rosa Weihnacht | während der Weihnachtsmarktzeit | November bis 22.12. | mittel | B |
+| Schwedischer Weihnachtsmarkt Preungesheim | Advent bzw. kurz davor, Tag unbekannt | November bis 22.12. | niedrig | B |
+| Finnischer Weihnachtsmarkt Dornbusch | Advent bzw. kurz davor, Tag unbekannt | November bis 22.12. | niedrig | B |
 
 Namen wie auf der Seite der Stadt (Umbenennungen am 15.12.2026: Dippemess (Frühjahr/Herbst), Grüne-Soße-Festival, Höchster Schlossfest, Christopher Street Day Frankfurt (Straßenfest), Rheingauer Weinmarkt (Fressgass), Berger Markt (Bergen-Enkheim)). Einordnung vom Projektinhaber am 15.12.2026 bestätigt: Nacht der Museen und Jazz zum Dritten gehören zu `feste`.
 
 ## Regeln für die Prüfung im Wochenlauf
 
-1. Nur Feste prüfen, deren Suchfenster den Monat des Wochenendes enthält. Zuerst in `daten/feste_termine.json` nachsehen; gespeicherte Termine mit bekanntem Ende nicht erneut suchen.
+1. Nur Feste prüfen, deren Suchfenster den Monat des Wochenendes enthält. Endet ein Suchfenster an einem Tag (Weihnachtsmärkte: 22.12.), für Wochenenden, die danach beginnen, nicht mehr suchen (Entscheidung 22.12.2026). Zuerst in `daten/feste_termine.json` nachsehen; gespeicherte Termine mit bekanntem Ende nicht erneut suchen.
 2. Je Fest höchstens **eine gezielte Suche** nach Name, „Frankfurt“ und Jahr.
 3. **Beleg (Entscheidung 27.11.2026):** Ein Suchtreffer von **Stadt, Veranstalter, Stadtteilverein oder Regionalpresse** mit eindeutigem Datum **und Jahr** genügt. Dabei gilt:
    - Die Angabe muss **diesem Treffer zuzuordnen** sein (sie steht in seinem Titel, oder das Suchergebnis nennt ihn ausdrücklich als Herkunft). Die Suche in Claude Code liefert Titel, Adressen und eine gemeinsame Zusammenfassung; Angaben aus der Zusammenfassung ohne erkennbare Herkunft zählen nicht.
