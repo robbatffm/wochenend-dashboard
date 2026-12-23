@@ -11,24 +11,33 @@
     "WADA-23",
     "WADA-29",
     "WADA-31",
-    "WADA-19"
+    "WADA-19",
+    "WADA-20",
+    "WADA-39",
+    "WADA-08",
+    "WADA-12",
+    "WADA-18"
   ],
   "bilder_verwendet": {
     "musik": [
       "Musik/Oper/Musik_Oper_13.webp",
-      "Musik/Oper/Musik_Oper_09.webp"
+      "Musik/Oper/Musik_Oper_09.webp",
+      "Musik/Klassische-Konzerte/Musik_Klassische-Konzerte_08.webp"
     ],
     "buehne": [
       "Buehne/Theater/Buehne_Theater_15.webp",
-      "Buehne/Sonstige-Buehne/Buehne_Sonstige-Buehne_01.webp"
+      "Buehne/Sonstige-Buehne/Buehne_Sonstige-Buehne_01.webp",
+      "Buehne/Theater/Buehne_Theater_02.webp"
     ],
     "feste": [
       "Feste/Weihnachtsmaerkte/Feste_Weihnachtsmaerkte_02.webp",
-      "Feste/Weihnachtsmaerkte/Feste_Weihnachtsmaerkte_07.webp"
+      "Feste/Weihnachtsmaerkte/Feste_Weihnachtsmaerkte_07.webp",
+      "Feste/Weihnachtsmaerkte/Feste_Weihnachtsmaerkte_10.webp"
     ],
     "ausstellungen": [
       "Ausstellung/Ausstellung_54.webp",
-      "Ausstellung/Ausstellung_10.webp"
+      "Ausstellung/Ausstellung_10.webp",
+      "Ausstellung/Ausstellung_12.webp"
     ]
   },
   "verlauf": [
@@ -80,6 +89,31 @@
         "buehne": "Buehne/Sonstige-Buehne/Buehne_Sonstige-Buehne_01.webp",
         "feste": "Feste/Weihnachtsmaerkte/Feste_Weihnachtsmaerkte_07.webp",
         "ausstellungen": "Ausstellung/Ausstellung_10.webp"
+      }
+    },
+    {
+      "wochenende": "2026-12-25",
+      "gelost_am": "2026-12-23T01:32:25+00:00",
+      "palette": "COLOR_PALETTES_WADA_EXTENDED.md",
+      "welten": {
+        "tipps": "WADA-20",
+        "musik": "WADA-39",
+        "buehne": "WADA-08",
+        "feste": "WADA-12",
+        "ausstellungen": "WADA-18"
+      },
+      "hintergrund": {
+        "tipps": "#FF397F",
+        "musik": "#00FFB0",
+        "buehne": "#FF3DA5",
+        "feste": "#00FFE5",
+        "ausstellungen": "#00BFFF"
+      },
+      "bilder": {
+        "musik": "Musik/Klassische-Konzerte/Musik_Klassische-Konzerte_08.webp",
+        "buehne": "Buehne/Theater/Buehne_Theater_02.webp",
+        "feste": "Feste/Weihnachtsmaerkte/Feste_Weihnachtsmaerkte_10.webp",
+        "ausstellungen": "Ausstellung/Ausstellung_12.webp"
       }
     }
   ]

@@ -1,6 +1,6 @@
 window.WOCHENEND_DATEN = {
   "version": 1,
-  "stand": "2026-12-18T02:35:00+01:00",
+  "stand": "2026-12-23T02:50:00+01:00",
   "pause": {
     "aktiv": false,
     "bis": null
@@ -8,10 +8,10 @@ window.WOCHENEND_DATEN = {
   "hinweise": [],
   "wochenenden": [
     {
-      "id": "2026-12-18",
-      "von": "2026-12-18",
-      "bis": "2026-12-20",
-      "stand": "2026-12-18T02:35:00+01:00",
+      "id": "2026-12-25",
+      "von": "2026-12-25",
+      "bis": "2026-12-27",
+      "stand": "2026-12-23T02:50:00+01:00",
       "vollstaendig": true,
       "auszug": [],
       "quellen_fehler": [],
@@ -20,211 +20,19 @@ window.WOCHENEND_DATEN = {
   ],
   "eintraege": [
     {
-      "id": "2026-12-18-oper-kammermusik-concert-a-deux",
-      "wochenende": "2026-12-18",
-      "rubrik": "klassik",
-      "titel": "Kammermusik – Concert à deux",
+      "id": "2026-12-25-schauspiel-kleiner-mann",
+      "wochenende": "2026-12-25",
+      "rubrik": "theater",
+      "titel": "Kleiner Mann - was nun?",
       "termine": [
         {
-          "datum": "2026-12-20",
-          "uhrzeit": "11:00"
-        }
-      ],
-      "ort": "Oper Frankfurt, Holzfoyer",
-      "link": "https://oper-frankfurt.de/de/spielplan/konzerte/kammermusik/?id_datum=4996",
-      "beschreibung": "Kammermusikkonzert der Oper Frankfurt im Holzfoyer.",
-      "quellen": [
-        {
-          "id": "oper",
-          "name": "Oper Frankfurt",
-          "link": "https://oper-frankfurt.de/de/spielplan/"
-        }
-      ],
-      "draussen": false,
-      "tipp": false
-    },
-    {
-      "id": "2026-12-18-drhochs-da-pacem-domine",
-      "wochenende": "2026-12-18",
-      "rubrik": "klassik",
-      "titel": "Da pacem, domine",
-      "termine": [
-        {
-          "datum": "2026-12-18",
-          "uhrzeit": "19:00"
-        }
-      ],
-      "ort": "Kirche St. Bernhard, Koselstraße 11–13",
-      "link": "https://www.dr-hochs.de/de/content/da-pacem-domine",
-      "beschreibung": "Adventliche und weihnachtliche Musik der Renaissance und des Frühbarock mit Ensembles der Abteilung Alte Musik.",
-      "quellen": [
-        {
-          "id": "drhochs",
-          "name": "Dr. Hoch's Konservatorium",
-          "link": "https://www.dr-hochs.de/en/veranstaltungen/202612"
-        }
-      ],
-      "draussen": false,
-      "tipp": false
-    },
-    {
-      "id": "2026-12-18-hr-kosmos-bach-2-0",
-      "wochenende": "2026-12-18",
-      "rubrik": "klassik",
-      "titel": "Kosmos Bach 2.0",
-      "termine": [
-        {
-          "datum": "2026-12-20",
+          "datum": "2026-12-25",
           "uhrzeit": "18:00"
         }
       ],
-      "ort": "hr-Sendesaal, Frankfurt am Main",
-      "link": "https://www.hr-sinfonieorchester.de/konzerte/konzerte-26-27/kosmos-bach-20,kammermusik-kosmos-bach-2-100.html",
-      "beschreibung": "Kammermusik des hr-Sinfonieorchesters im hr-Sendesaal.",
-      "quellen": [
-        {
-          "id": "hr",
-          "name": "hr-Sinfonieorchester",
-          "link": "https://www.hr-sinfonieorchester.de/konzerte/veranstaltungen-110~_month-2026-12.html"
-        }
-      ],
-      "draussen": false,
-      "tipp": true
-    },
-    {
-      "id": "2026-12-18-oper-un-ballo-in-maschera",
-      "wochenende": "2026-12-18",
-      "rubrik": "oper",
-      "titel": "Un ballo in maschera",
-      "termine": [
-        {
-          "datum": "2026-12-19",
-          "uhrzeit": "19:00"
-        }
-      ],
-      "ort": "Oper Frankfurt, Opernhaus",
-      "link": "https://oper-frankfurt.de/de/spielplan/un-ballo-in-maschera/?id_datum=4845",
-      "beschreibung": "Oper von Giuseppe Verdi.",
-      "quellen": [
-        {
-          "id": "oper",
-          "name": "Oper Frankfurt",
-          "link": "https://oper-frankfurt.de/de/spielplan/"
-        }
-      ],
-      "draussen": false,
-      "tipp": true
-    },
-    {
-      "id": "2026-12-18-oper-haensel-und-gretel",
-      "wochenende": "2026-12-18",
-      "rubrik": "oper",
-      "titel": "Hänsel und Gretel",
-      "termine": [
-        {
-          "datum": "2026-12-20",
-          "uhrzeit": "15:30"
-        }
-      ],
-      "ort": "Oper Frankfurt, Opernhaus",
-      "link": "https://oper-frankfurt.de/de/spielplan/haensel-und-gretel_5/?id_datum=4840",
-      "beschreibung": "Oper von Engelbert Humperdinck, mit Kinderbetreuung.",
-      "quellen": [
-        {
-          "id": "oper",
-          "name": "Oper Frankfurt",
-          "link": "https://oper-frankfurt.de/de/spielplan/"
-        }
-      ],
-      "draussen": false,
-      "tipp": false
-    },
-    {
-      "id": "2026-12-18-oper-die-nacht-vor-weihnachten",
-      "wochenende": "2026-12-18",
-      "rubrik": "oper",
-      "titel": "Die Nacht vor Weihnachten",
-      "termine": [
-        {
-          "datum": "2026-12-18",
-          "uhrzeit": "19:00"
-        }
-      ],
-      "ort": "Oper Frankfurt, Opernhaus",
-      "link": "https://oper-frankfurt.de/de/spielplan/die-nacht-vor-weihnachten_4/?id_datum=4855",
-      "beschreibung": "Oper von Nikolai Rimski-Korsakow.",
-      "quellen": [
-        {
-          "id": "oper",
-          "name": "Oper Frankfurt",
-          "link": "https://oper-frankfurt.de/de/spielplan/"
-        }
-      ],
-      "draussen": false,
-      "tipp": false
-    },
-    {
-      "id": "2026-12-18-schauspiel-schwejk",
-      "wochenende": "2026-12-18",
-      "rubrik": "theater",
-      "titel": "Die Abenteuer des braven Soldaten Schwejk",
-      "termine": [
-        {
-          "datum": "2026-12-18",
-          "uhrzeit": "19:00"
-        }
-      ],
       "ort": "Schauspiel Frankfurt, Schauspielhaus",
-      "link": "https://www.schauspielfrankfurt.de/spielplan/kalender/2026-12/die-abenteuer-des-braven-soldaten-schwejk/3135/",
-      "beschreibung": "Nach Hašek und Brecht sowie einer Recherche zur Schlacht um Bachmut; Regie Jan-Christoph Gockel.",
-      "quellen": [
-        {
-          "id": "schauspiel",
-          "name": "Schauspiel Frankfurt",
-          "link": "https://www.schauspielfrankfurt.de/spielplan/kalender/2026-12/"
-        }
-      ],
-      "draussen": false,
-      "tipp": false
-    },
-    {
-      "id": "2026-12-18-schauspiel-eines-langen-tages-reise",
-      "wochenende": "2026-12-18",
-      "rubrik": "theater",
-      "titel": "Eines langen Tages Reise in die Nacht",
-      "termine": [
-        {
-          "datum": "2026-12-19",
-          "uhrzeit": "19:30"
-        }
-      ],
-      "ort": "Schauspiel Frankfurt, Schauspielhaus",
-      "link": "https://www.schauspielfrankfurt.de/spielplan/kalender/2026-12/eines-langen-tages-reise-in-die-nacht/3316/",
-      "beschreibung": "Stück von Eugene O'Neill, Regie Max Lindemann.",
-      "quellen": [
-        {
-          "id": "schauspiel",
-          "name": "Schauspiel Frankfurt",
-          "link": "https://www.schauspielfrankfurt.de/spielplan/kalender/2026-12/"
-        }
-      ],
-      "draussen": false,
-      "tipp": false
-    },
-    {
-      "id": "2026-12-18-schauspiel-abend-vor-dem-danach",
-      "wochenende": "2026-12-18",
-      "rubrik": "theater",
-      "titel": "Der Abend vor dem Danach (UA)",
-      "termine": [
-        {
-          "datum": "2026-12-18",
-          "uhrzeit": "20:00"
-        }
-      ],
-      "ort": "Schauspiel Frankfurt, Kammerspiele",
-      "link": "https://www.schauspielfrankfurt.de/spielplan/kalender/2026-12/der-abend-vor-dem-danach-ua/3296/",
-      "beschreibung": "Uraufführung von Lisa Wentz, Regie Susanne Frieling; anschließend Publikumsgespräch.",
+      "link": "https://www.schauspielfrankfurt.de/spielplan/kalender/2026-12/kleiner-mann---was-nun/3283/",
+      "beschreibung": "Schauspiel nach Hans Fallada, Regie Luise Voigt.",
       "quellen": [
         {
           "id": "schauspiel",
@@ -236,27 +44,31 @@ window.WOCHENEND_DATEN = {
       "tipp": true
     },
     {
-      "id": "2026-12-18-komoedie-alle-unter-einer-tanne",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-komoedie-alle-unter-einer-tanne",
+      "wochenende": "2026-12-25",
       "rubrik": "theater",
       "titel": "Alle unter einer Tanne",
       "termine": [
         {
-          "datum": "2026-12-18",
+          "datum": "2026-12-25",
           "uhrzeit": "20:00"
         },
         {
-          "datum": "2026-12-19",
+          "datum": "2026-12-26",
+          "uhrzeit": "16:00"
+        },
+        {
+          "datum": "2026-12-26",
           "uhrzeit": "20:00"
         },
         {
-          "datum": "2026-12-20",
+          "datum": "2026-12-27",
           "uhrzeit": "18:00"
         }
       ],
-      "ort": "Die Komödie Frankfurt",
+      "ort": "Die Komödie",
       "link": "https://diekomoedie.de/alle-unter-eine-tanne/",
-      "beschreibung": "Komödie um ein Familienfest an Heiligabend: Trennung, Lebenslügen und neue Beziehungen.",
+      "beschreibung": "Komödie von Lo Malinke nach dem gleichnamigen Film.",
       "quellen": [
         {
           "id": "komoedie",
@@ -265,21 +77,17 @@ window.WOCHENEND_DATEN = {
         }
       ],
       "draussen": false,
-      "tipp": false
+      "tipp": true
     },
     {
-      "id": "2026-12-18-volksbuehne-goethes-urfaust",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-volksbuehne-goethes-urfaust",
+      "wochenende": "2026-12-25",
       "rubrik": "theater",
       "titel": "Zauberdufft und Wonnegraus - Goethes Urfaust",
       "termine": [
         {
-          "datum": "2026-12-18",
-          "uhrzeit": "19:30"
-        },
-        {
-          "datum": "2026-12-19",
-          "uhrzeit": "19:30"
+          "datum": "2026-12-27",
+          "uhrzeit": "17:00"
         }
       ],
       "ort": "Volksbühne im Großen Hirschgraben",
@@ -296,210 +104,144 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-englishtheatre-kinky-boots",
-      "wochenende": "2026-12-18",
-      "rubrik": "buehne_sonstiges",
-      "titel": "KINKY BOOTS",
-      "termine": [
-        {
-          "datum": "2026-12-18",
-          "uhrzeit": "19:30"
-        },
-        {
-          "datum": "2026-12-19",
-          "uhrzeit": "19:30"
-        },
-        {
-          "datum": "2026-12-20",
-          "uhrzeit": "18:00"
-        }
-      ],
-      "ort": "The English Theatre Frankfurt",
-      "link": "https://english-theatre.de/kinky-boots/",
-      "beschreibung": "Musical.",
-      "quellen": [
-        {
-          "id": "englishtheatre",
-          "name": "The English Theatre Frankfurt",
-          "link": "https://english-theatre.de/tickets/"
-        }
-      ],
-      "draussen": false,
-      "tipp": false
-    },
-    {
-      "id": "2026-12-18-kaes-die-neuen-zwanziger",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-stalburg-wer-kocht-schiesst-nicht",
+      "wochenende": "2026-12-25",
       "rubrik": "kabarett",
-      "titel": "Die neuen Zwanziger – LiveShow",
+      "titel": "WER KOCHT, SCHIESST NICHT",
       "termine": [
         {
-          "datum": "2026-12-18",
+          "datum": "2026-12-25",
           "uhrzeit": "20:00"
         }
       ],
-      "ort": "Die KÄS",
-      "link": "https://www.diekaes.de/aktuelles/programm/",
-      "beschreibung": "",
+      "ort": "Stalburg Theater",
+      "link": "https://stalburg.de/veranstaltungen/wer-kocht-schiesst-nicht",
+      "beschreibung": "Satire von Michael Herl mit Ilja Kamphues.",
       "quellen": [
         {
-          "id": "kaes",
-          "name": "Die Käs",
-          "link": "https://www.diekaes.de/aktuelles/programm/"
-        }
-      ],
-      "draussen": false,
-      "tipp": false
-    },
-    {
-      "id": "2026-12-18-kaes-weimarer-kabarett",
-      "wochenende": "2026-12-18",
-      "rubrik": "kabarett",
-      "titel": "Weimarer Kabarett (Bernard Liebermann & Thierry Gelloz) – Pleiten, Pech und Tannen",
-      "termine": [
-        {
-          "datum": "2026-12-19",
-          "uhrzeit": "20:00"
-        }
-      ],
-      "ort": "Die KÄS",
-      "link": "https://www.diekaes.de/aktuelles/programm/",
-      "beschreibung": "Weimarer Kabarett mit Bernard Liebermann und Thierry Gelloz.",
-      "quellen": [
-        {
-          "id": "kaes",
-          "name": "Die Käs",
-          "link": "https://www.diekaes.de/aktuelles/programm/"
+          "id": "stalburg",
+          "name": "Stalburg Theater",
+          "link": "https://stalburg.de/programm/year:2026/month:12"
         }
       ],
       "draussen": false,
       "tipp": true
     },
     {
-      "id": "2026-12-18-kaes-die-affirmative",
-      "wochenende": "2026-12-18",
-      "rubrik": "kabarett",
-      "titel": "Die Affirmative – Dein 2026 – Der improvisierte Jahresrückblick",
+      "id": "2026-12-25-stalburg-misery",
+      "wochenende": "2026-12-25",
+      "rubrik": "buehne_sonstiges",
+      "titel": "Misery",
       "termine": [
         {
-          "datum": "2026-12-20",
-          "uhrzeit": "18:00"
+          "datum": "2026-12-26",
+          "uhrzeit": "20:00"
         }
       ],
-      "ort": "Die KÄS",
-      "link": "https://www.diekaes.de/aktuelles/programm/",
-      "beschreibung": "Improvisierter Jahresrückblick.",
+      "ort": "Stalburg Theater",
+      "link": "https://stalburg.de/veranstaltungen/misery-von-stephen-king",
+      "beschreibung": "Nach dem Roman von Stephen King.",
       "quellen": [
         {
-          "id": "kaes",
-          "name": "Die Käs",
-          "link": "https://www.diekaes.de/aktuelles/programm/"
+          "id": "stalburg",
+          "name": "Stalburg Theater",
+          "link": "https://stalburg.de/programm/year:2026/month:12"
         }
       ],
       "draussen": false,
       "tipp": false
     },
     {
-      "id": "2026-12-18-schmiere-himbeereis",
-      "wochenende": "2026-12-18",
-      "rubrik": "kabarett",
-      "titel": "In Stöckelschuhen durchs Himbeereis",
+      "id": "2026-12-25-stalburg-zurueck-nach-uskow",
+      "wochenende": "2026-12-25",
+      "rubrik": "buehne_sonstiges",
+      "titel": "Zurück nach Uskow",
       "termine": [
         {
-          "datum": "2026-12-18",
+          "datum": "2026-12-27",
           "uhrzeit": "20:00"
+        }
+      ],
+      "ort": "Stalburg Theater",
+      "link": "https://stalburg.de/veranstaltungen/janosch-zuruck-nach-uskow",
+      "beschreibung": "Von Janosch, mit Andreas Jahncke.",
+      "quellen": [
+        {
+          "id": "stalburg",
+          "name": "Stalburg Theater",
+          "link": "https://stalburg.de/programm/year:2026/month:12"
+        }
+      ],
+      "draussen": false,
+      "tipp": false
+    },
+    {
+      "id": "2026-12-25-neuestheater-cavewoman",
+      "wochenende": "2026-12-25",
+      "rubrik": "buehne_sonstiges",
+      "titel": "CAVEWOMAN",
+      "termine": [
+        {
+          "datum": "2026-12-27",
+          "uhrzeit": "19:00"
+        }
+      ],
+      "ort": "Neues Theater Höchst",
+      "link": "https://www.neues-theater.de/tickets/alle-veranstaltungen/cavewoman-2408",
+      "beschreibung": "",
+      "quellen": [
+        {
+          "id": "neuestheater",
+          "name": "Neues Theater Höchst",
+          "link": "https://www.neues-theater.de/tickets/alle-veranstaltungen"
+        }
+      ],
+      "draussen": false,
+      "tipp": false
+    },
+    {
+      "id": "2026-12-25-alteoper-romeo-julia",
+      "wochenende": "2026-12-25",
+      "rubrik": "buehne_sonstiges",
+      "titel": "Romeo & Julia – Liebe ist alles",
+      "termine": [
+        {
+          "datum": "2026-12-25",
+          "uhrzeit": "14:30"
         },
         {
-          "datum": "2026-12-19",
-          "uhrzeit": "20:00"
+          "datum": "2026-12-26",
+          "uhrzeit": "14:30"
+        },
+        {
+          "datum": "2026-12-26",
+          "uhrzeit": "19:30"
+        },
+        {
+          "datum": "2026-12-27",
+          "uhrzeit": "14:30"
+        },
+        {
+          "datum": "2026-12-27",
+          "uhrzeit": "19:30"
         }
       ],
-      "ort": "Die Schmiere",
-      "link": "https://www.die-schmiere.de/veranstaltungen",
-      "beschreibung": "Kabarett mit Szenen und Liedern; Mitwirkung von Christina Wiederhold, Georg Keim und Matthias Stich.",
+      "ort": "Alte Oper Frankfurt, Großer Saal",
+      "link": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18793",
+      "beschreibung": "Musical nach Shakespeares Romeo und Julia mit Pop-Songs und Balladen; Gastspiel in Kooperation mit der Alten Oper.",
       "quellen": [
         {
-          "id": "schmiere",
-          "name": "Die Schmiere",
-          "link": "https://www.die-schmiere.de/veranstaltungen"
+          "id": "alteoper",
+          "name": "Alte Oper",
+          "link": "https://www.alteoper.de/de/programm/"
         }
       ],
       "draussen": false,
-      "tipp": false
+      "tipp": true
     },
     {
-      "id": "2026-12-18-jazzkeller-paula-bila",
-      "wochenende": "2026-12-18",
-      "rubrik": "konzerte",
-      "titel": "Paula Bilá with The LEANING IN Underground",
-      "termine": [
-        {
-          "datum": "2026-12-18",
-          "uhrzeit": "21:30"
-        }
-      ],
-      "ort": "Jazzkeller Frankfurt",
-      "link": "https://www.tickettailor.com/events/jazzkeller/2521868?date=2026-12-18",
-      "beschreibung": "",
-      "quellen": [
-        {
-          "id": "jazzkeller",
-          "name": "Jazzkeller",
-          "link": "https://www.tickettailor.com/events/jazzkeller"
-        }
-      ],
-      "draussen": false,
-      "tipp": false
-    },
-    {
-      "id": "2026-12-18-jazzkeller-thomas-bachmann",
-      "wochenende": "2026-12-18",
-      "rubrik": "konzerte",
-      "titel": "Thomas Bachmann Group feat. Peter Reiter",
-      "termine": [
-        {
-          "datum": "2026-12-19",
-          "uhrzeit": "21:30"
-        }
-      ],
-      "ort": "Jazzkeller Frankfurt",
-      "link": "https://www.tickettailor.com/events/jazzkeller/2521863?date=2026-12-19",
-      "beschreibung": "",
-      "quellen": [
-        {
-          "id": "jazzkeller",
-          "name": "Jazzkeller",
-          "link": "https://www.tickettailor.com/events/jazzkeller"
-        }
-      ],
-      "draussen": false,
-      "tipp": false
-    },
-    {
-      "id": "2026-12-18-feste-weihnachtsmarkt",
-      "wochenende": "2026-12-18",
-      "rubrik": "feste",
-      "titel": "Frankfurter Weihnachtsmarkt",
-      "zeitraum": {
-        "von": "2026-11-23",
-        "bis": "2026-12-22"
-      },
-      "ort": "Römerberg, Paulsplatz, Mainkai, Hauptwache, Friedrich-Stoltze-Platz, Roßmarkt",
-      "link": "https://radiofrankfurt.de/frankfurter-weihnachtsmarkt-2026-das-steht-fest-zur-eroeffnung-am-23-november/",
-      "beschreibung": "Weihnachtsmarkt in der Frankfurter Innenstadt.",
-      "quellen": [
-        {
-          "id": "feste",
-          "name": "Radio Frankfurt",
-          "link": "https://radiofrankfurt.de/frankfurter-weihnachtsmarkt-2026-das-steht-fest-zur-eroeffnung-am-23-november/"
-        }
-      ],
-      "draussen": true,
-      "tipp": false
-    },
-    {
-      "id": "2026-12-18-museumsufer-kobby-adi-my-skeleton",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-kobby-adi-my-skeleton",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Kobby Adi: My Skeleton",
       "zeitraum": {
@@ -520,8 +262,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-anna-hula-ov",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-anna-hulacova",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Anna Hulačová",
       "zeitraum": {
@@ -540,15 +282,15 @@ window.WOCHENEND_DATEN = {
         {
           "id": "schirn",
           "name": "Schirn Kunsthalle Frankfurt",
-          "link": "https://www.schirn.de/"
+          "link": "https://www.schirn.de/ausstellung/anna-hulacova/"
         }
       ],
       "draussen": false,
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-amel-bashier-essence-of-life",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-amel-bashier-essence-of-life",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "AMEL BASHIER. ESSENCE OF LIFE",
       "zeitraum": {
@@ -569,8 +311,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-maria-magdalena-sin-pray-love",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-maria-magdalena-sin-pray-love",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Maria Magdalena – Sin. Pray. Love.",
       "zeitraum": {
@@ -589,15 +331,15 @@ window.WOCHENEND_DATEN = {
         {
           "id": "staedel",
           "name": "Städel Museum",
-          "link": "https://www.staedelmuseum.de/de/ausstellungen-programm"
+          "link": "https://www.staedelmuseum.de/de/maria-magdalena"
         }
       ],
       "draussen": false,
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-more-is-now-neue-tschechische-architektu",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-more-is-now-neue-tschechische-architektur",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "MORE IS NOW. Neue tschechische Architektur",
       "zeitraum": {
@@ -618,8 +360,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-fritz-scholder",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-fritz-scholder",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "FRITZ SCHOLDER",
       "zeitraum": {
@@ -640,8 +382,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-tony-rizzi-work-hard-don-t-lie-and-try-n",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-tony-rizzi-work-hard-dont-lie-and-try-not-to-hurt-",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "TONY RIZZI: WORK HARD, DON'T LIE AND TRY NOT TO HURT ANYBODY",
       "zeitraum": {
@@ -662,8 +404,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-elmgreen-dragset-stillleben-mit-gemuese",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-elmgreen-dragset-stillleben-mit-gemuese",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Elmgreen & Dragset. Stillleben mit Gemüse",
       "zeitraum": {
@@ -682,15 +424,15 @@ window.WOCHENEND_DATEN = {
         {
           "id": "staedel",
           "name": "Städel Museum",
-          "link": "https://www.staedelmuseum.de/de/ausstellungen-programm"
+          "link": "https://www.staedelmuseum.de/de/elmgreen-dragset"
         }
       ],
       "draussen": false,
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-katharina-greve-qualitaetsideen-seit-197",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-katharina-greve-qualitaetsideen-seit-1972",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Katharina Greve. Qualitätsideen seit 1972",
       "zeitraum": {
@@ -711,8 +453,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-beyond-paper-plane-aussergewoehnliche-bi",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-beyond-paper-plane-mehr-als-flaches-papier-ausserg",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Beyond Paper Plane. Außergewöhnliche Bilderbuchkunst aus Tschechien",
       "zeitraum": {
@@ -733,8 +475,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-gendervarianten-digital",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-gendervarianten-digital",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Gendervarianten digital",
       "zeitraum": {
@@ -755,8 +497,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-samizdat-worte-der-freiheit-in-der-tsche",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-samizdat-worte-der-freiheit-in-der-tschechoslowake",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Samizdat: Worte der Freiheit in der Tschechoslowakei 1939-1989",
       "zeitraum": {
@@ -777,8 +519,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-die-welt-im-geld",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-die-welt-im-geld",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Die Welt im Geld",
       "zeitraum": {
@@ -797,15 +539,15 @@ window.WOCHENEND_DATEN = {
         {
           "id": "historischesmuseum",
           "name": "Historisches Museum Frankfurt",
-          "link": "https://historisches-museum-frankfurt.de/de/aktuelles-programm/ausstellungen"
+          "link": "https://historisches-museum-frankfurt.de/de/ausstellungen/welt-im-geld"
         }
       ],
       "draussen": false,
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-die-bronzeschoenheit-aus-kladina-das-ael",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-die-bronzeschoenheit-aus-kladina-das-aelteste-bier",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Die Bronzeschönheit aus Kladina – Das älteste Bieropfer in Mitteleuropa",
       "zeitraum": {
@@ -826,8 +568,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-too-hot-heisse-staedte-neue-wege",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-too-hot-heisse-staedte-neue-wege",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "TOO HOT! Heiße Städte, Neue Wege",
       "zeitraum": {
@@ -848,30 +590,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-to-see-the-beat-to-hear-a-moment",
-      "wochenende": "2026-12-18",
-      "rubrik": "ausstellungen",
-      "titel": "To See the Beat. To Hear a Moment.",
-      "zeitraum": {
-        "von": "2026-10-23",
-        "bis": "2027-02-07"
-      },
-      "ort": "MOMEM – Museum of Modern Electronic Music",
-      "link": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/to-see-the-beat-to-hear-a-moment/",
-      "beschreibung": "",
-      "quellen": [
-        {
-          "id": "museumsufer",
-          "name": "Museumsufer Frankfurt",
-          "link": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/"
-        }
-      ],
-      "draussen": false,
-      "tipp": false
-    },
-    {
-      "id": "2026-12-18-museumsufer-civic-city-design-poetik-und-widerstand",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-civic-city-design-poetik-und-widerstand-in-relatio",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Civic City: Design, Poetik und Widerstand in Relation Planetarische Demokratie angesichts des globalen Imperialismus",
       "zeitraum": {
@@ -892,8 +612,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-the-seruya-archive-studies-of-the-wafura",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-the-seruya-archive-studies-of-the-wafuranki",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "The Seruya Archive. Studies of the Wafuranki",
       "zeitraum": {
@@ -914,8 +634,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-leonor-fini",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-leonor-fini",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Leonor Fini",
       "zeitraum": {
@@ -934,15 +654,15 @@ window.WOCHENEND_DATEN = {
         {
           "id": "schirn",
           "name": "Schirn Kunsthalle Frankfurt",
-          "link": "https://www.schirn.de/"
+          "link": "https://www.schirn.de/ausstellung/leonor-fini/"
         }
       ],
       "draussen": false,
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-adler-orden-wahlurne-redesigning-democra",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-adler-orden-wahlurne-redesigning-democratic-repres",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Adler, Orden, Wahlurne. Redesigning Democratic Representation",
       "zeitraum": {
@@ -963,8 +683,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-unheimliches-in-werken-der-heidelberger",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-unheimliches-in-werken-der-heidelberger-sammlung-p",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "UNHEIMLICHES IN WERKEN DER HEIDELBERGER SAMMLUNG PRINZHORN",
       "zeitraum": {
@@ -985,8 +705,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-ohne-gedoens",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-ohne-gedoens",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Ohne Gedöns",
       "zeitraum": {
@@ -1007,8 +727,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-surface-ueber-haut",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-surface-ueber-haut",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "SurFace. Über Haut",
       "zeitraum": {
@@ -1027,15 +747,37 @@ window.WOCHENEND_DATEN = {
         {
           "id": "staedel",
           "name": "Städel Museum",
-          "link": "https://www.staedelmuseum.de/de/ausstellungen-programm"
+          "link": "https://www.staedelmuseum.de/de/surface"
         }
       ],
       "draussen": false,
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-hoechst-erzaehlt-ueber-das-museum-im-bol",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-to-see-the-beat-to-hear-a-moment",
+      "wochenende": "2026-12-25",
+      "rubrik": "ausstellungen",
+      "titel": "To See the Beat. To Hear a Moment.",
+      "zeitraum": {
+        "von": "2026-10-23",
+        "bis": "2027-02-28"
+      },
+      "ort": "MOMEM – Museum of Modern Electronic Music",
+      "link": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/to-see-the-beat-to-hear-a-moment/",
+      "beschreibung": "",
+      "quellen": [
+        {
+          "id": "museumsufer",
+          "name": "Museumsufer Frankfurt",
+          "link": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/"
+        }
+      ],
+      "draussen": false,
+      "tipp": false
+    },
+    {
+      "id": "2026-12-25-ausstellung-hoechst-erzaehlt-ueber-das-museum-im-bolongaropala",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Höchst erzählt! Über das Museum im Bolongaropalast",
       "zeitraum": {
@@ -1054,15 +796,15 @@ window.WOCHENEND_DATEN = {
         {
           "id": "historischesmuseum",
           "name": "Historisches Museum Frankfurt",
-          "link": "https://historisches-museum-frankfurt.de/de/aktuelles-programm/ausstellungen"
+          "link": "https://historisches-museum-frankfurt.de/de/ausstellungen/hoechst-erzaehlt"
         }
       ],
       "draussen": false,
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-propaganda-flooding-the-zone-with-shit-i",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-propaganda-flooding-the-zone-with-shit-its-about-m",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Propaganda – Flooding the Zone with Shit – It's About Money, Stupid!",
       "zeitraum": {
@@ -1083,8 +825,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-how-to-design-a-revolution-the-chilean-r",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-how-to-design-a-revolution-the-chilean-road-to-des",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "How to Design a Revolution. The Chilean Road to Design",
       "zeitraum": {
@@ -1105,8 +847,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-60-jahre-star-trek-caricatura-salon-7",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-60-jahre-star-trek-caricatura-salon-7",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "60 Jahre Star Trek. Caricatura Salon #7",
       "zeitraum": {
@@ -1127,8 +869,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-best-high-rises-2026-27-internationaler",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-best-high-rises-2026-27-internationaler-hochhaus-p",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Best High-Rises 2026/27 – Internationaler Hochhaus Preis",
       "zeitraum": {
@@ -1149,8 +891,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-heiliger-mormont-raetselhafte-fundstaett",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-heiliger-mormont-raetselhafte-fundstaette-der-kelt",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Heiliger Mormont – Rätselhafte Fundstätte der Kelten",
       "zeitraum": {
@@ -1171,8 +913,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-verschlusssache-mittelalterliche-schraen",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-verschlusssache-mittelalterliche-schraenke-und-ihr",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Verschlusssache. Mittelalterliche Schränke und ihre heiligen Kontexte",
       "zeitraum": {
@@ -1193,8 +935,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-raumstation",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-raumstation",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Raumstation",
       "zeitraum": {
@@ -1208,15 +950,15 @@ window.WOCHENEND_DATEN = {
         {
           "id": "historischesmuseum",
           "name": "Historisches Museum Frankfurt",
-          "link": "https://historisches-museum-frankfurt.de/de/aktuelles-programm/ausstellungen"
+          "link": "https://historisches-museum-frankfurt.de/de/ausstellungen/raumstation"
         }
       ],
       "draussen": false,
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-out-of-the-box-gis-le-freund",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-out-of-the-box-gisele-freund",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Out of the Box. Gisèle Freund",
       "zeitraum": {
@@ -1237,8 +979,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-deep-field-die-vermessung-des-unvorstell",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-deep-field-die-vermessung-des-unvorstellbaren",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "DEEP FIELD. Die Vermessung des Unvorstellbaren",
       "zeitraum": {
@@ -1259,8 +1001,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-mariam-magdala",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-mariam-magdala",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Mariam! Magdala!",
       "zeitraum": {
@@ -1281,8 +1023,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-gesichter-einer-neuen-aera-erste-bauern",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-gesichter-einer-neuen-aera-erste-bauern-in-nordmaz",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Gesichter einer neuen Ära – Erste Bauern in Nordmazedonien vor 8000 Jahren",
       "zeitraum": {
@@ -1303,8 +1045,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-buehne-frei-fuer-athena-das-parthenon-pu",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-buehne-frei-fuer-athena-das-parthenon-puzzle",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Bühne frei für Athena. Das Parthenon Puzzle",
       "zeitraum": {
@@ -1323,15 +1065,15 @@ window.WOCHENEND_DATEN = {
         {
           "id": "liebieghaus",
           "name": "Liebieghaus Skulpturensammlung",
-          "link": "https://www.liebieghaus.de/de/ausstellungen"
+          "link": "https://www.liebieghaus.de/de/ausstellungen/buehne-frei-fuer-athena"
         }
       ],
       "draussen": false,
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-schatten",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-schatten",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "SCHATTEN",
       "zeitraum": {
@@ -1352,8 +1094,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-meet-asian-art-shibui-eine-aesthetik-jen",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-meet-asian-art-shibui-eine-aesthetik-jenseits-kult",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "meet asian art: Shibui. Eine Ästhetik jenseits kultureller Grenzen",
       "zeitraum": {
@@ -1374,8 +1116,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-frankfurt-went-west-mickey-bohnacker-fot",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-frankfurt-went-west-mickey-bohnacker-fotografien-1",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Frankfurt went West - Mickey Bohnacker: Fotografien 1945-1965",
       "zeitraum": {
@@ -1396,8 +1138,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-secret-service-frauen-in-der-naturforsch",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-secret-service-frauen-in-der-naturforschung",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Secret Service: Frauen in der Naturforschung",
       "zeitraum": {
@@ -1418,8 +1160,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-aufmachen-rethinking-high-rises",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-aufmachen-rethinking-high-rises",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Aufmachen! Rethinking High-Rises",
       "zeitraum": {
@@ -1440,8 +1182,30 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-familienbande-how-to-family",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-chawruta-kunst-im-dialog-ueber-juedische-existenz",
+      "wochenende": "2026-12-25",
+      "rubrik": "ausstellungen",
+      "titel": "Chawruta – Kunst im Dialog über jüdische Existenz",
+      "zeitraum": {
+        "von": "2026-12-18",
+        "bis": "2028-01-02"
+      },
+      "ort": "Jüdisches Museum Frankfurt",
+      "link": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/chawruta-kunst-im-dialog-ueber-juedische-existenz/",
+      "beschreibung": "",
+      "quellen": [
+        {
+          "id": "museumsufer",
+          "name": "Museumsufer Frankfurt",
+          "link": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/"
+        }
+      ],
+      "draussen": false,
+      "tipp": false
+    },
+    {
+      "id": "2026-12-25-ausstellung-familienbande-how-to-family",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Familienbande. How to Family",
       "zeitraum": {
@@ -1462,8 +1226,8 @@ window.WOCHENEND_DATEN = {
       "tipp": false
     },
     {
-      "id": "2026-12-18-museumsufer-mein-geld-ich",
-      "wochenende": "2026-12-18",
+      "id": "2026-12-25-ausstellung-mein-geld-ich",
+      "wochenende": "2026-12-25",
       "rubrik": "ausstellungen",
       "titel": "Mein Geld & Ich",
       "zeitraum": {
@@ -1478,46 +1242,6 @@ window.WOCHENEND_DATEN = {
           "id": "museumsufer",
           "name": "Museumsufer Frankfurt",
           "link": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/aktuelle-ausstellungen/"
-        }
-      ],
-      "draussen": false,
-      "tipp": false
-    },
-    {
-      "id": "2026-12-18-alteoper-romeo-julia",
-      "wochenende": "2026-12-18",
-      "rubrik": "buehne_sonstiges",
-      "titel": "Romeo & Julia – Liebe ist alles",
-      "termine": [
-        {
-          "datum": "2026-12-18",
-          "uhrzeit": "19:30"
-        },
-        {
-          "datum": "2026-12-19",
-          "uhrzeit": "14:30"
-        },
-        {
-          "datum": "2026-12-19",
-          "uhrzeit": "19:30"
-        },
-        {
-          "datum": "2026-12-20",
-          "uhrzeit": "14:30"
-        },
-        {
-          "datum": "2026-12-20",
-          "uhrzeit": "19:30"
-        }
-      ],
-      "ort": "Alte Oper Frankfurt, Großer Saal",
-      "link": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18786",
-      "beschreibung": "Musical nach Shakespeares Romeo und Julia mit Pop-Songs und Balladen; Gastspiel in Kooperation mit der Alten Oper.",
-      "quellen": [
-        {
-          "id": "alteoper",
-          "name": "Alte Oper",
-          "link": "https://www.alteoper.de/de/programm/"
         }
       ],
       "draussen": false,
