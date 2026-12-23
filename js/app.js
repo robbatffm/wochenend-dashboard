@@ -367,6 +367,10 @@
       gruppe.appendChild(b.untertitel);
     }
     kopf.appendChild(gruppe);
+    // Ganzer Bereich ohne Einträge: Satz schon im zugeklappten Zustand (Inhalt in zeigen)
+    b.hinweis = el("p", "leer bereich-leer");
+    b.hinweis.hidden = true;
+    kopf.appendChild(b.hinweis);
     section.appendChild(kopf);
 
     var rahmen = el("div", "rahmen");
@@ -442,8 +446,14 @@
       b.untertitel.textContent = mitAuszug(b.we, id, RUBRIKEN[id].name + " (" + passende.length + ")");
     }
     if (!b.liste) anzahlMerken(b.ul);
-    b.leer.hidden = sichtbare > 0;
-    b.leer.textContent = sichtbare ? "" : leerText(b, tag);
+    // Kein Eintrag am ganzen Wochenende: Satz unter den Filterknöpfen statt im aufgeklappten Inhalt
+    var ganzLeer = !!b.rubriken && !b.eintraege.length;
+    var offen = b.we.offene_rubriken || [];
+    b.hinweis.hidden = !ganzLeer;
+    b.hinweis.textContent = !ganzLeer ? "" : b.rubriken.some(function (id) { return offen.indexOf(id) >= 0; })
+      ? "Noch nicht bearbeitet." : "Aus den festgelegten Quellen: Keine Veranstaltung im Bereich " + b.titel;
+    b.leer.hidden = sichtbare > 0 || ganzLeer;
+    b.leer.textContent = b.leer.hidden ? "" : leerText(b, tag);
     return sichtbare;
   }
 

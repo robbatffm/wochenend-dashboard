@@ -1,6 +1,6 @@
 # LAYOUT – Gestaltung des Wochenend-Dashboards
 
-Stand: 08.12.2026 (Auslosungsprogramm, Abschnitt 12; Live-Version, Abschnitt 16) · Grundlage: Layout-Konzept des Projektinhabers (Word, nur lokal) und Besprechung am 04.12.2026.
+Stand: 23.12.2026 (Satz bei leeren Bereichen, Abschnitt 4; Text zu „Auszug“, Abschnitt 3) · 08.12.2026 (Auslosungsprogramm, Abschnitt 12; Live-Version, Abschnitt 16) · Grundlage: Layout-Konzept des Projektinhabers (Word, nur lokal) und Besprechung am 04.12.2026.
 
 Diese Datei ergänzt `BRIEFING.md` Abschnitt 9. Wo sie abweicht, gilt diese Datei. Das Briefing bleibt unverändert.
 
@@ -58,7 +58,7 @@ Von oben nach unten. Die Seite hat **fünf Bereiche**, jeder in einer eigenen **
 - Darunter der **Tagesfilter** „Alle / Fr / Sa / So“. Er bleibt beim Scrollen **oben am Fensterrand stehen** (in den Farben von Bereich 1).
 - Darunter die Tipps als Kacheln: **3 bis 4, nie mehr** (Entscheidung des Projektinhabers vom 05.12.2026; ersetzt „3–5“ im Briefing). So steht am PC nie eine einzelne Kachel auf einer neuen Zeile. Anordnung siehe Abschnitt 6.
 
-**Seitenende:** „Quelle X war nicht erreichbar“ dezent (aus `quellen_fehler`), dazu die Erklärung zu „Auszug“ und der Hinweis, dass die Seite keine vollständige Übersicht ist (Texte wie in den bisherigen Entwürfen).
+**Seitenende:** „Quelle X war nicht erreichbar“ dezent (aus `quellen_fehler`), dazu die Erklärung zu „Auszug“ und der Hinweis, dass die Seite keine vollständige Übersicht ist (Texte wie in den bisherigen Entwürfen). Wortlaut zu „Auszug“ seit 23.12.2026 (Projektinhaber): „Es gab mehr Veranstaltungen, als angezeigt werden.“
 
 ## 4. Filter, Auf- und Zuklappen
 
@@ -73,6 +73,7 @@ Von oben nach unten. Die Seite hat **fünf Bereiche**, jeder in einer eigenen **
 - Bei Sonstige Veranstaltungen und Ausstellungen steht nur der Untertitel mit Anzahl in Klammern, ohne Filterfunktion.
 - „**Auszug**“ steht beim Unterbereich hinter der Zahl, wenn die Rubrik-Kennung in `auszug` des Wochenendes steht.
 - Ergibt ein Filter nichts: kurzer Satz statt Kacheln, z. B. „Am Samstag keine Oper.“
+- **Bereich am ganzen Wochenende leer** (Projektinhaber, 23.12.2026): Unter den Filterknöpfen bzw. dem Untertitel steht **schon im zugeklappten Zustand** „Aus den festgelegten Quellen: Keine Veranstaltung im Bereich <Titel des Bereichs>“. Aufgeklappt kommt darunter nichts mehr (kein doppelter Satz). Ist eine Rubrik des Bereichs noch in `offene_rubriken`: „Noch nicht bearbeitet.“ Gilt nicht für die Tipps.
 
 ## 5. Veranstaltungskacheln
 
