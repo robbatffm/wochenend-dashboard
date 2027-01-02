@@ -1,12 +1,12 @@
 # STATUS – Wochenend-Dashboard Frankfurt
 
-Stand: 30.12.2026
+Stand: 02.01.2027
 
 Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offene Fragen), darunter alle Entscheidungen, danach der Verlauf (neueste Einträge zuerst). Der Verlauf beschreibt den Stand am jeweiligen Tag; wo er dem Überblick widerspricht, gilt der Überblick.
 
 ## Aktueller Stand
 
-**Das Dashboard ist online (08.12.2026): https://robbatffm.github.io/wochenend-dashboard/** – Live-Version nach Entwurf D „Farbwelten“, auf dem iPhone geprüft. Sie zeigt die Testrecherche für den 11.–13.12. (Stand 3.12., am 9.12. um zwei Alte-Oper-Konzerte ergänzt) mit der ersten echten Auslosung; ab Mo 14.12. „nicht aktuell“, bis neue Daten kommen. **Seit 12.12. laufen zwei geplante Cloud-Aufgaben** (Schritt 7 erledigt): Hauptlauf jeden Mittwoch 02:30, Ergänzungslauf jeden Freitag 02:30, mit Commit und Push ohne Rückfrage; erster planmäßiger Hauptlauf am Mi 16.12. erfolgreich (02:31–02:36). Erster planmäßiger Ergänzungslauf am Fr 18.12. ebenfalls erfolgreich. Hauptlauf Mi 23.12. und Ergänzungslauf Fr 25.12. ebenfalls erfolgreich. Hauptlauf Mi 30.12. pünktlich, aber mit drei ausgefallenen Quellen (`hr`, `mousonturm`, `museumsufer`); die Seite zeigt den 1.–3.1.2027. Einrichtung: `EINRICHTUNG.md` Abschnitt 4.
+**Das Dashboard ist online (08.12.2026): https://robbatffm.github.io/wochenend-dashboard/** – Live-Version nach Entwurf D „Farbwelten“, auf dem iPhone geprüft. Sie zeigt die Testrecherche für den 11.–13.12. (Stand 3.12., am 9.12. um zwei Alte-Oper-Konzerte ergänzt) mit der ersten echten Auslosung; ab Mo 14.12. „nicht aktuell“, bis neue Daten kommen. **Seit 12.12. laufen zwei geplante Cloud-Aufgaben** (Schritt 7 erledigt): Hauptlauf jeden Mittwoch 02:30, Ergänzungslauf jeden Freitag 02:30, mit Commit und Push ohne Rückfrage; erster planmäßiger Hauptlauf am Mi 16.12. erfolgreich (02:31–02:36). Erster planmäßiger Ergänzungslauf am Fr 18.12. ebenfalls erfolgreich. Hauptlauf Mi 23.12. und Ergänzungslauf Fr 25.12. ebenfalls erfolgreich. Hauptlauf Mi 30.12. pünktlich, aber mit drei ausgefallenen Quellen (`hr`, `mousonturm`, `museumsufer`); die Seite zeigt den 1.–3.1.2027. Ergänzungslauf Fr 1.1. pünktlich, Nachholen von `hr` und `mousonturm` ohne Erfolg. Einrichtung: `EINRICHTUNG.md` Abschnitt 4.
 
 | Schritt (Briefing Abschnitt 12) | Stand |
 |---|---|
@@ -14,7 +14,7 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 | 5 Dashboard gestalten und auswählen | erledigt (08.12.) |
 | 6 GitHub Pages einrichten | erledigt (08.12.) |
 | 7 Geplante Aufgabe, `EINRICHTUNG.md` | erledigt (12.12.) |
-| 8 Testphase (3–4 Läufe) | läuft: Hauptläufe 16.12., 23.12. und 30.12., Ergänzungsläufe 18.12. und 25.12. ausgewertet; als Nächstes Ergänzungslauf 1.1.2027 |
+| 8 Testphase (3–4 Läufe) | läuft: Hauptläufe 16.12., 23.12. und 30.12., Ergänzungsläufe 18.12., 25.12. und 1.1.2027 ausgewertet; als Nächstes Hauptlauf 6.1.2027 |
 | 9 Entscheidung über Stufe 2 (3 Wochenenden) | offen |
 
 **Festgelegt für das Layout** (Einzelheiten in `LAYOUT.md`):
@@ -36,13 +36,13 @@ Aufbau: oben der aktuelle Überblick (Stand, letzter und nächster Schritt, offe
 
 ## Letzter abgeschlossener Schritt
 
-**30.12.2026: Hauptlauf vom 30.12. ausgewertet**, fünf Regeln, Ausstellungen von Hand ergänzt (Verlauf 30.12.). Davor **25.12.2026: Ergänzungslauf vom 25.12. ausgewertet**, Zusatz zum Nachlesen bei `hr` (Verlauf 25.12.). Davor **23.12.2026: Hauptlauf vom 23.12. ausgewertet**, Satz bei leeren Bereichen, drei Regeln (Verlauf 23.12.). Davor **22.12.2026: Ergänzungslauf vom 18.12. ausgewertet**, vier Regeln für die Feiertage (Verlauf 22.12.). Davor **16.12.2026: Hauptlauf vom 16.12. ausgewertet** (Schritt 8, erster planmäßiger Lauf); Regeln zur Einordnung ergänzt (Verlauf 16.12.). Davor **12.12.2026: Schritt 7 abgeschlossen** – GitHub-Verbindung und Cloud-Umgebung, zwei Proben, zwei Hauptläufe und ein Ergänzungslauf von Hand, Gegenprobe, Regeländerungen, beide Zeitpläne angelegt (Verlauf 12.12.). Davor (11.12.): zwei Laufarten beschlossen; Nachtest Alte Oper abgeschlossen (Messpunkte 9.12. und 11.12.). Davor: GitHub Pages (Schritt 6, 08.12.), Live-Version, Auslosungsprogramm, Layout (Schritt 5).
+**02.01.2027: Ergänzungslauf vom 1.1. ausgewertet**, drei Regeln (Verlauf 02.01.2027). Davor **30.12.2026: Hauptlauf vom 30.12. ausgewertet**, fünf Regeln, Ausstellungen von Hand ergänzt (Verlauf 30.12.). Davor **25.12.2026: Ergänzungslauf vom 25.12. ausgewertet**, Zusatz zum Nachlesen bei `hr` (Verlauf 25.12.). Davor **23.12.2026: Hauptlauf vom 23.12. ausgewertet**, Satz bei leeren Bereichen, drei Regeln (Verlauf 23.12.). Davor **22.12.2026: Ergänzungslauf vom 18.12. ausgewertet**, vier Regeln für die Feiertage (Verlauf 22.12.). Davor **16.12.2026: Hauptlauf vom 16.12. ausgewertet** (Schritt 8, erster planmäßiger Lauf); Regeln zur Einordnung ergänzt (Verlauf 16.12.). Davor **12.12.2026: Schritt 7 abgeschlossen** – GitHub-Verbindung und Cloud-Umgebung, zwei Proben, zwei Hauptläufe und ein Ergänzungslauf von Hand, Gegenprobe, Regeländerungen, beide Zeitpläne angelegt (Verlauf 12.12.). Davor (11.12.): zwei Laufarten beschlossen; Nachtest Alte Oper abgeschlossen (Messpunkte 9.12. und 11.12.). Davor: GitHub Pages (Schritt 6, 08.12.), Live-Version, Auslosungsprogramm, Layout (Schritt 5).
 
 ## Nächster Schritt
 
 1. ~~Anzeige im Dashboard umstellen~~ erledigt 11.12.
 2. ~~Schritt 7~~ erledigt 12.12.
-3. **Schritt 8, Testphase:** Hauptlauf Mi 16.12. und Ergänzungslauf Fr 18.12. ausgewertet (Verlauf 16.12. und 22.12.). Hauptlauf Mi 23.12. ausgewertet (Verlauf 23.12.). Ergänzungslauf Fr 25.12. ausgewertet (Verlauf 25.12.). Hauptlauf Mi 30.12. ausgewertet (Verlauf 30.12.). Regeländerungen für den 1.1. bis Do 31.12. abends pushen. **Als Nächstes: Ergänzungslauf Fr 1.1.2027 auswerten** (Nachholen von `hr` und `mousonturm`, Umgang mit `museumsufer`, Alte Oper), danach Hauptlauf Mi 6.1. und Ergänzungslauf Fr 8.1. (8.–10.1.). Ursprünglicher Auftrag: die ersten planmäßigen Läufe auswerten – Hauptlauf Mi 16.12. und Ergänzungslauf Fr 18.12. (Protokoll der Cloud-Sitzung, `daten/protokoll.md`, Seite auf dem Handy, Kontingent). Bewerten nach Briefing Abschnitt 12 Punkt 8; besonders: lief er pünktlich und ohne Rückfrage, Quellenfehler (Volksbühne, Wiederholungsregel), strukturierte Listen, hr, Alte-Oper-Abgleich am Freitag, Suchen nach Festen. Danach weitere Läufe (3–4 insgesamt), dann Entscheidung über Stufe 2 (Schritt 9).
+3. **Schritt 8, Testphase:** Hauptlauf Mi 16.12. und Ergänzungslauf Fr 18.12. ausgewertet (Verlauf 16.12. und 22.12.). Hauptlauf Mi 23.12. ausgewertet (Verlauf 23.12.). Ergänzungslauf Fr 25.12. ausgewertet (Verlauf 25.12.). Hauptlauf Mi 30.12. ausgewertet (Verlauf 30.12.). Ergänzungslauf Fr 1.1.2027 ausgewertet (Verlauf 02.01.2027). Regeländerungen für den 6.1. bis Di 5.1. abends pushen. **Als Nächstes: Hauptlauf Mi 6.1.2027 auswerten** (8.–10.1.: `museumsufer` wieder lesbar?, `mousonturm` über die Ersatzadresse, `hr`, „Der Glöckner von Notre Dame“), danach Ergänzungslauf Fr 8.1. Ursprünglicher Auftrag: die ersten planmäßigen Läufe auswerten – Hauptlauf Mi 16.12. und Ergänzungslauf Fr 18.12. (Protokoll der Cloud-Sitzung, `daten/protokoll.md`, Seite auf dem Handy, Kontingent). Bewerten nach Briefing Abschnitt 12 Punkt 8; besonders: lief er pünktlich und ohne Rückfrage, Quellenfehler (Volksbühne, Wiederholungsregel), strukturierte Listen, hr, Alte-Oper-Abgleich am Freitag, Suchen nach Festen. Danach weitere Läufe (3–4 insgesamt), dann Entscheidung über Stufe 2 (Schritt 9).
 
 Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 
@@ -62,7 +62,8 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 
 - Der Ergänzungslauf prüft Ausverkauftes nur bei der Alten Oper; bei allen anderen Quellen bleibt der Stand vom Mittwoch.
 - Auch freitags kann die Alte-Oper-Liste an vollen Wochenenden vor Sonntagabend enden (4.12.: bis So 18:30); das steht dann im Protokoll.
-- Planmäßig gelaufen, ohne Rückfrage: drei Hauptläufe (16., 23., 30.12.) und zwei Ergänzungsläufe (18., 25.12.). Alte-Oper-Einordnung mit Detailseite einmal erprobt (18.12., Gattung aus dem Beschreibungstext gemeldet); ob diese Seiten Ausverkauftes kennzeichnen, ist offen. „Im Zweifel `buehne_sonstiges`“, Spielpause und Weihnachtsmarkt-Regel am 23.12. erprobt; Januar-Seiten, Wiederholungsregel und „keine Beschreibung aus alten Daten“ am 30.12. Unerprobt: Gastspiel-Regel, bekannte Stücke, „Liste endet vor dem Wochenende“, hr-Nachlesen, die fünf Regeln vom 30.12., Zusammenführen mit vorhandenen Einträgen, Nachholen im Ergänzungslauf.
+- Planmäßig gelaufen, ohne Rückfrage: drei Hauptläufe (16., 23., 30.12.) und drei Ergänzungsläufe (18., 25.12., 1.1.2027). Alte-Oper-Einordnung mit Detailseite einmal erprobt (18.12., Gattung aus dem Beschreibungstext gemeldet); ob diese Seiten Ausverkauftes kennzeichnen, ist offen. „Im Zweifel `buehne_sonstiges`“, Spielpause und Weihnachtsmarkt-Regel am 23.12. erprobt; Januar-Seiten, Wiederholungsregel und „keine Beschreibung aus alten Daten“ am 30.12. Unerprobt: Gastspiel-Regel, bekannte Stücke, „Liste endet vor dem Wochenende“, hr-Nachlesen, „Vorwoche behalten“ im Lauf, die drei Regeln vom 02.01.2027, Zusammenführen mit vorhandenen Einträgen. Am 1.1. erprobt: Sperren nicht nachholen, Systemuhr, Nachholen (Ablauf richtig, aber ohne Erfolg).
+- `hr`: Januarseite aus der Cloud am 30.12. und 1.1. je dreimal HTTP 500, im Browser am 2.1. lesbar; Ursache offen, Klärung nötig vor dem Lauf vom 20.1. (Verlauf 02.01.2027).
 - `museumsufer`: Abruf am 30.12. mit HTTP 403 abgelehnt, Grund unbekannt; am 6.1. beobachten. `mousonturm`: Monatsadressen 2027 fehlen, auch im Browser (Verlauf 30.12.).
 - Volksbühne: im zweiten Testlauf zweimal HTTP 429, danach zweimal (12.12. abends, 16.12.) ohne Fehler; Seite öffnet sich auch im Browser oft langsam. Fällt sie öfter aus: kleinere Ansicht prüfen (Liste reicht bis Ende 2027; Prüfabrufe nur mit Freigabe).
 
@@ -166,6 +167,9 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 | 30.12.2026 | Fehlermeldungen im Wortlaut ins Protokoll | Beim 403 vom 30.12. fehlten Einzelheiten (Projektinhaber); den Inhalt der Antwort liefert das Werkzeug nicht |
 | 30.12.2026 | Gesperrte Quellen (z. B. HTTP 403) im Ergänzungslauf nicht nachholen, erst wieder im nächsten Hauptlauf | Sonst Widerspruch zu Regel 0.3 |
 | 30.12.2026 | `stand` von der Systemuhr ablesen | War am 23., 25. und 30.12. geschätzt |
+| 02.01.2027 | `mousonturm`, Ersatzadresse: nur Wochenende und ersten Termin danach abfragen | Ganze Liste (69 Einträge) kam am 1.1. nur als Zusammenfassung |
+| 02.01.2027 | Feste Schreibweise für Fehlermeldungen (Adresse, Uhrzeit von der Systemuhr, Wortlaut) | Am 1.1. fehlten die Adressen, Uhrzeiten waren ungenau |
+| 02.01.2027 | Alte Oper: Musicals und Shows nicht wegen Familienhinweis oder Altersempfehlung weglassen, nur ausdrückliche Kinderangebote | „Der Glöckner von Notre Dame“ soll erscheinen (Projektinhaber) |
 
 **Von Claude in Schritt 3 vorgeschlagen, am 27.11.2026 alle bestätigt** (Einzelheiten in `DATENFORMAT.md` und `RECHERCHE.md`):
 
@@ -213,6 +217,21 @@ Vor jedem Punkt Plan vorstellen und Freigabe abwarten.
 **Offen zu den Testdaten:** Die neuen Klassikquellen sind nicht in `daten/wochenende.js` (27.–29.11.) eingearbeitet.
 
 ## Verlauf (neueste zuerst)
+
+### 02.01.2027: Schritt 8 – dritter planmäßiger Ergänzungslauf (1.1.) ausgewertet, Nachholen ohne Erfolg, drei Regeln
+
+- **Lauf:** Start Fr 1.1. 02:34:19, Commit 02:39:54 (`3f26150`), 332 s (davon 4 Minuten Wartezeit für `hr`), keine Rückfrage, nur `daten/` geändert, `STATUS.md` laut Laufprotokoll nicht gelesen, kein Rückfall auf einen Hauptlauf. 7 Abrufe (Alte Oper 1, `mousonturm` 2, `hr` mit robots.txt 4), keine Detailseite, `proarte` nicht nötig.
+- **Vergleich mit `d9fd6cd`:** alle 49 Einträge identisch (44 Ausstellungen, 4 Tipps); nur `stand` und Protokollzeile neu; Formatprüfung ohne Befund; Auslosung „schon gelost“, Rückgabewert 0.
+- **Alte Oper:** 10 Termine bis So 10.1., abgedeckt: „Romeo & Julia“ mit den vier bekannten Terminen, danach „Der Glöckner von Notre Dame“ ab 6.1.; keine Hinweise auf Ausverkauft.
+- **Nachholen, erster Ernstfall:** `hr`: Prüfung bestanden (2.1.358, 1, 0), robots.txt gelesen, Monatsseite dreimal HTTP 500. `mousonturm`: 404, dann einmal die Ersatzadresse; erreichbar, aber nur Zusammenfassung (69 Einträge, Beginn 10.1.), nach Regel nicht verwendet. `museumsufer`: nicht abgerufen, als gesperrt vermerkt. Alle drei Quellenfehler blieben stehen.
+- **`hr` im Browser** (Projektinhaber, 2.1., Bildschirmfoto): Januarseite normal lesbar. Termine: 1.1. Wiesbaden, 17.1. Alsfeld, 20.1. (Mi) Alte Oper, dazu 21., 22., 23., 29. und 30.1.; am 8.–10.1. keiner. Der HTTP 500 war ein echter Abruffehler, kein „keine Termine“: Das Werkzeug meldete, dass kein Seiteninhalt geliefert wurde. Ursache offen; die genaue Adresse steht weder im Protokoll noch im gekürzten Laufprotokoll. Gebraucht wird `hr` ab dem Lauf vom 20.1. (Wochenende 22.–24.1.).
+- **Uhrzeit:** `stand` 02:39:39+01:00 von der Systemuhr, passt zum Commit; Zeitzonendaten in der Cloud vorhanden.
+- **Fehlermeldungen nur teilweise nach Regel:** Adressen fehlten, Wortlaut gekürzt, `hr`-Uhrzeiten ungenau (02:36, 02:38, 02:40 statt 02:35:22, 02:37:27, 02:39:33).
+- **Anzeige** (Projektinhaber, Handy, 1.1.): korrekt.
+- **Drei Regeln eingetragen** (Projektinhaber: „Alle drei Vorschläge eintragen“): Abfrage der Ersatzadresse `mousonturm`, feste Schreibweise für Fehlermeldungen, Musicals und Shows der Alten Oper trotz Familienhinweis (`RECHERCHE.md` Abschnitte 4 und 7). Entscheidungstabelle 02.01.2027.
+- **Ausblick 8.–10.1.:** Alte-Oper-Liste dürfte am 6.1. das Wochenende abdecken, die Gastspiel-Regel greift dann nicht. `museumsufer`: bei erneutem 403 blieben 42 von 43 Ausstellungen; Übernahme möglich bis einschließlich Lauf vom 20.1. (28 Tage ab 23.12.). Käs: Bernd Gieseking 9.1. 20:00 und 10.1. 18:00.
+- **Zwischenbilanz:** unverändert, Entscheidung über Stufe 2 frühestens nach den Läufen vom 20. und 22.1.
+- Sicherungen lokal: `_backup/2027-01-02_vor_auswertung/`.
 
 ### 30.12.: Schritt 8 – dritter planmäßiger Hauptlauf ausgewertet, drei Quellen ausgefallen, fünf Regeln
 
